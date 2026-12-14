@@ -132,17 +132,23 @@ export function Header({
         <div
           role="group"
           aria-label="Select difficulty"
-          className="grid grid-cols-3 gap-1 p-1 rounded-xl bg-[#0E121B] border border-white/[0.07]"
+          className="grid grid-cols-3 gap-1 p-1 rounded-xl bg-[#0B0F18] border border-white/[0.07] shadow-[inset_0_1px_3px_rgba(0,0,0,0.5)]"
         >
           {DIFFICULTIES.map((diffId) => {
             const cfg = DIFFICULTY_CONFIG[diffId];
             const active = difficulty === diffId;
+            const dotColor =
+              diffId === 'easy'
+                ? 'bg-[#2EE59D]'
+                : diffId === 'medium'
+                ? 'bg-[#FFB020]'
+                : 'bg-[#FF4D6D]';
             const activeClass =
               diffId === 'easy'
-                ? 'bg-[#2EE59D]/18 border-[#2EE59D]/60 text-[#2EE59D]'
+                ? 'bg-[#2EE59D]/14 border-[#2EE59D]/55 text-[#2EE59D] shadow-[inset_0_1px_0_rgba(46,229,157,0.2)]'
                 : diffId === 'medium'
-                ? 'bg-[#FFB020]/18 border-[#FFB020]/60 text-[#FFB020]'
-                : 'bg-[#FF4D6D]/18 border-[#FF4D6D]/60 text-[#FF4D6D]';
+                ? 'bg-[#FFB020]/14 border-[#FFB020]/55 text-[#FFB020] shadow-[inset_0_1px_0_rgba(255,176,32,0.2)]'
+                : 'bg-[#FF4D6D]/14 border-[#FF4D6D]/55 text-[#FF4D6D] shadow-[inset_0_1px_0_rgba(255,77,109,0.2)]';
             return (
               <button
                 key={diffId}
@@ -155,6 +161,11 @@ export function Header({
                     : 'border-transparent text-[#8E99B0] hover:text-[#F4F7FB] hover:bg-white/[0.04]'
                 }`}
               >
+                <span
+                  className={`w-1.5 h-1.5 rounded-full shrink-0 ${dotColor} ${
+                    active ? 'opacity-100' : 'opacity-45'
+                  }`}
+                />
                 <span>{cfg.label}</span>
                 <span className="hidden sm:inline font-normal text-[10px] opacity-80">
                   · {cfg.tagline}

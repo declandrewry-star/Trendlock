@@ -86,7 +86,7 @@ export function YearGrid({
                     disabled={isDisabled}
                     onClick={() => onSelectYear(year)}
                     aria-label={`Year ${year}${isDecadeEliminated ? ' eliminated decade' : ''}`}
-                    className={`min-h-[44px] rounded-xl border font-mono-num text-sm font-semibold transition-all ${btnClass}`}
+                    className={`vault-keycap min-h-[44px] rounded-xl border font-mono-num text-sm font-semibold ${btnClass}`}
                   >
                     {year}
                   </button>

@@ -26,19 +26,19 @@ export function MonthGrid({
     <div className="space-y-3">
       {coTrendingRevealed && (
         <div
-          className="animate-clue-slide rounded-xl bg-[#FFB020]/10 border border-[#FFB020]/30 p-3"
+          className="animate-clue-slide rounded-xl bg-gradient-to-b from-[#FFB020]/12 to-[#FFB020]/6 border border-[#FFB020]/30 p-3 shadow-[inset_0_1px_0_rgba(255,176,32,0.18)]"
           role="region"
           aria-label="Co-Trending Bonus Clue"
         >
-          <div className="flex items-center gap-1.5 text-xs font-semibold text-[#FFB020] uppercase tracking-wider mb-1.5">
+          <div className="flex items-center gap-1.5 text-[11px] font-mono-num font-semibold text-[#FFB020] uppercase tracking-wider mb-2">
             <Sparkles className="w-3.5 h-3.5" />
-            <span>Co-Trending That Same Week</span>
+            <span>Also Trending Around Then</span>
           </div>
-          <div className="flex flex-wrap gap-2">
+          <div className="flex flex-col sm:flex-row gap-1.5">
             {coTrending.map((topic) => (
               <span
                 key={topic}
-                className="text-xs sm:text-sm font-medium px-2.5 py-1 rounded-lg bg-[#090B10]/70 border border-[#FFB020]/25 text-[#F4F7FB]"
+                className="flex-1 text-xs font-medium px-2.5 py-1.5 rounded-lg bg-[#090C13]/85 border border-white/[0.08] text-[#F4F7FB] leading-snug"
               >
                 {topic}
               </span>
@@ -63,7 +63,7 @@ export function MonthGrid({
           const isDisabled = disabled || wasGuessed;
 
           let cls =
-            'bg-[#171C28] border-white/[0.09] text-[#F4F7FB] hover:border-[#2EE59D]/60 hover:bg-[#1C2332] active:scale-[0.97]';
+            'bg-[#171C28] border-white/[0.09] text-[#F4F7FB] hover:border-[#2EE59D]/60 hover:bg-[#1C2332]';
 
           if (isExact) {
             cls = 'bg-[#2EE59D] border-[#2EE59D] text-[#062B1D] font-bold';
@@ -80,7 +80,7 @@ export function MonthGrid({
               disabled={isDisabled}
               onClick={() => onSelectMonth(monthNum)}
               aria-label={`Month ${label}`}
-              className={`min-h-[48px] rounded-xl border font-mono-num text-sm sm:text-base font-semibold tracking-wider transition-all ${cls}`}
+              className={`vault-keycap min-h-[48px] rounded-xl border font-mono-num text-sm sm:text-base font-semibold tracking-wider ${cls}`}
             >
               {label}
             </button>

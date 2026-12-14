@@ -81,7 +81,7 @@ export function DayCalendar({
                   disabled={disabled || revealed}
                   onClick={() => onSelectDay(day)}
                   aria-label={`${monthName} ${day}, ${year}${isTruePeak ? ' (True peak day)' : ''}${isUserPick ? ' (Your pick)' : ''}`}
-                  className={`min-h-[44px] rounded-xl border font-mono-num text-sm font-semibold transition-all flex flex-col items-center justify-center relative ${cls}`}
+                  className={`vault-keycap min-h-[44px] rounded-xl border font-mono-num text-sm font-semibold flex flex-col items-center justify-center relative ${cls}`}
                 >
                   <span>{day}</span>
                   {revealed && isTruePeak && !isExactHit && (

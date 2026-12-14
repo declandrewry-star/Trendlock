@@ -24,28 +24,86 @@
 }
 
 .vault-bg {
-  background-color: #090b10;
+  background-color: #080a0f;
   background-image:
-    radial-gradient(ellipse 90% 42% at 50% 0%, rgba(46, 229, 157, 0.065), transparent 70%),
-    radial-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px);
-  background-size: 100% 100%, 22px 22px;
-  background-position: 0 0, 0 0;
+    radial-gradient(ellipse 85% 38% at 50% -4%, rgba(46, 229, 157, 0.095), transparent 68%),
+    radial-gradient(ellipse 60% 30% at 85% 100%, rgba(255, 176, 32, 0.045), transparent 65%);
 }
 
 .vault-card {
-  background-color: #121620;
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: linear-gradient(180deg, #141926 0%, #10141f 100%);
+  border: 1px solid rgba(255, 255, 255, 0.09);
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.06),
-    0 16px 40px -16px rgba(0, 0, 0, 0.7);
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.35),
+    0 20px 48px -20px rgba(0, 0, 0, 0.85);
 }
 
 .vault-card-boss {
-  background: linear-gradient(180deg, rgba(255, 176, 32, 0.07) 0%, #121620 44%);
-  border: 1px solid rgba(255, 176, 32, 0.28);
+  background: linear-gradient(180deg, rgba(255, 176, 32, 0.1) 0%, #141824 38%, #10131e 100%);
+  border: 1px solid rgba(255, 176, 32, 0.32);
   box-shadow:
-    inset 0 1px 0 rgba(255, 176, 32, 0.16),
-    0 16px 40px -16px rgba(0, 0, 0, 0.75);
+    inset 0 1px 0 rgba(255, 176, 32, 0.22),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.4),
+    0 20px 52px -18px rgba(255, 176, 32, 0.18),
+    0 20px 48px -20px rgba(0, 0, 0, 0.9);
+}
+
+.vault-tumbler-well {
+  background: linear-gradient(180deg, #07090e 0%, #0b0e16 100%);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  box-shadow:
+    inset 0 2px 8px rgba(0, 0, 0, 0.65),
+    0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.tumbler-slot {
+  position: relative;
+  overflow: hidden;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    inset 0 -2px 6px rgba(0, 0, 0, 0.45);
+}
+
+.tumbler-slot::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.06) 20%,
+    rgba(255, 255, 255, 0.06) 80%,
+    transparent 100%
+  );
+  pointer-events: none;
+}
+
+.vault-keycap {
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    0 2px 0 rgba(0, 0, 0, 0.48);
+  transition: transform 0.12s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.15s ease,
+    border-color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.vault-keycap:not(:disabled):hover {
+  transform: translateY(-1px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.12),
+    0 4px 10px -2px rgba(0, 0, 0, 0.55);
+}
+
+.vault-keycap:not(:disabled):active {
+  transform: translateY(1px);
+  box-shadow:
+    inset 0 1px 2px rgba(0, 0, 0, 0.4),
+    0 0 0 rgba(0, 0, 0, 0);
 }
 
 .font-display {
@@ -61,29 +119,29 @@
 @keyframes tumblerPulse {
   0%,
   100% {
-    box-shadow: 0 0 0 0 rgba(46, 229, 157, 0.28), inset 0 1px 0 rgba(46, 229, 157, 0.14);
+    box-shadow: 0 0 0 0 rgba(46, 229, 157, 0.3), inset 0 1px 0 rgba(46, 229, 157, 0.18);
   }
   50% {
-    box-shadow: 0 0 0 4px rgba(46, 229, 157, 0.1), inset 0 1px 0 rgba(46, 229, 157, 0.24);
+    box-shadow: 0 0 0 4px rgba(46, 229, 157, 0.12), inset 0 1px 0 rgba(46, 229, 157, 0.28);
   }
 }
 
 @keyframes tumblerSnap {
   0% {
-    transform: perspective(400px) rotateX(-16deg) scale(0.95);
+    transform: perspective(420px) rotateX(-18deg) scale(0.95);
   }
   55% {
-    transform: perspective(400px) rotateX(4deg) scale(1.03);
+    transform: perspective(420px) rotateX(4deg) scale(1.03);
   }
   100% {
-    transform: perspective(400px) rotateX(0deg) scale(1);
+    transform: perspective(420px) rotateX(0deg) scale(1);
   }
 }
 
 @keyframes clueSlide {
   0% {
     opacity: 0;
-    transform: translateY(-6px) scale(0.98);
+    transform: translateY(-6px) scale(0.985);
   }
   100% {
     opacity: 1;
@@ -93,7 +151,7 @@
 
 @keyframes nearMissGlow {
   0% {
-    box-shadow: 0 0 0 0 rgba(255, 176, 32, 0.35);
+    box-shadow: 0 0 0 0 rgba(255, 176, 32, 0.4);
   }
   100% {
     box-shadow: 0 0 0 8px rgba(255, 176, 32, 0);

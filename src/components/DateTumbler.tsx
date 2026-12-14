@@ -51,20 +51,23 @@ export function DateTumbler({
 
   return (
     <div
-      className="flex items-center justify-center gap-2 sm:gap-3 py-1"
+      className="vault-tumbler-well rounded-2xl px-3 py-2.5 sm:px-4 sm:py-3 flex items-center justify-center gap-2 sm:gap-3"
       aria-label={`Date Lock: Year ${yearVal}, Month ${monthVal}, Day ${dayVal}`}
     >
       {/* YEAR SLOT */}
-      <div className="flex flex-col items-center gap-1 flex-1 max-w-[116px]">
+      <div className="flex flex-col items-center gap-1.5 flex-1 max-w-[120px]">
         <span
-          className={`text-[10px] font-semibold tracking-[0.14em] uppercase ${
-            stage === 'year' ? 'text-[#2EE59D]' : 'text-[#8E99B0]'
+          className={`inline-flex items-center gap-1.5 text-[10px] font-mono-num font-semibold tracking-[0.16em] uppercase ${
+            stage === 'year' ? 'text-[#2EE59D]' : 'text-[#8E99B0]/85'
           }`}
         >
+          {stage === 'year' && (
+            <span className="w-1.5 h-1.5 rounded-full bg-[#2EE59D] shadow-[0_0_6px_#2EE59D]" />
+          )}
           YEAR
         </span>
         <div
-          className={`w-full h-12 rounded-xl border-2 flex items-center justify-center font-mono-num font-bold text-lg sm:text-xl tracking-wider transition-colors ${slotClasses(
+          className={`tumbler-slot w-full h-12 sm:h-13 rounded-xl border-2 flex items-center justify-center font-mono-num font-bold text-lg sm:text-xl tracking-wider transition-colors ${slotClasses(
             stage === 'year',
             yearTone,
             yearLocked !== null
@@ -74,19 +77,22 @@ export function DateTumbler({
         </div>
       </div>
 
-      <span className="text-[#8E99B0]/40 font-bold text-lg pt-4 select-none">•</span>
+      <span className="text-white/20 font-mono-num font-bold text-base pt-4 select-none">/</span>
 
       {/* MONTH SLOT */}
-      <div className="flex flex-col items-center gap-1 flex-1 max-w-[100px]">
+      <div className="flex flex-col items-center gap-1.5 flex-1 max-w-[104px]">
         <span
-          className={`text-[10px] font-semibold tracking-[0.14em] uppercase ${
-            stage === 'month' ? 'text-[#2EE59D]' : 'text-[#8E99B0]'
+          className={`inline-flex items-center gap-1.5 text-[10px] font-mono-num font-semibold tracking-[0.16em] uppercase ${
+            stage === 'month' ? 'text-[#2EE59D]' : 'text-[#8E99B0]/85'
           }`}
         >
+          {stage === 'month' && (
+            <span className="w-1.5 h-1.5 rounded-full bg-[#2EE59D] shadow-[0_0_6px_#2EE59D]" />
+          )}
           MONTH
         </span>
         <div
-          className={`w-full h-12 rounded-xl border-2 flex items-center justify-center font-mono-num font-bold text-lg sm:text-xl tracking-wider transition-colors ${slotClasses(
+          className={`tumbler-slot w-full h-12 sm:h-13 rounded-xl border-2 flex items-center justify-center font-mono-num font-bold text-lg sm:text-xl tracking-wider transition-colors ${slotClasses(
             stage === 'month',
             monthTone,
             monthLocked !== null
@@ -96,19 +102,22 @@ export function DateTumbler({
         </div>
       </div>
 
-      <span className="text-[#8E99B0]/40 font-bold text-lg pt-4 select-none">•</span>
+      <span className="text-white/20 font-mono-num font-bold text-base pt-4 select-none">/</span>
 
       {/* DAY SLOT */}
-      <div className="flex flex-col items-center gap-1 flex-1 max-w-[88px]">
+      <div className="flex flex-col items-center gap-1.5 flex-1 max-w-[92px]">
         <span
-          className={`text-[10px] font-semibold tracking-[0.14em] uppercase ${
-            stage === 'day' ? 'text-[#2EE59D]' : 'text-[#8E99B0]'
+          className={`inline-flex items-center gap-1.5 text-[10px] font-mono-num font-semibold tracking-[0.16em] uppercase ${
+            stage === 'day' ? 'text-[#2EE59D]' : 'text-[#8E99B0]/85'
           }`}
         >
+          {stage === 'day' && (
+            <span className="w-1.5 h-1.5 rounded-full bg-[#2EE59D] shadow-[0_0_6px_#2EE59D]" />
+          )}
           DAY
         </span>
         <div
-          className={`w-full h-12 rounded-xl border-2 flex items-center justify-center font-mono-num font-bold text-lg sm:text-xl tracking-wider transition-colors ${slotClasses(
+          className={`tumbler-slot w-full h-12 sm:h-13 rounded-xl border-2 flex items-center justify-center font-mono-num font-bold text-lg sm:text-xl tracking-wider transition-colors ${slotClasses(
             stage === 'day',
             dayTone,
             dayDisplay !== null

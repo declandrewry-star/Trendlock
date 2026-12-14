@@ -5,7 +5,10 @@
     "date": "2007-01-09",
     "category": "News & Tech",
     "difficulty": 1,
-    "coTrending": ["Macworld San Francisco", "Pinch To Zoom"],
+    "coTrending": [
+      "Boise State Runs Statue of Liberty Trick Play",
+      "Microsoft Ships Glassy Windows Vista to Consumers"
+    ],
     "blurb": "\"An iPod, a phone, and an internet communicator!\"—Steve Jobs stunned Macworld by eliminating physical phone keyboards."
   },
   {
@@ -14,7 +17,10 @@
     "date": "2007-02-04",
     "category": "Sports & Gaming",
     "difficulty": 2,
-    "coTrending": ["Peyton Manning Ring", "Devin Hester Return"],
+    "coTrending": [
+      "Microsoft Ships Glassy Windows Vista to Consumers",
+      "300 Opens & \"THIS IS SPARTA!\" Remixes Explode"
+    ],
     "blurb": "Miami downpours couldn't dampen Prince's electric guitar silhouette as Peyton Manning finally lifted his first Lombardi Trophy."
   },
   {
@@ -23,7 +29,10 @@
     "date": "2007-02-19",
     "category": "News & Tech",
     "difficulty": 3,
-    "coTrending": ["Reblog GIF Culture", "Oscars Scorsese Prep"],
+    "coTrending": [
+      "300 Opens & \"THIS IS SPARTA!\" Remixes Explode",
+      "Prince Plays \"Purple Rain\" in Rainy Super Bowl XLI"
+    ],
     "blurb": "Blending minimalist photo sets, reblogs, and fandom tags, Tumblr quickly became home to an entire generation of meme lore."
   },
   {
@@ -32,7 +41,10 @@
     "date": "2007-03-09",
     "category": "Pop Culture & Movies",
     "difficulty": 1,
-    "coTrending": ["Gerard Butler Kick", "YTMND Techno Loops"],
+    "coTrending": [
+      "Keyboard-Tapping \"Numa\" & Early YouTube Poops",
+      "David Karp Launches Aesthetic Microblog Tumblr"
+    ],
     "blurb": "King Leonidas booting an envoy into a bottomless pit instantly launched hundreds of techno remixes and scream edits."
   },
   {
@@ -41,7 +53,10 @@
     "date": "2007-04-23",
     "category": "Memes & Internet",
     "difficulty": 1,
-    "coTrending": ["I Move Away", "Mic Breathing Caption"],
+    "coTrending": [
+      "Spider-Man 3 & Emo Peter Parker Finger-Gun Strut",
+      "French High-Speed Train Hits 357 mph Record"
+    ],
     "blurb": "That unforgettable caption—\"I move away from the mic to breathe in\"—paired with baritone vocals made Tay Zonday an icon."
   },
   {
@@ -50,7 +65,10 @@
     "date": "2007-05-04",
     "category": "Pop Culture & Movies",
     "difficulty": 2,
-    "coTrending": ["Bully Maguire Memes", "Bangs Jazz Dance"],
+    "coTrending": [
+      "Soulja Boy Teaches \"Crank That\" Superman Dance",
+      "French High-Speed Train Hits 357 mph Record"
+    ],
     "blurb": "Tobey Maguire's symbiote-fueled street strut in black eyeliner later blossomed into beloved \"Bully Maguire\" meme edits."
   },
   {
@@ -59,7 +77,10 @@
     "date": "2007-05-15",
     "category": "Memes & Internet",
     "difficulty": 1,
-    "coTrending": ["Never Gonna Give", "4chan Bait Links"],
+    "coTrending": [
+      "Spider-Man 3 & Emo Peter Parker Finger-Gun Strut",
+      "LOLcats & \"I Can Has Cheezburger?\" Rule Blogs"
+    ],
     "blurb": "Impatient gamers clicking promised Grand Theft Auto IV leaks were ambushed by Rick Astley's 1987 trench-coat pop chorus."
   },
   {
@@ -68,7 +89,10 @@
     "date": "2007-05-20",
     "category": "Memes & Internet",
     "difficulty": 2,
-    "coTrending": ["Ceiling Cat Watching", "Impact Font Grammar"],
+    "coTrending": [
+      "Spider-Man 3 & Emo Peter Parker Finger-Gun Strut",
+      "Rickrolling Born Baiting GTA IV Trailer Links"
+    ],
     "blurb": "Chubby gray cats speaking broken \"lolspeak\" in white Impact captions turned cat pictures into web-wide currency."
   },
   {
@@ -77,7 +101,10 @@
     "date": "2007-05-22",
     "category": "Memes & Internet",
     "difficulty": 1,
-    "coTrending": ["Ouch That Hurt", "Pirates World End"],
+    "coTrending": [
+      "Google Launches Street View Across First Five Cities",
+      "LOLcats & \"I Can Has Cheezburger?\" Rule Blogs"
+    ],
     "blurb": "A 55-second British home clip of baby Charlie chomping big brother Harry's finger went on to top YouTube for years."
   },
   {
@@ -86,7 +113,10 @@
     "date": "2007-06-10",
     "category": "Pop Culture & Movies",
     "difficulty": 2,
-    "coTrending": ["Dont Stop Believin", "Cable Outage Panic"],
+    "coTrending": [
+      "\"Dramatic Chipmunk\" Five-Second Turn Clip Explodes",
+      "Spurs Sweep Young LeBron's Cavaliers in Finals"
+    ],
     "blurb": "Viewers frantically checked their cable boxes when Tony Soprano's diner bell rang mid-Journey song and the screen went black."
   },
   {
@@ -95,7 +125,10 @@
     "date": "2007-06-14",
     "category": "Sports & Gaming",
     "difficulty": 4,
-    "coTrending": ["Tony Parker MVP", "Sopranos Finale Debate"],
+    "coTrending": [
+      "The Sopranos Cuts Abruptly to Black in Finale",
+      "\"Dramatic Chipmunk\" Five-Second Turn Clip Explodes"
+    ],
     "blurb": "Tim Duncan told 22-year-old LeBron James \"this is going to be your league soon\" after San Antonio swept 4–0."
   },
   {
@@ -104,7 +137,10 @@
     "date": "2007-06-29",
     "category": "News & Tech",
     "difficulty": 1,
-    "coTrending": ["Ratatouille Movie Opens", "Camping Sidewalk Lines"],
+    "coTrending": [
+      "Pixar's Ratatouille Cooks Up Rave Reviews",
+      "\"Dramatic Chipmunk\" Five-Second Turn Clip Explodes"
+    ],
     "blurb": "Shoppers camped for days outside Apple and AT&T stores to grab the $499 aluminum smartphone that changed daily life."
   },
   {
@@ -113,7 +149,10 @@
     "date": "2007-06-29",
     "category": "Pop Culture & Movies",
     "difficulty": 3,
-    "coTrending": ["Anyone Can Cook", "iPhone Launch Queues"],
+    "coTrending": [
+      "Original Apple iPhone Goes on Sale Across US",
+      "\"Dramatic Chipmunk\" Five-Second Turn Clip Explodes"
+    ],
     "blurb": "A Parisian culinary rat tugging Linguini's hair underneath a toque won Best Animated Feature and timeless TikTok musical love."
   },
   {
@@ -122,7 +161,10 @@
     "date": "2007-07-03",
     "category": "Pop Culture & Movies",
     "difficulty": 3,
-    "coTrending": ["Linkin Park Outro", "Fourth Holiday Week"],
+    "coTrending": [
+      "Original Apple iPhone Goes on Sale Across US",
+      "\"Dramatic Chipmunk\" Five-Second Turn Clip Explodes"
+    ],
     "blurb": "Clanking Autobots set to Linkin Park's \"What I've Done\" turned childhood plastic toys into colossal summer spectacle."
   },
   {
@@ -131,7 +173,10 @@
     "date": "2007-07-21",
     "category": "Pop Culture & Movies",
     "difficulty": 1,
-    "coTrending": ["Midnight Bookstore Lines", "Deathly Hallows Spoilers"],
+    "coTrending": [
+      "Original Apple iPhone Goes on Sale Across US",
+      "BioShock Opens Underwater City Rapture"
+    ],
     "blurb": "Fans devoured 759 pages overnight to learn the final fates of Harry, Snape, and Voldemort."
   },
   {
@@ -140,7 +185,10 @@
     "date": "2007-08-17",
     "category": "Pop Culture & Movies",
     "difficulty": 2,
-    "coTrending": ["Michael Cera Awkwardness", "Rihanna Umbrella Charts"],
+    "coTrending": [
+      "BioShock Opens Underwater City Rapture",
+      "\"LEAVE BRITNEY ALONE!\" Blanket Vlog Goes Viral"
+    ],
     "blurb": "A plastic vest-wearing 25-year-old organ donor named \"McLovin\" turned one teenager's night into an instant comedy classic."
   },
   {
@@ -149,7 +197,10 @@
     "date": "2007-08-21",
     "category": "Sports & Gaming",
     "difficulty": 2,
-    "coTrending": ["Big Daddy Plasmids", "Would You Kindly"],
+    "coTrending": [
+      "Superbad & McLovin's Hawaii Fake ID Open",
+      "\"LEAVE BRITNEY ALONE!\" Blanket Vlog Goes Viral"
+    ],
     "blurb": "Ken Levine's art-deco dystopia stunned gamers with Big Daddies and one of gaming's greatest plot twists."
   },
   {
@@ -158,7 +209,10 @@
     "date": "2007-09-10",
     "category": "Memes & Internet",
     "difficulty": 1,
-    "coTrending": ["VMAs Gimme More", "YouTube Tearful Plea"],
+    "coTrending": [
+      "Halo 3 \"Finish the Fight\" Breaks Sales Records",
+      "Superbad & McLovin's Hawaii Fake ID Open"
+    ],
     "blurb": "Sobbing beneath a bedsheet to defend Britney Spears after the VMAs racked up four million views in just two days."
   },
   {
@@ -167,7 +221,10 @@
     "date": "2007-09-17",
     "category": "Memes & Internet",
     "difficulty": 3,
-    "coTrending": ["John Kerry Forum", "Halo Countdown Week"],
+    "coTrending": [
+      "Halo 3 \"Finish the Fight\" Breaks Sales Records",
+      "\"LEAVE BRITNEY ALONE!\" Blanket Vlog Goes Viral"
+    ],
     "blurb": "University of Florida microphone footage of Andrew Meyer pleading with officers became the quote of the fall."
   },
   {
@@ -176,7 +233,10 @@
     "date": "2007-09-25",
     "category": "Sports & Gaming",
     "difficulty": 2,
-    "coTrending": ["Forge Custom Maps", "Mountain Dew Fuel"],
+    "coTrending": [
+      "\"LEAVE BRITNEY ALONE!\" Blanket Vlog Goes Viral",
+      "Keeping Up With the Kardashians Debuts on E!"
+    ],
     "blurb": "Fueled by Game Fuel soda and Forge mode, Master Chief's trilogy finale raked in $170 million on day one."
   },
   {
@@ -185,7 +245,10 @@
     "date": "2007-10-10",
     "category": "Sports & Gaming",
     "difficulty": 2,
-    "coTrending": ["Weighted Companion Cube", "Radiohead In Rainbows"],
+    "coTrending": [
+      "Keeping Up With the Kardashians Debuts on E!",
+      "Radiohead Lets Fans Name Price for In Rainbows"
+    ],
     "blurb": "GLaDOS's passive-aggressive testing rooms and \"Still Alive\" made \"the cake is a lie\" gaming's ubiquitous insider joke."
   },
   {
@@ -194,7 +257,10 @@
     "date": "2007-10-10",
     "category": "News & Tech",
     "difficulty": 4,
-    "coTrending": ["Portal Orange Box", "Zero Dollar Experiment"],
+    "coTrending": [
+      "Portal Launches in Orange Box & \"Cake Is a Lie\"",
+      "Keeping Up With the Kardashians Debuts on E!"
+    ],
     "blurb": "Bypassing major record labels online, Radiohead let listeners pay £0 or £20 to download their seventh studio album."
   },
   {
@@ -203,7 +269,10 @@
     "date": "2007-10-28",
     "category": "Sports & Gaming",
     "difficulty": 5,
-    "coTrending": ["David Ortiz Slugger", "Mike Lowell MVP"],
+    "coTrending": [
+      "DreamWorks' Bee Movie Opens With \"Ya Like Jazz?\"",
+      "Hollywood Writers Strike Freezes Late-Night TV"
+    ],
     "blurb": "Cooling off Colorado's miraculous 21-of-22 Rocktober streak, Boston won four straight to clinch at Coors Field."
   },
   {
@@ -212,7 +281,10 @@
     "date": "2007-11-05",
     "category": "Sports & Gaming",
     "difficulty": 2,
-    "coTrending": ["Killstreak UAV Perks", "Writers Strike Begins"],
+    "coTrending": [
+      "DreamWorks' Bee Movie Opens With \"Ya Like Jazz?\"",
+      "Hollywood Writers Strike Freezes Late-Night TV"
+    ],
     "blurb": "Trading WWII rifles for Prestige ranks, perks, and AC-130 gunships, Infinity Ward transformed online console shooters."
   },
   {
@@ -221,7 +293,10 @@
     "date": "2007-11-05",
     "category": "News & Tech",
     "difficulty": 4,
-    "coTrending": ["Bearded Talk Hosts", "Call Duty Launch"],
+    "coTrending": [
+      "Call of Duty 4: Modern Warfare Changes Shooters",
+      "DreamWorks' Bee Movie Opens With \"Ya Like Jazz?\""
+    ],
     "blurb": "Demand for online streaming residuals sent writers to picket lines for 100 days, spawning Conan and Colbert beards."
   },
   {
@@ -230,7 +305,10 @@
     "date": "2007-11-12",
     "category": "Sports & Gaming",
     "difficulty": 3,
-    "coTrending": ["U R MR GAY", "Kindle Launch Countdown"],
+    "coTrending": [
+      "Amazon Unveils Original White E-Ink Kindle",
+      "Anton Chigurh Flips Coin in No Country for Old Men"
+    ],
     "blurb": "Leaping upside down around spherical stars—plus cheeky box-art sparkle letter jokes—made Mario's Wii adventure unforgettable."
   },
   {
@@ -239,7 +317,10 @@
     "date": "2007-11-13",
     "category": "Sports & Gaming",
     "difficulty": 3,
-    "coTrending": ["Nanosuit Maximum Armor", "Mario Galaxy Week"],
+    "coTrending": [
+      "Amazon Unveils Original White E-Ink Kindle",
+      "Anton Chigurh Flips Coin in No Country for Old Men"
+    ],
     "blurb": "Crytek's lush tropical island graphics brought even top gaming rigs to their knees, creating PC hardware's eternal litmus test."
   },
   {
@@ -248,7 +329,10 @@
     "date": "2007-11-19",
     "category": "News & Tech",
     "difficulty": 3,
-    "coTrending": ["Sellout Five Hours", "Wireless Whispernet Books"],
+    "coTrending": [
+      "Crysis Launches & Births \"Can It Run Crysis?\"",
+      "Anton Chigurh Flips Coin in No Country for Old Men"
+    ],
     "blurb": "Priced at $399 with free cellular book downloads, Amazon's quirky angular e-reader sold out its entire stock in five hours."
   },
   {
@@ -257,7 +341,10 @@
     "date": "2007-05-02",
     "category": "Memes & Internet",
     "difficulty": 2,
-    "coTrending": ["MySpace Beat Upload", "Fruity Loops Hit"],
+    "coTrending": [
+      "Spider-Man 3 & Emo Peter Parker Finger-Gun Strut",
+      "Tay Zonday Uploads Deep-Voiced \"Chocolate Rain\""
+    ],
     "blurb": "At age 16, DeAndre Way uploaded a homemade beat and instructional dance video, becoming YouTube's blueprint for viral rap."
   },
   {
@@ -266,7 +353,10 @@
     "date": "2007-11-02",
     "category": "Pop Culture & Movies",
     "difficulty": 3,
-    "coTrending": ["Jerry Seinfeld Bee", "American Gangster Opens"],
+    "coTrending": [
+      "Call of Duty 4: Modern Warfare Changes Shooters",
+      "Hollywood Writers Strike Freezes Late-Night TV"
+    ],
     "blurb": "Jerry Seinfeld's absurd bee-lawsuit comedy later became a cult YouTube meme where every \"bee\" sped up the entire script."
   },
   {
@@ -275,7 +365,10 @@
     "date": "2007-06-19",
     "category": "Memes & Internet",
     "difficulty": 2,
-    "coTrending": ["Dun Dun Duuun", "iPhone Launch Eve"],
+    "coTrending": [
+      "Original Apple iPhone Goes on Sale Across US",
+      "The Sopranos Cuts Abruptly to Black in Finale"
+    ],
     "blurb": "A prairie dog whipping its head toward the camera to three orchestral chords became a five-second comedy punchline."
   },
   {
@@ -284,7 +377,10 @@
     "date": "2007-08-23",
     "category": "News & Tech",
     "difficulty": 5,
-    "coTrending": ["Barcamp Tag Idea", "Superbad Second Weekend"],
+    "coTrending": [
+      "BioShock Opens Underwater City Rapture",
+      "Superbad & McLovin's Hawaii Fake ID Open"
+    ],
     "blurb": "One short tweet asking \"how do you feel about using # (pound) for groups\" accidentally invented modern social indexing."
   },
   {
@@ -293,7 +389,10 @@
     "date": "2007-11-09",
     "category": "Pop Culture & Movies",
     "difficulty": 4,
-    "coTrending": ["Coen Brothers Acclaim", "Crysis Demo Week"],
+    "coTrending": [
+      "Call of Duty 4: Modern Warfare Changes Shooters",
+      "Hollywood Writers Strike Freezes Late-Night TV"
+    ],
     "blurb": "Javier Bardem's terrifying bowl-cut assassin propelled the Coen brothers' neo-Western straight to Best Picture."
   },
   {
@@ -302,7 +401,10 @@
     "date": "2007-04-03",
     "category": "News & Tech",
     "difficulty": 5,
-    "coTrending": ["Champagne Line Test", "Baseball Opening Day"],
+    "coTrending": [
+      "Tay Zonday Uploads Deep-Voiced \"Chocolate Rain\"",
+      "300 Opens & \"THIS IS SPARTA!\" Remixes Explode"
+    ],
     "blurb": "Streaking past cheering spectators in eastern France, a modified TGV shattered the conventional rail speed barrier."
   },
   {
@@ -311,7 +413,10 @@
     "date": "2007-01-01",
     "category": "Sports & Gaming",
     "difficulty": 4,
-    "coTrending": ["Fiesta Bowl Overtime", "Hook and Ladder"],
+    "coTrending": [
+      "Steve Jobs Unveils Original Touchscreen iPhone",
+      "Prince Plays \"Purple Rain\" in Rainy Super Bowl XLI"
+    ],
     "blurb": "A hook-and-ladder miracle followed by an overtime Statue of Liberty two-pointer capped college football's wildest upset."
   },
   {
@@ -320,7 +425,10 @@
     "date": "2007-06-13",
     "category": "Memes & Internet",
     "difficulty": 4,
-    "coTrending": ["Barely Political Channel", "Spurs Finals Game"],
+    "coTrending": [
+      "The Sopranos Cuts Abruptly to Black in Finale",
+      "Spurs Sweep Young LeBron's Cavaliers in Finals"
+    ],
     "blurb": "Amber Lee Ettinger's catchy election parody signaled that online viral music videos had arrived in presidential politics."
   },
   {
@@ -329,7 +437,10 @@
     "date": "2007-01-30",
     "category": "News & Tech",
     "difficulty": 3,
-    "coTrending": ["Allow or Cancel", "Mac vs PC"],
+    "coTrending": [
+      "Prince Plays \"Purple Rain\" in Rainy Super Bowl XLI",
+      "300 Opens & \"THIS IS SPARTA!\" Remixes Explode"
+    ],
     "blurb": "After five years in development, translucent Aero windows arrived alongside endless \"Cancel or Allow\" UAC popup jokes."
   },
   {
@@ -338,7 +449,10 @@
     "date": "2007-05-29",
     "category": "News & Tech",
     "difficulty": 4,
-    "coTrending": ["Roof Camera Vans", "Funny Street Sightings"],
+    "coTrending": [
+      "\"Charlie Bit My Finger\" Uploaded to YouTube",
+      "Spurs Sweep Young LeBron's Cavaliers in Finals"
+    ],
     "blurb": "Camera-topped vans snapping panoramic street photos kicked off a worldwide hunt for weird driveway sightings."
   },
   {
@@ -347,7 +461,10 @@
     "date": "2007-10-14",
     "category": "Pop Culture & Movies",
     "difficulty": 3,
-    "coTrending": ["Calabasas Reality TV", "Orange Box Weekend"],
+    "coTrending": [
+      "Portal Launches in Orange Box & \"Cake Is a Lie\"",
+      "Radiohead Lets Fans Name Price for In Rainbows"
+    ],
     "blurb": "What looked like a throwaway Sunday reality filler transformed social-media fame and influencer marketing forever."
   },
   {
@@ -356,7 +473,10 @@
     "date": "2007-03-14",
     "category": "Memes & Internet",
     "difficulty": 5,
-    "coTrending": ["Hotel Mario Remixes", "300 Opening Afterglow"],
+    "coTrending": [
+      "300 Opens & \"THIS IS SPARTA!\" Remixes Explode",
+      "David Karp Launches Aesthetic Microblog Tumblr"
+    ],
     "blurb": "Sentence-mixing cutscenes from CDI games and 90s cartoons birthed YouTube Poop's surreal editing movement."
   }
 ]

@@ -5,7 +5,10 @@
     "date": "2008-01-18",
     "category": "Pop Culture & Movies",
     "difficulty": 4,
-    "coTrending": ["Statue Liberty Head", "Slusho Clue Hunt"],
+    "coTrending": [
+      "David Tyree's Helmet Catch Spoils 19–0 Patriots",
+      "Caramelldansen Speed-Up Anime Dance Sweeps Forums"
+    ],
     "blurb": "Teased by an untitled trailer dropping the Statue of Liberty's head down Manhattan streets, J.J. Abrams hooked mystery sleuths."
   },
   {
@@ -14,7 +17,10 @@
     "date": "2008-02-03",
     "category": "Sports & Gaming",
     "difficulty": 1,
-    "coTrending": ["Eli Manning Escape", "Tom Petty Halftime"],
+    "coTrending": [
+      "Caramelldansen Speed-Up Anime Dance Sweeps Forums",
+      "Viral ARG Monster Film Cloverfield Opens"
+    ],
     "blurb": "Pinning Eli Manning's desperation heave against his own helmet, Tyree stunned the undefeated Patriots in Super Bowl XLII."
   },
   {
@@ -23,7 +29,10 @@
     "date": "2008-03-09",
     "category": "Sports & Gaming",
     "difficulty": 3,
-    "coTrending": ["Subspace Emissary Story", "Final Smash Chaos"],
+    "coTrending": [
+      "YouTube Tricks Every Homepage Video Into Rickroll",
+      "Lady Gaga Drops Debut Hit \"Just Dance\""
+    ],
     "blurb": "Adding Nintendo's longtime rival Sonic and Metal Gear's Snake set off fierce midnight GameStop tournaments."
   },
   {
@@ -32,7 +41,10 @@
     "date": "2008-04-29",
     "category": "Sports & Gaming",
     "difficulty": 2,
-    "coTrending": ["Liberty City Cabs", "Iron Man Countdown"],
+    "coTrending": [
+      "Robert Downey Jr.'s Iron Man Launches the MCU",
+      "Bill O'Reilly's \"WE'LL DO IT LIVE!\" Outtake Leaks"
+    ],
     "blurb": "Niko Bellic's gritty Liberty City arrival broke entertainment revenue records—while cousin Roman never stopped calling for bowling."
   },
   {
@@ -41,7 +53,10 @@
     "date": "2008-05-02",
     "category": "Pop Culture & Movies",
     "difficulty": 1,
-    "coTrending": ["Nick Fury Credits", "GTA IV Launch Week"],
+    "coTrending": [
+      "\"Hey Cousin, Let's Go Bowling!\" GTA IV Launches",
+      "Bill O'Reilly's \"WE'LL DO IT LIVE!\" Outtake Leaks"
+    ],
     "blurb": "\"I am Iron Man\" and a post-credits visit from Nick Fury quietly laid the cornerstone of Hollywood's biggest franchise."
   },
   {
@@ -50,7 +65,10 @@
     "date": "2008-06-02",
     "category": "Memes & Internet",
     "difficulty": 2,
-    "coTrending": ["Minimalist Line Pattern", "WWDC iPhone 3G"],
+    "coTrending": [
+      "Jack Black's Po Says \"Skadoosh\" in Kung Fu Panda",
+      "Garnett Screams \"Anything Is Possible!\" After Celtics Win"
+    ],
     "blurb": "A sudden tonal shift in gaming comic Ctrl+Alt+Del morphed into minimalist seven-line ASCII jokes hunters still spot everywhere."
   },
   {
@@ -59,7 +77,10 @@
     "date": "2008-06-17",
     "category": "Sports & Gaming",
     "difficulty": 3,
-    "coTrending": ["Paul Pierce MVP", "Lakers Blowout Game"],
+    "coTrending": [
+      "Pixar's WALL-E Opens With Wordless Robot Romance",
+      "Four-Panel Webcomic \"Loss\" Born as Eternal Template"
+    ],
     "blurb": "Boston's Big Three crushed the rival Lakers by 39 points in Game 6 as Kevin Garnett roared into a courtside mic."
   },
   {
@@ -68,7 +89,10 @@
     "date": "2008-06-27",
     "category": "Pop Culture & Movies",
     "difficulty": 3,
-    "coTrending": ["Eva Space Dance", "Bill Gates Steps"],
+    "coTrending": [
+      "Fernando Torres Fires Spain to Euro Title",
+      "Apple Opens App Store With 500 Apps & Beer Gimmicks"
+    ],
     "blurb": "Spending its first forty minutes nearly dialogue-free, a trash-compacting robot holding hands with EVE melted audiences."
   },
   {
@@ -77,7 +101,10 @@
     "date": "2008-07-10",
     "category": "News & Tech",
     "difficulty": 2,
-    "coTrending": ["iPhone 3G Queues", "Dark Knight Countdown"],
+    "coTrending": [
+      "Heath Ledger's Joker Electrifies The Dark Knight",
+      "Fernando Torres Fires Spain to Euro Title"
+    ],
     "blurb": "Launching alongside iPhone 3G, the App Store turned tilting virtual beer glasses and Super Monkey Ball into a smartphone gold rush."
   },
   {
@@ -86,7 +113,10 @@
     "date": "2008-07-18",
     "category": "Pop Culture & Movies",
     "difficulty": 1,
-    "coTrending": ["Why So Serious", "Mamma Mia Counterprogramming"],
+    "coTrending": [
+      "Apple Opens App Store With 500 Apps & Beer Gimmicks",
+      "Beijing Olympics Open With 2,008 Synchronized Drummers"
+    ],
     "blurb": "Asking \"Why so serious?\" in smeared greasepaint earned Heath Ledger a posthumous Oscar and redefined superhero cinema."
   },
   {
@@ -95,7 +125,10 @@
     "date": "2008-08-08",
     "category": "Sports & Gaming",
     "difficulty": 1,
-    "coTrending": ["Michael Phelps Eight", "Usain Bolt Record"],
+    "coTrending": [
+      "Tropic Thunder Opens With Fake Movie Trailers",
+      "Sarah Palin Announced as McCain VP & SNL Spoofs"
+    ],
     "blurb": "Bird's Nest fireworks, Michael Phelps' eight golds, and Usain Bolt thumping his chest at 9.69s stunned the world."
   },
   {
@@ -104,7 +137,10 @@
     "date": "2008-09-02",
     "category": "News & Tech",
     "difficulty": 3,
-    "coTrending": ["Scott McCloud Comic", "Omnibox Address Bar"],
+    "coTrending": [
+      "Beijing Olympics Open With 2,008 Synchronized Drummers",
+      "Tropic Thunder Opens With Fake Movie Trailers"
+    ],
     "blurb": "Explained in a leaked 38-page comic book by Scott McCloud, Google's sandboxed multi-tab browser upended web speed."
   },
   {
@@ -113,7 +149,10 @@
     "date": "2008-09-10",
     "category": "News & Tech",
     "difficulty": 2,
-    "coTrending": ["Black Hole Memes", "Spore Creature Creator"],
+    "coTrending": [
+      "Lehman Brothers Collapse Triggers Global Financial Panic",
+      "Beijing Olympics Open With 2,008 Synchronized Drummers"
+    ],
     "blurb": "Internet jokes fretting about miniature black holes swallowed up headlines as protons zoomed around a 27-km Swiss tunnel."
   },
   {
@@ -122,7 +161,10 @@
     "date": "2008-09-15",
     "category": "News & Tech",
     "difficulty": 1,
-    "coTrending": ["Cardboard Box Exits", "Wall Street Meltdown"],
+    "coTrending": [
+      "Beyoncé Drops \"Single Ladies\" Leotard Dance Video",
+      "CERN Fires First Proton Beam Inside Hadron Collider"
+    ],
     "blurb": "Bankers carrying cardboard boxes out of Midtown marked the largest bankruptcy ever and ignited the Great Recession."
   },
   {
@@ -131,7 +173,10 @@
     "date": "2008-09-23",
     "category": "News & Tech",
     "difficulty": 4,
-    "coTrending": ["Slide-Out QWERTY Keys", "Financial Bailout Debate"],
+    "coTrending": [
+      "Beyoncé Drops \"Single Ladies\" Leotard Dance Video",
+      "Grumpy Pallas's Cat \"Manul\" Becomes Meme Mascot"
+    ],
     "blurb": "Featuring a chin hinge, trackball, and slide-out keyboard, T-Mobile's G1 launched Google's open mobile rival to iPhone."
   },
   {
@@ -140,7 +185,10 @@
     "date": "2008-10-28",
     "category": "Sports & Gaming",
     "difficulty": 3,
-    "coTrending": ["VATS Slow-Mo Aim", "Phillies World Series"],
+    "coTrending": [
+      "Barack Obama Elected 44th US President in Grant Park",
+      "Beyoncé Drops \"Single Ladies\" Leotard Dance Video"
+    ],
     "blurb": "Trading isometric turns for sunlit Washington wasteland ruins, Fallout 3 hooked millions with V.A.T.S. and Three Dog radio."
   },
   {
@@ -149,7 +197,10 @@
     "date": "2008-10-29",
     "category": "Sports & Gaming",
     "difficulty": 5,
-    "coTrending": ["Two-Day Game Five", "Obama Infomercial Night"],
+    "coTrending": [
+      "Barack Obama Elected 44th US President in Grant Park",
+      "Beyoncé Drops \"Single Ladies\" Leotard Dance Video"
+    ],
     "blurb": "Halted mid-sixth inning by driving Philadelphia rain, Game 5 resumed two nights later as Brad Lidge sealed the title."
   },
   {
@@ -158,7 +209,10 @@
     "date": "2008-11-01",
     "category": "News & Tech",
     "difficulty": 2,
-    "coTrending": ["Cryptography Mailing List", "Peer Electronic Cash"],
+    "coTrending": [
+      "Fallout 3 Steps Out of Vault 101 Onto Consoles",
+      "Squeaky-Voiced \"Fred\" Hits #1 on YouTube"
+    ],
     "blurb": "Posted quietly to a cryptography email list during a banking meltdown, a 9-page PDF birthed cryptocurrency."
   },
   {
@@ -167,7 +221,10 @@
     "date": "2008-11-04",
     "category": "News & Tech",
     "difficulty": 1,
-    "coTrending": ["Yes We Can", "Shepard Fairey Hope"],
+    "coTrending": [
+      "Squeaky-Voiced \"Fred\" Hits #1 on YouTube",
+      "Fallout 3 Steps Out of Vault 101 Onto Consoles"
+    ],
     "blurb": "Hundreds of thousands wept and cheered beneath Chicago streetlights as Obama won a landslide victory."
   },
   {
@@ -176,7 +233,10 @@
     "date": "2008-11-17",
     "category": "Sports & Gaming",
     "difficulty": 3,
-    "coTrending": ["Pills Here Louis", "Twilight Midnight Line"],
+    "coTrending": [
+      "Twilight Sparks Team Edward vs. Team Jacob Frenzy",
+      "Barack Obama Elected 44th US President in Grant Park"
+    ],
     "blurb": "Shouting \"Don't startle the Witch!\" over voice chat made Valve's four-player survival dash an instant LAN classic."
   },
   {
@@ -185,7 +245,10 @@
     "date": "2008-11-21",
     "category": "Pop Culture & Movies",
     "difficulty": 2,
-    "coTrending": ["Sparkling Vampire Skin", "Hold On Spidermonkey"],
+    "coTrending": [
+      "Valve's Left 4 Dead Unleashes Co-Op Zombie Hordes",
+      "Barack Obama Elected 44th US President in Grant Park"
+    ],
     "blurb": "Blue-tinted Forks forests and sparkling chest sunlight turned Stephenie Meyer's romance into a cultural phenomenon."
   },
   {
@@ -194,7 +257,10 @@
     "date": "2008-12-14",
     "category": "Memes & Internet",
     "difficulty": 2,
-    "coTrending": ["President Ninja Duck", "Flash Dodging Games"],
+    "coTrending": [
+      "Bernie Madoff Arrested Over $65B Ponzi Scheme",
+      "Twilight Sparks Team Edward vs. Team Jacob Frenzy"
+    ],
     "blurb": "President Bush ducked twice with surprising agility during a Baghdad press briefing—spawning Flash shoe-dodging games overnight."
   },
   {
@@ -203,7 +269,10 @@
     "date": "2008-12-11",
     "category": "News & Tech",
     "difficulty": 4,
-    "coTrending": ["Shoe Throw Eve", "Auto Bailout Crisis"],
+    "coTrending": [
+      "Iraqi Journalist Hurls Both Shoes at George W. Bush",
+      "Twilight Sparks Team Edward vs. Team Jacob Frenzy"
+    ],
     "blurb": "Confessing to his sons that his legendary Wall Street fund was \"all just one big lie,\" Madoff shook global finance."
   },
   {
@@ -212,7 +281,10 @@
     "date": "2008-05-23",
     "category": "Memes & Internet",
     "difficulty": 3,
-    "coTrending": ["Tay Zonday Cameo", "Numa Gary Starwars"],
+    "coTrending": [
+      "Robert Downey Jr.'s Iron Man Launches the MCU",
+      "\"Hey Cousin, Let's Go Bowling!\" GTA IV Launches"
+    ],
     "blurb": "Packing Tay Zonday, Chris Crocker, Dramatic Chipmunk, and Mentos-Diet Coke into one video crowned YouTube's golden era."
   },
   {
@@ -221,7 +293,10 @@
     "date": "2008-05-12",
     "category": "Memes & Internet",
     "difficulty": 3,
-    "coTrending": ["Thing Sucks Teleprompter", "Iron Man Box"],
+    "coTrending": [
+      "Robert Downey Jr.'s Iron Man Launches the MCU",
+      "\"Hey Cousin, Let's Go Bowling!\" GTA IV Launches"
+    ],
     "blurb": "An archival Inside Edition tape of O'Reilly furiously tossing his jacket over a teleprompter cue became timeless meme gold."
   },
   {
@@ -230,7 +305,10 @@
     "date": "2008-08-29",
     "category": "News & Tech",
     "difficulty": 3,
-    "coTrending": ["Tina Fey Impression", "See Russia House"],
+    "coTrending": [
+      "Beijing Olympics Open With 2,008 Synchronized Drummers",
+      "Tropic Thunder Opens With Fake Movie Trailers"
+    ],
     "blurb": "Tina Fey's uncanny Weekend Update impressions turned \"I can see Russia from my house\" into an instant campaign catchphrase."
   },
   {
@@ -239,7 +317,10 @@
     "date": "2008-10-13",
     "category": "Pop Culture & Movies",
     "difficulty": 2,
-    "coTrending": ["Black White One-Take", "Flash Mob Covers"],
+    "coTrending": [
+      "Barack Obama Elected 44th US President in Grant Park",
+      "Grumpy Pallas's Cat \"Manul\" Becomes Meme Mascot"
+    ],
     "blurb": "High heels, fierce hand waves, and Bob Fosse-inspired choreography kicked off countless global YouTube parodies."
   },
   {
@@ -248,7 +329,10 @@
     "date": "2008-05-05",
     "category": "Memes & Internet",
     "difficulty": 5,
-    "coTrending": ["Matt Furie Comic", "4chan Reaction Images"],
+    "coTrending": [
+      "\"Hey Cousin, Let's Go Bowling!\" GTA IV Launches",
+      "Katy Perry Breaks Out With \"I Kissed a Girl\""
+    ],
     "blurb": "Matt Furie's laid-back cartoon frog uttering \"feels good man\" leaped from Myspace comics onto 4chan reaction threads."
   },
   {
@@ -257,7 +341,10 @@
     "date": "2008-06-06",
     "category": "Pop Culture & Movies",
     "difficulty": 3,
-    "coTrending": ["Wuxi Finger Hold", "Noodle Cart Dream"],
+    "coTrending": [
+      "Four-Panel Webcomic \"Loss\" Born as Eternal Template",
+      "Garnett Screams \"Anything Is Possible!\" After Celtics Win"
+    ],
     "blurb": "A clumsy dumpling-loving panda unexpectedly mastered the Dragon Scroll in DreamWorks' heartfelt martial-arts hit."
   },
   {
@@ -266,7 +353,10 @@
     "date": "2008-08-13",
     "category": "Pop Culture & Movies",
     "difficulty": 3,
-    "coTrending": ["Booty Sweat Energy", "Beijing Track Finals"],
+    "coTrending": [
+      "Beijing Olympics Open With 2,008 Synchronized Drummers",
+      "Sarah Palin Announced as McCain VP & SNL Spoofs"
+    ],
     "blurb": "Tom Cruise dancing in a bald cap and Robert Downey Jr.'s Oscar-nominated satire tore apart Hollywood ego."
   },
   {
@@ -275,7 +365,10 @@
     "date": "2008-11-10",
     "category": "Memes & Internet",
     "difficulty": 3,
-    "coTrending": ["First Million Subs", "Obama Transition Team"],
+    "coTrending": [
+      "Barack Obama Elected 44th US President in Grant Park",
+      "Twilight Sparks Team Edward vs. Team Jacob Frenzy"
+    ],
     "blurb": "Teenager Lucas Cruikshank pitching his voice high as hyperactive six-year-old Fred helped pioneer the first 1M subscriber wave."
   },
   {
@@ -284,7 +377,10 @@
     "date": "2008-02-11",
     "category": "Memes & Internet",
     "difficulty": 3,
-    "coTrending": ["Cat Ears Hip", "Swedish Pop Speedup"],
+    "coTrending": [
+      "David Tyree's Helmet Catch Spoils 19–0 Patriots",
+      "Viral ARG Monster Film Cloverfield Opens"
+    ],
     "blurb": "Blasting rainbow strobes over bouncing anime loops set to a sped-up Swedish track conquered conventions everywhere."
   },
   {
@@ -293,7 +389,10 @@
     "date": "2008-07-06",
     "category": "Sports & Gaming",
     "difficulty": 3,
-    "coTrending": ["Nearly Five Hours", "Centre Court Dusk"],
+    "coTrending": [
+      "Apple Opens App Store With 500 Apps & Beer Gimmicks",
+      "Pixar's WALL-E Opens With Wordless Robot Romance"
+    ],
     "blurb": "Ending at 9:15 PM in near-darkness after two rain delays, Rafael Nadal won 9–7 in the fifth set in tennis's greatest final."
   },
   {
@@ -302,7 +401,10 @@
     "date": "2008-06-29",
     "category": "Sports & Gaming",
     "difficulty": 4,
-    "coTrending": ["Tiki Taka Era", "Vienna Final Roar"],
+    "coTrending": [
+      "Pixar's WALL-E Opens With Wordless Robot Romance",
+      "Apple Opens App Store With 500 Apps & Beer Gimmicks"
+    ],
     "blurb": "Snapping a 44-year trophy drought against Germany, Spain kicked off the most dominant international soccer run ever."
   },
   {
@@ -311,7 +413,10 @@
     "date": "2008-04-01",
     "category": "Memes & Internet",
     "difficulty": 2,
-    "coTrending": ["Featured Clips Bait", "Google Gulp Prank"],
+    "coTrending": [
+      "Lady Gaga Drops Debut Hit \"Just Dance\"",
+      "Solid Snake & Sonic Join Super Smash Bros. Brawl"
+    ],
     "blurb": "For April Fools', YouTube routed every featured front-page video link straight to \"Never Gonna Give You Up.\""
   },
   {
@@ -320,7 +425,10 @@
     "date": "2008-04-28",
     "category": "Pop Culture & Movies",
     "difficulty": 3,
-    "coTrending": ["Cherry ChapStick Line", "GTA Launch Eve"],
+    "coTrending": [
+      "\"Hey Cousin, Let's Go Bowling!\" GTA IV Launches",
+      "Bill O'Reilly's \"WE'LL DO IT LIVE!\" Outtake Leaks"
+    ],
     "blurb": "Blending Warped Tour pop-punk attitude with glossy electro hooks, Katy Perry rocketed to seven weeks at #1."
   },
   {
@@ -329,7 +437,10 @@
     "date": "2008-04-08",
     "category": "Pop Culture & Movies",
     "difficulty": 3,
-    "coTrending": ["Lightning Bolt Makeup", "Colby ODonis Feature"],
+    "coTrending": [
+      "YouTube Tricks Every Homepage Video Into Rickroll",
+      "Solid Snake & Sonic Join Super Smash Bros. Brawl"
+    ],
     "blurb": "Sporting origami dresses and glowing disco sticks, Stefani Germanotta launched a fearless pop revolution."
   },
   {
@@ -338,7 +449,10 @@
     "date": "2008-12-28",
     "category": "Memes & Internet",
     "difficulty": 4,
-    "coTrending": ["Eyeliner Rapid Talking", "Forum Flame Wars"],
+    "coTrending": [
+      "Twilight Sparks Team Edward vs. Team Jacob Frenzy",
+      "Iraqi Journalist Hurls Both Shoes at George W. Bush"
+    ],
     "blurb": "A bubbly hyperactive teen webcam vlog sparked legendary message-board civil wars between fans and trolls."
   },
   {
@@ -347,7 +461,10 @@
     "date": "2008-10-08",
     "category": "Memes & Internet",
     "difficulty": 5,
-    "coTrending": ["Fluffy Frowning Cat", "Financial Crisis News"],
+    "coTrending": [
+      "Beyoncé Drops \"Single Ladies\" Leotard Dance Video",
+      "SpaceX Falcon 1 Reaches Orbit as First Private Liquid Rocket"
+    ],
     "blurb": "A thick-furred wild cat glaring suspiciously from a rock demanded viewers \"pet the kitty\" across Russian and global forums."
   },
   {
@@ -356,7 +473,10 @@
     "date": "2008-09-28",
     "category": "News & Tech",
     "difficulty": 3,
-    "coTrending": ["Kwajalein Atoll Launch", "Banking Bailout Vote"],
+    "coTrending": [
+      "Beyoncé Drops \"Single Ladies\" Leotard Dance Video",
+      "Grumpy Pallas's Cat \"Manul\" Becomes Meme Mascot"
+    ],
     "blurb": "After three consecutive failures nearly bankrupted SpaceX, Falcon 1 Flight 4 made history reaching Earth orbit."
   }
 ]
