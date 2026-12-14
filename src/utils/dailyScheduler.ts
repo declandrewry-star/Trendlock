@@ -167,9 +167,9 @@ const PERMS_4: readonly [number, number, number, number][] = [
   [3, 0, 1, 2], [3, 0, 2, 1], [3, 1, 0, 2], [3, 1, 2, 0], [3, 2, 0, 1], [3, 2, 1, 0],
 ];
 
-function dayPenalty(std: TrendEntry[], boss: TrendEntry): number {
+function dayPenalty(std: TrendEntry[], boss: TrendEntry, targetDecades = 3): number {
   const all = [std[0], std[1], std[2], std[3], boss];
-  const missingDecades = Math.max(0, 3 - countDecades(all).size);
+  const missingDecades = Math.max(0, targetDecades - countDecades(all).size);
 
   let minAdjConflicts = Infinity;
   for (let p = 0; p < PERMS_4.length; p++) {
@@ -274,7 +274,9 @@ export function buildSeasonSchedule(
   }
 
   // Repair phase: deterministic steepest-descent swap loop across days until every day has 0 penalty
-  const penalties = dayBuckets.map((b) => dayPenalty(b.std, b.boss));
+  const targetDecades = Math.min(3, countDecades(seasonEntries).size);
+  const penalties = dayBuckets.map((b) => dayPenalty(b.std, b.boss, targetDecades));
+  let consecutivePlateaus = 0;
 
   for (let pass = 0; pass < 400; pass++) {
     let badIdx = -1;
@@ -314,10 +316,11 @@ export function buildSeasonSchedule(
           dayBuckets[badIdx].std[slotA] = dayBuckets[partnerIdx].std[slotB];
           dayBuckets[partnerIdx].std[slotB] = tmp;
 
-          const newPenA = dayPenalty(dayBuckets[badIdx].std, dayBuckets[badIdx].boss);
+          const newPenA = dayPenalty(dayBuckets[badIdx].std, dayBuckets[badIdx].boss, targetDecades);
           const newPenB = dayPenalty(
             dayBuckets[partnerIdx].std,
-            dayBuckets[partnerIdx].boss
+            dayBuckets[partnerIdx].boss,
+            targetDecades
           );
 
           // Revert temporary swap
@@ -347,12 +350,14 @@ export function buildSeasonSchedule(
     }
 
     if (bestPartner !== -1) {
+      consecutivePlateaus = 0;
       const tmp = dayBuckets[badIdx].std[bestSlotA];
       dayBuckets[badIdx].std[bestSlotA] = dayBuckets[bestPartner].std[bestSlotB];
       dayBuckets[bestPartner].std[bestSlotB] = tmp;
       penalties[badIdx] = bestNewPenA;
       penalties[bestPartner] = bestNewPenB;
-    } else if (plateauCandidates.length > 0) {
+    } else if (plateauCandidates.length > 0 && consecutivePlateaus < 5) {
+      consecutivePlateaus++;
       const pick =
         plateauCandidates[Math.floor(rand() * plateauCandidates.length)];
       const tmp = dayBuckets[badIdx].std[pick.slotA];

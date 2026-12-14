@@ -24,6 +24,7 @@ import {
   getDailyPuzzleForDifficulty,
   getTomorrowTeaser,
 } from './utils/dailyScheduler';
+import { type DbManifest, readCachedDatabase, syncLiveDatabase } from './utils/database';
 import { addDaysUTC, getMsUntilNextUTC, getTodayUTC } from './utils/date';
 import { computeDailyPar, DIFFICULTY_CONFIG } from './utils/scoring';
 import { parseChallengeFromUrl } from './utils/share';
@@ -42,9 +43,10 @@ const trends = trendsRaw as TrendEntry[];
 function createGauntletSession(
   mode: 'daily' | 'archive',
   dateStr: string,
-  difficulty: DifficultyMode
+  difficulty: DifficultyMode,
+  pool: TrendEntry[]
 ): GauntletSession {
-  const scheduled = getDailyPuzzleForDifficulty(dateStr, trends, difficulty);
+  const scheduled = getDailyPuzzleForDifficulty(dateStr, pool, difficulty);
   return {
     mode,
     key: `${mode}:${dateStr}:${difficulty}`,
@@ -68,6 +70,9 @@ export function App() {
   const [todayUTC, setTodayUTC] = useState<string>(() => getTodayUTC());
   const [newDayAvailable, setNewDayAvailable] = useState<string | null>(null);
   const [toast, setToast] = useState<string | null>(null);
+  const [liveTrends, setLiveTrends] = useState<TrendEntry[]>(trends);
+  const [dbManifest, setDbManifest] = useState<DbManifest | null>(null);
+  const [syncedLive, setSyncedLive] = useState<boolean>(false);
 
   const [challenge, setChallenge] = useState<ChallengeParams | null>(() =>
     parseChallengeFromUrl()
@@ -161,6 +166,34 @@ export function App() {
     };
   }, [todayUTC]);
 
+  // Sync live trend database (IndexedDB cache + remote ./db/manifest.json)
+  useEffect(() => {
+    let cancelled = false;
+    async function runSync() {
+      const cached = await readCachedDatabase();
+      if (!cancelled && cached && cached.trends.length >= trends.length) {
+        setLiveTrends(cached.trends);
+        setDbManifest(cached.manifest);
+        setSyncedLive(true);
+      }
+      const remote = await syncLiveDatabase(trends.length);
+      if (!cancelled && remote && remote.trends.length >= trends.length) {
+        setLiveTrends(remote.trends);
+        setDbManifest(remote.manifest);
+        setSyncedLive(true);
+      }
+    }
+    void runSync();
+    const onFocus = () => {
+      void runSync();
+    };
+    window.addEventListener('focus', onFocus);
+    return () => {
+      cancelled = true;
+      window.removeEventListener('focus', onFocus);
+    };
+  }, [todayUTC]);
+
   const difficulty: DifficultyMode = profile.difficulty ?? 'easy';
   const diffCfg = DIFFICULTY_CONFIG[difficulty];
 
@@ -169,12 +202,12 @@ export function App() {
   const dailySession: GauntletSession = useMemo(() => {
     const existing = profile.activeSessions[dailyKey];
     if (existing && existing.trends.length === 5) return existing;
-    return createGauntletSession('daily', todayUTC, difficulty);
-  }, [profile.activeSessions, dailyKey, todayUTC, difficulty]);
+    return createGauntletSession('daily', todayUTC, difficulty, liveTrends);
+  }, [profile.activeSessions, dailyKey, todayUTC, difficulty, liveTrends]);
 
   const tomorrowTeaser = useMemo(
-    () => getTomorrowTeaser(todayUTC, trends, difficulty),
-    [todayUTC, difficulty]
+    () => getTomorrowTeaser(todayUTC, liveTrends, difficulty),
+    [todayUTC, difficulty, liveTrends]
   );
 
   function handleSelectDifficulty(nextDiff: DifficultyMode) {
@@ -290,7 +323,7 @@ export function App() {
     setTodayUTC(newDayAvailable);
     setNewDayAvailable(null);
     setMode('daily');
-    showToast(`🔓 Daily #${getDailyPuzzleForDate(newDayAvailable, trends).dayNumber} unlocked!`);
+    showToast(`🔓 Daily #${getDailyPuzzleForDate(newDayAvailable, liveTrends).dayNumber} unlocked!`);
   }
 
   function renderArchiveGame(dateStr: string) {
@@ -302,7 +335,7 @@ export function App() {
       return (
         <DailyComplete
           record={existingRecord}
-          trends={trends}
+          trends={liveTrends}
           profile={profile}
           isArchive={true}
           tomorrowTeaser={tomorrowTeaser}
@@ -315,7 +348,7 @@ export function App() {
     }
 
     const session =
-      profile.activeSessions[key] ?? createGauntletSession('archive', dateStr, difficulty);
+      profile.activeSessions[key] ?? createGauntletSession('archive', dateStr, difficulty, liveTrends);
 
     if (session.completed) {
       return null;
@@ -419,7 +452,7 @@ export function App() {
             {dailyCompletedRecord ? (
               <DailyComplete
                 record={dailyCompletedRecord}
-                trends={trends}
+                trends={liveTrends}
                 profile={profile}
                 isArchive={false}
                 tomorrowTeaser={tomorrowTeaser}
@@ -460,7 +493,7 @@ export function App() {
 
         {mode === 'unlimited' && (
           <UnlimitedView
-            trends={trends}
+            trends={liveTrends}
             difficulty={difficulty}
             unlimitedStats={profile.unlimited}
             showTutorialTip={false}
@@ -476,7 +509,7 @@ export function App() {
 
         {mode === 'packs' && (
           <PacksView
-            trends={trends}
+            trends={liveTrends}
             difficulty={difficulty}
             packProgress={profile.packProgress}
             showTutorialTip={false}
@@ -528,7 +561,18 @@ export function App() {
       </main>
 
       <HowToPlayModal open={showHelp} onClose={handleCloseHelp} />
-      <StatsModal open={showStats} profile={profile} onClose={() => setShowStats(false)} />
+      <StatsModal
+        open={showStats}
+        profile={profile}
+        onClose={() => setShowStats(false)}
+        dbInfo={{
+          totalEntries: dbManifest?.totalEntries ?? liveTrends.length,
+          latestDate:
+            dbManifest?.latestDate ??
+            liveTrends.reduce((m, t) => (t.date > m ? t.date : m), '2026-12-13'),
+          syncedLive,
+        }}
+      />
     </div>
   );
 }

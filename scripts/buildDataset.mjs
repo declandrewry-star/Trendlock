@@ -12,6 +12,7 @@ import { loadAndValidateDataset } from './validateDataset.mjs';
 
 const ROOT = process.cwd();
 const OUT_FILE = path.join(ROOT, 'src', 'data', 'trends.json');
+const DB_DIR = path.join(ROOT, 'public', 'db');
 const SEASON_SIZE = 200;
 
 function hashString(str) {
@@ -135,9 +136,30 @@ async function main() {
   await fs.mkdir(path.dirname(OUT_FILE), { recursive: true });
   await fs.writeFile(OUT_FILE, JSON.stringify(compiled, null, 2));
 
+  const latestDate = compiled.reduce(
+    (max, item) => (item.date > max ? item.date : max),
+    '2000-01-01'
+  );
   const seasons = Math.ceil(compiled.length / SEASON_SIZE);
+  const manifest = {
+    version: 1,
+    updatedAt: new Date().toISOString(),
+    totalEntries: compiled.length,
+    baseEntries: baseEntries.length,
+    expansionEntries: expansionEntries.length,
+    latestDate,
+    seasons,
+  };
+
+  await fs.mkdir(DB_DIR, { recursive: true });
+  await fs.writeFile(path.join(DB_DIR, 'trends.json'), JSON.stringify(compiled));
+  await fs.writeFile(
+    path.join(DB_DIR, 'manifest.json'),
+    JSON.stringify(manifest, null, 2)
+  );
+
   console.log(
-    `Built src/data/trends.json: ${compiled.length} entries across ${seasons} season block(s).`
+    `Built src/data/trends.json & public/db/trends.json: ${compiled.length} entries across ${seasons} season block(s).`
   );
 }
 

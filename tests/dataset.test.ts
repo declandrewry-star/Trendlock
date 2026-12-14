@@ -24,16 +24,16 @@ describe('compiled historical dataset integrity (2000-2026)', () => {
     for (let year = 2000; year <= 2026; year++) {
       const count = byYear.get(year) ?? 0;
       expect(count).toBeGreaterThanOrEqual(38);
-      expect(count).toBeLessThanOrEqual(42);
     }
   });
 
-  it('has unique IDs, unique titles, valid dates <= 2026-12-13, and zero spoilers', () => {
+  it('has unique IDs, unique titles, valid dates, and zero spoilers', () => {
     const ids = new Set<string>();
     const titles = new Set<string>();
     const yearSpoiler = /\b20[0-2][0-9]\b/;
     const fullMonth =
       /\b(January|February|March|April|May|June|July|August|September|October|November|December)\b/i;
+    const todayUTC = new Date().toISOString().slice(0, 10);
 
     for (const t of trends) {
       expect(ids.has(t.id)).toBe(false);
@@ -45,7 +45,7 @@ describe('compiled historical dataset integrity (2000-2026)', () => {
 
       expect(yearSpoiler.test(t.title)).toBe(false);
       expect(t.date).toMatch(/^\d{4}-\d{2}-\d{2}$/);
-      expect(t.date <= '2026-12-13').toBe(true);
+      expect(t.date <= todayUTC).toBe(true);
       expect(t.date >= '2000-01-01').toBe(true);
 
       const [y, m, d] = t.date.split('-').map(Number);

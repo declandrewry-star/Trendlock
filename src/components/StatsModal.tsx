@@ -7,9 +7,14 @@ interface StatsModalProps {
   open: boolean;
   profile: UserProfile;
   onClose: () => void;
+  dbInfo?: {
+    totalEntries: number;
+    latestDate: string;
+    syncedLive: boolean;
+  };
 }
 
-export function StatsModal({ open, profile, onClose }: StatsModalProps) {
+export function StatsModal({ open, profile, onClose, dbInfo }: StatsModalProps) {
   useEffect(() => {
     if (!open) return;
     const onKey = (e: KeyboardEvent) => {
@@ -190,6 +195,22 @@ export function StatsModal({ open, profile, onClose }: StatsModalProps) {
                 </div>
               ))}
             </div>
+          </div>
+        )}
+
+        {dbInfo && (
+          <div className="mt-4 pt-3 border-t border-white/[0.08] flex items-center justify-between text-[11px] text-[#8E99B0] font-mono">
+            <span className="flex items-center gap-1.5">
+              <span
+                className={`inline-block w-1.5 h-1.5 rounded-full ${
+                  dbInfo.syncedLive ? 'bg-[#2EE59D]' : 'bg-[#FFB020]'
+                }`}
+              />
+              {dbInfo.syncedLive ? 'Live DB Synced' : 'Bundled DB'}
+            </span>
+            <span>
+              {dbInfo.totalEntries.toLocaleString()} trends • thru {dbInfo.latestDate}
+            </span>
           </div>
         )}
       </div>

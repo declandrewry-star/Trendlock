@@ -21,12 +21,13 @@ const VALID_CATEGORIES = new Set([
 const FULL_MONTH_REGEX =
   /\b(January|February|March|April|May|June|July|August|September|October|November|December)\b/i;
 const YEAR_SPOILER_REGEX = /\b20[0-2][0-9]\b/;
-const MAX_DATE = '2026-12-13';
+const MAX_DATE = new Date().toISOString().slice(0, 10);
+const MAX_YEAR_LIMIT = Math.max(2026, new Date().getUTCFullYear());
 
 function isValidCalendarDate(dateStr) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(dateStr)) return false;
   const [y, m, d] = dateStr.split('-').map(Number);
-  if (y < 2000 || y > 2026 || m < 1 || m > 12 || d < 1 || d > 31) return false;
+  if (y < 2000 || y > MAX_YEAR_LIMIT || m < 1 || m > 12 || d < 1 || d > 31) return false;
   const dt = new Date(Date.UTC(y, m - 1, d));
   return (
     dt.getUTCFullYear() === y &&
