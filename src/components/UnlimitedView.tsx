@@ -1,12 +1,19 @@
 import { Flame, RotateCcw } from 'lucide-react';
-import { useState } from 'react';
-import type { EraFilter, RoundProgress, TrendEntry, UnlimitedStats } from '../types/game';
+import { useEffect, useRef, useState } from 'react';
+import type {
+  DifficultyMode,
+  EraFilter,
+  RoundProgress,
+  TrendEntry,
+  UnlimitedStats,
+} from '../types/game';
 import { getNextUnlimitedTrend } from '../utils/dailyScheduler';
 import { createInitialRoundProgress } from '../utils/storage';
 import { GameBoard } from './GameBoard';
 
 interface UnlimitedViewProps {
   trends: TrendEntry[];
+  difficulty: DifficultyMode;
   unlimitedStats: UnlimitedStats;
   showTutorialTip: boolean;
   onUpdateStats: (next: UnlimitedStats) => void;
@@ -22,12 +29,14 @@ const ERA_FILTERS: { id: EraFilter; label: string }[] = [
 
 export function UnlimitedView({
   trends,
+  difficulty,
   unlimitedStats,
   showTutorialTip,
   onUpdateStats,
   onRoundCompleteForCareer,
 }: UnlimitedViewProps) {
   const [drawSalt, setDrawSalt] = useState(1);
+  const prevDiffRef = useRef<DifficultyMode>(difficulty);
   const [currentDraw, setCurrentDraw] = useState<{
     trend: TrendEntry;
     round: RoundProgress;
@@ -36,9 +45,9 @@ export function UnlimitedView({
       unlimitedStats.eraFilter,
       trends,
       unlimitedStats.seenIds,
-      `init-${Date.now()}`
+      `init-${Date.now()}`,
+      difficulty
     );
-    // Defer seenIds sync cleanly until first update or keep initial
     void updatedSeenIds;
     return {
       trend,
@@ -46,14 +55,19 @@ export function UnlimitedView({
     };
   });
 
-  function drawNext(eraFilter: EraFilter, currentSeenIds: string[]) {
+  function drawNext(
+    eraFilter: EraFilter,
+    currentSeenIds: string[],
+    diff: DifficultyMode = difficulty
+  ) {
     const nextSalt = drawSalt + 1;
     setDrawSalt(nextSalt);
     const { trend, updatedSeenIds } = getNextUnlimitedTrend(
       eraFilter,
       trends,
       currentSeenIds,
-      `${nextSalt}-${Date.now()}`
+      `${nextSalt}-${Date.now()}`,
+      diff
     );
     setCurrentDraw({
       trend,
@@ -61,6 +75,18 @@ export function UnlimitedView({
     });
     return updatedSeenIds;
   }
+
+  useEffect(() => {
+    if (prevDiffRef.current !== difficulty) {
+      prevDiffRef.current = difficulty;
+      const effectiveEra: EraFilter =
+        difficulty === 'easy' && unlimitedStats.eraFilter === '2000s'
+          ? 'all'
+          : unlimitedStats.eraFilter;
+      drawNext(effectiveEra, unlimitedStats.seenIds, difficulty);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [difficulty]);
 
   function handleSelectEra(eraFilter: EraFilter) {
     if (eraFilter === unlimitedStats.eraFilter) return;
@@ -114,7 +140,7 @@ export function UnlimitedView({
               Streak: {unlimitedStats.sessionStreak}
             </span>
             <span className="text-[#8E99B0]">
-              Avg: <strong className="text-[#F4F7FB]">{avgScore}</strong>/900
+              Avg: <strong className="text-[#F4F7FB]">{avgScore}</strong>
             </span>
             <span className="text-[#8E99B0]">
               Played: <strong className="text-[#F4F7FB]">{unlimitedStats.totalPlayed}</strong>
@@ -156,6 +182,7 @@ export function UnlimitedView({
       <GameBoard
         trend={currentDraw.trend}
         round={currentDraw.round}
+        difficulty={difficulty}
         totalRounds={1}
         gauntletScore={currentDraw.round.totalRoundScore}
         labelPrefix={`Unlimited #${unlimitedStats.totalPlayed + (currentDraw.round.completed ? 0 : 1)}`}

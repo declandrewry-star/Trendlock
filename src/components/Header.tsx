@@ -1,9 +1,12 @@
 import { BarChart3, HelpCircle, Lock, Volume2, VolumeX } from 'lucide-react';
-import type { GameMode } from '../types/game';
+import type { DifficultyMode, GameMode } from '../types/game';
+import { DIFFICULTY_CONFIG } from '../utils/scoring';
 
 interface HeaderProps {
   mode: GameMode;
   onSelectMode: (mode: GameMode) => void;
+  difficulty: DifficultyMode;
+  onSelectDifficulty: (diff: DifficultyMode) => void;
   soundEnabled: boolean;
   onToggleSound: () => void;
   onOpenStats: () => void;
@@ -19,9 +22,13 @@ const MODES: { id: GameMode; label: string }[] = [
   { id: 'archive', label: 'Archive' },
 ];
 
+const DIFFICULTIES: DifficultyMode[] = ['easy', 'medium', 'hard'];
+
 export function Header({
   mode,
   onSelectMode,
+  difficulty,
+  onSelectDifficulty,
   soundEnabled,
   onToggleSound,
   onOpenStats,
@@ -120,6 +127,42 @@ export function Header({
             );
           })}
         </nav>
+
+        {/* Difficulty Switcher Bar */}
+        <div
+          role="group"
+          aria-label="Select difficulty"
+          className="grid grid-cols-3 gap-1 p-1 rounded-xl bg-[#0E121B] border border-white/[0.07]"
+        >
+          {DIFFICULTIES.map((diffId) => {
+            const cfg = DIFFICULTY_CONFIG[diffId];
+            const active = difficulty === diffId;
+            const activeClass =
+              diffId === 'easy'
+                ? 'bg-[#2EE59D]/18 border-[#2EE59D]/60 text-[#2EE59D]'
+                : diffId === 'medium'
+                ? 'bg-[#FFB020]/18 border-[#FFB020]/60 text-[#FFB020]'
+                : 'bg-[#FF4D6D]/18 border-[#FF4D6D]/60 text-[#FF4D6D]';
+            return (
+              <button
+                key={diffId}
+                type="button"
+                onClick={() => onSelectDifficulty(diffId)}
+                aria-pressed={active}
+                className={`min-h-[36px] px-2 rounded-lg border text-xs font-semibold transition-all flex items-center justify-center gap-1.5 ${
+                  active
+                    ? activeClass
+                    : 'border-transparent text-[#8E99B0] hover:text-[#F4F7FB] hover:bg-white/[0.04]'
+                }`}
+              >
+                <span>{cfg.label}</span>
+                <span className="hidden sm:inline font-normal text-[10px] opacity-80">
+                  · {cfg.tagline}
+                </span>
+              </button>
+            );
+          })}
+        </div>
       </div>
     </header>
   );

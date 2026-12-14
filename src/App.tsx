@@ -11,6 +11,7 @@ import { UnlimitedView } from './components/UnlimitedView';
 import trendsRaw from './data/trends.json';
 import type {
   ChallengeParams,
+  DifficultyMode,
   GameMode,
   GauntletSession,
   PackId,
@@ -18,9 +19,13 @@ import type {
   TrendEntry,
   UserProfile,
 } from './types/game';
-import { getDailyPuzzleForDate, getTomorrowTeaser } from './utils/dailyScheduler';
+import {
+  getDailyPuzzleForDate,
+  getDailyPuzzleForDifficulty,
+  getTomorrowTeaser,
+} from './utils/dailyScheduler';
 import { addDaysUTC, getMsUntilNextUTC, getTodayUTC } from './utils/date';
-import { computeDailyPar } from './utils/scoring';
+import { computeDailyPar, DIFFICULTY_CONFIG } from './utils/scoring';
 import { parseChallengeFromUrl } from './utils/share';
 import { soundEngine } from './utils/sound';
 import {
@@ -36,12 +41,14 @@ const trends = trendsRaw as TrendEntry[];
 
 function createGauntletSession(
   mode: 'daily' | 'archive',
-  dateStr: string
+  dateStr: string,
+  difficulty: DifficultyMode
 ): GauntletSession {
-  const scheduled = getDailyPuzzleForDate(dateStr, trends);
+  const scheduled = getDailyPuzzleForDifficulty(dateStr, trends, difficulty);
   return {
     mode,
-    key: `${mode}:${dateStr}`,
+    key: `${mode}:${dateStr}:${difficulty}`,
+    difficulty,
     dateLabel: dateStr,
     dayNumber: scheduled.dayNumber,
     trends: scheduled.rounds,
@@ -154,18 +161,31 @@ export function App() {
     };
   }, [todayUTC]);
 
+  const difficulty: DifficultyMode = profile.difficulty ?? 'easy';
+  const diffCfg = DIFFICULTY_CONFIG[difficulty];
+
   // Ensure Daily session exists in activeSessions or dailyRecords
-  const dailyKey = `daily:${todayUTC}`;
+  const dailyKey = `daily:${todayUTC}:${difficulty}`;
   const dailySession: GauntletSession = useMemo(() => {
     const existing = profile.activeSessions[dailyKey];
     if (existing && existing.trends.length === 5) return existing;
-    return createGauntletSession('daily', todayUTC);
-  }, [profile.activeSessions, dailyKey, todayUTC]);
+    return createGauntletSession('daily', todayUTC, difficulty);
+  }, [profile.activeSessions, dailyKey, todayUTC, difficulty]);
 
   const tomorrowTeaser = useMemo(
-    () => getTomorrowTeaser(todayUTC, trends),
-    [todayUTC]
+    () => getTomorrowTeaser(todayUTC, trends, difficulty),
+    [todayUTC, difficulty]
   );
+
+  function handleSelectDifficulty(nextDiff: DifficultyMode) {
+    if (nextDiff === difficulty) return;
+    setProfile((prev) => ({
+      ...prev,
+      difficulty: nextDiff,
+    }));
+    const nextCfg = DIFFICULTY_CONFIG[nextDiff];
+    showToast(`${nextCfg.label} mode — ${nextCfg.eraSummary}`);
+  }
 
   function handleCloseHelp() {
     setShowHelp(false);
@@ -274,8 +294,10 @@ export function App() {
   }
 
   function renderArchiveGame(dateStr: string) {
-    const key = `archive:${dateStr}`;
-    const existingRecord = profile.archiveRecords[dateStr] ?? profile.dailyRecords[dateStr];
+    const key = `archive:${dateStr}:${difficulty}`;
+    const recordKey = `${dateStr}:${difficulty}`;
+    const existingRecord =
+      profile.archiveRecords[recordKey] ?? profile.dailyRecords[recordKey];
     if (existingRecord) {
       return (
         <DailyComplete
@@ -293,7 +315,7 @@ export function App() {
     }
 
     const session =
-      profile.activeSessions[key] ?? createGauntletSession('archive', dateStr);
+      profile.activeSessions[key] ?? createGauntletSession('archive', dateStr, difficulty);
 
     if (session.completed) {
       return null;
@@ -304,6 +326,7 @@ export function App() {
       <GameBoard
         trend={session.trends[idx]}
         round={session.rounds[idx]}
+        difficulty={session.difficulty ?? difficulty}
         totalRounds={5}
         gauntletScore={session.totalScore}
         showTutorialTip={!profile.hasCompletedTutorial && idx === 0}
@@ -314,7 +337,7 @@ export function App() {
     );
   }
 
-  const dailyCompletedRecord = profile.dailyRecords[todayUTC];
+  const dailyCompletedRecord = profile.dailyRecords[`${todayUTC}:${difficulty}`];
 
   // Validate archive challenge date is within past 30 days
   const minArchiveDate = addDaysUTC(todayUTC, -30);
@@ -327,6 +350,8 @@ export function App() {
           setMode(m);
           if (m !== 'archive') setSelectedArchiveDate(null);
         }}
+        difficulty={difficulty}
+        onSelectDifficulty={handleSelectDifficulty}
         soundEnabled={profile.soundEnabled}
         onToggleSound={handleToggleSound}
         onOpenStats={() => setShowStats(true)}
@@ -406,7 +431,7 @@ export function App() {
               <div className="space-y-2.5 pb-6">
                 <div className="flex items-center justify-between px-1 text-xs text-[#8E99B0] font-mono-num">
                   <span>
-                    Daily #{dailySession.dayNumber} • {todayUTC}
+                    Daily #{dailySession.dayNumber} • {diffCfg.label}
                   </span>
                   <span>Par {dailySession.dailyPar.toLocaleString()} pts</span>
                 </div>
@@ -414,6 +439,7 @@ export function App() {
                 <GameBoard
                   trend={dailySession.trends[dailySession.currentRoundIndex]}
                   round={dailySession.rounds[dailySession.currentRoundIndex]}
+                  difficulty={difficulty}
                   totalRounds={5}
                   gauntletScore={dailySession.totalScore}
                   showTutorialTip={
@@ -435,6 +461,7 @@ export function App() {
         {mode === 'unlimited' && (
           <UnlimitedView
             trends={trends}
+            difficulty={difficulty}
             unlimitedStats={profile.unlimited}
             showTutorialTip={false}
             onUpdateStats={(next) =>
@@ -450,6 +477,7 @@ export function App() {
         {mode === 'packs' && (
           <PacksView
             trends={trends}
+            difficulty={difficulty}
             packProgress={profile.packProgress}
             showTutorialTip={false}
             onUpdateSeenIds={(packId: PackId, seenIds: string[]) =>

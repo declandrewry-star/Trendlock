@@ -1,6 +1,7 @@
 import { ArrowLeft, CheckCircle2, Crown, Layers, Play, RefreshCw, Trophy } from 'lucide-react';
 import { useState } from 'react';
 import type {
+  DifficultyMode,
   GauntletSession,
   PackDefinition,
   PackId,
@@ -19,6 +20,7 @@ import { GameBoard } from './GameBoard';
 
 interface PacksViewProps {
   trends: TrendEntry[];
+  difficulty: DifficultyMode;
   packProgress: Record<PackId, PackProgressRecord>;
   showTutorialTip: boolean;
   onUpdateSeenIds: (packId: PackId, seenIds: string[]) => void;
@@ -28,6 +30,7 @@ interface PacksViewProps {
 
 export function PacksView({
   trends,
+  difficulty,
   packProgress,
   showTutorialTip,
   onUpdateSeenIds,
@@ -43,13 +46,15 @@ export function PacksView({
       pack.id,
       trends,
       progress?.seenIds ?? [],
-      String(Date.now())
+      String(Date.now()),
+      difficulty
     );
     onUpdateSeenIds(pack.id, updatedSeenIds);
 
     const session: GauntletSession = {
       mode: 'pack',
-      key: `pack:${pack.id}:${Date.now()}`,
+      key: `pack:${pack.id}:${difficulty}:${Date.now()}`,
+      difficulty,
       packId: pack.id,
       trends: rounds,
       currentRoundIndex: 0,
@@ -190,6 +195,7 @@ export function PacksView({
         <GameBoard
           trend={activeSession.trends[idx]}
           round={activeSession.rounds[idx]}
+          difficulty={activeSession.difficulty ?? difficulty}
           totalRounds={5}
           gauntletScore={activeSession.totalScore}
           showTutorialTip={showTutorialTip && idx === 0}

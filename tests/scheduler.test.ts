@@ -2,7 +2,9 @@ import { describe, expect, it } from 'vitest';
 import { addDaysUTC, getDecadeFromDate } from '../src/utils/date';
 import {
   EPOCH_DATE,
+  filterTrendsByDifficulty,
   getDailyPuzzleForDate,
+  getDailyPuzzleForDifficulty,
   getFullDailySchedule,
   getTomorrowTeaser,
 } from '../src/utils/dailyScheduler';
@@ -89,5 +91,25 @@ describe('daily scheduler invariants & append safety', () => {
     expect(teaser.category).toBe(tomorrow.rounds[4].category);
     expect(teaser.decade).toBe(getDecadeFromDate(tomorrow.rounds[4].date));
     expect(teaser.unlockDate).toBe(addDaysUTC(EPOCH_DATE, 1));
+  });
+
+  it('curates younger-base Easy (2012-2026) and Medium daily puzzles cleanly', () => {
+    const easyPool = filterTrendsByDifficulty(trends, 'easy');
+    const mediumPool = filterTrendsByDifficulty(trends, 'medium');
+    expect(easyPool.length).toBeGreaterThanOrEqual(200);
+    expect(mediumPool.length).toBeGreaterThanOrEqual(500);
+
+    const easyDay = getDailyPuzzleForDifficulty(EPOCH_DATE, trends, 'easy');
+    expect(easyDay.rounds).toHaveLength(5);
+    for (const r of easyDay.rounds) {
+      expect(Number(r.date.slice(0, 4))).toBeGreaterThanOrEqual(2012);
+      expect(r.difficulty).toBeLessThanOrEqual(2);
+    }
+
+    const medDay = getDailyPuzzleForDifficulty(EPOCH_DATE, trends, 'medium');
+    expect(medDay.rounds).toHaveLength(5);
+    for (const r of medDay.rounds) {
+      expect(r.difficulty).toBeLessThanOrEqual(3);
+    }
   });
 });

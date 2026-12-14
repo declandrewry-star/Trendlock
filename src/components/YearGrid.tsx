@@ -1,10 +1,12 @@
 import { useMemo } from 'react';
-import type { DecadeLabel } from '../types/game';
+import type { DecadeLabel, DifficultyMode } from '../types/game';
+import { DIFFICULTY_CONFIG, getDecadeFromYear } from '../utils/scoring';
 
 interface YearGridProps {
   targetYear: number;
   guesses: number[];
   eliminatedDecades: DecadeLabel[];
+  difficulty: DifficultyMode;
   disabled: boolean;
   onSelectYear: (year: number) => void;
 }
@@ -19,15 +21,21 @@ export function YearGrid({
   targetYear,
   guesses,
   eliminatedDecades,
+  difficulty,
   disabled,
   onSelectYear,
 }: YearGridProps) {
   const guessedSet = useMemo(() => new Set(guesses), [guesses]);
   const eliminatedSet = useMemo(() => new Set(eliminatedDecades), [eliminatedDecades]);
+  const cfg = DIFFICULTY_CONFIG[difficulty];
+  const targetDecade = getDecadeFromYear(targetYear);
+  const visibleGroups = DECADE_GROUPS.filter(
+    (g) => cfg.decades.includes(g.label) || g.label === targetDecade
+  );
 
   return (
-    <div className="space-y-2.5" role="group" aria-label="Select release or viral year 2000 to 2026">
-      {DECADE_GROUPS.map((group) => {
+    <div className="space-y-2.5" role="group" aria-label="Select release or viral year">
+      {visibleGroups.map((group) => {
         const isDecadeEliminated = eliminatedSet.has(group.label);
         return (
           <div key={group.label} className="space-y-1">
@@ -50,7 +58,9 @@ export function YearGrid({
               {group.years.map((year) => {
                 const wasGuessed = guessedSet.has(year);
                 const isNearMiss =
-                  wasGuessed && Math.abs(year - targetYear) <= 2 && year !== targetYear;
+                  wasGuessed &&
+                  Math.abs(year - targetYear) <= cfg.yearNearMissWindow &&
+                  year !== targetYear;
                 const isExact = wasGuessed && year === targetYear;
                 const isDisabled = disabled || wasGuessed || isDecadeEliminated;
 

@@ -75,10 +75,10 @@ export function HowToPlayModal({ open, onClose }: HowToPlayModalProps) {
             </div>
             <div>
               <h3 className="font-display font-bold text-sm text-[#F4F7FB]">
-                1. Crack the Year (3 tries)
+                1. Pick Your Difficulty &amp; Crack the Year
               </h3>
               <p className="text-xs text-[#8E99B0] mt-0.5">
-                Pick from 2000–2026. Miss #1 and #2 each eliminate a wrong decade (<span className="text-[#FFB020] font-medium">yellow</span> = close). Try 1 scores the most, Try 2 scores medium, and Try 3 awards exact or proximity points!
+                <span className="text-[#2EE59D] font-medium">Easy</span> focuses on 2012–2026 viral hits, <span className="text-[#FFB020] font-medium">Medium</span> adds iconic 2000s classics, and <span className="text-[#FF4D6D] font-medium">Hard</span> unlocks the full 2000–2026 vault. Each wrong year eliminates a wrong decade, and Try 3 scores proximity points!
               </p>
             </div>
           </div>
@@ -89,10 +89,10 @@ export function HowToPlayModal({ open, onClose }: HowToPlayModalProps) {
             </div>
             <div>
               <h3 className="font-display font-bold text-sm text-[#F4F7FB]">
-                2. Lock the Month (2 tries)
+                2. Lock the Month
               </h3>
               <p className="text-xs text-[#8E99B0] mt-0.5">
-                Miss once to unlock a <span className="text-[#FFB020] font-medium">Co-Trending Bonus Clue</span> showing 2 real topics trending that exact week.
+                Use the <span className="text-[#FFB020] font-medium">Co-Trending Bonus Clue</span> (shown right away on Easy, or after a miss on Medium/Hard) plus yellow near-miss hints.
               </p>
             </div>
           </div>

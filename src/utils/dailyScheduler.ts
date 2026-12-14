@@ -1,5 +1,6 @@
 import type {
   DecadeLabel,
+  DifficultyMode,
   EraFilter,
   PackDefinition,
   PackId,
@@ -430,20 +431,131 @@ export function getDailyPuzzleForDate(
   };
 }
 
+export function filterTrendsByDifficulty(
+  trends: TrendEntry[],
+  difficulty: DifficultyMode
+): TrendEntry[] {
+  if (difficulty === 'easy') {
+    // Younger-base modern viral pool: 2012–2026 iconic memes, pop culture, sports/gaming,
+    // plus only mega-iconic difficulty-1 news/tech milestones.
+    return trends.filter((t) => {
+      const y = entryYear(t);
+      if (y < 2012 || t.difficulty > 2) return false;
+      if (t.category === 'News & Tech' && t.difficulty > 1) return false;
+      return true;
+    });
+  }
+  if (difficulty === 'medium') {
+    // Chronically Online balanced pool: 2010–2026 (difficulty <= 3) + only iconic 2000s classics (difficulty 1 non-news).
+    return trends.filter((t) => {
+      const y = entryYear(t);
+      if (y >= 2010) return t.difficulty <= 3;
+      return t.difficulty === 1 && t.category !== 'News & Tech';
+    });
+  }
+  return trends;
+}
+
+const curatedScheduleCache = new WeakMap<
+  TrendEntry[],
+  Partial<Record<DifficultyMode, TrendEntry[][]>>
+>();
+
+function buildCuratedSchedule(
+  trends: TrendEntry[],
+  difficulty: 'easy' | 'medium'
+): TrendEntry[][] {
+  let byDiff = curatedScheduleCache.get(trends);
+  if (!byDiff) {
+    byDiff = {};
+    curatedScheduleCache.set(trends, byDiff);
+  }
+  const cached = byDiff[difficulty];
+  if (cached) return cached;
+
+  const pool = seededShuffle(
+    filterTrendsByDifficulty(trends, difficulty),
+    `trendlock-curated-${difficulty}-v1`
+  );
+
+  // Partition into non-repeating 5-round gauntlets ordered easiest -> hardest
+  // while avoiding back-to-back identical years or categories.
+  const remaining = [...pool];
+  const days: TrendEntry[][] = [];
+  const totalDays = Math.floor(remaining.length / ROUNDS_PER_DAY);
+
+  for (let d = 0; d < totalDays; d++) {
+    const picked: TrendEntry[] = [];
+    for (let slot = 0; slot < ROUNDS_PER_DAY; slot++) {
+      let chosenIdx = 0;
+      if (picked.length > 0) {
+        const prev = picked[picked.length - 1];
+        const cleanIdx = remaining.findIndex(
+          (item) =>
+            entryYear(item) !== entryYear(prev) && item.category !== prev.category
+        );
+        if (cleanIdx !== -1) chosenIdx = cleanIdx;
+      }
+      picked.push(remaining.splice(chosenIdx, 1)[0]);
+    }
+
+    // Sort easiest -> hardest so Round 5 is the toughest Boss Round of the 5
+    const sorted = [...picked].sort((a, b) => a.difficulty - b.difficulty);
+    const boss = sorted[4];
+    const fourStd = sorted.slice(0, 4);
+    const ordered = orderFiveRounds(fourStd, boss) ?? [...fourStd, boss];
+    days.push(ordered);
+  }
+
+  byDiff[difficulty] = days;
+  return days;
+}
+
+export function getDailyPuzzleForDifficulty(
+  utcDateStr: string,
+  trends: TrendEntry[],
+  difficulty: DifficultyMode = 'hard'
+): ScheduledDailyPuzzle {
+  if (difficulty === 'hard') {
+    return getDailyPuzzleForDate(utcDateStr, trends);
+  }
+  const allDays = buildCuratedSchedule(trends, difficulty);
+  const totalDays = allDays.length;
+  const daysSinceEpoch = daysBetweenUTC(EPOCH_DATE, utcDateStr);
+
+  if (daysSinceEpoch >= 0) {
+    const dayNumber = daysSinceEpoch + 1;
+    const idx = daysSinceEpoch % totalDays;
+    return {
+      date: utcDateStr,
+      dayNumber,
+      seasonNumber: Math.floor(idx / 40) + 1,
+      isPreLaunchVault: false,
+      rounds: allDays[idx],
+    };
+  }
+
+  const offset = Math.abs(daysSinceEpoch);
+  const idx = (((totalDays - offset) % totalDays) + totalDays) % totalDays;
+  return {
+    date: utcDateStr,
+    dayNumber: -offset + 1,
+    seasonNumber: Math.floor(idx / 40) + 1,
+    isPreLaunchVault: true,
+    rounds: allDays[idx],
+  };
+}
+
 export function getTomorrowTeaser(
   todayUTC: string,
-  trends: TrendEntry[]
+  trends: TrendEntry[],
+  difficulty: DifficultyMode = 'hard'
 ): {
   category: TrendEntry['category'];
   decade: DecadeLabel;
   unlockDate: string;
   dayNumber: number;
 } {
-  const tomorrowMs = daysBetweenUTC(EPOCH_DATE, todayUTC) + 1;
-  const allDays = getFullDailySchedule(trends);
-  const idx = ((tomorrowMs % allDays.length) + allDays.length) % allDays.length;
-  const bossRound = allDays[idx][ROUNDS_PER_DAY - 1];
-
   const dt = new Date(
     Date.UTC(
       Number(todayUTC.slice(0, 4)),
@@ -456,30 +568,47 @@ export function getTomorrowTeaser(
     '0'
   )}-${String(dt.getUTCDate()).padStart(2, '0')}`;
 
+  const tomorrowPuzzle = getDailyPuzzleForDifficulty(unlockDate, trends, difficulty);
+  const bossRound = tomorrowPuzzle.rounds[ROUNDS_PER_DAY - 1];
+
   return {
     category: bossRound.category,
     decade: getDecadeFromDate(bossRound.date),
     unlockDate,
-    dayNumber: tomorrowMs + 1,
+    dayNumber: tomorrowPuzzle.dayNumber,
   };
 }
 
-export function getPackEntries(packId: PackId, trends: TrendEntry[]): TrendEntry[] {
+export function getPackEntries(
+  packId: PackId,
+  trends: TrendEntry[],
+  difficulty: DifficultyMode = 'hard'
+): TrendEntry[] {
   const def = THEMED_PACKS.find((p) => p.id === packId);
-  if (!def) return trends;
-  if (def.filterType === 'category') {
-    return trends.filter((t) => t.category === def.filterValue);
-  }
-  return trends.filter((t) => getDecadeFromDate(t.date) === def.filterValue);
+  const base =
+    def?.filterType === 'decade' && def.filterValue === '2000s'
+      ? trends
+      : filterTrendsByDifficulty(trends, difficulty);
+  if (!def) return base;
+  const filtered =
+    def.filterType === 'category'
+      ? base.filter((t) => t.category === def.filterValue)
+      : base.filter((t) => getDecadeFromDate(t.date) === def.filterValue);
+  return filtered.length >= ROUNDS_PER_DAY
+    ? filtered
+    : def.filterType === 'category'
+    ? trends.filter((t) => t.category === def.filterValue)
+    : trends.filter((t) => getDecadeFromDate(t.date) === def.filterValue);
 }
 
 export function getPackGauntlet(
   packId: PackId,
   trends: TrendEntry[],
   seenIds: string[],
-  playSeed: string
+  playSeed: string,
+  difficulty: DifficultyMode = 'hard'
 ): { rounds: TrendEntry[]; updatedSeenIds: string[] } {
-  const pool = getPackEntries(packId, trends);
+  const pool = getPackEntries(packId, trends, difficulty);
   const seenSet = new Set(seenIds);
   let unseen = pool.filter((t) => !seenSet.has(t.id));
 
@@ -491,23 +620,30 @@ export function getPackGauntlet(
 
   let stdPool = seededShuffle(
     unseen.filter((t) => t.difficulty <= 3),
-    `pack-std-${packId}-${playSeed}`
+    `pack-std-${packId}-${difficulty}-${playSeed}`
   );
   let bossPool = seededShuffle(
     unseen.filter((t) => t.difficulty >= 4),
-    `pack-boss-${packId}-${playSeed}`
+    `pack-boss-${packId}-${difficulty}-${playSeed}`
   );
 
-  if (stdPool.length < 4 || bossPool.length < 1) {
-    // Fallback to full pool if remaining unseen subset lacks bosses
-    const shuffled = seededShuffle(pool, `pack-fallback-${packId}-${playSeed}`);
+  if (stdPool.length < 4 || (difficulty === 'hard' && bossPool.length < 1)) {
+    const shuffled = seededShuffle(pool, `pack-fallback-${packId}-${difficulty}-${playSeed}`);
     stdPool = shuffled.filter((t) => t.difficulty <= 3);
     bossPool = shuffled.filter((t) => t.difficulty >= 4);
     resetSeen = true;
   }
 
-  const chosenBoss = bossPool[0] ?? stdPool[stdPool.length - 1];
-  const fourStd = stdPool.filter((t) => t.id !== chosenBoss.id).slice(0, 4);
+  let chosenBoss = bossPool[0];
+  let fourStd: TrendEntry[];
+  if (chosenBoss) {
+    fourStd = stdPool.filter((t) => t.id !== chosenBoss.id).slice(0, 4);
+  } else {
+    const picked = stdPool.slice(0, 5).sort((a, b) => a.difficulty - b.difficulty);
+    chosenBoss = picked[picked.length - 1];
+    fourStd = picked.slice(0, 4);
+  }
+
   const ordered =
     orderFiveRounds(fourStd, chosenBoss) ??
     [...fourStd.sort((a, b) => a.difficulty - b.difficulty), chosenBoss];
@@ -521,10 +657,18 @@ export function getNextUnlimitedTrend(
   eraFilter: EraFilter,
   trends: TrendEntry[],
   seenIds: string[],
-  salt: string
+  salt: string,
+  difficulty: DifficultyMode = 'hard'
 ): { trend: TrendEntry; updatedSeenIds: string[] } {
-  const pool =
+  const diffPool = filterTrendsByDifficulty(trends, difficulty);
+  const eraFiltered =
     eraFilter === 'all'
+      ? diffPool
+      : diffPool.filter((t) => getDecadeFromDate(t.date) === eraFilter);
+  const pool =
+    eraFiltered.length > 0
+      ? eraFiltered
+      : eraFilter === 'all'
       ? trends
       : trends.filter((t) => getDecadeFromDate(t.date) === eraFilter);
 
@@ -533,12 +677,11 @@ export function getNextUnlimitedTrend(
   let baseSeen = seenIds;
   if (unseen.length === 0) {
     unseen = pool;
-    // Clear seen IDs for this era only
     const poolIds = new Set(pool.map((p) => p.id));
     baseSeen = seenIds.filter((id) => !poolIds.has(id));
   }
 
-  const shuffled = seededShuffle(unseen, `unlimited-${eraFilter}-${salt}`);
+  const shuffled = seededShuffle(unseen, `unlimited-${difficulty}-${eraFilter}-${salt}`);
   const picked = shuffled[0];
   return {
     trend: picked,

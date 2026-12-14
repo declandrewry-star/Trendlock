@@ -148,4 +148,28 @@ describe('scoring & calendar precision', () => {
     expect(par).toBeLessThanOrEqual(4200);
     expect(par % 25).toBe(0);
   });
+
+  it('applies Easy, Medium, and Hard difficulty rules accurately', () => {
+    // Easy: 3 month tries, ±2 month yellow window, gentler day penalty (-12/day)
+    expect(scoreMonthGuess(4, 2, 1, false, 'easy')).toMatchObject({
+      correct: false,
+      nearMiss: true,
+      tone: null,
+    });
+    expect(scoreMonthGuess(2, 2, 3, false, 'easy')).toMatchObject({
+      correct: true,
+      score: 125,
+      tone: 'amber',
+    });
+    expect(scoreDayGuess(15, 25, false, 'easy').score).toBe(155); // 275 - 10*12
+
+    // Medium: 3 month tries, ±1 month yellow window, -15/day penalty
+    expect(scoreMonthGuess(4, 2, 1, false, 'medium').nearMiss).toBe(false);
+    expect(scoreMonthGuess(3, 2, 1, false, 'medium').nearMiss).toBe(true);
+    expect(scoreDayGuess(15, 25, false, 'medium').score).toBe(125); // 275 - 10*15
+
+    // Easy decade elimination only uses 2010s & 2020s
+    expect(pickDecadeToEliminate(2015, 2022, [], 'easy')).toBe('2010s');
+    expect(pickDecadeToEliminate(2020, 2022, ['2010s'], 'easy')).toBeNull();
+  });
 });

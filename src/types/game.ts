@@ -24,6 +24,8 @@ export type TumblerTone = 'mint' | 'amber' | 'coral' | 'locked' | 'active';
 
 export type GameMode = 'daily' | 'unlimited' | 'packs' | 'archive';
 
+export type DifficultyMode = 'easy' | 'medium' | 'hard';
+
 export type PackId =
   | 'memes-internet'
   | 'pop-culture-movies'
@@ -74,6 +76,7 @@ export interface RoundProgress {
 export interface GauntletSession {
   mode: 'daily' | 'archive' | 'pack';
   key: string; // e.g., YYYY-MM-DD for daily/archive, or packId
+  difficulty?: DifficultyMode;
   dateLabel?: string; // YYYY-MM-DD
   dayNumber?: number;
   packId?: PackId;
@@ -91,6 +94,7 @@ export interface GauntletSession {
 export interface DailyCompletionRecord {
   date: string; // YYYY-MM-DD
   dayNumber: number;
+  difficulty?: DifficultyMode;
   totalScore: number;
   dailyPar: number;
   roundSummaries: {
@@ -146,6 +150,7 @@ export interface CareerStats {
 
 export interface UserProfile {
   version: 1;
+  difficulty?: DifficultyMode;
   hasCompletedTutorial: boolean;
   soundEnabled: boolean;
   career: CareerStats;

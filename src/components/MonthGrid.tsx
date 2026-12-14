@@ -4,6 +4,7 @@ import { MONTH_SHORT } from '../utils/date';
 interface MonthGridProps {
   targetMonth: number; // 1..12
   guesses: number[];
+  nearMissWindow: number;
   coTrendingRevealed: boolean;
   coTrending: [string, string];
   disabled: boolean;
@@ -13,6 +14,7 @@ interface MonthGridProps {
 export function MonthGrid({
   targetMonth,
   guesses,
+  nearMissWindow,
   coTrendingRevealed,
   coTrending,
   disabled,
@@ -54,7 +56,9 @@ export function MonthGrid({
           const monthNum = idx + 1;
           const wasGuessed = guessedSet.has(monthNum);
           const isNearMiss =
-            wasGuessed && Math.abs(monthNum - targetMonth) === 1 && monthNum !== targetMonth;
+            wasGuessed &&
+            Math.abs(monthNum - targetMonth) <= nearMissWindow &&
+            monthNum !== targetMonth;
           const isExact = wasGuessed && monthNum === targetMonth;
           const isDisabled = disabled || wasGuessed;
 

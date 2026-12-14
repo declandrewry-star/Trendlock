@@ -1,13 +1,12 @@
 import { Crown, Lightbulb, Sparkles } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
-import type { RoundProgress, TrendEntry } from '../types/game';
+import type { DifficultyMode, RoundProgress, TrendEntry } from '../types/game';
 import { parseUTCDate } from '../utils/date';
 import {
+  DIFFICULTY_CONFIG,
   getPotentialDayScore,
   getPotentialMonthScore,
   getPotentialYearScore,
-  MAX_MONTH_TRIES,
-  MAX_YEAR_TRIES,
   pickDecadeToEliminate,
   scoreDayGuess,
   scoreMonthGuess,
@@ -23,6 +22,7 @@ import { YearGrid } from './YearGrid';
 interface GameBoardProps {
   trend: TrendEntry;
   round: RoundProgress;
+  difficulty: DifficultyMode;
   totalRounds: number; // 5 for gauntlet, 1 for unlimited
   gauntletScore: number;
   labelPrefix?: string; // e.g., "Round 1 of 5" or "Trend #12"
@@ -35,6 +35,7 @@ interface GameBoardProps {
 export function GameBoard({
   trend,
   round,
+  difficulty,
   totalRounds,
   gauntletScore,
   labelPrefix,
@@ -50,6 +51,7 @@ export function GameBoard({
   const [isTransitioning, setIsTransitioning] = useState(false);
   const timerRef = useRef<number | null>(null);
 
+  const cfg = DIFFICULTY_CONFIG[difficulty];
   const { year: targetYear, month: targetMonth, day: targetDay } = parseUTCDate(trend.date);
 
   useEffect(() => {
@@ -62,19 +64,19 @@ export function GameBoard({
 
   const triesInfo = (() => {
     if (round.stage === 'year') {
-      const left = Math.max(0, MAX_YEAR_TRIES - round.yearGuesses.length);
+      const left = Math.max(0, cfg.maxYearTries - round.yearGuesses.length);
       return {
-        total: MAX_YEAR_TRIES,
+        total: cfg.maxYearTries,
         left,
         potential: getPotentialYearScore(round.yearGuesses.length, round.isBoss),
       };
     }
     if (round.stage === 'month') {
-      const left = Math.max(0, MAX_MONTH_TRIES - round.monthGuesses.length);
+      const left = Math.max(0, cfg.maxMonthTries - round.monthGuesses.length);
       return {
-        total: MAX_MONTH_TRIES,
+        total: cfg.maxMonthTries,
         left,
-        potential: getPotentialMonthScore(round.monthGuesses.length, round.isBoss),
+        potential: getPotentialMonthScore(round.monthGuesses.length, round.isBoss, difficulty),
       };
     }
     if (round.stage === 'day') {
@@ -93,7 +95,9 @@ export function GameBoard({
       return 'Tap the year — each miss eliminates a wrong decade. Yellow = close, and Try 3 scores proximity points!';
     }
     if (round.stage === 'month') {
-      return 'Now pick the month! Miss once to reveal what else was trending that week.';
+      return cfg.revealClueOnMonthStart
+        ? 'Now pick the month using the Co-Trending clues below — yellow means you’re close!'
+        : 'Now pick the month! Miss once to reveal what else was trending that week.';
     }
     if (round.stage === 'day') {
       return 'Final lock: tap the exact day on the calendar. Closer = more points!';
@@ -117,7 +121,7 @@ export function GameBoard({
 
     const nextGuesses = [...round.yearGuesses, guessYear];
     const attemptNumber = nextGuesses.length;
-    const res = scoreYearGuess(guessYear, targetYear, attemptNumber, round.isBoss);
+    const res = scoreYearGuess(guessYear, targetYear, attemptNumber, round.isBoss, difficulty);
 
     if (res.correct) {
       soundEngine.playLock(res.tone ?? 'mint');
@@ -132,6 +136,7 @@ export function GameBoard({
         yearScore: res.score,
         yearTone: res.tone,
         yearDirectionHint: null,
+        coTrendingRevealed: round.coTrendingRevealed || cfg.revealClueOnMonthStart,
         stage: 'month',
       };
       // Update immediately with guesses, then unlock Month after brief snap
@@ -142,12 +147,17 @@ export function GameBoard({
 
     // Wrong year guess: 1st & 2nd misses eliminate one wrong decade; 3rd try awards proximity points
     const prevEliminated = round.eliminatedDecades ?? [];
-    const newlyEliminated = pickDecadeToEliminate(guessYear, targetYear, prevEliminated);
+    const newlyEliminated = pickDecadeToEliminate(
+      guessYear,
+      targetYear,
+      prevEliminated,
+      difficulty
+    );
     const nextEliminated = newlyEliminated
       ? [...prevEliminated, newlyEliminated]
       : prevEliminated;
 
-    if (attemptNumber >= MAX_YEAR_TRIES) {
+    if (attemptNumber >= cfg.maxYearTries) {
       const finalTone: 'amber' | 'coral' = res.score > 0 ? 'amber' : 'coral';
       soundEngine.playLock(finalTone);
       setFeedbackBanner({
@@ -165,6 +175,7 @@ export function GameBoard({
         yearTone: finalTone,
         yearDirectionHint: null,
         eliminatedDecades: nextEliminated,
+        coTrendingRevealed: round.coTrendingRevealed || cfg.revealClueOnMonthStart,
         stage: 'month',
       };
       onUpdateRound({ ...updated, stage: 'year' }, false);
@@ -194,7 +205,7 @@ export function GameBoard({
 
     const nextGuesses = [...round.monthGuesses, guessMonth];
     const attemptNumber = nextGuesses.length;
-    const res = scoreMonthGuess(guessMonth, targetMonth, attemptNumber, round.isBoss);
+    const res = scoreMonthGuess(guessMonth, targetMonth, attemptNumber, round.isBoss, difficulty);
 
     if (res.correct) {
       soundEngine.playLock(res.tone ?? 'mint');
@@ -217,7 +228,7 @@ export function GameBoard({
     }
 
     // Wrong month guess — color-only feedback (no earlier/later or months-away text)
-    if (attemptNumber >= MAX_MONTH_TRIES) {
+    if (attemptNumber >= cfg.maxMonthTries) {
       soundEngine.playLock('coral');
       setFeedbackBanner({
         text: `Month revealed (+0 pts)`,
@@ -256,7 +267,7 @@ export function GameBoard({
 
   function handleDayGuess(guessDay: number) {
     if (isTransitioning || round.stage !== 'day') return;
-    const res = scoreDayGuess(guessDay, targetDay, round.isBoss);
+    const res = scoreDayGuess(guessDay, targetDay, round.isBoss, difficulty);
     soundEngine.playLock(res.tone);
 
     const totalRoundScore = round.yearScore + round.monthScore + res.score;
@@ -397,6 +408,7 @@ export function GameBoard({
             targetYear={targetYear}
             guesses={round.yearGuesses}
             eliminatedDecades={round.eliminatedDecades ?? []}
+            difficulty={difficulty}
             disabled={isTransitioning}
             onSelectYear={handleYearGuess}
           />
@@ -406,7 +418,8 @@ export function GameBoard({
           <MonthGrid
             targetMonth={targetMonth}
             guesses={round.monthGuesses}
-            coTrendingRevealed={round.coTrendingRevealed}
+            nearMissWindow={cfg.monthNearMissWindow}
+            coTrendingRevealed={round.coTrendingRevealed || cfg.revealClueOnMonthStart}
             coTrending={trend.coTrending}
             disabled={isTransitioning}
             onSelectMonth={handleMonthGuess}
@@ -415,7 +428,7 @@ export function GameBoard({
 
         {round.stage === 'day' && (
           <div className="space-y-3">
-            {round.coTrendingRevealed && (
+            {(round.coTrendingRevealed || cfg.revealClueOnMonthStart) && (
               <div
                 className="rounded-xl bg-[#FFB020]/10 border border-[#FFB020]/30 p-3"
                 role="region"

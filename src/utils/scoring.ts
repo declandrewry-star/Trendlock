@@ -1,4 +1,4 @@
-import type { DecadeLabel, TrendEntry, TumblerTone } from '../types/game';
+import type { DecadeLabel, DifficultyMode, TrendEntry, TumblerTone } from '../types/game';
 
 export const MIN_YEAR = 2000;
 export const MAX_YEAR = 2026;
@@ -17,7 +17,81 @@ export const BOSS_MONTH_POINTS = [450, 275] as const;
 export const BOSS_DAY_MAX = 450;
 export const BOSS_DAY_PENALTY = 30;
 
-const ALL_DECADES: readonly DecadeLabel[] = ['2000s', '2010s', '2020s'];
+export interface DifficultyConfig {
+  id: DifficultyMode;
+  label: string;
+  tagline: string;
+  eraSummary: string;
+  decades: readonly DecadeLabel[];
+  maxYearTries: number;
+  yearNearMissWindow: number;
+  standardYearProximityPenalty: number;
+  bossYearProximityPenalty: number;
+  maxMonthTries: number;
+  standardMonthPoints: readonly number[];
+  bossMonthPoints: readonly number[];
+  monthNearMissWindow: number;
+  revealClueOnMonthStart: boolean;
+  standardDayPenalty: number;
+  bossDayPenalty: number;
+}
+
+export const DIFFICULTY_CONFIG: Record<DifficultyMode, DifficultyConfig> = {
+  easy: {
+    id: 'easy',
+    label: 'Easy',
+    tagline: 'Modern Viral',
+    eraSummary: '2012–2026 viral memes, pop & gaming',
+    decades: ['2010s', '2020s'],
+    maxYearTries: 3,
+    yearNearMissWindow: 3,
+    standardYearProximityPenalty: 20,
+    bossYearProximityPenalty: 30,
+    maxMonthTries: 3,
+    standardMonthPoints: [275, 200, 125],
+    bossMonthPoints: [450, 325, 200],
+    monthNearMissWindow: 2,
+    revealClueOnMonthStart: true,
+    standardDayPenalty: 12,
+    bossDayPenalty: 20,
+  },
+  medium: {
+    id: 'medium',
+    label: 'Medium',
+    tagline: 'Chronically Online',
+    eraSummary: 'Mostly 2010s–2020s + iconic 2000s hits',
+    decades: ['2000s', '2010s', '2020s'],
+    maxYearTries: 3,
+    yearNearMissWindow: 2,
+    standardYearProximityPenalty: 25,
+    bossYearProximityPenalty: 40,
+    maxMonthTries: 3,
+    standardMonthPoints: [275, 200, 125],
+    bossMonthPoints: [450, 325, 200],
+    monthNearMissWindow: 1,
+    revealClueOnMonthStart: false,
+    standardDayPenalty: 15,
+    bossDayPenalty: 25,
+  },
+  hard: {
+    id: 'hard',
+    label: 'Hard',
+    tagline: 'Full Vault',
+    eraSummary: 'All 2000–2026 trends & deep cuts',
+    decades: ['2000s', '2010s', '2020s'],
+    maxYearTries: 3,
+    yearNearMissWindow: 2,
+    standardYearProximityPenalty: 25,
+    bossYearProximityPenalty: 40,
+    maxMonthTries: 2,
+    standardMonthPoints: [275, 175],
+    bossMonthPoints: [450, 275],
+    monthNearMissWindow: 1,
+    revealClueOnMonthStart: false,
+    standardDayPenalty: 20,
+    bossDayPenalty: 30,
+  },
+};
 
 export function getDecadeFromYear(year: number): DecadeLabel {
   if (year < 2010) return '2000s';
@@ -28,11 +102,13 @@ export function getDecadeFromYear(year: number): DecadeLabel {
 export function pickDecadeToEliminate(
   guessYear: number,
   targetYear: number,
-  alreadyEliminated: readonly DecadeLabel[]
+  alreadyEliminated: readonly DecadeLabel[],
+  difficulty: DifficultyMode = 'hard'
 ): DecadeLabel | null {
+  const activeDecades = DIFFICULTY_CONFIG[difficulty].decades;
   const targetDecade = getDecadeFromYear(targetYear);
   const guessDecade = getDecadeFromYear(guessYear);
-  const remainingWrong = ALL_DECADES.filter(
+  const remainingWrong = activeDecades.filter(
     (d) => d !== targetDecade && !alreadyEliminated.includes(d)
   );
   if (remainingWrong.length === 0) return null;
@@ -51,8 +127,13 @@ export function getPotentialYearScore(tryIndex: number, isBoss: boolean): number
   return table[tryIndex] ?? 0;
 }
 
-export function getPotentialMonthScore(tryIndex: number, isBoss: boolean): number {
-  const table = isBoss ? BOSS_MONTH_POINTS : STANDARD_MONTH_POINTS;
+export function getPotentialMonthScore(
+  tryIndex: number,
+  isBoss: boolean,
+  difficulty: DifficultyMode = 'hard'
+): number {
+  const cfg = DIFFICULTY_CONFIG[difficulty];
+  const table = isBoss ? cfg.bossMonthPoints : cfg.standardMonthPoints;
   return table[tryIndex] ?? 0;
 }
 
@@ -64,7 +145,8 @@ export function scoreYearGuess(
   guessYear: number,
   targetYear: number,
   attemptNumber: number, // 1..3
-  isBoss: boolean
+  isBoss: boolean,
+  difficulty: DifficultyMode = 'hard'
 ): {
   correct: boolean;
   score: number;
@@ -73,6 +155,7 @@ export function scoreYearGuess(
   nearMiss: boolean;
   yearsOff: number;
 } {
+  const cfg = DIFFICULTY_CONFIG[difficulty];
   const yearsOff = Math.abs(guessYear - targetYear);
   if (guessYear === targetYear) {
     const table = isBoss ? BOSS_YEAR_POINTS : STANDARD_YEAR_POINTS;
@@ -87,10 +170,12 @@ export function scoreYearGuess(
     };
   }
   const direction = targetYear < guessYear ? 'earlier' : 'later';
-  const nearMiss = yearsOff <= 2;
-  if (attemptNumber >= MAX_YEAR_TRIES) {
+  const nearMiss = yearsOff <= cfg.yearNearMissWindow;
+  if (attemptNumber >= cfg.maxYearTries) {
     const thirdTryMax = isBoss ? BOSS_YEAR_POINTS[2] : STANDARD_YEAR_POINTS[2];
-    const penalty = isBoss ? BOSS_YEAR_PROXIMITY_PENALTY : STANDARD_YEAR_PROXIMITY_PENALTY;
+    const penalty = isBoss
+      ? cfg.bossYearProximityPenalty
+      : cfg.standardYearProximityPenalty;
     const proximityScore = Math.max(0, thirdTryMax - yearsOff * penalty);
     return {
       correct: false,
@@ -114,8 +199,9 @@ export function scoreYearGuess(
 export function scoreMonthGuess(
   guessMonth: number,
   targetMonth: number,
-  attemptNumber: number, // 1..2
-  isBoss: boolean
+  attemptNumber: number, // 1..maxMonthTries
+  isBoss: boolean,
+  difficulty: DifficultyMode = 'hard'
 ): {
   correct: boolean;
   score: number;
@@ -124,9 +210,10 @@ export function scoreMonthGuess(
   nearMiss: boolean;
   monthsOff: number;
 } {
+  const cfg = DIFFICULTY_CONFIG[difficulty];
   const monthsOff = Math.abs(guessMonth - targetMonth);
   if (guessMonth === targetMonth) {
-    const table = isBoss ? BOSS_MONTH_POINTS : STANDARD_MONTH_POINTS;
+    const table = isBoss ? cfg.bossMonthPoints : cfg.standardMonthPoints;
     const score = table[attemptNumber - 1] ?? 0;
     return {
       correct: true,
@@ -138,8 +225,8 @@ export function scoreMonthGuess(
     };
   }
   const direction = targetMonth < guessMonth ? 'earlier' : 'later';
-  const nearMiss = monthsOff === 1;
-  if (attemptNumber >= MAX_MONTH_TRIES) {
+  const nearMiss = monthsOff <= cfg.monthNearMissWindow;
+  if (attemptNumber >= cfg.maxMonthTries) {
     return {
       correct: false,
       score: 0,
@@ -162,16 +249,18 @@ export function scoreMonthGuess(
 export function scoreDayGuess(
   guessDay: number,
   targetDay: number,
-  isBoss: boolean
+  isBoss: boolean,
+  difficulty: DifficultyMode = 'hard'
 ): {
   daysOff: number;
   score: number;
   tone: TumblerTone;
   callout: string;
 } {
+  const cfg = DIFFICULTY_CONFIG[difficulty];
   const daysOff = Math.abs(guessDay - targetDay);
   const maxPts = isBoss ? BOSS_DAY_MAX : STANDARD_DAY_MAX;
-  const penalty = isBoss ? BOSS_DAY_PENALTY : STANDARD_DAY_PENALTY;
+  const penalty = isBoss ? cfg.bossDayPenalty : cfg.standardDayPenalty;
   const score = daysOff === 0 ? maxPts : Math.max(0, maxPts - daysOff * penalty);
 
   let tone: TumblerTone = 'coral';

@@ -31,6 +31,7 @@ export function createDefaultProfile(): UserProfile {
   }
   return {
     version: 1,
+    difficulty: 'easy',
     hasCompletedTutorial: false,
     soundEnabled: true,
     career: {
@@ -239,6 +240,7 @@ export function recordGauntletCompletion(
   const record: DailyCompletionRecord = {
     date: session.dateLabel || todayUTC,
     dayNumber: session.dayNumber ?? 1,
+    difficulty: session.difficulty,
     totalScore: session.totalScore,
     dailyPar: session.dailyPar,
     roundSummaries: session.rounds.map((r, idx) => {
@@ -263,14 +265,14 @@ export function recordGauntletCompletion(
 
   if (session.mode === 'daily') {
     const targetDate = session.dateLabel || todayUTC;
-    const alreadyRecorded = Boolean(evaluated.dailyRecords[targetDate]);
-    if (!alreadyRecorded && targetDate === todayUTC) {
+    const recordKey = session.difficulty ? `${targetDate}:${session.difficulty}` : targetDate;
+    const alreadyCountedStreakToday = career.lastDailyCompletedDate === todayUTC;
+    const alreadyRecorded = Boolean(evaluated.dailyRecords[recordKey]);
+    if (!alreadyRecorded && !alreadyCountedStreakToday && targetDate === todayUTC) {
       const yesterday = addDaysUTC(todayUTC, -1);
       const nextStreak =
         career.lastDailyCompletedDate === yesterday
           ? career.currentStreak + 1
-          : career.lastDailyCompletedDate === todayUTC
-          ? career.currentStreak
           : 1;
       career.currentStreak = nextStreak;
       career.maxStreak = Math.max(career.maxStreak, nextStreak);
@@ -296,7 +298,7 @@ export function recordGauntletCompletion(
         career,
         dailyRecords: {
           ...evaluated.dailyRecords,
-          [targetDate]: record,
+          [recordKey]: record,
         },
         activeSessions: nextSessions,
       },
@@ -307,6 +309,7 @@ export function recordGauntletCompletion(
 
   if (session.mode === 'archive') {
     const targetDate = session.dateLabel || session.key;
+    const recordKey = session.difficulty ? `${targetDate}:${session.difficulty}` : targetDate;
     const nextSessions = { ...evaluated.activeSessions };
     nextSessions[session.key] = {
       ...session,
@@ -321,7 +324,7 @@ export function recordGauntletCompletion(
         career,
         archiveRecords: {
           ...evaluated.archiveRecords,
-          [targetDate]: record,
+          [recordKey]: record,
         },
         activeSessions: nextSessions,
       },
