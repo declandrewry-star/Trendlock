@@ -1,0 +1,482 @@
+[
+  {
+    "id": "2021-01-06-us-capitol-building-breach",
+    "title": "Rioters Breach the United States Capitol",
+    "date": "2021-01-06",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": [
+      "Georgia Senate Runoff",
+      "Electoral Vote Count"
+    ],
+    "blurb": "Shocking livestreamed footage showed a mob storming Congress as lawmakers certified the presidential election."
+  },
+  {
+    "id": "2021-01-08-olivia-rodrigo-drivers-license-debut",
+    "title": "Olivia Rodrigo Breaks Records With \"drivers license\"",
+    "date": "2021-01-08",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "High School Drama",
+      "Spotify Streaming Peak"
+    ],
+    "blurb": "The heartbreak ballad shattered Spotify single-day records and turned Joshua Bassett love-triangle lore into a global obsession."
+  },
+  {
+    "id": "2021-01-15-wandavision-mcu-streaming-premiere",
+    "title": "WandaVision Kicks Off MCU Streaming Era",
+    "date": "2021-01-15",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Sitcom Mystery Theories",
+      "Wellerman Sea Shanties"
+    ],
+    "blurb": "Blending black-and-white sitcom homage with superhero grief, WandaVision launched weekly Mephisto theory threads."
+  },
+  {
+    "id": "2021-01-15-wellerman-sea-shanty-tiktok-harmony",
+    "title": "\"Wellerman\" Sea Shanty Harmonizes TikTok",
+    "date": "2021-01-15",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Nathan Evans Duets",
+      "WandaVision Sitcom Pilot"
+    ],
+    "blurb": "Scottish postman Nathan Evans' a cappella whaling ballad sparked layered baritone chorus duets across living rooms."
+  },
+  {
+    "id": "2021-01-20-bernie-sanders-inauguration-mittens-meme",
+    "title": "Bernie Sanders Cross-Legged Mittens Meme",
+    "date": "2021-01-20",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": [
+      "Inauguration Coat Fashion",
+      "Amanda Gorman Poem"
+    ],
+    "blurb": "Huddled in knit Vermont mittens on a folding chair, Bernie Sanders was photoshopped onto every painting and movie frame."
+  },
+  {
+    "id": "2021-01-28-gamestop-wallstreetbets-short-squeeze",
+    "title": "WallStreetBets Sparks GameStop Short Squeeze",
+    "date": "2021-01-28",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": [
+      "Diamond Hands Slang",
+      "Robinhood Trading Halt"
+    ],
+    "blurb": "Reddit retail traders rallied around $GME, sending hedge funds reeling and sparking congressional hearings."
+  },
+  {
+    "id": "2021-02-07-super-bowl-lv-brady-tampa-bay",
+    "title": "Tom Brady Wins Super Bowl LV With Buccaneers",
+    "date": "2021-02-07",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Weeknd Hallway Mirror",
+      "Cardboard Crowd Cutouts"
+    ],
+    "blurb": "Brady captured his seventh ring in Tampa while The Weeknd's dizzying backstage mirror cam sparked instant memes."
+  },
+  {
+    "id": "2021-02-18-nasa-perseverance-lands-jezero-crater",
+    "title": "NASA Perseverance Lands Safely on Mars",
+    "date": "2021-02-18",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Texas Winter Blackouts",
+      "Mars Helicopter Cargo"
+    ],
+    "blurb": "Using a rocket skycrane and terrain navigation, the rover touched down cleanly in Jezero Crater with mini copter Ingenuity."
+  },
+  {
+    "id": "2021-02-22-daft-punk-epilogue-announces-split",
+    "title": "Electronic Duo Daft Punk Announces Breakup",
+    "date": "2021-02-22",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Desert Explosion Video",
+      "Golden Globes Nominees"
+    ],
+    "blurb": "With a silent eight-minute \"Epilogue\" clip showing one robot self-destructing, the masked French pioneers ended a 28-year run."
+  },
+  {
+    "id": "2021-03-07-oprah-meghan-harry-cbs-interview",
+    "title": "Oprah's Bombshell Harry & Meghan Interview",
+    "date": "2021-03-07",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "WandaVision Finale Week",
+      "Coming Two America"
+    ],
+    "blurb": "Over 17 million US viewers watched the Duke and Duchess of Sussex detail royal tensions in a prime-time sit-down."
+  },
+  {
+    "id": "2021-03-11-beeple-nft-sells-for-69-million",
+    "title": "Beeple Digital Collage Sells for $69M at Christie's",
+    "date": "2021-03-11",
+    "category": "News & Tech",
+    "difficulty": 4,
+    "coTrending": [
+      "NFT Boom Mania",
+      "Pandemic Stimulus Signed"
+    ],
+    "blurb": "Christie's auctioned a single JPEG file for $69.3 million, kicking off a frantic speculative gold rush for NFTs."
+  },
+  {
+    "id": "2021-03-18-zack-snyders-justice-league-snyder-cut",
+    "title": "Four-Hour Zack Snyder's Justice League Streams",
+    "date": "2021-03-18",
+    "category": "Pop Culture & Movies",
+    "difficulty": 4,
+    "coTrending": [
+      "Restore Snyderverse Tag",
+      "Grammy Winners Hangover"
+    ],
+    "blurb": "After years of fan billboards and hashtags, HBO Max released the director's sprawling 4:3 superhero cut."
+  },
+  {
+    "id": "2021-03-23-ever-given-blocks-suez-canal",
+    "title": "Giant Ship Ever Given Wedges Across Suez Canal",
+    "date": "2021-03-23",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": [
+      "Tiny Excavator Photo",
+      "Global Trade Bottleneck"
+    ],
+    "blurb": "One lone yellow backhoe digging beside a 400-meter cargo ship became the internet's favorite metaphor for impossible tasks."
+  },
+  {
+    "id": "2021-03-26-it-takes-two-coop-masterpiece-launch",
+    "title": "Co-Op Adventure It Takes Two Launches",
+    "date": "2021-03-26",
+    "category": "Sports & Gaming",
+    "difficulty": 4,
+    "coTrending": [
+      "Suez Canal Gridlock",
+      "Godzilla Kong Preview"
+    ],
+    "blurb": "Hazelight's inventive split-screen couples adventure charmed players and captured Game of the Year honors."
+  },
+  {
+    "id": "2021-03-31-godzilla-vs-kong-reignites-theaters",
+    "title": "Godzilla vs. Kong Roars Back Into Cinemas",
+    "date": "2021-03-31",
+    "category": "Pop Culture & Movies",
+    "difficulty": 4,
+    "coTrending": [
+      "Monke vs Lizard",
+      "Ever Given Freed"
+    ],
+    "blurb": "Titan monster mayhem drew blockbuster-starved fans back to multiplexes alongside day-and-date streaming."
+  },
+  {
+    "id": "2021-04-19-ingenuity-helicopter-first-mars-flight",
+    "title": "NASA Ingenuity Flies First Powered Flight on Mars",
+    "date": "2021-04-19",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "European Super League",
+      "Dogecoin Surge Buzz"
+    ],
+    "blurb": "A four-pound rotorcraft hovered ten feet above Martian dust, echoing the Wright brothers in thin red-planet air."
+  },
+  {
+    "id": "2021-04-24-lincoln-nebraska-great-josh-fight",
+    "title": "Hundreds of Joshes Battle Pool Noodles in Nebraska",
+    "date": "2021-04-24",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Little Josh Crowned",
+      "Oscars Weekend Prep"
+    ],
+    "blurb": "Fulfilling a year-old group-chat dare over the name Josh Swain, hundreds fought with foam noodles and crowned 4-year-old Little Josh."
+  },
+  {
+    "id": "2021-05-08-elon-musk-hosts-snl-dogecoin-dip",
+    "title": "Elon Musk Hosts SNL & Dogecoin Plunges Live",
+    "date": "2021-05-08",
+    "category": "Memes & Internet",
+    "difficulty": 3,
+    "coTrending": [
+      "Crypto Joke Crash",
+      "Resident Evil Village"
+    ],
+    "blurb": "Calling Dogecoin \"a hustle\" in a live Weekend Update sketch sent the meme coin sliding 30% before credits rolled."
+  },
+  {
+    "id": "2021-05-22-maneskin-wins-eurovision-rotterdam",
+    "title": "Italian Glam-Rock Band Måneskin Wins Eurovision",
+    "date": "2021-05-22",
+    "category": "Pop Culture & Movies",
+    "difficulty": 5,
+    "coTrending": [
+      "Zitti e Buoni",
+      "Friends Reunion Promo"
+    ],
+    "blurb": "Leather-clad Roman rockers stormed Europe's televote and turned rock anthems into global TikTok hits."
+  },
+  {
+    "id": "2021-06-11-euro-2020-delayed-tournament-kicks-off",
+    "title": "Delayed UEFA Euro Tournament Kicks Off Across Europe",
+    "date": "2021-06-11",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Ronaldo Coke Bottles",
+      "Loki Episode One"
+    ],
+    "blurb": "Eleven host cities welcomed packed summer stands as Italy eventually lifted the trophy at Wembley."
+  },
+  {
+    "id": "2021-06-17-juneteenth-becomes-us-federal-holiday",
+    "title": "Juneteenth Signed Into Law as US Federal Holiday",
+    "date": "2021-06-17",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Loki Time Variance",
+      "Euro Group Stage"
+    ],
+    "blurb": "Legislation passed overwhelmingly to commemorate the end of slavery in Texas as a permanent national holiday."
+  },
+  {
+    "id": "2021-07-11-richard-branson-suborbital-space-flight",
+    "title": "Virgin Galactic Flies Richard Branson to Edge of Space",
+    "date": "2021-07-11",
+    "category": "News & Tech",
+    "difficulty": 4,
+    "coTrending": [
+      "Italy Euro Final",
+      "Black Widow Weekend"
+    ],
+    "blurb": "Beating Jeff Bezos' rocket launch by nine days, Branson floated inside SpaceShipTwo above New Mexico."
+  },
+  {
+    "id": "2021-07-20-giannis-scores-50-bucks-win-nba-finals",
+    "title": "Giannis Scores 50 as Bucks Win NBA Finals",
+    "date": "2021-07-20",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Bezos Blue Origin",
+      "Tokyo Games Prep"
+    ],
+    "blurb": "Giannis Antetokounmpo dropped a legendary 50-point Game 6 to deliver Milwaukee's first NBA title in fifty years."
+  },
+  {
+    "id": "2021-07-23-tokyo-summer-olympics-opening-ceremony",
+    "title": "Delayed Tokyo Summer Olympics Open Without Crowds",
+    "date": "2021-07-23",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Empty Stadium Rings",
+      "Video Game Anthem"
+    ],
+    "blurb": "Video game orchestral themes welcomed athletes into a nearly empty Olympic Stadium as Japan hosted under strict bubbles."
+  },
+  {
+    "id": "2021-08-03-olympic-skateboarder-tom-daley-knits",
+    "title": "Diver Tom Daley Knits Cardigan in Olympic Stands",
+    "date": "2021-08-02",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Tokyo Track Medals",
+      "Simone Biles Return"
+    ],
+    "blurb": "Cameras caught British gold medalist Tom Daley peacefully crocheting a purple sweater poolside between diving finals."
+  },
+  {
+    "id": "2021-08-15-taliban-enters-kabul-afghanistan",
+    "title": "Taliban Enters Kabul as Afghan Government Collapses",
+    "date": "2021-08-15",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Airlift Evacuations",
+      "Premier League Opener"
+    ],
+    "blurb": "Stunning images from Kabul airport gripped the world as the twenty-year war ended in rapid withdrawal."
+  },
+  {
+    "id": "2021-09-08-nicole-kidman-amc-heartbreak-feels-good",
+    "title": "Nicole Kidman's AMC \"Heartbreak Feels Good\" Ad",
+    "date": "2021-09-08",
+    "category": "Memes & Internet",
+    "difficulty": 3,
+    "coTrending": [
+      "Shang-Chi Box Office",
+      "Apple Event Countdown"
+    ],
+    "blurb": "Audiences stood and clapped sarcastically in pinstripes as Kidman's earnest silver-screen monologue achieved instant camp immortality."
+  },
+  {
+    "id": "2021-09-11-emma-raducanu-qualifier-wins-us-open",
+    "title": "Teen Qualifier Emma Raducanu Wins US Open",
+    "date": "2021-09-11",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Met Gala Monday",
+      "Squid Game Teasers"
+    ],
+    "blurb": "At age 18, Raducanu won ten straight matches without dropping a set to claim Britain's first women's Slam in 44 years."
+  },
+  {
+    "id": "2021-09-17-squid-game-red-light-green-light-netflix",
+    "title": "Squid Game Becomes Netflix's Biggest Global Smash",
+    "date": "2021-09-17",
+    "category": "Pop Culture & Movies",
+    "difficulty": 1,
+    "coTrending": [
+      "Dalgona Honeycomb Candy",
+      "Green Tracksuit Costumes"
+    ],
+    "blurb": "Korean survival drama Squid Game swept 94 countries, inspiring honeycomb cookie challenges and teal tracksuits everywhere."
+  },
+  {
+    "id": "2021-10-08-metroid-dread-revives-classic-series",
+    "title": "Metroid Dread Revives Samus After 19 Years",
+    "date": "2021-10-08",
+    "category": "Sports & Gaming",
+    "difficulty": 5,
+    "coTrending": [
+      "OLED Switch Launch",
+      "No Time Die"
+    ],
+    "blurb": "MercurySteam's sleek 2D thriller pitted Samus Aran against terrifying stalking E.M.M.I. robots on Switch."
+  },
+  {
+    "id": "2021-10-19-bernie-couch-guy-tiktok-detective-spiral",
+    "title": "TikTok Inspects \"Couch Guy\" Video Frame by Frame",
+    "date": "2021-10-02",
+    "category": "Memes & Internet",
+    "difficulty": 3,
+    "coTrending": [
+      "Squid Game Fever",
+      "Facebook Outage Day"
+    ],
+    "blurb": "Millions of armchair detectives zoomed in on a college surprise-visit clip, turning an awkward sofa hug into viral folklore."
+  },
+  {
+    "id": "2021-10-22-dune-part-one-imax-and-streaming",
+    "title": "Denis Villeneuve's Dune Hits IMAX & Streaming",
+    "date": "2021-10-22",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Sandworm Bass Drop",
+      "Braves Dodgers NLCS"
+    ],
+    "blurb": "Hans Zimmer's bagpipes and towering Arrakis sandworms overwhelmed theater subwoofers and propelled an immediate sequel greenlight."
+  },
+  {
+    "id": "2021-10-28-facebook-rebrands-company-to-meta",
+    "title": "Facebook Rebrands Corporate Parent as Meta",
+    "date": "2021-10-28",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": [
+      "Metaverse Avatars",
+      "World Series Astros"
+    ],
+    "blurb": "Mark Zuckerberg unveiled an infinity-loop logo and a bet on virtual-reality worlds amid whistleblower scrutiny."
+  },
+  {
+    "id": "2021-11-02-atlanta-braves-win-world-series-houston",
+    "title": "Atlanta Braves Blank Astros to Win World Series",
+    "date": "2021-11-02",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Eternals Film Opening",
+      "Meta Rebrand Fallout"
+    ],
+    "blurb": "Jorge Soler mashed a towering home run out of Minute Maid Park as Atlanta captured its first title since 1995."
+  },
+  {
+    "id": "2021-11-12-taylor-swift-all-too-well-10-minute-film",
+    "title": "Taylor Swift Releases 10-Minute \"All Too Well\" Film",
+    "date": "2021-11-12",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Red Scarf Memes",
+      "Britney Conservatorship Ends"
+    ],
+    "blurb": "Sadie Sink and Dylan O'Brien starred in Swift's ten-minute heartbreak short, breaking Hot 100 duration records."
+  },
+  {
+    "id": "2021-11-15-bing-bong-sidetalk-nyc-tiktok-catchphrase",
+    "title": "\"BING BONG!\" Sidetalk NYC Coney Island Catchphrase",
+    "date": "2021-11-15",
+    "category": "Memes & Internet",
+    "difficulty": 3,
+    "coTrending": [
+      "Knicks Fan Chaos",
+      "Halo Infinite Beta"
+    ],
+    "blurb": "A chaotic one-minute street-interview clip on Coney Island boardwalk made \"BING BONG\" an inescapable sports arena chant."
+  },
+  {
+    "id": "2021-12-01-spotify-wrapped-aura-slides-dominate",
+    "title": "Spotify Wrapped Reveals \"Audio Aura\" Cards",
+    "date": "2021-12-01",
+    "category": "Memes & Internet",
+    "difficulty": 5,
+    "coTrending": [
+      "Omicron Variant Alerts",
+      "Adele Thirty Album"
+    ],
+    "blurb": "Music listeners flooded Instagram Stories with color-coded mood gradients and painfully accurate top-five listening recaps."
+  },
+  {
+    "id": "2021-12-08-halo-infinite-campaign-launches-xbox",
+    "title": "Master Chief Returns in Halo Infinite Campaign",
+    "date": "2021-12-08",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Craig Brute Meme",
+      "Game Awards Week"
+    ],
+    "blurb": "Armed with a zippy grappleshot across Zeta Halo, 343 Industries delivered an open-world campaign alongside free multiplayer."
+  },
+  {
+    "id": "2021-12-17-spider-man-no-way-home-three-peters",
+    "title": "Spider-Man: No Way Home Unites Three Spider-Men",
+    "date": "2021-12-17",
+    "category": "Pop Culture & Movies",
+    "difficulty": 1,
+    "coTrending": [
+      "Theater Screaming Clips",
+      "Witcher Season Two"
+    ],
+    "blurb": "Tobey Maguire and Andrew Garfield stepping through Doctor Strange portals set off deafening theater cheers worldwide."
+  },
+  {
+    "id": "2021-12-25-james-webb-space-telescope-christmas-launch",
+    "title": "James Webb Space Telescope Launches on Christmas",
+    "date": "2021-12-25",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": [
+      "Don't Look Up",
+      "Encanto TikTok Surge"
+    ],
+    "blurb": "After decades of engineering, an Ariane 5 rocket carried the golden honeycomb infrared observatory toward L2."
+  }
+]

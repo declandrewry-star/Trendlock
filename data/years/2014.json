@@ -1,0 +1,482 @@
+[
+  {
+    "id": "pharrell-williams-grammy-hat",
+    "title": "Pharrell's Giant Grammy Hat Sparks Memes",
+    "date": "2014-01-26",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Vivienne Westwood Buffalo Hat",
+      "Arby's Twitter Joke"
+    ],
+    "blurb": "Pharrell Williams arrived at the 56th Grammys in an oversized Vivienne Westwood mountain hat that inspired Arby's logo jokes within minutes."
+  },
+  {
+    "id": "flappy-bird-mobile-craze",
+    "title": "Flappy Bird Surges to Top of App Charts",
+    "date": "2014-01-30",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": [
+      "Dong Nguyen Indie Hit",
+      "Green Pipe Rage"
+    ],
+    "blurb": "Dong Nguyen's maddeningly simple tap-to-fly game soared to #1 globally before the overwhelmed developer pulled it from app stores."
+  },
+  {
+    "id": "the-lego-movie-premiere",
+    "title": "The Lego Movie Surprises Critics and Fans",
+    "date": "2014-02-01",
+    "category": "Pop Culture & Movies",
+    "difficulty": 4,
+    "coTrending": [
+      "Everything Is Awesome",
+      "Lord and Miller Animation"
+    ],
+    "blurb": "Written off by skeptics as a toy commercial, Phil Lord and Christopher Miller's frantic brick comedy became an instant animated classic."
+  },
+  {
+    "id": "seahawks-super-bowl-xlviii-rout",
+    "title": "Seahawks Crush Broncos in Super Bowl XLVIII",
+    "date": "2014-02-02",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Legion of Boom Defense",
+      "Opening Snap Safety"
+    ],
+    "blurb": "Seattle's suffocating Legion of Boom scored on the game's first snap and dismantled Peyton Manning's Broncos 43-8 in frigid New Jersey."
+  },
+  {
+    "id": "sochi-winter-olympics-open",
+    "title": "Sochi Winter Olympics Open With Five-Ring Glitch",
+    "date": "2014-02-07",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Four Rings Snowflake",
+      "Fisht Stadium Ceremony"
+    ],
+    "blurb": "A mechanical snowflake failed to unfold during the opening ceremony, turning the stuck fifth Olympic ring into an instant viral gag."
+  },
+  {
+    "id": "twitch-plays-pokemon-experiment",
+    "title": "Twitch Plays Pokémon Captivates Hundreds of Thousands",
+    "date": "2014-02-12",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Praise Helix Fossil",
+      "Anarchy vs Democracy"
+    ],
+    "blurb": "Over a million Twitch chatters mashed movement commands simultaneously in Pokémon Red, spawning the Lore of Lord Helix."
+  },
+  {
+    "id": "facebook-buys-whatsapp-19b",
+    "title": "Facebook Acquires WhatsApp for $19 Billion",
+    "date": "2014-02-19",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Jan Koum Brian Acton",
+      "Record Messaging Deal"
+    ],
+    "blurb": "Mark Zuckerberg shocked Wall Street with a $19 billion cash-and-stock acquisition of the fast-growing global messaging startup."
+  },
+  {
+    "id": "ellen-degeneres-oscars-selfie",
+    "title": "Ellen's Star-Studded Oscars Selfie Breaks Twitter",
+    "date": "2014-03-02",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": [
+      "Bradley Cooper Samsung Shot",
+      "Adele Dazeem Flub"
+    ],
+    "blurb": "Ellen DeGeneres squeezed Meryl Streep, Jennifer Lawrence, and Brad Pitt into one frame during the Oscars, briefly crashing Twitter."
+  },
+  {
+    "id": "malaysia-airlines-mh370-vanishes",
+    "title": "Malaysia Airlines Flight MH370 Vanishes",
+    "date": "2014-03-08",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": [
+      "Southern Indian Ocean Search",
+      "Transponder Signal Loss"
+    ],
+    "blurb": "Bound from Kuala Lumpur to Beijing with 239 aboard, the Boeing 777 vanished from civilian radar in one of aviation's deepest mysteries."
+  },
+  {
+    "id": "russia-annexes-crimea",
+    "title": "Russia Formally Annexes Crimean Peninsula",
+    "date": "2014-03-21",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Little Green Men Troops",
+      "Black Sea Sanctions"
+    ],
+    "blurb": "Following a disputed referendum after Ukraine's revolution, Moscow absorbed Crimea, triggering sweeping Western diplomatic sanctions."
+  },
+  {
+    "id": "facebook-acquires-oculus-vr",
+    "title": "Facebook Purchases Oculus VR for $2 Billion",
+    "date": "2014-03-25",
+    "category": "News & Tech",
+    "difficulty": 4,
+    "coTrending": [
+      "Palmer Luckey Headset",
+      "Virtual Reality Pivot"
+    ],
+    "blurb": "Zuckerberg bet $2 billion on virtual reality headsets long before consumer VR shipped, stunning Kickstarter backers of Oculus Rift."
+  },
+  {
+    "id": "heartbleed-openssl-bug-disclosed",
+    "title": "Heartbleed Bug Threatens Half the Internet",
+    "date": "2014-04-07",
+    "category": "News & Tech",
+    "difficulty": 4,
+    "coTrending": [
+      "OpenSSL Encryption Flaw",
+      "Change Your Passwords Alert"
+    ],
+    "blurb": "Security researchers disclosed a catastrophic OpenSSL flaw letting attackers read server memory, forcing mass password resets worldwide."
+  },
+  {
+    "id": "mario-kart-8-luigi-death-stare",
+    "title": "Mario Kart 8 Launches With Luigi Death Stare",
+    "date": "2014-05-30",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Anti-Gravity Racing",
+      "They See Me Rollin Clip"
+    ],
+    "blurb": "Nintendo's Wii U racer featured slow-motion highlight reels that turned Luigi's cold sidelong glare into an instant meme."
+  },
+  {
+    "id": "la-kings-stanley-cup-double-ot",
+    "title": "LA Kings Clinch Stanley Cup in Double Overtime",
+    "date": "2014-06-13",
+    "category": "Sports & Gaming",
+    "difficulty": 4,
+    "coTrending": [
+      "Alec Martinez Rebound",
+      "Three Game 7 Comebacks"
+    ],
+    "blurb": "Alec Martinez buried a double-overtime rebound in Game 5 at Staples Center to lift Los Angeles over the Rangers."
+  },
+  {
+    "id": "san-antonio-spurs-beautiful-game-finals",
+    "title": "San Antonio Spurs Dismantle Heat in NBA Finals",
+    "date": "2014-06-15",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Kawhi Leonard Finals MVP",
+      "Air Conditioning Game"
+    ],
+    "blurb": "Gregg Popovich's Spurs dazzled with selfless passing to avenge their previous Finals heartbreak in five games over Miami."
+  },
+  {
+    "id": "kermit-sipping-tea-none-of-my-business",
+    "title": "'But That's None of My Business' Kermit Explodes",
+    "date": "2014-06-22",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Lipton Tea Commercial Still",
+      "Petty Reaction Macro"
+    ],
+    "blurb": "A screenshot of Kermit the Frog sipping iced tea swept Tumblr, Instagram, and Twitter as the go-to petty side-eye caption."
+  },
+  {
+    "id": "germany-7-brazil-1-mineirazo",
+    "title": "Germany Stuns Brazil 7-1 in World Cup Semifinal",
+    "date": "2014-07-08",
+    "category": "Sports & Gaming",
+    "difficulty": 1,
+    "coTrending": [
+      "Belo Horizonte Shock",
+      "Miroslav Klose Goal Record"
+    ],
+    "blurb": "Five German goals inside 29 minutes left host nation Brazil stunned and weeping in one of sport's most unforgettable blowouts."
+  },
+  {
+    "id": "boyhood-12-year-film-release",
+    "title": "Richard Linklater's 'Boyhood' Opens in US",
+    "date": "2014-07-11",
+    "category": "Pop Culture & Movies",
+    "difficulty": 5,
+    "coTrending": [
+      "Twelve Years of Filming",
+      "Ellar Coltrane Growing Up"
+    ],
+    "blurb": "Shot with the same cast across twelve real summers, Linklater's coming-of-age drama amazed audiences watching its star grow up onscreen."
+  },
+  {
+    "id": "germany-wins-fifa-world-cup",
+    "title": "Germany Wins FIFA World Cup in Extra Time",
+    "date": "2014-07-13",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Mario Götze Volley",
+      "Maracanã Lionel Messi"
+    ],
+    "blurb": "Mario Götze chested and volleyed home an extra-time winner in Rio to defeat Argentina and claim Germany's fourth star."
+  },
+  {
+    "id": "malaysia-airlines-mh17-ukraine",
+    "title": "Malaysia Airlines Flight MH17 Shot Down",
+    "date": "2014-07-17",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Eastern Ukraine Airspace",
+      "Buk Missile Inquiry"
+    ],
+    "blurb": "All 298 passengers and crew perished when the Amsterdam-to-Kuala Lumpur jetliner was struck over eastern Ukraine."
+  },
+  {
+    "id": "guardians-of-the-galaxy-premiere",
+    "title": "Guardians of the Galaxy Premieres With Groot",
+    "date": "2014-07-21",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Awesome Mix Vol. 1",
+      "Talking Raccoon Rocket"
+    ],
+    "blurb": "James Gunn turned obscure Marvel misfits and a cassette-tape soundtrack into one of Hollywood's surprise mega-franchises."
+  },
+  {
+    "id": "als-ice-bucket-challenge-viral",
+    "title": "ALS Ice Bucket Challenge Freezes Social Feeds",
+    "date": "2014-07-29",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": [
+      "Pete Frates Nomination",
+      "Over $100M Raised"
+    ],
+    "blurb": "Celebrities, athletes, and everyday users dumped buckets of ice water over their heads, raising over $115 million for ALS research."
+  },
+  {
+    "id": "five-nights-at-freddys-debut",
+    "title": "Five Nights at Freddy's Terrifies YouTube",
+    "date": "2014-08-08",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Scott Cawthon Jumpscares",
+      "Animatronic Pizzeria Horror"
+    ],
+    "blurb": "Scott Cawthon's low-budget security-camera horror game swept Let's Play channels with tense jumpscares and hidden lore."
+  },
+  {
+    "id": "ferguson-unrest-michael-brown",
+    "title": "Protests Erupt in Ferguson Over Michael Brown",
+    "date": "2014-08-09",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Hands Up Don't Shoot",
+      "St. Louis County Curfew"
+    ],
+    "blurb": "The fatal police shooting of 18-year-old Michael Brown triggered weeks of demonstrations in Missouri and intense national scrutiny."
+  },
+  {
+    "id": "pt-silent-hills-playable-teaser",
+    "title": "Surprise PS4 Demo 'P.T.' Unmasks Silent Hills",
+    "date": "2014-08-12",
+    "category": "Sports & Gaming",
+    "difficulty": 4,
+    "coTrending": [
+      "Hideo Kojima Looping Hallway",
+      "Guillermo del Toro Teaser"
+    ],
+    "blurb": "Dropped unannounced on PlayStation Store under a fake studio name, a terrifying looping-hallway puzzle proved to be Kojima's Silent Hills teaser."
+  },
+  {
+    "id": "taylor-swift-shake-it-off-pop",
+    "title": "Taylor Swift Pivots to Pure Pop With 'Shake It Off'",
+    "date": "2014-08-18",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Horn-Heavy Pop Single",
+      "MTV VMA Debut"
+    ],
+    "blurb": "Taylor Swift officially left country radio behind with upbeat brass horns and a playful self-deprecating music video."
+  },
+  {
+    "id": "hong-kong-umbrella-movement",
+    "title": "Hong Kong Umbrella Movement Fills Streets",
+    "date": "2014-09-28",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Admiralty Sit-Ins",
+      "Yellow Umbrellas Tear Gas"
+    ],
+    "blurb": "Pro-democracy demonstrators opened umbrellas against pepper spray and tear gas, anchoring a 79-day occupation of Hong Kong avenues."
+  },
+  {
+    "id": "gone-girl-theaters-release",
+    "title": "David Fincher's 'Gone Girl' Grips Audiences",
+    "date": "2014-10-03",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Rosamund Pike Cool Girl",
+      "Ben Affleck Thriller"
+    ],
+    "blurb": "Rosamund Pike's chilling portrayal of Amy Dunne powered David Fincher's twist-filled adaptation to #1 at the US box office."
+  },
+  {
+    "id": "serial-podcast-season-one-debut",
+    "title": "Podcast 'Serial' Sparks True-Crime Obsession",
+    "date": "2014-10-03",
+    "category": "Memes & Internet",
+    "difficulty": 3,
+    "coTrending": [
+      "Sarah Koenig The Alibi",
+      "MailChimp Ad Meme"
+    ],
+    "blurb": "Hosted by Sarah Koenig, the weekly investigation into Adnan Syed's case broke download records and ignited podcasting's mainstream boom."
+  },
+  {
+    "id": "whiplash-damien-chazelle-theaters",
+    "title": "'Whiplash' Stuns US Audiences With Drum Duels",
+    "date": "2014-10-10",
+    "category": "Pop Culture & Movies",
+    "difficulty": 5,
+    "coTrending": [
+      "Not Quite My Tempo",
+      "J.K. Simmons Oscar Turn"
+    ],
+    "blurb": "Miles Teller and J.K. Simmons locked into a ferocious musical showdown that turned 'Not quite my tempo' into an instant film meme."
+  },
+  {
+    "id": "birdman-continuous-shot-theaters",
+    "title": "'Birdman' Opens With Illusion of One Continuous Take",
+    "date": "2014-10-17",
+    "category": "Pop Culture & Movies",
+    "difficulty": 5,
+    "coTrending": [
+      "Michael Keaton Comeback",
+      "Times Square Underwear Walk"
+    ],
+    "blurb": "Alejandro G. Iñárritu's backstage comedy starring Michael Keaton swept Best Picture honors after dazzling critics with invisible cuts."
+  },
+  {
+    "id": "john-wick-keanu-reeves-debut",
+    "title": "Keanu Reeves Launches 'John Wick' Franchise",
+    "date": "2014-10-24",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Gun-Fu Action Cinema",
+      "Avenging His Puppy"
+    ],
+    "blurb": "Keanu Reeves returned to top action form as a retired assassin seeking vengeance over a stolen Mustang and a puppy."
+  },
+  {
+    "id": "interstellar-hollywood-world-premiere",
+    "title": "Christopher Nolan's 'Interstellar' Premieres",
+    "date": "2014-10-26",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Gargantua Black Hole",
+      "Hans Zimmer Organ Score"
+    ],
+    "blurb": "Matthew McConaughey journeyed through a wormhole guided by Kip Thorne's black-hole physics and Hans Zimmer's thunderous pipe organs."
+  },
+  {
+    "id": "taylor-swift-1989-album-release",
+    "title": "Taylor Swift Drops Blockbuster Album '1989'",
+    "date": "2014-10-27",
+    "category": "Pop Culture & Movies",
+    "difficulty": 1,
+    "coTrending": [
+      "Blank Space Singles",
+      "1.28 Million First Week"
+    ],
+    "blurb": "Moving over a million US copies in its opening week, '1989' cemented Taylor Swift's status as a full-blown synth-pop powerhouse."
+  },
+  {
+    "id": "too-many-cooks-adult-swim-viral",
+    "title": "'Too Many Cooks' Hijacks Late-Night TV and Web",
+    "date": "2014-10-28",
+    "category": "Memes & Internet",
+    "difficulty": 3,
+    "coTrending": [
+      "4 AM Infomercial Shock",
+      "Endless Sitcom Intro"
+    ],
+    "blurb": "What began as an innocent eighties-style sitcom opening snowballed into an eleven-minute surreal slasher loop that confused insomniacs."
+  },
+  {
+    "id": "san-francisco-giants-world-series-game-7",
+    "title": "Bumgarner Seals Giants' Game 7 World Series Win",
+    "date": "2014-10-29",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Five Shutout Relief Innings",
+      "Even-Year Dynasty"
+    ],
+    "blurb": "On two days' rest, Madison Bumgarner pitched five scoreless relief innings in Kansas City to clinch San Francisco's third title in five years."
+  },
+  {
+    "id": "alex-from-target-overnight-meme",
+    "title": "'#AlexFromTarget' Turns Teen Cashier Into Viral Star",
+    "date": "2014-11-02",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Bagger Photo Retweeted",
+      "Ellen Show Appearance"
+    ],
+    "blurb": "A candid snapshot of a Texas Target cashier sparked over a million tweets in 48 hours and landed him on daytime talk shows."
+  },
+  {
+    "id": "rosetta-philae-comet-landing",
+    "title": "ESA's Philae Makes Historic First Comet Landing",
+    "date": "2014-11-12",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Comet 67P Touchdown",
+      "Harpoon Bounce Signal"
+    ],
+    "blurb": "Humanity landed a robotic probe on a speeding comet for the first time as ESA scientists cheered touchdown on Comet 67P."
+  },
+  {
+    "id": "kim-kardashian-break-the-internet-cover",
+    "title": "Kim Kardashian Poses to 'Break the Internet'",
+    "date": "2014-11-12",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": [
+      "Paper Magazine Champagne",
+      "Jean-Paul Goude Shoot"
+    ],
+    "blurb": "Kim Kardashian's glossy Paper Magazine cover balancing a champagne glass sparked parodies and minted the phrase 'break the internet'."
+  },
+  {
+    "id": "sony-pictures-cyberattack-leak",
+    "title": "Sony Pictures Hack Leaks Scripts and Emails",
+    "date": "2014-11-24",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Guardians of Peace Hackers",
+      "The Interview Controversy"
+    ],
+    "blurb": "A devastating corporate cyberattack wiped Sony workstations and leaked executive emails, scripts, and threats over comedy 'The Interview'."
+  }
+]

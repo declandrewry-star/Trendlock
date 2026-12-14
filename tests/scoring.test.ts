@@ -1,0 +1,125 @@
+import { describe, expect, it } from 'vitest';
+import { getCalendarMatrix, getDaysInMonth } from '../src/utils/date';
+import {
+  computeDailyPar,
+  getRankTitle,
+  scoreDayGuess,
+  scoreMonthGuess,
+  scoreYearGuess,
+} from '../src/utils/scoring';
+import type { TrendEntry } from '../src/types/game';
+
+describe('scoring & calendar precision', () => {
+  it('scores Standard Round (Rounds 1-4) year, month, and day accurately', () => {
+    expect(scoreYearGuess(2015, 2015, 1, false)).toMatchObject({
+      correct: true,
+      score: 350,
+      tone: 'mint',
+    });
+    expect(scoreYearGuess(2015, 2015, 2, false)).toMatchObject({
+      correct: true,
+      score: 250,
+      tone: 'amber',
+    });
+    expect(scoreYearGuess(2015, 2015, 3, false)).toMatchObject({
+      correct: true,
+      score: 150,
+      tone: 'amber',
+    });
+    expect(scoreYearGuess(2014, 2015, 3, false)).toMatchObject({
+      correct: false,
+      score: 0,
+      tone: 'coral',
+      nearMiss: true,
+    });
+
+    expect(scoreMonthGuess(2, 2, 1, false)).toMatchObject({
+      correct: true,
+      score: 275,
+      tone: 'mint',
+    });
+    expect(scoreMonthGuess(2, 2, 2, false)).toMatchObject({
+      correct: true,
+      score: 175,
+      tone: 'amber',
+    });
+    expect(scoreMonthGuess(3, 2, 2, false)).toMatchObject({
+      correct: false,
+      score: 0,
+      tone: 'coral',
+    });
+
+    expect(scoreDayGuess(27, 27, false)).toMatchObject({
+      daysOff: 0,
+      score: 275,
+      tone: 'mint',
+    });
+    expect(scoreDayGuess(25, 27, false)).toMatchObject({
+      daysOff: 2,
+      score: 235,
+      tone: 'amber',
+    });
+    expect(scoreDayGuess(1, 27, false)).toMatchObject({
+      daysOff: 26,
+      score: 0,
+      tone: 'coral',
+    });
+  });
+
+  it('scores Boss Round (Round 5) up to 1,400 points accurately', () => {
+    expect(scoreYearGuess(2020, 2020, 1, true).score).toBe(500);
+    expect(scoreYearGuess(2020, 2020, 2, true).score).toBe(375);
+    expect(scoreYearGuess(2020, 2020, 3, true).score).toBe(225);
+
+    expect(scoreMonthGuess(7, 7, 1, true).score).toBe(450);
+    expect(scoreMonthGuess(7, 7, 2, true).score).toBe(275);
+
+    expect(scoreDayGuess(10, 10, true).score).toBe(450);
+    expect(scoreDayGuess(12, 10, true)).toMatchObject({
+      daysOff: 2,
+      score: 390,
+      tone: 'amber',
+    });
+    expect(scoreDayGuess(30, 10, true)).toMatchObject({
+      daysOff: 20,
+      score: 0,
+      tone: 'coral',
+    });
+  });
+
+  it('handles leap years and Sun-Sat calendar offsets accurately', () => {
+    expect(getDaysInMonth(2000, 2)).toBe(29);
+    expect(getDaysInMonth(2004, 2)).toBe(29);
+    expect(getDaysInMonth(2020, 2)).toBe(29);
+    expect(getDaysInMonth(2024, 2)).toBe(29);
+    expect(getDaysInMonth(2021, 2)).toBe(28);
+    expect(getDaysInMonth(2026, 2)).toBe(28);
+
+    // February 2024 started on Thursday (index 4: Sun=0, Mon=1, Tue=2, Wed=3, Thu=4)
+    const feb2024 = getCalendarMatrix(2024, 2);
+    expect(feb2024[0]).toEqual([null, null, null, null, 1, 2, 3]);
+    expect(feb2024.flat().filter(Boolean).length).toBe(29);
+  });
+
+  it('returns correct rank titles and realistic deterministic Daily Par', () => {
+    expect(getRankTitle(4600).label).toBe('Chronically Online 🏆');
+    expect(getRankTitle(3800).label).toBe('Timeline Historian 🧠');
+    expect(getRankTitle(3100).label).toBe('Certified Scroller 📱');
+    expect(getRankTitle(2200).label).toBe('Casual Observer 👀');
+    expect(getRankTitle(1500).label).toBe('Living Under a Rock 🪨');
+
+    const sampleRounds: TrendEntry[] = [1, 2, 2, 3, 4].map((diff, i) => ({
+      id: `id-${i}`,
+      title: `Title ${i}`,
+      date: `201${i}-05-10`,
+      category: 'Memes & Internet',
+      difficulty: diff as TrendEntry['difficulty'],
+      coTrending: ['Clue A', 'Clue B'],
+      blurb: 'Sample blurb for par calculation.',
+    }));
+    const par = computeDailyPar(sampleRounds);
+    expect(par).toBeGreaterThanOrEqual(2500);
+    expect(par).toBeLessThanOrEqual(4200);
+    expect(par % 25).toBe(0);
+  });
+});

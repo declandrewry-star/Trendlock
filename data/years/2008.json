@@ -1,0 +1,362 @@
+[
+  {
+    "id": "2008-01-18-cloverfield-found-footage-monster-opens",
+    "title": "Viral ARG Monster Film Cloverfield Opens",
+    "date": "2008-01-18",
+    "category": "Pop Culture & Movies",
+    "difficulty": 4,
+    "coTrending": ["Statue Liberty Head", "Slusho Clue Hunt"],
+    "blurb": "Teased by an untitled trailer dropping the Statue of Liberty's head down Manhattan streets, J.J. Abrams hooked mystery sleuths."
+  },
+  {
+    "id": "2008-02-03-ny-giants-helmet-catch-upsets-patriots",
+    "title": "David Tyree's Helmet Catch Spoils 19–0 Patriots",
+    "date": "2008-02-03",
+    "category": "Sports & Gaming",
+    "difficulty": 1,
+    "coTrending": ["Eli Manning Escape", "Tom Petty Halftime"],
+    "blurb": "Pinning Eli Manning's desperation heave against his own helmet, Tyree stunned the undefeated Patriots in Super Bowl XLII."
+  },
+  {
+    "id": "2008-03-09-super-smash-bros-brawl-launches-wii",
+    "title": "Solid Snake & Sonic Join Super Smash Bros. Brawl",
+    "date": "2008-03-09",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": ["Subspace Emissary Story", "Final Smash Chaos"],
+    "blurb": "Adding Nintendo's longtime rival Sonic and Metal Gear's Snake set off fierce midnight GameStop tournaments."
+  },
+  {
+    "id": "2008-04-29-grand-theft-auto-iv-niko-bellic-bowling",
+    "title": "\"Hey Cousin, Let's Go Bowling!\" GTA IV Launches",
+    "date": "2008-04-29",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": ["Liberty City Cabs", "Iron Man Countdown"],
+    "blurb": "Niko Bellic's gritty Liberty City arrival broke entertainment revenue records—while cousin Roman never stopped calling for bowling."
+  },
+  {
+    "id": "2008-05-02-iron-man-launches-marvel-cinematic-universe",
+    "title": "Robert Downey Jr.'s Iron Man Launches the MCU",
+    "date": "2008-05-02",
+    "category": "Pop Culture & Movies",
+    "difficulty": 1,
+    "coTrending": ["Nick Fury Credits", "GTA IV Launch Week"],
+    "blurb": "\"I am Iron Man\" and a post-credits visit from Nick Fury quietly laid the cornerstone of Hollywood's biggest franchise."
+  },
+  {
+    "id": "2008-06-02-ctrl-alt-del-loss-four-panel-comic-meme",
+    "title": "Four-Panel Webcomic \"Loss\" Born as Eternal Template",
+    "date": "2008-06-02",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": ["Minimalist Line Pattern", "WWDC iPhone 3G"],
+    "blurb": "A sudden tonal shift in gaming comic Ctrl+Alt+Del morphed into minimalist seven-line ASCII jokes hunters still spot everywhere."
+  },
+  {
+    "id": "2008-06-17-boston-celtics-big-three-win-nba-title",
+    "title": "Garnett Screams \"Anything Is Possible!\" After Celtics Win",
+    "date": "2008-06-17",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": ["Paul Pierce MVP", "Lakers Blowout Game"],
+    "blurb": "Boston's Big Three crushed the rival Lakers by 39 points in Game 6 as Kevin Garnett roared into a courtside mic."
+  },
+  {
+    "id": "2008-06-27-pixar-wall-e-silent-robot-charm-opens",
+    "title": "Pixar's WALL-E Opens With Wordless Robot Romance",
+    "date": "2008-06-27",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": ["Eva Space Dance", "Bill Gates Steps"],
+    "blurb": "Spending its first forty minutes nearly dialogue-free, a trash-compacting robot holding hands with EVE melted audiences."
+  },
+  {
+    "id": "2008-07-10-apple-launches-iphone-app-store-gold-rush",
+    "title": "Apple Opens App Store With 500 Apps & Beer Gimmicks",
+    "date": "2008-07-10",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": ["iPhone 3G Queues", "Dark Knight Countdown"],
+    "blurb": "Launching alongside iPhone 3G, the App Store turned tilting virtual beer glasses and Super Monkey Ball into a smartphone gold rush."
+  },
+  {
+    "id": "2008-07-18-the-dark-knight-heath-ledger-joker-opens",
+    "title": "Heath Ledger's Joker Electrifies The Dark Knight",
+    "date": "2008-07-18",
+    "category": "Pop Culture & Movies",
+    "difficulty": 1,
+    "coTrending": ["Why So Serious", "Mamma Mia Counterprogramming"],
+    "blurb": "Asking \"Why so serious?\" in smeared greasepaint earned Heath Ledger a posthumous Oscar and redefined superhero cinema."
+  },
+  {
+    "id": "2008-08-08-beijing-olympics-drums-bolt-phelps-eight",
+    "title": "Beijing Olympics Open With 2,008 Synchronized Drummers",
+    "date": "2008-08-08",
+    "category": "Sports & Gaming",
+    "difficulty": 1,
+    "coTrending": ["Michael Phelps Eight", "Usain Bolt Record"],
+    "blurb": "Bird's Nest fireworks, Michael Phelps' eight golds, and Usain Bolt thumping his chest at 9.69s stunned the world."
+  },
+  {
+    "id": "2008-09-02-google-launches-chrome-browser-comic-book",
+    "title": "Google Launches Chrome Browser Via Webcomic",
+    "date": "2008-09-02",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": ["Scott McCloud Comic", "Omnibox Address Bar"],
+    "blurb": "Explained in a leaked 38-page comic book by Scott McCloud, Google's sandboxed multi-tab browser upended web speed."
+  },
+  {
+    "id": "2008-09-10-cern-large-hadron-collider-first-beam",
+    "title": "CERN Fires First Proton Beam Inside Hadron Collider",
+    "date": "2008-09-10",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": ["Black Hole Memes", "Spore Creature Creator"],
+    "blurb": "Internet jokes fretting about miniature black holes swallowed up headlines as protons zoomed around a 27-km Swiss tunnel."
+  },
+  {
+    "id": "2008-09-15-lehman-brothers-collapses-financial-crisis",
+    "title": "Lehman Brothers Collapse Triggers Global Financial Panic",
+    "date": "2008-09-15",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": ["Cardboard Box Exits", "Wall Street Meltdown"],
+    "blurb": "Bankers carrying cardboard boxes out of Midtown marked the largest bankruptcy ever and ignited the Great Recession."
+  },
+  {
+    "id": "2008-09-23-first-android-smartphone-t-mobile-g1",
+    "title": "First Android Phone (HTC Dream / G1) Unveiled",
+    "date": "2008-09-23",
+    "category": "News & Tech",
+    "difficulty": 4,
+    "coTrending": ["Slide-Out QWERTY Keys", "Financial Bailout Debate"],
+    "blurb": "Featuring a chin hinge, trackball, and slide-out keyboard, T-Mobile's G1 launched Google's open mobile rival to iPhone."
+  },
+  {
+    "id": "2008-10-28-fallout-3-wasteland-vault-101-launch",
+    "title": "Fallout 3 Steps Out of Vault 101 Onto Consoles",
+    "date": "2008-10-28",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": ["VATS Slow-Mo Aim", "Phillies World Series"],
+    "blurb": "Trading isometric turns for sunlit Washington wasteland ruins, Fallout 3 hooked millions with V.A.T.S. and Three Dog radio."
+  },
+  {
+    "id": "2008-10-29-phillies-win-rain-delayed-world-series",
+    "title": "Phillies Outlast Rays in Suspended World Series",
+    "date": "2008-10-29",
+    "category": "Sports & Gaming",
+    "difficulty": 5,
+    "coTrending": ["Two-Day Game Five", "Obama Infomercial Night"],
+    "blurb": "Halted mid-sixth inning by driving Philadelphia rain, Game 5 resumed two nights later as Brad Lidge sealed the title."
+  },
+  {
+    "id": "2008-11-01-satoshi-nakamoto-publishes-bitcoin-paper",
+    "title": "Satoshi Nakamoto Publishes Bitcoin White Paper",
+    "date": "2008-11-01",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": ["Cryptography Mailing List", "Peer Electronic Cash"],
+    "blurb": "Posted quietly to a cryptography email list during a banking meltdown, a 9-page PDF birthed cryptocurrency."
+  },
+  {
+    "id": "2008-11-04-barack-obama-elected-first-black-president",
+    "title": "Barack Obama Elected 44th US President in Grant Park",
+    "date": "2008-11-04",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": ["Yes We Can", "Shepard Fairey Hope"],
+    "blurb": "Hundreds of thousands wept and cheered beneath Chicago streetlights as Obama won a landslide victory."
+  },
+  {
+    "id": "2008-11-17-left-4-dead-coop-zombie-shooter-launch",
+    "title": "Valve's Left 4 Dead Unleashes Co-Op Zombie Hordes",
+    "date": "2008-11-17",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": ["Pills Here Louis", "Twilight Midnight Line"],
+    "blurb": "Shouting \"Don't startle the Witch!\" over voice chat made Valve's four-player survival dash an instant LAN classic."
+  },
+  {
+    "id": "2008-11-21-twilight-edward-and-bella-sparkle-mania",
+    "title": "Twilight Sparks Team Edward vs. Team Jacob Frenzy",
+    "date": "2008-11-21",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": ["Sparkling Vampire Skin", "Hold On Spidermonkey"],
+    "blurb": "Blue-tinted Forks forests and sparkling chest sunlight turned Stephenie Meyer's romance into a cultural phenomenon."
+  },
+  {
+    "id": "2008-12-14-muntadhar-al-zaidi-throws-shoes-at-bush",
+    "title": "Iraqi Journalist Hurls Both Shoes at George W. Bush",
+    "date": "2008-12-14",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": ["President Ninja Duck", "Flash Dodging Games"],
+    "blurb": "President Bush ducked twice with surprising agility during a Baghdad press briefing—spawning Flash shoe-dodging games overnight."
+  },
+  {
+    "id": "2008-12-11-bernie-madoff-arrested-65-billion-ponzi",
+    "title": "Bernie Madoff Arrested Over $65B Ponzi Scheme",
+    "date": "2008-12-11",
+    "category": "News & Tech",
+    "difficulty": 4,
+    "coTrending": ["Shoe Throw Eve", "Auto Bailout Crisis"],
+    "blurb": "Confessing to his sons that his legendary Wall Street fund was \"all just one big lie,\" Madoff shook global finance."
+  },
+  {
+    "id": "2008-05-12-weezer-pork-and-beans-youtube-meme-cameo",
+    "title": "Weezer's \"Pork and Beans\" Unites Every YouTube Star",
+    "date": "2008-05-23",
+    "category": "Memes & Internet",
+    "difficulty": 3,
+    "coTrending": ["Tay Zonday Cameo", "Numa Gary Starwars"],
+    "blurb": "Packing Tay Zonday, Chris Crocker, Dramatic Chipmunk, and Mentos-Diet Coke into one video crowned YouTube's golden era."
+  },
+  {
+    "id": "2008-03-31-bill-oreilly-well-do-it-live-meme-leak",
+    "title": "Bill O'Reilly's \"WE'LL DO IT LIVE!\" Outtake Leaks",
+    "date": "2008-05-12",
+    "category": "Memes & Internet",
+    "difficulty": 3,
+    "coTrending": ["Thing Sucks Teleprompter", "Iron Man Box"],
+    "blurb": "An archival Inside Edition tape of O'Reilly furiously tossing his jacket over a teleprompter cue became timeless meme gold."
+  },
+  {
+    "id": "2008-08-29-sarah-palin-tapped-as-mccain-running-mate",
+    "title": "Sarah Palin Announced as McCain VP & SNL Spoofs",
+    "date": "2008-08-29",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": ["Tina Fey Impression", "See Russia House"],
+    "blurb": "Tina Fey's uncanny Weekend Update impressions turned \"I can see Russia from my house\" into an instant campaign catchphrase."
+  },
+  {
+    "id": "2008-10-14-beyonce-single-ladies-put-a-ring-on-it",
+    "title": "Beyoncé Drops \"Single Ladies\" Leotard Dance Video",
+    "date": "2008-10-13",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": ["Black White One-Take", "Flash Mob Covers"],
+    "blurb": "High heels, fierce hand waves, and Bob Fosse-inspired choreography kicked off countless global YouTube parodies."
+  },
+  {
+    "id": "2008-04-12-pepe-frog-feels-good-man-4chan-surge",
+    "title": "Boy's Club Frog Pepe & \"Feels Good Man\" Spread",
+    "date": "2008-05-05",
+    "category": "Memes & Internet",
+    "difficulty": 5,
+    "coTrending": ["Matt Furie Comic", "4chan Reaction Images"],
+    "blurb": "Matt Furie's laid-back cartoon frog uttering \"feels good man\" leaped from Myspace comics onto 4chan reaction threads."
+  },
+  {
+    "id": "2008-06-06-kung-fu-panda-skadoosh-jack-black-opens",
+    "title": "Jack Black's Po Says \"Skadoosh\" in Kung Fu Panda",
+    "date": "2008-06-06",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": ["Wuxi Finger Hold", "Noodle Cart Dream"],
+    "blurb": "A clumsy dumpling-loving panda unexpectedly mastered the Dragon Scroll in DreamWorks' heartfelt martial-arts hit."
+  },
+  {
+    "id": "2008-08-13-tropic-thunder-im-a-dude-opens",
+    "title": "Tropic Thunder Opens With Fake Movie Trailers",
+    "date": "2008-08-13",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": ["Booty Sweat Energy", "Beijing Track Finals"],
+    "blurb": "Tom Cruise dancing in a bald cap and Robert Downey Jr.'s Oscar-nominated satire tore apart Hollywood ego."
+  },
+  {
+    "id": "2008-04-18-fred-figglehorn-high-pitched-youtube-1",
+    "title": "Squeaky-Voiced \"Fred\" Hits #1 on YouTube",
+    "date": "2008-11-10",
+    "category": "Memes & Internet",
+    "difficulty": 3,
+    "coTrending": ["First Million Subs", "Obama Transition Team"],
+    "blurb": "Teenager Lucas Cruikshank pitching his voice high as hyperactive six-year-old Fred helped pioneer the first 1M subscriber wave."
+  },
+  {
+    "id": "2008-01-25-boxxy-trolling-youtube-queen-or-caramelldansen",
+    "title": "Caramelldansen Speed-Up Anime Dance Sweeps Forums",
+    "date": "2008-02-11",
+    "category": "Memes & Internet",
+    "difficulty": 3,
+    "coTrending": ["Cat Ears Hip", "Swedish Pop Speedup"],
+    "blurb": "Blasting rainbow strobes over bouncing anime loops set to a sped-up Swedish track conquered conventions everywhere."
+  },
+  {
+    "id": "2008-07-07-rafael-nadal-roger-federer-wimbledon-epic",
+    "title": "Nadal Outlasts Federer in Dark Wimbledon Classic",
+    "date": "2008-07-06",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": ["Nearly Five Hours", "Centre Court Dusk"],
+    "blurb": "Ending at 9:15 PM in near-darkness after two rain delays, Rafael Nadal won 9–7 in the fifth set in tennis's greatest final."
+  },
+  {
+    "id": "2008-06-29-spain-wins-euro-2008-tiki-taka-begins",
+    "title": "Fernando Torres Fires Spain to Euro Title",
+    "date": "2008-06-29",
+    "category": "Sports & Gaming",
+    "difficulty": 4,
+    "coTrending": ["Tiki Taka Era", "Vienna Final Roar"],
+    "blurb": "Snapping a 44-year trophy drought against Germany, Spain kicked off the most dominant international soccer run ever."
+  },
+  {
+    "id": "2008-02-09-rick-astley-youtube-homepage-april-fools",
+    "title": "YouTube Tricks Every Homepage Video Into Rickroll",
+    "date": "2008-04-01",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": ["Featured Clips Bait", "Google Gulp Prank"],
+    "blurb": "For April Fools', YouTube routed every featured front-page video link straight to \"Never Gonna Give You Up.\""
+  },
+  {
+    "id": "2008-02-20-katy-perry-i-kissed-a-girl-breakout",
+    "title": "Katy Perry Breaks Out With \"I Kissed a Girl\"",
+    "date": "2008-04-28",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": ["Cherry ChapStick Line", "GTA Launch Eve"],
+    "blurb": "Blending Warped Tour pop-punk attitude with glossy electro hooks, Katy Perry rocketed to seven weeks at #1."
+  },
+  {
+    "id": "2008-03-19-lady-gaga-just-dance-disco-stick-debut",
+    "title": "Lady Gaga Drops Debut Hit \"Just Dance\"",
+    "date": "2008-04-08",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": ["Lightning Bolt Makeup", "Colby ODonis Feature"],
+    "blurb": "Sporting origami dresses and glowing disco sticks, Stefani Germanotta launched a fearless pop revolution."
+  },
+  {
+    "id": "2008-09-07-us-govt-seizes-fannie-mae-freddie-mac",
+    "title": "Boxxy \"My Name Is Boxxy\" Captivates 4chan",
+    "date": "2008-12-28",
+    "category": "Memes & Internet",
+    "difficulty": 4,
+    "coTrending": ["Eyeliner Rapid Talking", "Forum Flame Wars"],
+    "blurb": "A bubbly hyperactive teen webcam vlog sparked legendary message-board civil wars between fans and trolls."
+  },
+  {
+    "id": "2008-10-08-manul-pallas-cat-pet-me-russian-meme",
+    "title": "Grumpy Pallas's Cat \"Manul\" Becomes Meme Mascot",
+    "date": "2008-10-08",
+    "category": "Memes & Internet",
+    "difficulty": 5,
+    "coTrending": ["Fluffy Frowning Cat", "Financial Crisis News"],
+    "blurb": "A thick-furred wild cat glaring suspiciously from a rock demanded viewers \"pet the kitty\" across Russian and global forums."
+  },
+  {
+    "id": "2008-09-28-spacex-falcon-1-reaches-orbit-flight-4",
+    "title": "SpaceX Falcon 1 Reaches Orbit as First Private Liquid Rocket",
+    "date": "2008-09-28",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": ["Kwajalein Atoll Launch", "Banking Bailout Vote"],
+    "blurb": "After three consecutive failures nearly bankrupted SpaceX, Falcon 1 Flight 4 made history reaching Earth orbit."
+  }
+]

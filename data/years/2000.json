@@ -1,0 +1,482 @@
+[
+  {
+    "id": "2000-01-01-homestar-runner-website-launch",
+    "title": "Homestar Runner Website Launch",
+    "date": "2000-01-01",
+    "category": "Memes & Internet",
+    "difficulty": 3,
+    "coTrending": [
+      "Santana Smooth Tops Radio",
+      "Stuart Little Leads Theaters"
+    ],
+    "blurb": "The Brothers Chaps launched their quirky Flash cartoon site on New Year's Day, spawning Strong Bad and early web humor."
+  },
+  {
+    "id": "2000-02-14-tripadvisor-travel-site-founded",
+    "title": "Tripadvisor Travel Site Founded",
+    "date": "2000-02-14",
+    "category": "Memes & Internet",
+    "difficulty": 4,
+    "coTrending": [
+      "Final Peanuts Sunday Strip",
+      "Carey Thank God Hit"
+    ],
+    "blurb": "Stephen Kaufer co-founded the crowdsourced travel review platform that reshaped how vacationers pick hotels and restaurants."
+  },
+  {
+    "id": "2000-02-23-jennifer-lopez-green-versace-dress",
+    "title": "Jennifer Lopez Green Versace Dress",
+    "date": "2000-02-23",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": [
+      "Santana Eight Grammy Sweep",
+      "Savage Garden Tops Charts"
+    ],
+    "blurb": "A plunging tropical-print gown at the Grammys became the most searched query online and directly inspired Google Image Search."
+  },
+  {
+    "id": "2000-03-01-paypal-confinity-merger",
+    "title": "PayPal Forms via Confinity Merger",
+    "date": "2000-03-01",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Lonestar Amazed Hits One",
+      "Bush Gore Primary Sweeps"
+    ],
+    "blurb": "Confinity merged with X.com to forge the digital payments pioneer that powered early eBay auctions and dot-com commerce."
+  },
+  {
+    "id": "2000-05-03-limewire-file-sharing-launch",
+    "title": "LimeWire File Sharing Launches",
+    "date": "2000-05-03",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Civilian GPS Accuracy Unlocked",
+      "Britney Oops Album Drops"
+    ],
+    "blurb": "Mark Gorton released the Gnutella-powered peer-to-peer client that filled family PCs with free MP3s and sketchy downloads."
+  },
+  {
+    "id": "2000-05-04-iloveyou-email-worm-outbreak",
+    "title": "ILOVEYOU Computer Worm Outbreak",
+    "date": "2000-05-04",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": [
+      "Santana Maria Tops Charts",
+      "Gladiator Opens In Theaters"
+    ],
+    "blurb": "Disguised as a love confession attachment, this Manila-born script infected tens of millions of Windows PCs within hours."
+  },
+  {
+    "id": "2000-05-14-istockphoto-microstock-launch",
+    "title": "iStockphoto Launches Microstock Site",
+    "date": "2000-05-14",
+    "category": "Memes & Internet",
+    "difficulty": 5,
+    "coTrending": [
+      "Millennium Force Coaster Opens",
+      "Prince Reclaims Stage Name"
+    ],
+    "blurb": "Bruce Livingstone started giving away stock photos online, pioneering the royalty-free microstock photography boom."
+  },
+  {
+    "id": "2000-06-05-405-the-movie-viral-short",
+    "title": "405 The Movie Viral Short",
+    "date": "2000-06-05",
+    "category": "Memes & Internet",
+    "difficulty": 4,
+    "coTrending": [
+      "Microsoft Antitrust Breakup Ruling",
+      "Survivor CBS Reality Buzz"
+    ],
+    "blurb": "Two visual effects artists stunned broadband pioneers with a three-minute CGI clip of a jetliner landing on a Los Angeles freeway."
+  },
+  {
+    "id": "2000-06-13-the-hampsterdance-song-release",
+    "title": "The Hampsterdance Song Releases",
+    "date": "2000-06-13",
+    "category": "Memes & Internet",
+    "difficulty": 3,
+    "coTrending": [
+      "Aaliyah Try Again Chart",
+      "Tiger Woods Open Dominance"
+    ],
+    "blurb": "Koch Records turned a viral page of dancing hamster GIFs into an international novelty dance single that conquered Radio Disney."
+  },
+  {
+    "id": "2000-08-07-deviantart-community-launch",
+    "title": "DeviantArt Art Community Launches",
+    "date": "2000-08-07",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Sisqo Incomplete Tops Charts",
+      "Dora Explorer Nick Premiere"
+    ],
+    "blurb": "Originally spun off from a Winamp skinning network, the digital gallery became the internet's premier hub for fan art and OCs."
+  },
+  {
+    "id": "2000-02-13-final-peanuts-comic-strip",
+    "title": "Final Original Peanuts Strip Published",
+    "date": "2000-02-13",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Savage Garden Billboard Lead",
+      "Diana Ross Divorce Filing"
+    ],
+    "blurb": "Appearing one day after creator Charles M. Schulz died, Charlie Brown and Snoopy's farewell strip closed a 50-year newspaper run."
+  },
+  {
+    "id": "2000-03-21-nsync-no-strings-attached",
+    "title": "NSYNC Drops No Strings Attached",
+    "date": "2000-03-21",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "American Beauty Oscar Sweep",
+      "Supreme Court Tobacco Ruling"
+    ],
+    "blurb": "Powered by 'Bye Bye Bye', the boy band shattered first-week sales records with 2.4 million copies moved in seven days."
+  },
+  {
+    "id": "2000-05-05-gladiator-theaters-release",
+    "title": "Gladiator Opens in US Theaters",
+    "date": "2000-05-05",
+    "category": "Pop Culture & Movies",
+    "difficulty": 1,
+    "coTrending": [
+      "ILOVEYOU Email Worm Panic",
+      "Rod Stewart Throat Surgery"
+    ],
+    "blurb": "Russell Crowe shouted 'Are you not entertained?' as Ridley Scott's Roman sword-and-sandal epic marched toward Best Picture."
+  },
+  {
+    "id": "2000-05-23-marshall-mathers-lp-release",
+    "title": "Eminem Drops Marshall Mathers LP",
+    "date": "2000-05-23",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "50 Cent Queens Shooting",
+      "Eddie Van Halen Treatment"
+    ],
+    "blurb": "Selling 1.76 million copies in week one, the provocative hip-hop masterpiece introduced 'Stan' into everyday pop vocabulary."
+  },
+  {
+    "id": "2000-05-31-survivor-borneo-premiere",
+    "title": "Survivor Reality Series Premieres",
+    "date": "2000-05-31",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Expo Hannover Opens",
+      "World Music Awards Monaco"
+    ],
+    "blurb": "Sixteen strangers stranded in Borneo sparked America's primetime reality TV obsession with alliances, tribal councils, and bugs."
+  },
+  {
+    "id": "2000-07-14-x-men-film-release",
+    "title": "First X-Men Film Hits Theaters",
+    "date": "2000-07-14",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Camp David Peace Summit",
+      "Vertical Horizon Tops Charts"
+    ],
+    "blurb": "Hugh Jackman debuted as Wolverine in Bryan Singer's mutant blockbuster, kicking off the modern superhero cinema era."
+  },
+  {
+    "id": "2000-09-15-almost-famous-theaters",
+    "title": "Almost Famous Opens in Theaters",
+    "date": "2000-09-15",
+    "category": "Pop Culture & Movies",
+    "difficulty": 4,
+    "coTrending": [
+      "Sydney Summer Olympics Open",
+      "Madonna Music Hits One"
+    ],
+    "blurb": "Cameron Crowe's autobiographical coming-of-age rock drama sent William Miller on tour with Stillwater and earned an Oscar for writing."
+  },
+  {
+    "id": "2000-10-02-radiohead-kid-a-album",
+    "title": "Radiohead Releases Landmark Kid A",
+    "date": "2000-10-02",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Sydney Olympic Closing Ceremony",
+      "Three Rivers Final Game"
+    ],
+    "blurb": "Ditching traditional rock singles for cryptic blips and modular synths, the British band still debuted atop the Billboard 200."
+  },
+  {
+    "id": "2000-10-06-requiem-for-a-dream-theaters",
+    "title": "Requiem for a Dream Hits Theaters",
+    "date": "2000-10-06",
+    "category": "Pop Culture & Movies",
+    "difficulty": 5,
+    "coTrending": [
+      "Cheney Lieberman VP Debate",
+      "Madonna Tops Pop Charts"
+    ],
+    "blurb": "Darren Aronofsky's visceral addiction drama paired hip-hop montage editing with Clint Mansell's haunting orchestral score."
+  },
+  {
+    "id": "2000-11-17-how-the-grinch-stole-christmas",
+    "title": "How the Grinch Stole Christmas Opens",
+    "date": "2000-11-17",
+    "category": "Pop Culture & Movies",
+    "difficulty": 1,
+    "coTrending": [
+      "Clinton Visits Vietnam Historic",
+      "Destiny Child Billboard Reign"
+    ],
+    "blurb": "Buried under green yak-hair prosthetics, Jim Carrey turned Dr. Seuss's grumpy holiday classic into the year's biggest box office hit."
+  },
+  {
+    "id": "2000-01-30-super-bowl-xxxiv-rams",
+    "title": "Rams Win Super Bowl Thriller",
+    "date": "2000-01-30",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Alaska Airlines Flight Crash",
+      "Dot-Com Super Bowl Ads"
+    ],
+    "blurb": "Mike Jones tackled Kevin Dyson one yard shy of the goal line to seal St. Louis's dramatic 23-16 championship victory."
+  },
+  {
+    "id": "2000-02-04-the-sims-pc-release",
+    "title": "The Sims Debuts on PC",
+    "date": "2000-02-04",
+    "category": "Sports & Gaming",
+    "difficulty": 1,
+    "coTrending": [
+      "Savage Garden Radio Reign",
+      "Scream Three Theater Buzz"
+    ],
+    "blurb": "Will Wright's virtual dollhouse let millions build suburban homes, speak Simlish, and mysteriously remove swimming pool ladders."
+  },
+  {
+    "id": "2000-03-04-playstation-2-japan-launch",
+    "title": "PlayStation 2 Launches in Japan",
+    "date": "2000-03-04",
+    "category": "Sports & Gaming",
+    "difficulty": 1,
+    "coTrending": [
+      "Lonestar Amazed Tops Charts",
+      "Confinity PayPal Merger Week"
+    ],
+    "blurb": "Doubling as an affordable DVD player, Sony's sleek black tower sparked massive queues on its way to becoming the best-selling console ever."
+  },
+  {
+    "id": "2000-06-18-tiger-woods-pebble-beach-open",
+    "title": "Tiger Woods Dominates US Open",
+    "date": "2000-06-18",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Aaliyah Try Again Chart",
+      "Lakers Win NBA Championship"
+    ],
+    "blurb": "Finishing 12-under at Pebble Beach, Woods obliterated the field by a record 15 strokes to launch the Tiger Slam."
+  },
+  {
+    "id": "2000-06-23-deus-ex-pc-release",
+    "title": "Deus Ex Debuts on PC",
+    "date": "2000-06-23",
+    "category": "Sports & Gaming",
+    "difficulty": 4,
+    "coTrending": [
+      "Seattle Experience Music Opens",
+      "Human Genome Draft Finish"
+    ],
+    "blurb": "Ion Storm's cyberpunk conspiracy thriller blended stealth, hacking, and open-ended player choice into an immersive-sim benchmark."
+  },
+  {
+    "id": "2000-06-28-diablo-ii-pc-launch",
+    "title": "Diablo II Unleashed on PC",
+    "date": "2000-06-28",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Elian Gonzalez Cuba Return",
+      "Enrique Iglesias Tops Charts"
+    ],
+    "blurb": "Blizzard North's loot-driven action RPG kept Battle.net servers humming through endless Cow Level runs and Tristram portals."
+  },
+  {
+    "id": "2000-09-15-sydney-summer-olympics-open",
+    "title": "Sydney Summer Olympics Open",
+    "date": "2000-09-15",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Windows Me Retail Release",
+      "Madonna Music Tops Radio"
+    ],
+    "blurb": "Cathy Freeman lit the cauldron in a memorable opening ceremony kicking off two weeks of swimming and track highlights in Australia."
+  },
+  {
+    "id": "2000-09-19-tony-hawks-pro-skater-2",
+    "title": "Tony Hawk's Pro Skater Sequel Drops",
+    "date": "2000-09-19",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Sydney Olympics Medal Action",
+      "Madonna Music Chart Lead"
+    ],
+    "blurb": "Introducing the manual to chain impossible combos, Neversoft's skateboarding smash became one of the highest-rated games in history."
+  },
+  {
+    "id": "2000-10-26-yankees-mets-subway-series",
+    "title": "Yankees Win Subway World Series",
+    "date": "2000-10-26",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Linkin Park Hybrid Theory",
+      "Google AdWords Platform Debuts"
+    ],
+    "blurb": "New York's cross-borough baseball showdown ended in Game 5 at Shea Stadium as the Yankees captured a three-peat championship."
+  },
+  {
+    "id": "2000-11-09-counter-strike-retail-launch",
+    "title": "Counter-Strike Retail Version Releases",
+    "date": "2000-11-09",
+    "category": "Sports & Gaming",
+    "difficulty": 4,
+    "coTrending": [
+      "Florida Election Recount Begins",
+      "Creed Arms Wide Open"
+    ],
+    "blurb": "Born as a fan-made Half-Life mod, Valve's tactical terrorists-versus-counter-terrorists shooter went retail and defined PC esports."
+  },
+  {
+    "id": "2000-01-10-aol-time-warner-merger-announced",
+    "title": "AOL Time Warner Merger Announced",
+    "date": "2000-01-10",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Janet Reno Elian Ruling",
+      "Christina Aguilera Chart Lead"
+    ],
+    "blurb": "America Online unveiled a record $162 billion stock buyout of Time Warner in the defining corporate gamble of the dot-com era."
+  },
+  {
+    "id": "2000-03-10-dot-com-bubble-nasdaq-peak",
+    "title": "Dot-Com Bubble Hits Nasdaq Peak",
+    "date": "2000-03-10",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Lonestar Amazed Tops Charts",
+      "Super Tuesday Primary Victories"
+    ],
+    "blurb": "The tech-heavy Nasdaq Composite closed at an all-time high of 5,048 before a historic sell-off wiped out trillions in market value."
+  },
+  {
+    "id": "2000-04-13-metallica-sues-napster",
+    "title": "Metallica Files Napster Copyright Suit",
+    "date": "2000-04-13",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Santana Maria Hot Hundred",
+      "Elian Deadline Defied Miami"
+    ],
+    "blurb": "After an unreleased demo leaked online, Lars Ulrich and bandmates sued the file-sharing network and named hundreds of thousands of users."
+  },
+  {
+    "id": "2000-04-22-elian-gonzalez-miami-raid",
+    "title": "Federal Agents Seize Elian Gonzalez",
+    "date": "2000-04-22",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Santana Maria Tops Charts",
+      "Vermont Civil Unions Vote"
+    ],
+    "blurb": "A dramatic pre-dawn INS raid in Little Havana ended a bitter international custody standoff and reunited the six-year-old with his father."
+  },
+  {
+    "id": "2000-04-25-vermont-civil-unions-law",
+    "title": "Vermont Passes First Civil Unions Law",
+    "date": "2000-04-25",
+    "category": "News & Tech",
+    "difficulty": 5,
+    "coTrending": [
+      "Miami Elian Custody Raid",
+      "Santana Maria Chart Streak"
+    ],
+    "blurb": "Vermont became the first U.S. state to grant same-sex couples legal recognition and state-level marriage benefits via HB 847."
+  },
+  {
+    "id": "2000-05-01-gps-selective-availability-removed",
+    "title": "US Unlocks High-Precision Civilian GPS",
+    "date": "2000-05-01",
+    "category": "News & Tech",
+    "difficulty": 4,
+    "coTrending": [
+      "ILOVEYOU Worm Strikes PCs",
+      "LimeWire Client Launches"
+    ],
+    "blurb": "President Clinton flipped off the military's Selective Availability signal scrambler, shrinking civilian GPS errors from 100 meters to a few."
+  },
+  {
+    "id": "2000-06-07-microsoft-antitrust-breakup-ruling",
+    "title": "Judge Orders Microsoft Breakup",
+    "date": "2000-06-07",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "405 Viral Short Released",
+      "Survivor Borneo Early Buzz"
+    ],
+    "blurb": "Federal judge Thomas Penfield Jackson ruled that the Redmond software giant must split in two over browser monopoly abuses."
+  },
+  {
+    "id": "2000-06-26-human-genome-draft-completed",
+    "title": "Human Genome Rough Draft Unveiled",
+    "date": "2000-06-26",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": [
+      "Elian Gonzalez Leaves US",
+      "Diablo II Launches PC"
+    ],
+    "blurb": "Public scientists and Celera Genomics stood at the White House to present the first working blueprint of human DNA."
+  },
+  {
+    "id": "2000-07-25-concorde-air-france-crash",
+    "title": "Concorde Supersonic Jetliner Crashes",
+    "date": "2000-07-25",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Judge Orders Napster Halt",
+      "Matchbox Twenty Bent Chart"
+    ],
+    "blurb": "A tire blowout triggered by runway debris downed Air France Flight 4590 near Paris, killing 113 and grounding the iconic supersonic fleet."
+  },
+  {
+    "id": "2000-12-12-bush-v-gore-supreme-court",
+    "title": "Bush v. Gore Ends Florida Recount",
+    "date": "2000-12-12",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": [
+      "Destiny Child Independent Women",
+      "Emperor New Groove Opens"
+    ],
+    "blurb": "A divided U.S. Supreme Court halted Florida's manual recount after weeks of hanging chads, effectively awarding the presidency to George W. Bush."
+  }
+]

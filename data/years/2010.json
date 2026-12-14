@@ -1,0 +1,362 @@
+[
+  {
+    "id": "2010-01-04-burj-khalifa-opens-worlds-tallest-dubai",
+    "title": "World's Tallest Skyscraper Burj Khalifa Opens in Dubai",
+    "date": "2010-01-04",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": ["828 Meter Spire", "Dubai Fireworks Unveiling"],
+    "blurb": "Soaring more than half a mile into the desert sky, Dubai inaugurated a dazzling 163-floor architectural landmark."
+  },
+  {
+    "id": "2010-01-12-haiti-catastrophic-magnitude-7-earthquake",
+    "title": "Catastrophic 7.0 Earthquake Strikes Port-au-Prince, Haiti",
+    "date": "2010-01-12",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": ["Red Cross Text Relief", "Hope For Haiti Telethon"],
+    "blurb": "A shallow afternoon quake shattered Haiti's capital and sparked an unprecedented global text-to-donate relief drive."
+  },
+  {
+    "id": "2010-01-18-justin-bieber-baby-ludacris-single",
+    "title": "Justin Bieber Releases Breakout Smash Hit \"Baby\"",
+    "date": "2010-01-18",
+    "category": "Pop Culture & Movies",
+    "difficulty": 1,
+    "coTrending": ["Bowling Alley Video", "Bieber Hair Flip"],
+    "blurb": "Driven by swoopy bangs and Ludacris's guest verse, the teen pop anthem triggered both screaming stadiums and record YouTube dislikes."
+  },
+  {
+    "id": "2010-01-26-mass-effect-2-suicide-mission-launch",
+    "title": "BioWare Launches Sci-Fi Classic Mass Effect 2",
+    "date": "2010-01-26",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": ["Commander Shepard Squad", "Garrus Calibrations Joke"],
+    "blurb": "Upgrading Normandy's crew for a high-stakes Omega-4 suicide mission cemented BioWare's space opera as an RPG masterpiece."
+  },
+  {
+    "id": "2010-02-04-old-spice-man-your-man-could-smell-like",
+    "title": "Old Spice Drops \"The Man Your Man Could Smell Like\"",
+    "date": "2010-02-04",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": ["Look At Your Man", "Backwards White Horse"],
+    "blurb": "Transitioning seamlessly from bathroom shower to boat deck to horseback in one continuous take reinvented viral advertising."
+  },
+  {
+    "id": "2010-02-07-new-orleans-saints-win-super-bowl-xliv",
+    "title": "Saints Upsets Peyton Manning's Colts in Super Bowl XLIV",
+    "date": "2010-02-07",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": ["Halftime Onside Kick", "Tracy Porter Pick"],
+    "blurb": "Calling a gutsy Ambush onside kick to open the second half delivered New Orleans its joyful first Super Bowl title."
+  },
+  {
+    "id": "2010-02-12-vancouver-winter-olympics-open-crosby",
+    "title": "Vancouver Winter Olympics Open With Golden Goal Stakes",
+    "date": "2010-02-12",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": ["Indoor Cauldron Glitch", "Own The Podium"],
+    "blurb": "From opening-night cauldron malfunctions to Sidney Crosby's overtime hockey winner, Canada turned Vancouver electric."
+  },
+  {
+    "id": "2010-03-14-eduard-khil-mr-trololo-viral-wave",
+    "title": "Russian Singer Eduard Khil Sparks \"Mr. Trololo\" Craze",
+    "date": "2010-03-14",
+    "category": "Memes & Internet",
+    "difficulty": 5,
+    "coTrending": ["1976 Soviet Broadcast", "Russian Rickroll Clip"],
+    "blurb": "An upbeat 1976 Russian television lip-sync without lyrics resurfaced as an infectious 'Trololol' vocal earworm."
+  },
+  {
+    "id": "2010-03-23-obama-signs-affordable-care-act-into-law",
+    "title": "Obama Signs Affordable Care Act Into US Law",
+    "date": "2010-03-23",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": ["White House Signing", "Preexisting Conditions Ban"],
+    "blurb": "Flanked by lawmakers in the East Room, Obama enacted the sweeping Obamacare overhaul of American health insurance."
+  },
+  {
+    "id": "2010-03-26-how-to-train-your-dragon-toothless-opens",
+    "title": "DreamWorks Launches How to Train Your Dragon",
+    "date": "2010-03-26",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": ["Toothless Night Fury", "Forbidden Friendship Score"],
+    "blurb": "Replacing Viking sword fights with Hiccup's bond to a cat-like Night Fury dragon launched an iconic animated trilogy."
+  },
+  {
+    "id": "2010-04-03-apple-ships-original-touchscreen-ipad",
+    "title": "Apple Ships First-Generation Touchscreen iPad",
+    "date": "2010-04-03",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": ["9.7 Inch Display", "Coffee Shop Curiosities"],
+    "blurb": "Mocked initially as an oversized iPhone, Apple's sleek aluminum tablet sold 300,000 units on day one and created a category."
+  },
+  {
+    "id": "2010-04-05-wikileaks-publishes-collateral-murder-video",
+    "title": "WikiLeaks Releases Classified \"Collateral Murder\" Video",
+    "date": "2010-04-05",
+    "category": "News & Tech",
+    "difficulty": 5,
+    "coTrending": ["Baghdad Helicopter Tape", "Chelsea Manning Leak"],
+    "blurb": "Leaked Apache cockpit footage posted online ignited fierce international debate over transparency, journalism, and war."
+  },
+  {
+    "id": "2010-04-14-eyjafjallajokull-iceland-ash-halts-flights",
+    "title": "Eyjafjallajökull Ash Cloud Halts European Flights",
+    "date": "2010-04-14",
+    "category": "News & Tech",
+    "difficulty": 4,
+    "coTrending": ["Stranded Travelers Scramble", "Unpronounceable Volcano Quiz"],
+    "blurb": "Glacial volcanic ash stranded ten million travelers while newscasters worldwide stumbled over pronouncing Iceland's volcano."
+  },
+  {
+    "id": "2010-04-20-deepwater-horizon-oil-spill-disaster",
+    "title": "Deepwater Horizon Rig Explodes in Gulf of Mexico",
+    "date": "2010-04-20",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": ["Live Subsea Spillcam", "BP Containment Cap"],
+    "blurb": "A deadly offshore blowout poured millions of barrels of crude into the Gulf while 24/7 underwater spill cams transfixed viewers."
+  },
+  {
+    "id": "2010-05-18-red-dead-redemption-john-marston-launch",
+    "title": "Rockstar Releases Open-World Western Red Dead Redemption",
+    "date": "2010-05-18",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": ["Dead Eye Targeting", "Mexico Arrival Song"],
+    "blurb": "Riding across painted New Austin sunsets to Jose Gonzalez music delivered one of gaming's unforgettable endings."
+  },
+  {
+    "id": "2010-05-22-laszlo-hanyecz-bitcoin-pizza-day-10000-btc",
+    "title": "Programmer Spends 10,000 Bitcoin on Two Delivery Pizzas",
+    "date": "2010-05-22",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": ["Papa John's Trade", "Jacksonville Forum Post"],
+    "blurb": "Paying 10,000 BTC (~$41 then) for two delivered pizzas marked the first real-world crypto transaction."
+  },
+  {
+    "id": "2010-06-03-sad-keanu-reeves-sandwich-bench-meme",
+    "title": "Park Bench Photo Launches \"Sad Keanu\" Photoshop Meme",
+    "date": "2010-06-03",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": ["Pigeon Park Bench", "Cheer Up Keanu"],
+    "blurb": "Snapped eating a sandwich alone in SoHo, Keanu Reeves' melancholy pose was pasted beside Forrest Gump and tiny dinosaurs."
+  },
+  {
+    "id": "2010-06-11-vuvuzela-world-cup-drone-meme",
+    "title": "Buzzy Plastic Vuvuzelas Take Over World Cup Memes",
+    "date": "2010-06-11",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": ["South Africa Stadiums", "YouTube Horn Button"],
+    "blurb": "Relentless hive-like stadium horns drowned out announcers—leading YouTube to playfully add a vuvuzela toggle onto videos."
+  },
+  {
+    "id": "2010-06-17-lakers-defeat-celtics-game-7-nba-finals",
+    "title": "Kobe Bryant Wins Fifth NBA Title Over Celtics in Game 7",
+    "date": "2010-06-17",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": ["Metta World Peace Three", "Grind-It-Out Rebounds"],
+    "blurb": "Avenging Boston in a bruising low-scoring Game 7 thriller at Staples Center gave Kobe his sweetest fifth championship ring."
+  },
+  {
+    "id": "2010-06-18-pixar-toy-story-3-andy-college-opens",
+    "title": "Pixar's Toy Story 3 Sends Andy Off to College",
+    "date": "2010-06-18",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": ["Furnace Hand Holding", "Lotso Strawberry Scent"],
+    "blurb": "Eleven years after the sequel, Woody and Buzz holding hands inside a furnace had grown-ups weeping across multiplexes."
+  },
+  {
+    "id": "2010-06-24-iphone-4-retina-display-antennagate",
+    "title": "iPhone 4 Debuts With Retina Display and Antennagate",
+    "date": "2010-06-24",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": ["Free Rubber Bumpers", "Holding It Wrong"],
+    "blurb": "Shipping razor-sharp glass and FaceTime came with a viral quirk: bridging the side metal band caused bars to drop."
+  },
+  {
+    "id": "2010-06-24-john-isner-nicolas-mahut-70-68-wimbledon",
+    "title": "Isner Beats Mahut 70–68 in Three-Day Wimbledon Epic",
+    "date": "2010-06-24",
+    "category": "Sports & Gaming",
+    "difficulty": 4,
+    "coTrending": ["Scoreboard Froze Twice", "11 Hours 5 Minutes"],
+    "blurb": "Stretching 183 games across three afternoons on Court 18, tennis's longest match ever broke Wimbledon's electronic scoreboard."
+  },
+  {
+    "id": "2010-07-03-double-rainbow-all-the-way-viral",
+    "title": "\"Double Rainbow All the Way!\" Goes Viral After Kimmel Tweet",
+    "date": "2010-07-03",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": ["What Does This Mean", "Yosemite Sky Weeping"],
+    "blurb": "Once Jimmy Kimmel tweeted Paul Vasquez's ecstatic Yosemite storm clip, \"What does this mean?!\" became everyone's joyful catchphrase."
+  },
+  {
+    "id": "2010-07-09-despicable-me-minions-banana-opens",
+    "title": "Despicable Me Introduces Yellow Minions to Audiences",
+    "date": "2010-07-09",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": ["Gru Shrink Ray", "Goggle Pill Overalls"],
+    "blurb": "Chattering gibberish behind giant round goggles, Gru's pill-shaped helpers became inescapable internet mascots."
+  },
+  {
+    "id": "2010-07-09-paul-octopus-oracle-world-cup-sweep",
+    "title": "Psychic Octopus Paul Picks Perfect World Cup Sweep",
+    "date": "2010-07-09",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": ["Mussel Box Tank", "8 For 8 Oracle"],
+    "blurb": "Picking Spain over the Netherlands from glass-tank food boxes gave a German aquarium cephalopod an unblemished 8–0 streak."
+  },
+  {
+    "id": "2010-07-11-spain-wins-first-fifa-world-cup-iniesta",
+    "title": "Iniesta Goal Wins Spain First FIFA World Cup Title",
+    "date": "2010-07-11",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": ["Waka Waka Shakira", "De Jong Karate Kick"],
+    "blurb": "Volleying home in extra time at Soccer City handed tiki-taka Spain its historic maiden World Cup trophy."
+  },
+  {
+    "id": "2010-07-16-inception-christopher-nolan-spinning-top",
+    "title": "Christopher Nolan Drops Spinning-Top Hit Inception",
+    "date": "2010-07-16",
+    "category": "Pop Culture & Movies",
+    "difficulty": 1,
+    "coTrending": ["Bwaaaah Horn Score", "Hallway Fight Scene"],
+    "blurb": "Audacious dream-layer heists and a spinning brass totem cutting abruptly to black sparked endless online ending theories."
+  },
+  {
+    "id": "2010-07-27-starcraft-ii-wings-of-liberty-launch",
+    "title": "Blizzard Launches StarCraft II: Wings of Liberty",
+    "date": "2010-07-27",
+    "category": "Sports & Gaming",
+    "difficulty": 4,
+    "coTrending": ["Kerrigan Swarm Wait", "Korean Esports Boom"],
+    "blurb": "Twelve years after Brood War, Blizzard's RTS sequel revitalized Twitch pioneers and global esports arenas."
+  },
+  {
+    "id": "2010-07-31-bed-intruder-song-antoine-dodson-viral",
+    "title": "Gregory Brothers Auto-Tune Antoine Dodson \"Bed Intruder\"",
+    "date": "2010-07-31",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": ["Hide Your Kids Wife", "Huntsville Local News"],
+    "blurb": "Remixing an impassioned Alabama news interview into a synth-pop banger topped YouTube's most-watched rewind charts."
+  },
+  {
+    "id": "2010-08-13-scott-pilgrim-vs-the-world-opens",
+    "title": "Edgar Wright's Scott Pilgrim vs. the World Opens",
+    "date": "2010-08-13",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": ["Seven Evil Exes", "Garfunkel Comic Panels"],
+    "blurb": "Packing comic-book sound effects and retro KO meters around Toronto slacker indie rock created a cult classic."
+  },
+  {
+    "id": "2010-08-24-katy-perry-teenage-dream-album-release",
+    "title": "Katy Perry Releases Five-Single Hit Album Teenage Dream",
+    "date": "2010-08-24",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": ["California Gurls Cloud", "Firework Stadium Pop"],
+    "blurb": "Cotton-candy clouds and wall-to-wall Max Martin hooks tied Michael Jackson's record of five #1 singles from one album."
+  },
+  {
+    "id": "2010-09-12-lady-gaga-meat-dress-mtv-vmas",
+    "title": "Lady Gaga Wears Raw Beef Meat Dress to MTV VMAs",
+    "date": "2010-09-12",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": ["Cher Holding Meat Purse", "Don't Ask Protest"],
+    "blurb": "Stepping onto the VMA stage draped in raw flank steak with Cher holding her matching purse broke entertainment tabs."
+  },
+  {
+    "id": "2010-10-01-the-social-network-fincher-facebook-opens",
+    "title": "David Fincher Dramatizes Facebook in The Social Network",
+    "date": "2010-10-01",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": ["Drop The The", "Winklevoss Rowing Scene"],
+    "blurb": "Aaron Sorkin's crackling Harvard dorm dialogue and Trent Reznor's score turned startup coding drama into an instant classic."
+  },
+  {
+    "id": "2010-10-06-instagram-iphone-square-filter-launch",
+    "title": "Instagram Photo-Sharing App Launches on iOS",
+    "date": "2010-10-06",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": ["25,000 Day One Signups", "Valencia Square Filter"],
+    "blurb": "Turning phone photos into retro Polaroid-framed squares with one tap racked up 25,000 users in its very first day."
+  },
+  {
+    "id": "2010-10-10-my-little-pony-friendship-is-magic-brony",
+    "title": "My Little Pony: Friendship Is Magic Births Brony Fandom",
+    "date": "2010-10-10",
+    "category": "Memes & Internet",
+    "difficulty": 4,
+    "coTrending": ["Lauren Faust Reboot", "20 Percent Cooler"],
+    "blurb": "Sharp animation and clever writing transformed a pastel kids' reboot into an unexpected internet subculture across forums."
+  },
+  {
+    "id": "2010-10-13-chilean-miners-san-jose-rescue-live",
+    "title": "All 33 Chilean Miners Rescued Live After 69 Days",
+    "date": "2010-10-13",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": ["Fenix Rescue Capsule", "Atacama Desert Cheers"],
+    "blurb": "Billions watched the narrow Fenix capsule haul 33 trapped miners safely back into sunlight one by one."
+  },
+  {
+    "id": "2010-11-01-san-francisco-giants-win-world-series",
+    "title": "San Francisco Giants Win First World Series Since Moving",
+    "date": "2010-11-01",
+    "category": "Sports & Gaming",
+    "difficulty": 5,
+    "coTrending": ["Brian Wilson Beard", "Fear The Beard"],
+    "blurb": "Relying on Tim Lincecum's freakish strikeout pitch and misfit relievers ended San Francisco's 56-year championship drought."
+  },
+  {
+    "id": "2010-11-09-call-of-duty-black-ops-nuketown-launch",
+    "title": "Call of Duty: Black Ops Launches Nuketown & Zombies",
+    "date": "2010-11-09",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": ["The Numbers Mason", "Kino Der Toten"],
+    "blurb": "Treyarch's Cold War thriller introduced the chaotic backyard Nuketown map and iconic Zombies maps to millions."
+  },
+  {
+    "id": "2010-11-22-kanye-west-my-beautiful-dark-twisted-fantasy",
+    "title": "Kanye West Drops My Beautiful Dark Twisted Fantasy",
+    "date": "2010-11-22",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": ["GOOD Fridays Releases", "Red Suit VMA Runaway"],
+    "blurb": "Following months of free Friday MP3 drops, Kanye unleashed a maximalist hip-hop magnum opus of operatic beats."
+  },
+  {
+    "id": "2010-12-03-black-swan-natalie-portman-thriller-opens",
+    "title": "Natalie Portman Leads Ballet Thriller Black Swan",
+    "date": "2010-12-03",
+    "category": "Pop Culture & Movies",
+    "difficulty": 4,
+    "coTrending": ["Mirror Hallucination Scene", "Darren Aronofsky Paranoia"],
+    "blurb": "Merging Tchaikovsky with body-horror obsession earned Natalie Portman an Oscar and fueled packed winter theater debates."
+  }
+]

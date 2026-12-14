@@ -1,0 +1,362 @@
+[
+  {
+    "id": "2009-01-03-bitcoin-genesis-block-mined-nakamoto",
+    "title": "Satoshi Nakamoto Mines First Bitcoin Genesis Block",
+    "date": "2009-01-03",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": ["Bank Bailout Headline", "50 BTC Reward"],
+    "blurb": "Embedding a Times newspaper headline about UK bank bailouts inside Block 0, Bitcoin's anonymous creator launched the blockchain."
+  },
+  {
+    "id": "2009-01-15-miracle-on-the-hudson-flight-1549",
+    "title": "Captain Sully Lands Jet Safely on the Hudson River",
+    "date": "2009-01-15",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": ["Janis Krums Tweet", "Wing Ferry Rescues"],
+    "blurb": "With both engines disabled by geese, Chesley Sullenberger glided 155 passengers onto the icy Hudson while bystander iPhone photos broke on Twitter."
+  },
+  {
+    "id": "2009-01-20-barack-obama-first-inauguration-mall",
+    "title": "Barack Obama Sworn In as 44th US President",
+    "date": "2009-01-20",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": ["National Mall Record", "Chief Justice Flub"],
+    "blurb": "Nearly two million spectators packed the freezing National Mall as the nation swore in its first Black president."
+  },
+  {
+    "id": "2009-01-30-david-after-dentist-is-this-real-life",
+    "title": "\"David After Dentist\" Kid Asks \"Is This Real Life?\"",
+    "date": "2009-01-30",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": ["Will This Be Forever", "Loopy Car Seat"],
+    "blurb": "Filmed groggy in the backseat after oral surgery, seven-year-old David DeVore sparked an instant early YouTube classic."
+  },
+  {
+    "id": "2009-02-01-steelers-beat-cardinals-super-bowl-xliii",
+    "title": "Santonio Holmes Toe-Tap Wins Super Bowl XLIII",
+    "date": "2009-02-01",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": ["James Harrison Pick Six", "Springsteen Halftime Slide"],
+    "blurb": "Keeping both cleats glued inside the back right corner of the end zone, Holmes sealed Pittsburgh's sixth Lombardi Trophy."
+  },
+  {
+    "id": "2009-02-05-demons-souls-ps3-launch-japan",
+    "title": "FromSoftware Launches Demon's Souls on PS3 in Japan",
+    "date": "2009-02-05",
+    "category": "Sports & Gaming",
+    "difficulty": 5,
+    "coTrending": ["Boletaria Mist Gates", "Asynchronous Ghost Phantoms"],
+    "blurb": "Unforgiving boss fights and spectral bloodstain warnings quietly laid the blueprint for the entire Soulsborne genre."
+  },
+  {
+    "id": "2009-02-13-unix-timestamp-hits-1234567890-milestone",
+    "title": "Unix Time Clock Hits Exact 1234567890 Milestone",
+    "date": "2009-02-13",
+    "category": "Memes & Internet",
+    "difficulty": 5,
+    "coTrending": ["Epoch Countdown Parties", "Friday Night Geeks"],
+    "blurb": "Developers worldwide threw 23:31:30 UTC countdown parties as POSIX epoch seconds aligned cleanly to 1234567890."
+  },
+  {
+    "id": "2009-04-06-laquila-italy-earthquake-tragedy",
+    "title": "L'Aquila Earthquake Strikes Central Italy",
+    "date": "2009-04-06",
+    "category": "News & Tech",
+    "difficulty": 5,
+    "coTrending": ["Abruzzo Rescue Effort", "Quake Prediction Trial"],
+    "blurb": "A deadly 6.3 magnitude tremor devastated medieval towns across Italy's Abruzzo region and displaced tens of thousands."
+  },
+  {
+    "id": "2009-04-08-maersk-alabama-somali-pirates-captain-phillips",
+    "title": "Somali Pirates Hijack Cargo Ship Maersk Alabama",
+    "date": "2009-04-08",
+    "category": "News & Tech",
+    "difficulty": 4,
+    "coTrending": ["Captain Phillips Standoff", "SEAL Sniper Rescue"],
+    "blurb": "An armed standoff over a hijacked American container ship gripped cable news until Navy SEAL snipers freed Richard Phillips."
+  },
+  {
+    "id": "2009-04-11-susan-boyle-i-dreamed-a-dream-audition",
+    "title": "Susan Boyle Silences Skeptics on Britain's Got Talent",
+    "date": "2009-04-11",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": ["I Dreamed A Dream", "Simon Cowell Shocked"],
+    "blurb": "Stepping onto the Glasgow stage to skeptical eye rolls, the unassuming Scottish church volunteer stunned viewers worldwide with soaring vocals."
+  },
+  {
+    "id": "2009-05-17-minecraft-first-public-alpha-notch-release",
+    "title": "Notch Publishes Very First Public Build of Minecraft",
+    "date": "2009-05-17",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": ["TIGSource Cave Game", "Cobblestone Block World"],
+    "blurb": "Posted casually to an indie dev forum as a bare-bones blocky sandbox, Markus Persson's creation grew into history's best-selling game."
+  },
+  {
+    "id": "2009-05-18-keyboard-cat-play-him-off-youtube-boom",
+    "title": "\"Play Him Off, Keyboard Cat\" Remixes Take Over YouTube",
+    "date": "2009-05-18",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": ["Fatso Blue Shirt", "Daily Show Segment"],
+    "blurb": "Appending archival footage of a tuxedo-tabby hammering a cheerful synth riff onto fail clips became an instant internet punchline."
+  },
+  {
+    "id": "2009-05-19-glee-pilot-episode-premieres-fox",
+    "title": "Musical Comedy Series Glee Debuts Pilot on Fox",
+    "date": "2009-05-19",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": ["Don't Stop Believin Cover", "McKinley High Gleeks"],
+    "blurb": "Launching an unlikely choir misfits phenomenon, Rachel Berry and Finn's Journey cover rocketed straight up the iTunes charts."
+  },
+  {
+    "id": "2009-05-29-pixar-up-married-life-montage-opens",
+    "title": "Pixar's Up Opens With Heartbreaking Love Montage",
+    "date": "2009-05-29",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": ["Paradise Falls Balloons", "Talking Dog Squirrel"],
+    "blurb": "Leaving entire theaters sobbing within ten wordless minutes, Carl Fredricksen tied thousands of balloons to fly toward Adventure."
+  },
+  {
+    "id": "2009-06-01-air-france-flight-447-atlantic-crash",
+    "title": "Air France Flight 447 Crashes Into the Atlantic",
+    "date": "2009-06-01",
+    "category": "News & Tech",
+    "difficulty": 4,
+    "coTrending": ["Pitot Tube Search", "Rio To Paris Flight"],
+    "blurb": "Vanishing during high-altitude storms between Brazil and France, the Airbus tragedy sparked a two-year deep-ocean black-box hunt."
+  },
+  {
+    "id": "2009-06-03-microsoft-launches-bing-search-engine",
+    "title": "Microsoft Rebrands Search Engine as Bing",
+    "date": "2009-06-03",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": ["Decision Engine Ads", "Daily Scenic Backgrounds"],
+    "blurb": "Replacing Windows Live Search, Microsoft rolled out bold daily homepage photography and visual search tools to rival Google."
+  },
+  {
+    "id": "2009-06-05-the-hangover-wolfpack-vegas-opens",
+    "title": "The Hangover Brings Missing Groom Vegas Chaos",
+    "date": "2009-06-05",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": ["Mike Tyson Tiger", "One-Man Wolfpack Line"],
+    "blurb": "Waking up in a trashed Caesars suite with a missing tooth and a baby in the closet created comedy's biggest R-rated hit."
+  },
+  {
+    "id": "2009-06-10-slender-man-something-awful-victor-surge",
+    "title": "Slender Man Mythos Born in Forum Photoshop Contest",
+    "date": "2009-06-10",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": ["Faceless Black Suit", "Creepypasta Lore Origins"],
+    "blurb": "Two eerie altered playground photos posted by Eric Knudsen under 'Victor Surge' hatched the web's defining modern bogeyman."
+  },
+  {
+    "id": "2009-06-11-who-declares-h1n1-swine-flu-pandemic",
+    "title": "WHO Declares H1N1 Swine Flu a Global Pandemic",
+    "date": "2009-06-11",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": ["Hand Sanitizer Rush", "Phase Six Alert"],
+    "blurb": "Raising the global pandemic gauge to its highest rung for the first time in 41 years, H1N1 reshaped public hygiene habits."
+  },
+  {
+    "id": "2009-06-12-penguins-defeat-red-wings-stanley-cup",
+    "title": "Pittsburgh Penguins Win Stanley Cup in Game 7",
+    "date": "2009-06-12",
+    "category": "Sports & Gaming",
+    "difficulty": 4,
+    "coTrending": ["Sidney Crosby Trophy", "Maxime Talbot Goals"],
+    "blurb": "Flipping the script on Detroit at Joe Louis Arena, a 21-year-old Sidney Crosby became the youngest captain to lift the Cup."
+  },
+  {
+    "id": "2009-06-14-kobe-bryant-lakers-beat-magic-finals",
+    "title": "Kobe Bryant & Lakers Beat Magic in NBA Finals",
+    "date": "2009-06-14",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": ["First Title Sans Shaq", "Dwight Howard Matchup"],
+    "blurb": "Capturing Finals MVP without Shaquille O'Neal for the first time, Kobe delivered Los Angeles championship #15 in Orlando."
+  },
+  {
+    "id": "2009-06-19-zynga-farmville-launches-on-facebook",
+    "title": "Zynga Launches FarmVille Craze on Facebook",
+    "date": "2009-06-19",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": ["Crop Harvest Notifications", "Virtual Tractor Friends"],
+    "blurb": "Turning social newsfeeds into nonstop requests for barn nails and withered strawberries, FarmVille hooked tens of millions daily."
+  },
+  {
+    "id": "2009-06-19-marble-hornets-slender-man-youtube-arg",
+    "title": "Marble Hornets Launches Slender Man YouTube ARG",
+    "date": "2009-06-19",
+    "category": "Memes & Internet",
+    "difficulty": 4,
+    "coTrending": ["Found Footage Tapes", "Operator Static Glitch"],
+    "blurb": "Uploading eerie student-film 'Entry' tapes days after Slender Man's creation pioneered alternate-reality horror storytelling on YouTube."
+  },
+  {
+    "id": "2009-06-25-michael-jackson-dies-breaks-internet-traffic",
+    "title": "Death of Michael Jackson Shocks Global Fans & Web",
+    "date": "2009-06-25",
+    "category": "Pop Culture & Movies",
+    "difficulty": 1,
+    "coTrending": ["Wikipedia Servers Slow", "This Is It Rehearsals"],
+    "blurb": "Sudden news of the King of Pop's passing triggered an unprecedented traffic spike that slowed Google, Twitter, and Wikipedia."
+  },
+  {
+    "id": "2009-07-19-jk-wedding-entrance-dance-youtube-viral",
+    "title": "JK Wedding Entrance Dance Goes Instantly Viral",
+    "date": "2009-07-19",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": ["Chris Brown Forever", "Dancing Bridal Party"],
+    "blurb": "Bridesmaids and groomsmen busting flips down a St. Paul church aisle racked up 3.5 million views within 48 hours."
+  },
+  {
+    "id": "2009-08-14-district-9-fookin-prawns-opens",
+    "title": "Neill Blomkamp's Alien Sci-Fi Film District 9 Opens",
+    "date": "2009-08-14",
+    "category": "Pop Culture & Movies",
+    "difficulty": 4,
+    "coTrending": ["Johannesburg Prawn Slums", "Cat Food Canisters"],
+    "blurb": "Shot in grit-soaked documentary style on a lean budget, South Africa's alien apartheid allegory earned a Best Picture nod."
+  },
+  {
+    "id": "2009-08-16-usain-bolt-958-berlin-world-record",
+    "title": "Usain Bolt Runs Untouchable 9.58s World Record",
+    "date": "2009-08-16",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": ["Berlin Blue Track", "Tyson Gay Runner-Up"],
+    "blurb": "Carving more than a tenth of a second off his own mark on Berlin's blue straightaway, Bolt posted a sprint time still unbroken."
+  },
+  {
+    "id": "2009-08-21-inglourious-basterds-hans-landa-opens",
+    "title": "Tarantino's Inglourious Basterds Debuts in US Theaters",
+    "date": "2009-08-21",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": ["Christoph Waltz Strudel", "Bear Jew Bat"],
+    "blurb": "Opening with Christoph Waltz's bone-chilling dairy-farm interrogation, Quentin Tarantino rewrote World War II history in style."
+  },
+  {
+    "id": "2009-09-13-kanye-west-interrupts-taylor-swift-vmas",
+    "title": "\"Imma Let You Finish\": Kanye Interrupts Taylor Swift",
+    "date": "2009-09-13",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": ["Beyonce Best Video", "Hennessy Bottle Carpet"],
+    "blurb": "Grabbing the microphone from a stunned teenager onstage at Radio City forged one of pop culture's most remixed quotes."
+  },
+  {
+    "id": "2009-09-23-modern-family-sitcom-premieres-on-abc",
+    "title": "ABC Premieres Mockumentary Family Sitcom Modern Family",
+    "date": "2009-09-23",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": ["Phil Dunphy Cool Dad", "Lion King Lifting Scene"],
+    "blurb": "Introducing Claire, Phil, Cam, Mitchell, and Jay in sharp talking-head interviews kicked off five straight Best Comedy Emmys."
+  },
+  {
+    "id": "2009-10-02-zombieland-double-tap-twinkies-opens",
+    "title": "Zombieland Opens With Rule #1 Cardio & Twinkies",
+    "date": "2009-10-02",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": ["Tallahassee Twinkie Hunt", "Surprise Murray Cameo"],
+    "blurb": "Rule lists floating onscreen and Woody Harrelson tearing through infected theme parks made apocalyptic road-tripping hilarious."
+  },
+  {
+    "id": "2009-10-09-barack-obama-awarded-nobel-peace-prize",
+    "title": "President Obama Awarded Surprise Nobel Peace Prize",
+    "date": "2009-10-09",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": ["Oslo Committee Shocker", "Nine Months In"],
+    "blurb": "Cited for diplomacy and nuclear nonproliferation just months into his presidency, Oslo's announcement sparked global debate."
+  },
+  {
+    "id": "2009-10-09-annoying-orange-hey-apple-youtube-debut",
+    "title": "\"Hey Apple!\" Annoying Orange Debuts on YouTube",
+    "date": "2009-10-09",
+    "category": "Memes & Internet",
+    "difficulty": 3,
+    "coTrending": ["Knife Kitchen Pun", "Superimposed Eyes Mouth"],
+    "blurb": "Green-screening blinking eyes and an obnoxious cackle onto citrus fruit launched one of early YouTube's biggest franchises."
+  },
+  {
+    "id": "2009-10-15-balloon-boy-hoax-colorado-live-tv",
+    "title": "Balloon Boy Flying Saucer Hoax Grips Live TV",
+    "date": "2009-10-15",
+    "category": "Memes & Internet",
+    "difficulty": 3,
+    "coTrending": ["Six-Year-Old Attic Hideout", "You Said For Show"],
+    "blurb": "Millions watched helicopter feeds chase a silver helium balloon across Colorado before a toddler emerged safely from a garage attic."
+  },
+  {
+    "id": "2009-10-18-lady-gaga-bad-romance-ra-ra-ooh-la-la",
+    "title": "Lady Gaga Drops Pop Phenomenon \"Bad Romance\"",
+    "date": "2009-10-18",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": ["Monster Claw Pose", "Alexander McQueen Heels"],
+    "blurb": "Belting \"Ra-ra-ah-ah-ah\" in razor-blade eyewear and futuristic bathhouses turned Gaga into YouTube's then most-watched star."
+  },
+  {
+    "id": "2009-10-22-microsoft-windows-7-general-release",
+    "title": "Microsoft Launches Windows 7 After Vista Backlash",
+    "date": "2009-10-22",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": ["Aero Snap Taskbar", "Vista Upgrade Relief"],
+    "blurb": "Introducing pinned taskbar previews and snappier boot times quickly made Windows 7 Microsoft's beloved desktop workhorse."
+  },
+  {
+    "id": "2009-10-27-league-of-legends-riot-games-launch",
+    "title": "Riot Games Launches Free-to-Play League of Legends",
+    "date": "2009-10-27",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": ["Summoner's Rift Map", "Early Esports Explosion"],
+    "blurb": "Born from Warcraft III DotA roots, Riot's 5v5 lane battler evolved into the planet's most-watched PC esport."
+  },
+  {
+    "id": "2009-11-10-call-of-duty-modern-warfare-2-launch",
+    "title": "Call of Duty: Modern Warfare 2 Sparks Midnight Lines",
+    "date": "2009-11-10",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": ["Rust 1v1 Quickscope", "Xbox Lobby Screaming"],
+    "blurb": "From tactical nuke killstreaks to \"1v1 me on Rust,\" Infinity Ward's blockbuster defined an entire Xbox Live generation."
+  },
+  {
+    "id": "2009-12-11-rovio-angry-birds-ios-slingshot-launch",
+    "title": "Rovio Launches Angry Birds Slingshot Craze on iOS",
+    "date": "2009-12-11",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": ["Green Pig Towers", "99 Cent Touch Hit"],
+    "blurb": "Flinging grumpy red birds into wooden structures to smash egg-stealing pigs became the quintessential smartphone game."
+  },
+  {
+    "id": "2009-12-18-james-cameron-avatar-pandora-3d-opens",
+    "title": "James Cameron's Avatar Launches Global 3D Mania",
+    "date": "2009-12-18",
+    "category": "Pop Culture & Movies",
+    "difficulty": 1,
+    "coTrending": ["Bioluminescent Na'vi Jungle", "Sold-Out IMAX Glasses"],
+    "blurb": "Dazzling audiences with glowing Pandora forests and 3D motion capture, Cameron shattered Titanic's all-time box-office crown."
+  }
+]

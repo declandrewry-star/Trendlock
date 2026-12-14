@@ -1,0 +1,362 @@
+[
+  {
+    "id": "2006-01-20-high-school-musical-disney-channel",
+    "title": "High School Musical & \"Breaking Free\" Hit Disney",
+    "date": "2006-01-20",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": ["Troy and Gabriella", "Super Bowl Playoffs"],
+    "blurb": "Premiering on Disney Channel to 7.7 million viewers, Wildcats basketball-musical fever instantly conquered sleepovers."
+  },
+  {
+    "id": "2006-02-05-pittsburgh-steelers-win-super-bowl-xl",
+    "title": "Steelers Win Super Bowl XL in Detroit",
+    "date": "2006-02-05",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": ["Rolling Stones Halftime", "Jerome Bettis Home"],
+    "blurb": "Trick-play wide-receiver passing and Willie Parker's record 75-yard dash carried Pittsburgh past Seattle in Detroit."
+  },
+  {
+    "id": "2006-02-10-turin-winter-olympics-shaun-white-gold",
+    "title": "Shaun White & Flying Tomato Win Gold in Turin",
+    "date": "2006-02-10",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": ["Italian Alpine Slope", "Halfpipe Flying Tomato"],
+    "blurb": "With blazing red locks flying over the halfpipe in Italy, Shaun White launched snowboarding into mainstream superstardom."
+  },
+  {
+    "id": "2006-03-20-the-elder-scrolls-iv-oblivion-horse-armor",
+    "title": "Elder Scrolls IV: Oblivion Launches & Horse Armor DLC",
+    "date": "2006-03-20",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": ["Twitter First Tweet", "Cyrodiil Prison Escape"],
+    "blurb": "Bethesda's sweeping RPG captivated players—while its infamous $2.50 Horse Armor download sparked the microtransaction era."
+  },
+  {
+    "id": "2006-03-21-jack-dorsey-sends-first-tweet-twttr",
+    "title": "Jack Dorsey Sends Very First Post on \"twttr\"",
+    "date": "2006-03-21",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": ["140 Character Limit", "SMS Status Updates"],
+    "blurb": "\"just setting up my twttr\" kicked off the 140-character real-time messaging platform that reshaped breaking news."
+  },
+  {
+    "id": "2006-04-06-evolution-of-dance-judson-laipply-youtube",
+    "title": "\"Evolution of Dance\" Rockets to Most-Viewed on YouTube",
+    "date": "2006-04-06",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": ["Loituma Leek Spin", "Six Minute Medley"],
+    "blurb": "Comedian Judson Laipply's six-minute medley from Elvis to MC Hammer held YouTube's all-time #1 spot for nearly three years."
+  },
+  {
+    "id": "2006-04-28-loituma-girl-leekspin-flash-loop-viral",
+    "title": "Anime \"Leekspin\" (Loituma Girl) Loops Across Web",
+    "date": "2006-04-28",
+    "category": "Memes & Internet",
+    "difficulty": 3,
+    "coTrending": ["Finnish Scat Polka", "Evolution of Dance"],
+    "blurb": "Four frames of Orihime Inoue twirling a green leek to Finnish folk polka became pure hypnotic Flash magic."
+  },
+  {
+    "id": "2006-05-03-stephen-colbert-white-house-correspondents",
+    "title": "Stephen Colbert Roasts Bush at Press Dinner",
+    "date": "2006-04-29",
+    "category": "Memes & Internet",
+    "difficulty": 4,
+    "coTrending": ["Truthiness Catchphrase", "CSPAN Viral Clip"],
+    "blurb": "Staying deadpan in character steps away from the president, Colbert coined \"truthiness\" momentum that spread via online clips."
+  },
+  {
+    "id": "2006-06-09-pixar-cars-lightning-mcqueen-opens",
+    "title": "Pixar's Cars & \"Ka-Chow!\" Race Into Theaters",
+    "date": "2006-06-09",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": ["World Cup Germany", "Heat Mavericks Finals"],
+    "blurb": "Lightning McQueen and rusty tow truck Mater turned Route 66 nostalgia into Pixar's top merchandise powerhouse."
+  },
+  {
+    "id": "2006-06-16-lonelygirl15-bree-youtube-mystery-begins",
+    "title": "lonelygirl15 Launches YouTube's First Big Hoax",
+    "date": "2006-06-16",
+    "category": "Memes & Internet",
+    "difficulty": 4,
+    "coTrending": ["World Cup Groups", "Webcam Mystery Vlogs"],
+    "blurb": "Viewers thought homeschooled teen Bree was a real webcam diarist until sleuths exposed an occult scripted web series."
+  },
+  {
+    "id": "2006-06-20-dwyane-wade-miami-heat-win-nba-title",
+    "title": "Dwyane Wade & Shaq Bring Heat First NBA Title",
+    "date": "2006-06-20",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": ["Dallas Finals Comeback", "Germany World Cup"],
+    "blurb": "Averaging nearly 35 points across six games, Dwyane Wade led Miami back from 0–2 down against Dallas."
+  },
+  {
+    "id": "2006-06-29-headon-apply-directly-to-the-forehead",
+    "title": "\"HeadOn! Apply Directly to the Forehead\" Commercial",
+    "date": "2006-06-26",
+    "category": "Memes & Internet",
+    "difficulty": 4,
+    "coTrending": ["Cable TV Loops", "Superman Returns Opens"],
+    "blurb": "Repeating one monotone instruction three times without saying what it cured drove cable viewers mad and spawned YouTube spoofs."
+  },
+  {
+    "id": "2006-07-07-pirates-dead-mans-chest-davy-jones",
+    "title": "Pirates: Dead Man's Chest Shatters Opening Record",
+    "date": "2006-07-07",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": ["World Cup Final", "I Got Jar"],
+    "blurb": "Tentacle-bearded Davy Jones and Johnny Depp's jar of dirt powered the first film ever past $135M in three days."
+  },
+  {
+    "id": "2006-07-09-zidane-headbutts-materazzi-world-cup-final",
+    "title": "Zidane Headbutt Shocks World Cup Final in Berlin",
+    "date": "2006-07-09",
+    "category": "Sports & Gaming",
+    "difficulty": 1,
+    "coTrending": ["Italy Penalty Triumph", "Red Card Gif"],
+    "blurb": "In the final match of his legendary career, Zinedine Zidane earned a red card for headbutting Marco Materazzi in extra time."
+  },
+  {
+    "id": "2006-07-15-jack-dorsey-twitter-public-launch",
+    "title": "Twitter Opens Publicly & Gains Hashtag Momentum",
+    "date": "2006-07-15",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": ["Public Microblogging Launch", "Middle East Crisis"],
+    "blurb": "Expanding out of Odeo's internal SMS prototype, Twitter opened to the public and turned microblogging into a daily habit."
+  },
+  {
+    "id": "2006-07-31-ok-go-here-it-goes-again-treadmill-dance",
+    "title": "OK Go's One-Take Treadmill Dance Stuns YouTube",
+    "date": "2006-07-31",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": ["Eight Treadmills Choreo", "VMAs Buzz"],
+    "blurb": "Shot in a single continuous take for peanuts, four indie rockers leaping between moving gym treadmills won a Grammy."
+  },
+  {
+    "id": "2006-08-18-snakes-on-a-plane-internet-hype-opens",
+    "title": "Internet Hype Propels \"Snakes on a Plane\" Opening",
+    "date": "2006-08-18",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": ["Samuel L Jackson", "Pluto Vote Week"],
+    "blurb": "A goofy working title went so wildly viral online that studios shot extra scenes written directly around fan memes."
+  },
+  {
+    "id": "2006-08-24-iau-demotes-pluto-to-dwarf-planet",
+    "title": "Astronomers Demote Pluto From Planet Status",
+    "date": "2006-08-24",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": ["Eight Planets Textbooks", "Eris Dwarf Discovery"],
+    "blurb": "Passing a strict new orbital definition in Prague, the IAU broke hearts worldwide by reclassifying Pluto as a dwarf planet."
+  },
+  {
+    "id": "2006-09-26-facebook-opens-to-everyone-over-13",
+    "title": "Facebook Drops College Requirement & Opens Globally",
+    "date": "2006-09-26",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": ["News Feed Backlash", "Departed Box Buzz"],
+    "blurb": "Anyone 13 or older with an email address could suddenly join Facebook, sparking exponential global signups."
+  },
+  {
+    "id": "2006-10-06-martin-scorsese-the-departed-hits-us",
+    "title": "The Departed & Boston Mole Thriller Open",
+    "date": "2006-10-06",
+    "category": "Pop Culture & Movies",
+    "difficulty": 4,
+    "coTrending": ["YouTube Google Talks", "Scorsese Oscar Favor"],
+    "blurb": "DiCaprio, Damon, and Nicholson's tense double-cross thriller finally earned Martin Scorsese his Best Director Oscar."
+  },
+  {
+    "id": "2006-10-09-google-acquires-youtube-for-1-65-billion",
+    "title": "Google Buys Year-Old YouTube for $1.65 Billion",
+    "date": "2006-10-09",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": ["Silicon Valley Jackpot", "North Korea Test"],
+    "blurb": "Paying $1.65B in stock for a site run out of a San Mateo pizzeria office cemented online video as tech's next giant."
+  },
+  {
+    "id": "2006-10-27-st-louis-cardinals-win-world-series",
+    "title": "St. Louis Cardinals Defeat Tigers to Win Series",
+    "date": "2006-10-27",
+    "category": "Sports & Gaming",
+    "difficulty": 5,
+    "coTrending": ["David Eckstein MVP", "Borat Promo Pranks"],
+    "blurb": "Winning just 83 regular-season games, the underdog Cardinals stormed October to claim St. Louis's tenth title."
+  },
+  {
+    "id": "2006-11-03-borat-very-nice-mankini-hits-theaters",
+    "title": "\"Very Nice!\" Borat Sweeps Box Office & Quotes",
+    "date": "2006-11-03",
+    "category": "Pop Culture & Movies",
+    "difficulty": 1,
+    "coTrending": ["My Wife Impression", "Neon Green Mankini"],
+    "blurb": "Sacha Baron Cohen's fearless mockumentary had college hallways quoting \"Very nice!\" and \"My wife!\" for years."
+  },
+  {
+    "id": "2006-11-07-gears-of-war-chainsaw-bayonet-xbox",
+    "title": "Gears of War Unveils Chainsaw Lancer on Xbox 360",
+    "date": "2006-11-07",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": ["Mad World Trailer", "PS3 Launch Eve"],
+    "blurb": "Backed by Gary Jules' haunting \"Mad World\" trailer, Marcus Fenix's cover-shooter redefined third-person action."
+  },
+  {
+    "id": "2006-11-11-sony-launches-playstation-3-cell-cpu",
+    "title": "Sony Launches Blu-Ray Equipped PlayStation 3",
+    "date": "2006-11-11",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": ["Five Hundred Ninety-Nine", "Wii Countdown Lines"],
+    "blurb": "Debuting in Japan with a built-in Blu-ray drive and steep $599 tag, PS3 kicked off fierce next-gen format wars."
+  },
+  {
+    "id": "2006-11-19-nintendo-wii-and-wii-sports-launch",
+    "title": "Nintendo Wii & Wii Sports Spark Living-Room Mania",
+    "date": "2006-11-19",
+    "category": "Sports & Gaming",
+    "difficulty": 1,
+    "coTrending": ["Broken TV Straps", "Twilight Princess Launch"],
+    "blurb": "Swinging white Wii Remotes at virtual bowling pins turned grandmas into gamers—and shattered a few living-room TVs."
+  },
+  {
+    "id": "2006-11-19-zelda-twilight-princess-launches-on-wii",
+    "title": "Zelda: Twilight Princess Launches Alongside Wii",
+    "date": "2006-11-19",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": ["Wolf Link Gameplay", "Wii Sports Lines"],
+    "blurb": "Flipping Hyrule's entire world horizontally for right-handed Wii motion swinging, Link led Nintendo's blockbuster launch."
+  },
+  {
+    "id": "2006-12-01-wikileaks-publishes-first-secret-document",
+    "title": "WikiLeaks Quietly Launches Anonymous Leak Site",
+    "date": "2006-12-01",
+    "category": "News & Tech",
+    "difficulty": 5,
+    "coTrending": ["Encrypted Drop Box", "Elf Yourself Holiday"],
+    "blurb": "Julian Assange published WikiLeaks' inaugural leaked document online, building an anonymous clearinghouse for whistleblowers."
+  },
+  {
+    "id": "2006-12-08-elf-yourself-officemax-dancing-avatars",
+    "title": "OfficeMax \"Elf Yourself\" Holiday Site Crashes Servers",
+    "date": "2006-12-08",
+    "category": "Memes & Internet",
+    "difficulty": 4,
+    "coTrending": ["Face Crop Dancing", "Dreamgirls Release"],
+    "blurb": "Dropping coworkers' faces onto tiny tapping elves turned an ad agency experiment into an annual office tradition."
+  },
+  {
+    "id": "2006-12-16-time-magazine-names-you-person-of-year",
+    "title": "TIME Magazine Names \"You\" Person of the Year",
+    "date": "2006-12-16",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": ["Mirror Computer Cover", "Resume Joke Memes"],
+    "blurb": "Featuring a shiny silver mirror on a desktop screen, TIME honored everyday Web 2.0 creators—giving everyone a resume gag."
+  },
+  {
+    "id": "2006-05-19-the-da-vinci-code-tom-hanks-opens",
+    "title": "The Da Vinci Code Sparks Global Mystery Craze",
+    "date": "2006-05-19",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": ["Louvre Pyramid Puzzles", "X-Men Last Stand"],
+    "blurb": "Ron Howard's adaptation of Dan Brown's mega-bestseller pulled $224M globally despite scathing Cannes reviews."
+  },
+  {
+    "id": "2006-05-24-an-inconvenient-truth-al-gore-doc-opens",
+    "title": "Al Gore's An Inconvenient Truth Opens in Cinemas",
+    "date": "2006-05-24",
+    "category": "News & Tech",
+    "difficulty": 4,
+    "coTrending": ["Climate Slideshow Tour", "X-Men Memorial Weekend"],
+    "blurb": "Putting a climate-science keynote on movie screens earned Al Gore both an Academy Award and a Nobel Peace Prize."
+  },
+  {
+    "id": "2006-01-19-nasa-new-horizons-launches-for-pluto",
+    "title": "NASA Launches New Horizons Probe Toward Pluto",
+    "date": "2006-01-19",
+    "category": "News & Tech",
+    "difficulty": 5,
+    "coTrending": ["Fastest Launch Speed", "High School Musical"],
+    "blurb": "Roaring off Cape Canaveral as humanity's fastest spacecraft, New Horizons sped toward a rendezvous nine years away."
+  },
+  {
+    "id": "2006-06-30-the-devil-wears-prada-meryl-streep-opens",
+    "title": "\"That's All\"—The Devil Wears Prada Opens",
+    "date": "2006-06-30",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": ["Cerulean Blue Monologue", "World Cup Quarterfinals"],
+    "blurb": "Meryl Streep's whispered Runway critiques and cerulean sweater monologue became eternal fashion and film lore."
+  },
+  {
+    "id": "2006-04-01-shoes-liam-kyle-sullivan-kelly-youtube",
+    "title": "\"Oh My God, Shoes\" Liam Kyle Sullivan Viral",
+    "date": "2006-04-12",
+    "category": "Memes & Internet",
+    "difficulty": 3,
+    "coTrending": ["Lets Get Shoes", "YouTube Early Comedy"],
+    "blurb": "Wigged alter-ego Kelly stamping around a bedroom complaining \"these shoes rule, these shoes suck\" defined early YouTube."
+  },
+  {
+    "id": "2006-08-04-talladega-nights-shake-and-bake-opens",
+    "title": "\"Shake and Bake\" Talladega Nights Hits Theaters",
+    "date": "2006-08-04",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": ["Ricky Bobby Quotes", "Snakes Plane Countdown"],
+    "blurb": "\"If you ain't first, you're last!\" propelled Will Ferrell's NASCAR spoof straight to comedy quote immortality."
+  },
+  {
+    "id": "2006-09-04-crocodile-hunter-steve-irwin-passes",
+    "title": "Beloved Conservationist Steve Irwin Dies at 44",
+    "date": "2006-09-04",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": ["Crikey Wildlife Tributes", "Australia Zoo Memorial"],
+    "blurb": "Millions mourned the irrepressible \"Crocodile Hunter\" after a freak stingray encounter off Australia's Great Barrier Reef."
+  },
+  {
+    "id": "2006-05-20-rock-band-lordi-wins-eurovision-monsters",
+    "title": "Monster Metal Band Lordi Sweeps Eurovision",
+    "date": "2006-05-20",
+    "category": "Pop Culture & Movies",
+    "difficulty": 5,
+    "coTrending": ["Hard Rock Hallelujah", "Athens Stage Pyro"],
+    "blurb": "Clad in elaborate latex demon masks, Finland's heavy metal band shocked Europe by winning Eurovision in Athens."
+  },
+  {
+    "id": "2006-06-18-italia-2006-tiger-woods-open-or-ps2-guitar",
+    "title": "Zinedine Zidane & Italy's Grosso Spark World Cup Fever",
+    "date": "2006-07-04",
+    "category": "Sports & Gaming",
+    "difficulty": 4,
+    "coTrending": ["Berlin Semifinal Drama", "Pirates Chest Weekend"],
+    "blurb": "Extra-time goals in Dortmund set up Italy's dramatic Berlin showdown while global street watch parties peaked."
+  },
+  {
+    "id": "2006-02-22-shoes-or-early-youtube-ask-a-ninja",
+    "title": "Ask A Ninja & Early YouTube Vloggers Rise",
+    "date": "2006-02-20",
+    "category": "Memes & Internet",
+    "difficulty": 5,
+    "coTrending": ["Turin Skating Drama", "Podcast RSS Feeds"],
+    "blurb": "Before monetization existed, bedroom sketch creators in masks and hoodies built YouTube's very first subscriber fanbases."
+  }
+]

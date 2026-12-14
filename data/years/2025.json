@@ -1,0 +1,482 @@
+[
+  {
+    "id": "2025-01-07-los-angeles-palisades-eaton-wildfires",
+    "title": "Hurricane-Force Winds Spark Devastating LA Wildfires",
+    "date": "2025-01-07",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": [
+      "Santa Ana Gusts",
+      "Golden Globes Hangover"
+    ],
+    "blurb": "Fierce Santa Ana winds whipped flames across Pacific Palisades and Altadena, destroying thousands of homes in Los Angeles."
+  },
+  {
+    "id": "2025-01-17-severance-season-two-returns-lumon",
+    "title": "Severance Season 2 Finally Unlocks Macrodata",
+    "date": "2025-01-17",
+    "category": "Pop Culture & Movies",
+    "difficulty": 4,
+    "coTrending": [
+      "Grand Central Pop-Up",
+      "TikTok Ban Looms"
+    ],
+    "blurb": "After a nearly three-year wait, Apple TV+ welcomed fans back inside Lumon's eerie white hallways with a pop-up glass cube."
+  },
+  {
+    "id": "2025-01-18-tiktok-goes-dark-14-hours-in-us",
+    "title": "TikTok Goes Dark Overnight for 170M US Users",
+    "date": "2025-01-18",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": [
+      "RedNote Migration Memes",
+      "Duolingo Mandarin Spike"
+    ],
+    "blurb": "Users flooded Chinese app RedNote as TikTok briefly shut off US servers for fourteen hours before restoring service Sunday."
+  },
+  {
+    "id": "2025-01-20-deepseek-r1-ai-shakes-tech-stocks",
+    "title": "China's DeepSeek AI Triggers Tech Market Shock",
+    "date": "2025-01-20",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Nvidia Stock Plunge",
+      "Inauguration Day Feeds"
+    ],
+    "blurb": "An open-weight Chinese reasoning model topping App Store charts erased hundreds of billions in US chipmaker valuation."
+  },
+  {
+    "id": "2025-02-09-super-bowl-lix-eagles-kendrick-halftime",
+    "title": "Eagles Rout Chiefs & Kendrick Lamar Halftime",
+    "date": "2025-02-09",
+    "category": "Sports & Gaming",
+    "difficulty": 1,
+    "coTrending": [
+      "Flared Jeans Smile",
+      "Serena Crip Walk"
+    ],
+    "blurb": "Philadelphia crushed Kansas City 40–22 in New Orleans as Kendrick smiled directly into the camera during \"Not Like Us.\""
+  },
+  {
+    "id": "2025-02-28-monster-hunter-wilds-breaks-steam-capcom",
+    "title": "Monster Hunter Wilds Storms Past 1.3M on Steam",
+    "date": "2025-02-28",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Seikret Mount Memes",
+      "Oscar Weekend Countdown"
+    ],
+    "blurb": "Capcom's shifting desert-weather hunt obliterated franchise launch records across PS5, Xbox, and PC."
+  },
+  {
+    "id": "2025-03-02-anora-sweeps-oscars-five-awards",
+    "title": "Sean Baker's Anora Wins Five Oscars Including Picture",
+    "date": "2025-03-02",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Mikey Madison Speech",
+      "Adrien Brody Timer"
+    ],
+    "blurb": "Indie breakout Anora swept Best Picture, Director, and Best Actress for Mikey Madison at the Dolby Theatre."
+  },
+  {
+    "id": "2025-03-06-split-fiction-hazelight-coop-launch",
+    "title": "Split Fiction Sets New Co-Op Storytelling Benchmark",
+    "date": "2025-03-06",
+    "category": "Sports & Gaming",
+    "difficulty": 4,
+    "coTrending": [
+      "Mio and Zoe",
+      "Severance Finale Build"
+    ],
+    "blurb": "Blending sci-fi neon cyberpunk and high fantasy in real time, Hazelight's buddy adventure earned rave praise."
+  },
+  {
+    "id": "2025-03-13-netflix-adolescence-single-take-hit",
+    "title": "One-Take British Drama Adolescence Grips Netflix",
+    "date": "2025-03-13",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Owen Cooper Acting",
+      "White House Tesla"
+    ],
+    "blurb": "Filmed in four continuous uncut hours, Stephen Graham and Owen Cooper's sobering series sparked global parent debates."
+  },
+  {
+    "id": "2025-03-20-italian-brainrot-tralalero-shark-memes",
+    "title": "Italian Brainrot AI Sharks Sweep TikTok Feeds",
+    "date": "2025-03-20",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Tralalero Tralala Audio",
+      "Bombardiro Crocodilo"
+    ],
+    "blurb": "Surreal AI creatures with rhyming Italian voiceovers—from sneaker-wearing sharks to crocodile bombers—hijacked short video."
+  },
+  {
+    "id": "2025-03-25-studio-ghibli-ai-portrait-filter-boom",
+    "title": "Studio Ghibli AI Portrait Craze Floods Feeds",
+    "date": "2025-03-26",
+    "category": "Memes & Internet",
+    "difficulty": 3,
+    "coTrending": [
+      "ChatGPT Image Gen",
+      "Server Meltdown Memes"
+    ],
+    "blurb": "An image generator upgrade turned selfies, movie scenes, and historical photos into hand-painted anime frames overnight."
+  },
+  {
+    "id": "2025-04-02-nintendo-switch-2-direct-reveal",
+    "title": "Nintendo Unveils Switch 2 & Liberation Day Tariffs",
+    "date": "2025-04-02",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "GameChat C Button",
+      "Global Market Swings"
+    ],
+    "blurb": "Nintendo showcased its bigger magnetic Joy-Con console hours before sweeping global US tariff announcements rattled markets."
+  },
+  {
+    "id": "2025-04-04-a-minecraft-movie-chicken-jockey-chaos",
+    "title": "A Minecraft Movie Sparks Wild \"Chicken Jockey\" Cheers",
+    "date": "2025-04-04",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": [
+      "Popcorn Flying Theaters",
+      "Jack Black Steve"
+    ],
+    "blurb": "Rowdy crowds tossed buckets of popcorn and cheered like rock concerts whenever Jack Black yelled \"Chicken Jockey!\""
+  },
+  {
+    "id": "2025-04-14-katy-perry-blue-origin-all-women-flight",
+    "title": "Katy Perry & Gayle King Fly to Space on Blue Origin",
+    "date": "2025-04-14",
+    "category": "Memes & Internet",
+    "difficulty": 3,
+    "coTrending": [
+      "Daisy Flower Held",
+      "Ground Kiss Photo"
+    ],
+    "blurb": "An eleven-minute suborbital capsule hop drew viral memes when Katy Perry kissed the West Texas desert soil upon landing."
+  },
+  {
+    "id": "2025-04-18-ryan-coogler-sinners-vampire-phenomenon",
+    "title": "Ryan Coogler's Sinners Becomes Word-of-Mouth Smash",
+    "date": "2025-04-18",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Michael B Jordan",
+      "WrestleMania Vegas Prep"
+    ],
+    "blurb": "Twin-brother blues horror in 1930s Mississippi delivered jaw-dropping IMAX holds and career-best acclaim for Coogler."
+  },
+  {
+    "id": "2025-04-24-clair-obscur-expedition-33-rpg-launch",
+    "title": "Clair Obscur: Expedition 33 Captivates RPG Fans",
+    "date": "2025-04-24",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Oblivion Remaster Drop",
+      "French Belle Epoque"
+    ],
+    "blurb": "A small French team fused turn-based parrying with Belle Époque tragedy to score one of the year's highest-rated games."
+  },
+  {
+    "id": "2025-05-08-pope-leo-xiv-elected-first-american-pope",
+    "title": "Robert Prevost Elected Pope Leo XIV, First American",
+    "date": "2025-05-08",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": [
+      "Chicago Deep Dish",
+      "White Smoke Vatican"
+    ],
+    "blurb": "White smoke rose over St. Peter's Square as Chicago-born Cardinal Robert Prevost stepped onto the balcony as Pope Leo XIV."
+  },
+  {
+    "id": "2025-03-18-spacex-crew-9-splashes-down-astronauts",
+    "title": "Stranded ISS Astronauts Splash Down on Crew-9",
+    "date": "2025-03-18",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Dolphins Greet Capsule",
+      "Severance Season Finale"
+    ],
+    "blurb": "After nine unexpected months in orbit, Butch Wilmore and Suni Williams splashed down safely off Tallahassee alongside dolphins."
+  },
+  {
+    "id": "2025-05-22-labubu-plush-keychain-mania-peaks",
+    "title": "Tooth-Grinning Labubu Plush Craze Sweeps Handbags",
+    "date": "2025-05-22",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Blind Box Lines",
+      "Mission Impossible Release"
+    ],
+    "blurb": "Snaggletoothed Pop Mart elf keychains dangling off designer bags sparked dawn retail queues and unboxing frenzies."
+  },
+  {
+    "id": "2025-06-05-nintendo-switch-2-mario-kart-world-launch",
+    "title": "Nintendo Switch 2 & Mario Kart World Launch",
+    "date": "2025-06-05",
+    "category": "Sports & Gaming",
+    "difficulty": 1,
+    "coTrending": [
+      "Cow Racer Favorite",
+      "Midnight Store Lines"
+    ],
+    "blurb": "Moo Moo Meadows Cow became an instant fan-favorite racer as Switch 2 shattered launch-week console sales records."
+  },
+  {
+    "id": "2025-06-20-kpop-demon-hunters-netflix-golden-hit",
+    "title": "KPop Demon Hunters Sweeps Netflix & Streaming Charts",
+    "date": "2025-06-20",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Huntrx Golden Song",
+      "28 Years Later"
+    ],
+    "blurb": "Sony Pictures Animation's demon-slaying girl group Huntr/x turned \"Golden\" and \"Soda Pop\" into unstoppable summer earworms."
+  },
+  {
+    "id": "2025-06-22-okc-thunder-win-nba-finals-game-7",
+    "title": "Shai Gilgeous-Alexander & Thunder Win NBA Game 7",
+    "date": "2025-06-22",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Pacers Heartbreak",
+      "Club World Cup"
+    ],
+    "blurb": "Oklahoma City claimed its first championship since relocating by outlasting Indiana in a tense Game 7 showdown."
+  },
+  {
+    "id": "2025-06-26-death-stranding-2-on-the-beach-ps5",
+    "title": "Death Stranding 2: On the Beach Launches on PS5",
+    "date": "2025-06-26",
+    "category": "Sports & Gaming",
+    "difficulty": 4,
+    "coTrending": [
+      "Dollman Puppet Companion",
+      "Squid Game Finale"
+    ],
+    "blurb": "Sam Bridges trekked across surreal Australian sandstorms accompanied by a stop-motion talking puppet on his hip."
+  },
+  {
+    "id": "2025-07-11-james-gunn-superman-krypto-hits-theaters",
+    "title": "James Gunn's Bright Superman & Krypto Fly High",
+    "date": "2025-07-11",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "David Corenswet Suit",
+      "Superdog Scene Stealer"
+    ],
+    "blurb": "Trading brooding cynicism for bright trunks and a rambunctious superdog, DC launched its new film universe."
+  },
+  {
+    "id": "2025-07-16-coldplay-concert-kiss-cam-ceo-viral",
+    "title": "Coldplay Stadium Jumbotron Catches Awkward Hug",
+    "date": "2025-07-16",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": [
+      "Gillette Stadium Clip",
+      "HR Memes Explosion"
+    ],
+    "blurb": "When Chris Martin joked \"either they're having an affair or they're just very shy\" at Foxborough, the entire internet froze the frame."
+  },
+  {
+    "id": "2025-07-22-rock-legend-ozzy-osbourne-dies-at-76",
+    "title": "Heavy Metal Pioneer Ozzy Osbourne Passes Away",
+    "date": "2025-07-22",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Black Sabbath Tributes",
+      "Fantastic Four Opening"
+    ],
+    "blurb": "Weeks after taking his final Birmingham farewell bow with Black Sabbath, the Prince of Darkness died surrounded by family."
+  },
+  {
+    "id": "2025-08-12-taylor-swift-announces-life-of-a-showgirl",
+    "title": "Taylor Swift Unveils Showgirl Era on Kelce Podcast",
+    "date": "2025-08-13",
+    "category": "Memes & Internet",
+    "difficulty": 3,
+    "coTrending": [
+      "New Heights Livestream",
+      "Orange Glitter Aesthetic"
+    ],
+    "blurb": "Breaking podcast viewership records on New Heights, Swift revealed her twelfth studio album alongside Travis Kelce."
+  },
+  {
+    "id": "2025-09-04-hollow-knight-silksong-crashes-storefronts",
+    "title": "Hollow Knight: Silksong Crashes Steam & eShop",
+    "date": "2025-09-04",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": [
+      "Clown Makeup Retired",
+      "NFL Kickoff Night"
+    ],
+    "blurb": "After six years of clown-wig memes from patient fans, Hornet's Metroidvania sequel instantly overwhelmed digital storefronts."
+  },
+  {
+    "id": "2025-09-10-charlie-kirk-assassination-shocks-us",
+    "title": "Assassination of Activist Charlie Kirk in Utah",
+    "date": "2025-09-10",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Orem Campus Lockdown",
+      "Political Grief Online"
+    ],
+    "blurb": "The fatal shooting of Turning Point USA founder Charlie Kirk during a Utah Valley campus event drew worldwide shock."
+  },
+  {
+    "id": "2025-09-25-hades-ii-exits-early-access-1-0",
+    "title": "Hades II Launches 1.0 With Princess Melinoë",
+    "date": "2025-09-25",
+    "category": "Sports & Gaming",
+    "difficulty": 5,
+    "coTrending": [
+      "Chronos Boss Fight",
+      "One Battle After"
+    ],
+    "blurb": "Supergiant's acclaimed witchcraft sequel battled the Titan of Time Chronos on Nintendo Switch 2 and PC."
+  },
+  {
+    "id": "2025-10-02-ghost-of-yotei-launches-for-ps5",
+    "title": "Ghost of Yōtei Rides Across Snowy Hokkaido",
+    "date": "2025-10-02",
+    "category": "Sports & Gaming",
+    "difficulty": 4,
+    "coTrending": [
+      "Atsu Samurai Quest",
+      "Taylor Album Eve"
+    ],
+    "blurb": "Set 300 years after Tsushima, Sucker Punch's breathtaking revenge tale starred lone mercenary Atsu beneath Mount Yōtei."
+  },
+  {
+    "id": "2025-10-16-bird-game-3-fake-ai-moba-meme-tiktok",
+    "title": "Fake AI Game \"Bird Game 3\" Confuses TikTok",
+    "date": "2025-10-16",
+    "category": "Memes & Internet",
+    "difficulty": 3,
+    "coTrending": [
+      "Pokemon Legends Launch",
+      "Hummingbird Main Jokes"
+    ],
+    "blurb": "Gamers invented patch notes, tier lists, and furious rivalries for a completely fictional AI-generated pigeon combat game."
+  },
+  {
+    "id": "2025-10-19-louvre-jewels-heist-shock-in-paris",
+    "title": "Brazen Daylight Crown Jewels Heist Hits the Louvre",
+    "date": "2025-10-19",
+    "category": "News & Tech",
+    "difficulty": 4,
+    "coTrending": [
+      "No Kings Rallies",
+      "Paris Museum Lockdown"
+    ],
+    "blurb": "Thieves used a freight lift and angle grinders to vanish with priceless French crown jewels in a seven-minute morning raid."
+  },
+  {
+    "id": "2025-10-20-aws-us-east-1-outage-breaks-internet",
+    "title": "AWS East Outage Knocks Half the Web Offline",
+    "date": "2025-10-20",
+    "category": "News & Tech",
+    "difficulty": 5,
+    "coTrending": [
+      "Smart Bed Overheating",
+      "Snapchat Banking Down"
+    ],
+    "blurb": "A cloud DynamoDB hiccup froze banking apps, Ring doorbells, Fortnite lobbies, and even internet-connected mattresses."
+  },
+  {
+    "id": "2025-11-02-dodgers-win-back-to-back-world-series",
+    "title": "Dodgers Defeat Blue Jays in Game 7 Thriller",
+    "date": "2025-11-01",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Yamamoto Extra Innings",
+      "Toronto Heartbreak"
+    ],
+    "blurb": "Repeating as champions in extra innings in Toronto, Los Angeles outlasted the Blue Jays in a midnight classic."
+  },
+  {
+    "id": "2025-11-04-zohran-mamdani-elected-nyc-mayor",
+    "title": "Zohran Mamdani Elected Mayor of New York City",
+    "date": "2025-11-04",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Viral TikTok Campaign",
+      "Off-Year Election Wave"
+    ],
+    "blurb": "Fueled by slick bilingual street videos and grass-roots rallies, 34-year-old Zohran Mamdani swept City Hall."
+  },
+  {
+    "id": "2025-11-12-us-mint-strikes-final-one-cent-penny",
+    "title": "US Mint Strikes Last Circulating Penny Coin",
+    "date": "2025-11-12",
+    "category": "News & Tech",
+    "difficulty": 5,
+    "coTrending": [
+      "Farewell Abe Lincoln",
+      "Copper Rounding Debates"
+    ],
+    "blurb": "Ending 232 years of one-cent coins costing nearly four cents apiece to mint, Philadelphia struck the final circulation pennies."
+  },
+  {
+    "id": "2025-11-21-wicked-for-good-wraps-oz-saga",
+    "title": "Wicked: For Good Concludes Broadway Film Epic",
+    "date": "2025-11-21",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Zootopia Two Countdown",
+      "Thanksgiving Travel"
+    ],
+    "blurb": "Glinda and Elphaba reunited onscreen for Act II's soaring finale as holiday multiplexes roared back."
+  },
+  {
+    "id": "2025-11-26-stranger-things-season-5-premiere-begins",
+    "title": "Stranger Things Final Season Opens in Hawkins",
+    "date": "2025-11-26",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Zootopia Box Office",
+      "Thanksgiving Binge Watch"
+    ],
+    "blurb": "Launching its three-part final chapter before Thanksgiving, Netflix sent fans racing back to Hawkins to face Vecna."
+  },
+  {
+    "id": "2025-12-19-avatar-fire-and-ash-pandora-opens",
+    "title": "Avatar: Fire and Ash Introduces Mangkwan Ash Clan",
+    "date": "2025-12-19",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Christmas IMAX Tickets",
+      "Heated Rivalry Buzz"
+    ],
+    "blurb": "James Cameron traded gentle ocean reefs for volcanic Pandora tribes as holiday moviegoers flocked to 3D theaters."
+  }
+]

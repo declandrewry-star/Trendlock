@@ -1,0 +1,482 @@
+[
+  {
+    "id": "cicada-3301-mystery-begins",
+    "title": "Cicada 3301 Drops Cryptic 4chan Puzzle",
+    "date": "2012-01-04",
+    "category": "Memes & Internet",
+    "difficulty": 3,
+    "coTrending": [
+      "We Are Looking for Highly Intelligent",
+      "Dark Web Steganography"
+    ],
+    "blurb": "An anonymous poster challenged internet sleuths with hidden metadata clues, launching one of the web's most enduring alternate-reality mysteries."
+  },
+  {
+    "id": "costa-concordia-shipwreck-italy",
+    "title": "Cruise Ship Costa Concordia Capsizes Off Italy",
+    "date": "2012-01-13",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Isola del Giglio",
+      "Captain Schettino Audio"
+    ],
+    "blurb": "The massive luxury liner struck a reef off Tuscany and rolled onto its side, prompting a dramatic nighttime evacuation and viral coast guard audio."
+  },
+  {
+    "id": "wikipedia-sopa-pipa-blackout",
+    "title": "Wikipedia and Reddit Black Out Over SOPA",
+    "date": "2012-01-18",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Stop Online Piracy Act",
+      "PIPA Protest Banner"
+    ],
+    "blurb": "Major websites shuttered their pages for 24 hours in an unprecedented internet strike that derailed anti-piracy bills in Congress."
+  },
+  {
+    "id": "bad-luck-brian-meme-reddit",
+    "title": "Bad Luck Brian Yearbook Photo Goes Viral",
+    "date": "2012-01-23",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Kyle Craven Yearbook",
+      "Advice Animals Template"
+    ],
+    "blurb": "A plaid-vest braces smile posted to Reddit by a friend morphed overnight into the internet's face for hilariously terrible misfortune."
+  },
+  {
+    "id": "super-bowl-xlvi-giants-patriots",
+    "title": "New York Giants Beat Patriots in Super Bowl XLVI",
+    "date": "2012-02-05",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Mario Manningham Sideline Catch",
+      "Madonna Halftime Show"
+    ],
+    "blurb": "Eli Manning orchestrated another fourth-quarter comeback in Indianapolis to defeat New England 21-17 for a second Super Bowl ring."
+  },
+  {
+    "id": "jeremy-lin-linsanity-38-vs-lakers",
+    "title": "Jeremy Lin Drops 38 Against Kobe and Lakers",
+    "date": "2012-02-10",
+    "category": "Sports & Gaming",
+    "difficulty": 1,
+    "coTrending": [
+      "Linsanity Mania",
+      "Madison Square Garden Roar"
+    ],
+    "blurb": "Undrafted point guard Jeremy Lin outscored Kobe Bryant at Madison Square Garden, cementing the global 'Linsanity' sports craze."
+  },
+  {
+    "id": "trayvon-martin-shooting-florida",
+    "title": "Fatal Shooting of Trayvon Martin Shakes Nation",
+    "date": "2012-02-26",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Million Hoodie Rally",
+      "Stand Your Ground Debate"
+    ],
+    "blurb": "The death of unarmed teen Trayvon Martin in Sanford, Florida ignited nationwide hoodie rallies and fierce debate over self-defense laws."
+  },
+  {
+    "id": "kony-documentary-viral-campaign",
+    "title": "Invisible Children Kony Video Shatters View Records",
+    "date": "2012-03-05",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": [
+      "Jason Russell Documentary",
+      "Cover the Night Posters"
+    ],
+    "blurb": "A 30-minute activist film became the fastest video ever to reach 100 million views before intense scrutiny cooled the campaign."
+  },
+  {
+    "id": "mass-effect-3-ending-controversy",
+    "title": "Mass Effect 3 Launches Amid Ending Backlash",
+    "date": "2012-03-06",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Commander Shepard Finale",
+      "Red Blue Green Choices"
+    ],
+    "blurb": "BioWare closed its sci-fi trilogy to massive sales and a storm of fan petitions demanding a revised Extended Cut ending."
+  },
+  {
+    "id": "21-jump-street-sxsw-premiere",
+    "title": "21 Jump Street Premieres at SXSW",
+    "date": "2012-03-12",
+    "category": "Pop Culture & Movies",
+    "difficulty": 5,
+    "coTrending": [
+      "Jonah Hill Channing Tatum",
+      "Schmidt and Jenko"
+    ],
+    "blurb": "Lord and Miller surprised skeptics at SXSW with a sharp comedic reboot starring Jonah Hill and Channing Tatum as undercover cops."
+  },
+  {
+    "id": "journey-ps3-indie-release",
+    "title": "Journey Captivates Gamers on PlayStation 3",
+    "date": "2012-03-13",
+    "category": "Sports & Gaming",
+    "difficulty": 4,
+    "coTrending": [
+      "thatgamecompany",
+      "Wordless Co-op Pilgrimage"
+    ],
+    "blurb": "Players trekked wordlessly through sweeping desert ruins alongside anonymous strangers in a landmark indie game."
+  },
+  {
+    "id": "the-hunger-games-us-theaters",
+    "title": "The Hunger Games Opens in US Theaters",
+    "date": "2012-03-23",
+    "category": "Pop Culture & Movies",
+    "difficulty": 1,
+    "coTrending": [
+      "Katniss Everdeen",
+      "Mockingjay District 12"
+    ],
+    "blurb": "Jennifer Lawrence starred as District 12 tribute Katniss Everdeen, setting a non-sequel box office record on opening weekend."
+  },
+  {
+    "id": "ridiculously-photogenic-guy-reddit",
+    "title": "Ridiculously Photogenic Guy Charms Reddit",
+    "date": "2012-04-03",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Zeddie Little Marathon",
+      "Cooper River Bridge Run"
+    ],
+    "blurb": "A runner smiling effortlessly at the camera mid-10K race turned Zeddie Little into an instant heartthrob meme."
+  },
+  {
+    "id": "facebook-buys-instagram-billion",
+    "title": "Facebook Buys Instagram for $1 Billion",
+    "date": "2012-04-09",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": [
+      "Kevin Systrom Deal",
+      "13-Employee Startup"
+    ],
+    "blurb": "Ahead of its IPO, Facebook stunned Silicon Valley by paying $1 billion in cash and stock for the 13-person photo-filter app."
+  },
+  {
+    "id": "cabin-in-the-woods-release",
+    "title": "The Cabin in the Woods Subverts Horror",
+    "date": "2012-04-13",
+    "category": "Pop Culture & Movies",
+    "difficulty": 4,
+    "coTrending": [
+      "Drew Goddard Joss Whedon",
+      "Elevator Monster Scene"
+    ],
+    "blurb": "After sitting on a studio shelf for years, the meta horror-comedy earned cult status for upending every slasher cliché."
+  },
+  {
+    "id": "marvel-the-avengers-us-opening",
+    "title": "Marvel's The Avengers Shatters Box Office",
+    "date": "2012-05-04",
+    "category": "Pop Culture & Movies",
+    "difficulty": 1,
+    "coTrending": [
+      "Battle of New York",
+      "Shawarma Post-Credits"
+    ],
+    "blurb": "Earth's Mightiest Heroes assembled on US screens for the first $200 million domestic opening weekend in cinema history."
+  },
+  {
+    "id": "diablo-iii-launch-error-37",
+    "title": "Diablo III Launches Amid Infamous Error 37",
+    "date": "2012-05-15",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Always-Online DRM",
+      "Real-Money Auction House"
+    ],
+    "blurb": "Blizzard's long-awaited sequel sold millions on day one while overwhelmed servers greeted eager players with the dreaded Error 37."
+  },
+  {
+    "id": "chelsea-wins-first-ucl-penalties",
+    "title": "Chelsea Wins First Champions League in Munich",
+    "date": "2012-05-19",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Didier Drogba Equalizer",
+      "Bayern Munich Heartbreak"
+    ],
+    "blurb": "Didier Drogba struck a late header and scored the winning penalty as Chelsea stunned Bayern Munich in their own stadium."
+  },
+  {
+    "id": "overly-attached-girlfriend-youtube",
+    "title": "Overly Attached Girlfriend Stares Into Souls",
+    "date": "2012-06-06",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Laina Morris Bieber Parody",
+      "Wide-Eyed Webcam Meme"
+    ],
+    "blurb": "Laina Morris's deadpan webcam parody of Justin Bieber's 'Boyfriend' spawned an iconic jealous-partner meme within hours."
+  },
+  {
+    "id": "prometheus-hits-us-theaters",
+    "title": "Ridley Scott's Prometheus Opens in US",
+    "date": "2012-06-08",
+    "category": "Pop Culture & Movies",
+    "difficulty": 4,
+    "coTrending": [
+      "Alien Prequel Engineers",
+      "Running Straight Line Meme"
+    ],
+    "blurb": "Ridley Scott returned to sci-fi horror with Noomi Rapace and Michael Fassbender, sparking fierce fan theories and spaceship-running jokes."
+  },
+  {
+    "id": "miami-heat-lebron-first-ring",
+    "title": "Miami Heat Capture Title for LeBron's First Ring",
+    "date": "2012-06-21",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Oklahoma City Thunder Finals",
+      "Big Three Championship"
+    ],
+    "blurb": "LeBron James tallied a triple-double in Game 5 as Miami closed out Kevin Durant's Thunder to win his elusive first NBA championship."
+  },
+  {
+    "id": "tesla-model-s-first-deliveries",
+    "title": "Tesla Delivers First Model S Electric Sedans",
+    "date": "2012-06-22",
+    "category": "News & Tech",
+    "difficulty": 4,
+    "coTrending": [
+      "Fremont Factory Handover",
+      "17-Inch Touchscreen Dash"
+    ],
+    "blurb": "Tesla handed over its first production Model S cars in California, proving long-range electric luxury sedans could go mainstream."
+  },
+  {
+    "id": "spain-wins-euro-final-4-0",
+    "title": "Spain Crushes Italy 4-0 in Euro Final",
+    "date": "2012-07-01",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Kyiv Golden Generation",
+      "Three Straight Major Trophies"
+    ],
+    "blurb": "La Roja made soccer history in Kyiv with a ruthless four-goal masterclass to become the first team to win three straight major tournaments."
+  },
+  {
+    "id": "cern-announces-higgs-boson",
+    "title": "CERN Announces Discovery of Higgs Boson",
+    "date": "2012-07-04",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "God Particle Seminar",
+      "Comic Sans Slides"
+    ],
+    "blurb": "Physicists at Geneva's Large Hadron Collider drew global headlines—and font jokes for using Comic Sans—confirming the missing particle."
+  },
+  {
+    "id": "frank-ocean-channel-orange-drops",
+    "title": "Frank Ocean Drops Debut 'Channel Orange'",
+    "date": "2012-07-10",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Thinkin Bout You",
+      "Pyramids Track"
+    ],
+    "blurb": "Released digitally a week ahead of schedule, Frank Ocean's acclaimed album redefined modern R&B and swept year-end critics polls."
+  },
+  {
+    "id": "psy-releases-gangnam-style",
+    "title": "Psy Unleashes 'Gangnam Style' on YouTube",
+    "date": "2012-07-15",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": [
+      "Invisible Horse Dance",
+      "First Billion Views"
+    ],
+    "blurb": "South Korean rapper Psy's infectious horse-riding dance exploded far beyond K-pop, becoming the first YouTube video to top one billion views."
+  },
+  {
+    "id": "dark-knight-rises-releases",
+    "title": "The Dark Knight Rises Closes Nolan Trilogy",
+    "date": "2012-07-20",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Tom Hardy Bane Voice",
+      "Gotham Finale"
+    ],
+    "blurb": "Christian Bale reprised Batman against Tom Hardy's Bane in Christopher Nolan's monumental finale to his grounded superhero trilogy."
+  },
+  {
+    "id": "london-summer-olympics-open",
+    "title": "London Summer Olympics Opening Ceremony Stuns",
+    "date": "2012-07-27",
+    "category": "Sports & Gaming",
+    "difficulty": 1,
+    "coTrending": [
+      "Queen Parachute Skydive",
+      "Mr. Bean Chariots of Fire"
+    ],
+    "blurb": "Danny Boyle's cheeky ceremony featured Rowan Atkinson at the piano and Queen Elizabeth II parachuting with James Bond."
+  },
+  {
+    "id": "curiosity-rover-lands-on-mars",
+    "title": "NASA Curiosity Rover Lands on Mars",
+    "date": "2012-08-06",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": [
+      "Seven Minutes of Terror",
+      "Mohawk Guy Bobak Ferdowsi"
+    ],
+    "blurb": "A daring sky-crane landing placed the car-sized rover in Gale Crater, making NASA flight director Bobak Ferdowsi an overnight meme."
+  },
+  {
+    "id": "voyager-1-interstellar-space",
+    "title": "Voyager 1 Crosses Into Interstellar Space",
+    "date": "2012-08-25",
+    "category": "News & Tech",
+    "difficulty": 5,
+    "coTrending": [
+      "Heliopause Boundary",
+      "Golden Record Probe"
+    ],
+    "blurb": "Thirty-five years after launch, NASA's distant probe officially became the first human-made spacecraft to cross out of the solar bubble."
+  },
+  {
+    "id": "obama-hosts-reddit-ama",
+    "title": "President Obama Crashes Reddit With Surprise AMA",
+    "date": "2012-08-29",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Horse-Sized Duck Question",
+      "Servers Overloaded"
+    ],
+    "blurb": "Barack Obama dropped into r/IAmA during campaign travel, instantly crashing Reddit servers and answering questions about White House beer."
+  },
+  {
+    "id": "apple-unveils-iphone-5-lightning",
+    "title": "Apple Unveils Taller iPhone 5 and Lightning Port",
+    "date": "2012-09-12",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Apple Maps Launch Glitches",
+      "4-Inch Retina Display"
+    ],
+    "blurb": "Apple stretched the iPhone screen for the first time and swapped its 30-pin dock connector for the reversible Lightning cable."
+  },
+  {
+    "id": "grumpy-cat-breaks-reddit",
+    "title": "Grumpy Cat's Permanent Frown Enchants Reddit",
+    "date": "2012-09-22",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": [
+      "Tardar Sauce Cat",
+      "I Had Fun Once Meme"
+    ],
+    "blurb": "A photo of Tardar Sauce's underbite frown climbed to the top of Reddit, launching a merchandising empire and Hollywood appearances."
+  },
+  {
+    "id": "felix-baumgartner-stratos-jump",
+    "title": "Felix Baumgartner Jumps From Edge of Space",
+    "date": "2012-10-14",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Red Bull Stratos Livestream",
+      "Breaking Sound Barrier"
+    ],
+    "blurb": "Over eight million live YouTube viewers held their breath as the Austrian skydiver plunged 24 miles above New Mexico."
+  },
+  {
+    "id": "kendrick-lamar-gkmc-album",
+    "title": "Kendrick Lamar Drops 'good kid, m.A.A.d city'",
+    "date": "2012-10-22",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Swimming Pools Drank",
+      "Compton Concept Album"
+    ],
+    "blurb": "Compton rapper Kendrick Lamar's cinematic major-label debut won instant acclaim and anchored modern West Coast hip-hop."
+  },
+  {
+    "id": "skyfall-james-bond-uk-premiere",
+    "title": "Skyfall Celebrates 50 Years of James Bond",
+    "date": "2012-10-23",
+    "category": "Pop Culture & Movies",
+    "difficulty": 4,
+    "coTrending": [
+      "Adele Theme Song",
+      "Javier Bardem Silva"
+    ],
+    "blurb": "Sam Mendes's moody Bond thriller premiered in London with Adele's soaring theme, cruising past one billion at the box office."
+  },
+  {
+    "id": "giants-sweep-detroit-world-series",
+    "title": "San Francisco Giants Sweep Tigers in World Series",
+    "date": "2012-10-28",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Pablo Sandoval MVP",
+      "Even Year Bullshit"
+    ],
+    "blurb": "Pablo Sandoval belted three Game 1 homers as San Francisco swept Detroit in four games for their second title in three seasons."
+  },
+  {
+    "id": "hurricane-sandy-east-coast-landfall",
+    "title": "Superstorm Sandy Slams the US East Coast",
+    "date": "2012-10-29",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": [
+      "Manhattan Subway Flooding",
+      "Jersey Shore Roller Coaster"
+    ],
+    "blurb": "A sprawling post-tropical storm submerged Lower Manhattan tunnels, darkened millions of homes, and swept a pier into the sea."
+  },
+  {
+    "id": "barack-obama-reelection-four-more-years",
+    "title": "Obama Wins Reelection With 'Four More Years' Photo",
+    "date": "2012-11-06",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Mitt Romney Concession",
+      "Most Retweeted Photo"
+    ],
+    "blurb": "A candid hug photo captioned 'Four more years' briefly became the most-retweeted message in history as Obama won a second term."
+  },
+  {
+    "id": "django-unchained-theaters",
+    "title": "Django Unchained Opens on Christmas Day",
+    "date": "2012-12-25",
+    "category": "Pop Culture & Movies",
+    "difficulty": 5,
+    "coTrending": [
+      "Jamie Foxx Christoph Waltz",
+      "Quentin Tarantino Western"
+    ],
+    "blurb": "Quentin Tarantino's revisionist western starred Jamie Foxx and Christoph Waltz, earning five Oscar nominations including Best Picture."
+  }
+]

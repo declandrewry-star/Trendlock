@@ -1,0 +1,482 @@
+[
+  {
+    "id": "vine-app-six-second-videos",
+    "title": "Twitter Launches Vine Six-Second Video App",
+    "date": "2013-01-24",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": [
+      "Looping Micro Videos",
+      "Do It for the Vine"
+    ],
+    "blurb": "Six-second looping clips sparked an explosion of rapid-fire comedy sketches and launched a generation of breakout internet stars."
+  },
+  {
+    "id": "harlem-shake-dance-craze",
+    "title": "Harlem Shake Video Craze Takes Over YouTube",
+    "date": "2013-01-30",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": [
+      "Baauer Bass Drop",
+      "Filthy Frank Original"
+    ],
+    "blurb": "One masked person dancing quietly before an entire room erupts in wild costumes to Baauer's beat flooded timelines worldwide."
+  },
+  {
+    "id": "house-of-cards-netflix-premiere",
+    "title": "Netflix Drops Full Season of House of Cards",
+    "date": "2013-02-01",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Binge-Watching Model",
+      "David Fincher Pilot"
+    ],
+    "blurb": "Releasing all 13 episodes at once changed television forever and ushered in the era of weekend-long streaming binges."
+  },
+  {
+    "id": "super-bowl-xlvii-blackout-bowl",
+    "title": "Ravens Edge 49ers in Blackout Super Bowl XLVII",
+    "date": "2013-02-03",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Superdome Power Outage",
+      "Oreo Dunk in the Dark"
+    ],
+    "blurb": "A 34-minute Superdome power outage stole the spotlight alongside Beyonce's halftime show and Oreo's viral 'Dunk in the Dark' tweet."
+  },
+  {
+    "id": "montana-zombie-apocalypse-eas-hack",
+    "title": "Hackers Broadcast Zombie Warning on Montana TV",
+    "date": "2013-02-11",
+    "category": "Memes & Internet",
+    "difficulty": 5,
+    "coTrending": [
+      "Emergency Alert Hijack",
+      "Dead Bodies Rising Alert"
+    ],
+    "blurb": "Pranksters breached television emergency alert systems in Montana and other states to warn viewers of dead bodies rising from graves."
+  },
+  {
+    "id": "chelyabinsk-meteor-dashcams",
+    "title": "Blinding Meteor Explodes Over Chelyabinsk",
+    "date": "2013-02-15",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Russian Dashcam Footage",
+      "Sonic Boom Windows"
+    ],
+    "blurb": "Dozens of Russian car dashcams captured a blazing fireball streaking across the morning sky before a shockwave shattered windows."
+  },
+  {
+    "id": "pope-benedict-xvi-resigns",
+    "title": "Pope Benedict XVI Resigns From Papacy",
+    "date": "2013-02-28",
+    "category": "News & Tech",
+    "difficulty": 4,
+    "coTrending": [
+      "First Resignation Since 1415",
+      "Castel Gandolfo Helicopter"
+    ],
+    "blurb": "Citing advanced age, Benedict XVI stepped down in a historic move unseen in nearly six centuries of Catholic Church history."
+  },
+  {
+    "id": "pope-francis-elected-vatican",
+    "title": "Pope Francis Elected in Vatican Conclave",
+    "date": "2013-03-13",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "White Smoke Chimneys",
+      "First Latin American Pope"
+    ],
+    "blurb": "White smoke billowed above the Sistine Chapel as Argentine Cardinal Jorge Mario Bergoglio emerged as Pope Francis."
+  },
+  {
+    "id": "bioshock-infinite-columbia-launch",
+    "title": "BioShock Infinite Launches in Floating Columbia",
+    "date": "2013-03-26",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Booker DeWitt Elizabeth",
+      "Sky-Hook Tears"
+    ],
+    "blurb": "Irrational Games traded underwater Rapture for a 1912 sky-city filled with multiverse twists and dynamic companion Elizabeth."
+  },
+  {
+    "id": "boston-marathon-bombing-finish",
+    "title": "Bombings Strike Boston Marathon Finish Line",
+    "date": "2013-04-15",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": [
+      "Boylston Street Tragedy",
+      "Boston Strong"
+    ],
+    "blurb": "Two pressure-cooker blasts near the finish line sparked a massive manhunt across Greater Boston and widespread #BostonStrong solidarity."
+  },
+  {
+    "id": "daft-punk-get-lucky-single",
+    "title": "Daft Punk Drops Summer Anthem 'Get Lucky'",
+    "date": "2013-04-19",
+    "category": "Pop Culture & Movies",
+    "difficulty": 1,
+    "coTrending": [
+      "Pharrell Nile Rodgers",
+      "Random Access Memories"
+    ],
+    "blurb": "Teased at Coachella before a surprise midnight release, the disco groove with Pharrell and Nile Rodgers dominated global airwaves."
+  },
+  {
+    "id": "cronut-pastry-nyc-craze",
+    "title": "Dominique Ansel's Cronut Sparks Dawn Lines",
+    "date": "2013-05-10",
+    "category": "Memes & Internet",
+    "difficulty": 4,
+    "coTrending": [
+      "Croissant Doughnut Hybrid",
+      "SoHo Bakery Scalp Market"
+    ],
+    "blurb": "A deep-fried croissant-doughnut hybrid triggered two-hour NYC sidewalk queues and an illicit secondary pastry market."
+  },
+  {
+    "id": "game-of-thrones-red-wedding",
+    "title": "Game of Thrones Shocks Fans With 'Red Wedding'",
+    "date": "2013-06-02",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Rains of Castamere",
+      "Book Readers Reaction Videos"
+    ],
+    "blurb": "Viewers filmed unsuspecting friends breaking down in horror during The Rains of Castamere, creating one of TV's biggest shock clips."
+  },
+  {
+    "id": "lorde-releases-royals-anthem",
+    "title": "Sixteen-Year-Old Lorde Releases 'Royals'",
+    "date": "2013-06-03",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "New Zealand SoundCloud Hit",
+      "Minimalist Pop Shift"
+    ],
+    "blurb": "New Zealand teen Ella Yelich-O'Connor stripped pop music back to snaps and basslines, cruising to a nine-week US Billboard reign."
+  },
+  {
+    "id": "edward-snowden-nsa-leaks",
+    "title": "Edward Snowden Exposes Secret NSA Programs",
+    "date": "2013-06-06",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "PRISM Surveillance Leaks",
+      "Glenn Greenwald Guardian"
+    ],
+    "blurb": "Classified NSA slides published by The Guardian and Washington Post revealed sweeping global metadata collection from Hong Kong."
+  },
+  {
+    "id": "the-last-of-us-ps3-launch",
+    "title": "The Last of Us Launches on PlayStation 3",
+    "date": "2013-06-14",
+    "category": "Sports & Gaming",
+    "difficulty": 1,
+    "coTrending": [
+      "Joel and Ellie",
+      "Cordyceps Clickers"
+    ],
+    "blurb": "Naughty Dog delivered a gut-wrenching post-pandemic survival story that earned universal acclaim as a narrative milestone."
+  },
+  {
+    "id": "miami-heat-game-7-spurs-finals",
+    "title": "Miami Heat Outlast Spurs in NBA Finals Game 7",
+    "date": "2013-06-20",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Ray Allen Game 6 Shot",
+      "Back-to-Back Championships"
+    ],
+    "blurb": "Two nights after Ray Allen's miraculous corner three saved Game 6, LeBron James poured in 37 points to repeat as champions."
+  },
+  {
+    "id": "blackhawks-17-seconds-stanley-cup",
+    "title": "Blackhawks Score Twice in 17 Seconds to Win Cup",
+    "date": "2013-06-24",
+    "category": "Sports & Gaming",
+    "difficulty": 4,
+    "coTrending": [
+      "Bickell Bolland Shocker",
+      "Boston Game 6 Collapse"
+    ],
+    "blurb": "Trailing late in Game 6 at TD Garden, Chicago stunned Boston with two goals 17 seconds apart to seize the Stanley Cup."
+  },
+  {
+    "id": "supreme-court-strikes-down-doma",
+    "title": "Supreme Court Strikes Down Key DOMA Provision",
+    "date": "2013-06-26",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "United States v. Windsor",
+      "Prop 8 Dismissal"
+    ],
+    "blurb": "In a landmark ruling alongside Prop 8, the Supreme Court granted federal recognition to legally married same-sex couples."
+  },
+  {
+    "id": "andy-murray-wins-wimbledon",
+    "title": "Andy Murray Ends 77-Year British Wimbledon Wait",
+    "date": "2013-07-07",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Novak Djokovic Final",
+      "Centre Court Roar"
+    ],
+    "blurb": "Andy Murray swept Novak Djokovic in straight sets on blistering Centre Court grass to become Britain's first men's champion since Fred Perry."
+  },
+  {
+    "id": "sharknado-syfy-twitter-frenzy",
+    "title": "Sharknado Unleashes Syfy Live-Tweet Frenzy",
+    "date": "2013-07-11",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Ian Ziering Chainsaw",
+      "Twitter B-Movie Event"
+    ],
+    "blurb": "An absurd TV movie about shark-filled tornadoes spawned 5,000 tweets per minute and birthed a cult franchise."
+  },
+  {
+    "id": "pacific-rim-kaiju-jaegers",
+    "title": "Pacific Rim Brings Giant Mechs to Theaters",
+    "date": "2013-07-12",
+    "category": "Pop Culture & Movies",
+    "difficulty": 4,
+    "coTrending": [
+      "Guillermo del Toro",
+      "Jaegers vs Kaiju"
+    ],
+    "blurb": "Guillermo del Toro unleashed towering robots battling sea monsters in a vibrant love letter to classic mecha and kaiju cinema."
+  },
+  {
+    "id": "black-lives-matter-hashtag-born",
+    "title": "#BlackLivesMatter Hashtag Sparks Global Movement",
+    "date": "2013-07-13",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Alicia Garza Post",
+      "Zimmerman Verdict Response"
+    ],
+    "blurb": "Following George Zimmerman's acquittal in Florida, organizers coined #BlackLivesMatter online, igniting a lasting civil rights movement."
+  },
+  {
+    "id": "the-conjuring-horror-hit",
+    "title": "The Conjuring Terrifies Summer Box Office",
+    "date": "2013-07-19",
+    "category": "Pop Culture & Movies",
+    "difficulty": 5,
+    "coTrending": [
+      "Ed and Lorraine Warren",
+      "Hide and Clap Game"
+    ],
+    "blurb": "James Wan's haunted farmhouse chiller stunned horror fans and kicked off one of Hollywood's highest-grossing cinematic universes."
+  },
+  {
+    "id": "miley-cyrus-vma-twerk-foam-finger",
+    "title": "Miley Cyrus VMA Performance Breaks Social Feeds",
+    "date": "2013-08-25",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Robin Thicke Foam Finger",
+      "306,000 Tweets Per Minute"
+    ],
+    "blurb": "Miley Cyrus's tongue-out foam-finger set with Robin Thicke eclipsed the VMAs, setting a peak Twitter chatter record."
+  },
+  {
+    "id": "ylvis-what-does-the-fox-say",
+    "title": "Ylvis Drops 'The Fox (What Does the Fox Say?)'",
+    "date": "2013-09-03",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": [
+      "Norwegian Comedy Brothers",
+      "Ring-Ding-Ding-Ding"
+    ],
+    "blurb": "Created to promote a Norwegian talk show, two brothers in animal costumes baffled and delighted YouTube with surreal woodland shrieks."
+  },
+  {
+    "id": "grand-theft-auto-v-launches",
+    "title": "Grand Theft Auto V Hits $800M on Day One",
+    "date": "2013-09-17",
+    "category": "Sports & Gaming",
+    "difficulty": 1,
+    "coTrending": [
+      "Los Santos Trio",
+      "Rockstar Open World"
+    ],
+    "blurb": "Michael, Franklin, and Trevor powered Rockstar Games to $800 million in first-day sales and an entertainment juggernaut spanning generations."
+  },
+  {
+    "id": "iphone-5s-touch-id-debut",
+    "title": "iPhone 5s Debuts Gold Finish and Touch ID",
+    "date": "2013-09-20",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Fingerprint Sensor",
+      "64-Bit A7 Chip"
+    ],
+    "blurb": "Apple packed fingerprint unlocking and a 64-bit desktop-class processor inside its champagne-gold flagship smartphone."
+  },
+  {
+    "id": "breaking-bad-series-finale-felina",
+    "title": "Breaking Bad Concludes With 'Felina' Finale",
+    "date": "2013-09-29",
+    "category": "Pop Culture & Movies",
+    "difficulty": 1,
+    "coTrending": [
+      "Walter White Baby Blue",
+      "AMC Ratings Record"
+    ],
+    "blurb": "More than 10 million viewers watched Heisenberg's last stand unfold to Badfinger's 'Baby Blue' in one of TV's most acclaimed finales."
+  },
+  {
+    "id": "gravity-scifi-thriller-theaters",
+    "title": "Alfonso Cuarón's Gravity Grips Audiences",
+    "date": "2013-10-04",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Sandra Bullock IMAX 3D",
+      "Kessler Syndrome Debris"
+    ],
+    "blurb": "Long unbroken zero-gravity shots left viewers breathless alongside Sandra Bullock drifting above Earth in IMAX 3D."
+  },
+  {
+    "id": "pokemon-x-and-y-worldwide",
+    "title": "Pokémon X and Y Launch Simultaneously Worldwide",
+    "date": "2013-10-12",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "3D Kalos Region",
+      "Mega Evolution Debut"
+    ],
+    "blurb": "Game Freak brought Pokémon into full 3D on Nintendo 3DS while shipping the mainline entries globally on the same day for the first time."
+  },
+  {
+    "id": "red-sox-world-series-fenway",
+    "title": "Red Sox Win World Series at Fenway Park",
+    "date": "2013-10-30",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "David Ortiz MVP",
+      "First Fenway Clincher Since 1918"
+    ],
+    "blurb": "Big Papi batted .688 as Boston beat St. Louis in Game 6, winning a championship inside Fenway Park for the first time in 95 years."
+  },
+  {
+    "id": "twitter-ipo-nyse-debut",
+    "title": "Twitter Goes Public in Blockbuster NYSE IPO",
+    "date": "2013-11-07",
+    "category": "News & Tech",
+    "difficulty": 4,
+    "coTrending": [
+      "TWTR Ticker Surge",
+      "140 Characters Wall Street"
+    ],
+    "blurb": "Twitter shares rocketed over 70 percent on opening day, valuing the microblogging network above $24 billion."
+  },
+  {
+    "id": "typhoon-haiyan-strikes-philippines",
+    "title": "Super Typhoon Haiyan Strikes the Philippines",
+    "date": "2013-11-08",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Tacloban Storm Surge",
+      "Yolanda Relief Effort"
+    ],
+    "blurb": "Packing fierce 195-mph sustained winds at landfall, Haiyan flattened coastal towns in Leyte and Samar in a catastrophic disaster."
+  },
+  {
+    "id": "batkid-saves-san-francisco",
+    "title": "Batkid Saves San Francisco Before Thousands",
+    "date": "2013-11-15",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Miles Scott Make-A-Wish",
+      "Gotham City Transformation"
+    ],
+    "blurb": "Thousands lined downtown streets while Make-A-Wish turned San Francisco into Gotham City so five-year-old Miles Scott could foil The Riddler."
+  },
+  {
+    "id": "playstation-4-north-america-launch",
+    "title": "Sony Launches PlayStation 4 in North America",
+    "date": "2013-11-15",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "$399 Price Announcement",
+      "Share Button Controller"
+    ],
+    "blurb": "Buoyed by an aggressive $399 price and used-game flexibility, Sony sold one million PS4 consoles in its first 24 hours."
+  },
+  {
+    "id": "selfie-oxford-word-of-the-year",
+    "title": "'Selfie' Named Oxford Dictionaries Word of the Year",
+    "date": "2013-11-18",
+    "category": "Memes & Internet",
+    "difficulty": 3,
+    "coTrending": [
+      "17,000% Usage Spike",
+      "Front-Facing Camera Boom"
+    ],
+    "blurb": "Following a 17,000-percent surge in social usage, Oxford Dictionaries crowned 'selfie' the linguistic symbol of front-camera culture."
+  },
+  {
+    "id": "disney-frozen-us-theaters",
+    "title": "Disney's 'Frozen' Enchants US Theaters",
+    "date": "2013-11-22",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Let It Go Phenomenon",
+      "Elsa and Olaf"
+    ],
+    "blurb": "Idina Menzel's showstopping 'Let It Go' powered Disney's musical hit to become the highest-grossing animated film of its era."
+  },
+  {
+    "id": "dogecoin-shiba-inu-crypto-launch",
+    "title": "Joke Cryptocurrency Dogecoin Goes Live",
+    "date": "2013-12-06",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Such Crypto Very Coin",
+      "Billy Markus Jackson Palmer"
+    ],
+    "blurb": "Inspired by the Comic Sans Doge meme, two engineers spun up a lighthearted coin that unexpectedly built a passionate tipping community."
+  },
+  {
+    "id": "wolf-of-wall-street-christmas",
+    "title": "The Wolf of Wall Street Premieres Wide",
+    "date": "2013-12-25",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "DiCaprio Scorsese Chest Thump",
+      "Jordan Belfort Excess"
+    ],
+    "blurb": "Leonardo DiCaprio and Martin Scorsese unleashed three hours of high-octane excess that became an instant staple of quote culture."
+  }
+]

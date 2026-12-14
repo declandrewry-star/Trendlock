@@ -1,0 +1,497 @@
+import { Crown, Lightbulb, Sparkles } from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
+import type { RoundProgress, TrendEntry } from '../types/game';
+import { parseUTCDate } from '../utils/date';
+import {
+  getMonthMissCallout,
+  getPotentialDayScore,
+  getPotentialMonthScore,
+  getPotentialYearScore,
+  getYearMissCallout,
+  MAX_MONTH_TRIES,
+  MAX_YEAR_TRIES,
+  scoreDayGuess,
+  scoreMonthGuess,
+  scoreYearGuess,
+} from '../utils/scoring';
+import { soundEngine } from '../utils/sound';
+import { DateTumbler } from './DateTumbler';
+import { DayCalendar } from './DayCalendar';
+import { MonthGrid } from './MonthGrid';
+import { RoundSummary } from './RoundSummary';
+import { YearGrid } from './YearGrid';
+
+interface GameBoardProps {
+  trend: TrendEntry;
+  round: RoundProgress;
+  totalRounds: number; // 5 for gauntlet, 1 for unlimited
+  gauntletScore: number;
+  labelPrefix?: string; // e.g., "Round 1 of 5" or "Trend #12"
+  showTutorialTip: boolean;
+  ctaLabel: string;
+  onUpdateRound: (updatedRound: RoundProgress, justCompleted: boolean) => void;
+  onAdvanceNext: () => void;
+}
+
+export function GameBoard({
+  trend,
+  round,
+  totalRounds,
+  gauntletScore,
+  labelPrefix,
+  showTutorialTip,
+  ctaLabel,
+  onUpdateRound,
+  onAdvanceNext,
+}: GameBoardProps) {
+  const [feedbackBanner, setFeedbackBanner] = useState<{
+    text: string;
+    tone: 'mint' | 'amber' | 'coral';
+  } | null>(null);
+  const [isTransitioning, setIsTransitioning] = useState(false);
+  const timerRef = useRef<number | null>(null);
+
+  const { year: targetYear, month: targetMonth, day: targetDay } = parseUTCDate(trend.date);
+
+  useEffect(() => {
+    setFeedbackBanner(null);
+    setIsTransitioning(false);
+    return () => {
+      if (timerRef.current) window.clearTimeout(timerRef.current);
+    };
+  }, [trend.id, round.roundIndex]);
+
+  const triesInfo = (() => {
+    if (round.stage === 'year') {
+      const left = Math.max(0, MAX_YEAR_TRIES - round.yearGuesses.length);
+      return {
+        total: MAX_YEAR_TRIES,
+        left,
+        potential: getPotentialYearScore(round.yearGuesses.length, round.isBoss),
+      };
+    }
+    if (round.stage === 'month') {
+      const left = Math.max(0, MAX_MONTH_TRIES - round.monthGuesses.length);
+      return {
+        total: MAX_MONTH_TRIES,
+        left,
+        potential: getPotentialMonthScore(round.monthGuesses.length, round.isBoss),
+      };
+    }
+    if (round.stage === 'day') {
+      return {
+        total: 1,
+        left: 1,
+        potential: getPotentialDayScore(round.isBoss),
+      };
+    }
+    return { total: 0, left: 0, potential: 0 };
+  })();
+
+  const coachTip = (() => {
+    if (!showTutorialTip) return null;
+    if (round.stage === 'year') {
+      return 'Tap the year you think this went viral — arrows will guide you if you miss.';
+    }
+    if (round.stage === 'month') {
+      return 'Now pick the month! Miss once to reveal what else was trending that week.';
+    }
+    if (round.stage === 'day') {
+      return 'Final lock: tap the exact day on the calendar. Closer = more points!';
+    }
+    return null;
+  })();
+
+  function scheduleStageTransition(nextRoundState: RoundProgress) {
+    setIsTransitioning(true);
+    if (timerRef.current) window.clearTimeout(timerRef.current);
+    timerRef.current = window.setTimeout(() => {
+      onUpdateRound(nextRoundState, false);
+      setFeedbackBanner(null);
+      setIsTransitioning(false);
+    }, 450);
+  }
+
+  function handleYearGuess(guessYear: number) {
+    if (isTransitioning || round.stage !== 'year') return;
+    soundEngine.playTap();
+
+    const nextGuesses = [...round.yearGuesses, guessYear];
+    const attemptNumber = nextGuesses.length;
+    const res = scoreYearGuess(guessYear, targetYear, attemptNumber, round.isBoss);
+
+    if (res.correct) {
+      soundEngine.playLock(res.tone ?? 'mint');
+      setFeedbackBanner({
+        text: `🔓 Year Locked: ${targetYear} (+${res.score} pts)`,
+        tone: res.tone === 'amber' ? 'amber' : 'mint',
+      });
+      const updated: RoundProgress = {
+        ...round,
+        yearGuesses: nextGuesses,
+        yearLocked: targetYear,
+        yearScore: res.score,
+        yearTone: res.tone,
+        yearDirectionHint: null,
+        stage: 'month',
+      };
+      // Update immediately with guesses, then unlock Month after brief snap
+      onUpdateRound({ ...updated, stage: 'year' }, false);
+      scheduleStageTransition(updated);
+      return;
+    }
+
+    // Wrong year guess
+    const newMin =
+      res.direction === 'later'
+        ? Math.max(round.minValidYear, guessYear + 1)
+        : round.minValidYear;
+    const newMax =
+      res.direction === 'earlier'
+        ? Math.min(round.maxValidYear, guessYear - 1)
+        : round.maxValidYear;
+
+    if (attemptNumber >= MAX_YEAR_TRIES) {
+      soundEngine.playLock('coral');
+      setFeedbackBanner({
+        text: `Year revealed: ${targetYear} (+0 pts)`,
+        tone: 'coral',
+      });
+      const updated: RoundProgress = {
+        ...round,
+        yearGuesses: nextGuesses,
+        yearLocked: targetYear,
+        yearScore: 0,
+        yearTone: 'coral',
+        yearDirectionHint: res.direction,
+        minValidYear: newMin,
+        maxValidYear: newMax,
+        stage: 'month',
+      };
+      onUpdateRound({ ...updated, stage: 'year' }, false);
+      scheduleStageTransition(updated);
+      return;
+    }
+
+    if (res.nearMiss) soundEngine.playNearMiss();
+    else soundEngine.playMiss();
+
+    setFeedbackBanner({
+      text: getYearMissCallout(res.yearsOff, res.direction!),
+      tone: res.nearMiss ? 'amber' : 'coral',
+    });
+
+    onUpdateRound(
+      {
+        ...round,
+        yearGuesses: nextGuesses,
+        yearDirectionHint: res.direction,
+        minValidYear: newMin,
+        maxValidYear: newMax,
+      },
+      false
+    );
+  }
+
+  function handleMonthGuess(guessMonth: number) {
+    if (isTransitioning || round.stage !== 'month') return;
+    soundEngine.playTap();
+
+    const nextGuesses = [...round.monthGuesses, guessMonth];
+    const attemptNumber = nextGuesses.length;
+    const res = scoreMonthGuess(guessMonth, targetMonth, attemptNumber, round.isBoss);
+
+    if (res.correct) {
+      soundEngine.playLock(res.tone ?? 'mint');
+      setFeedbackBanner({
+        text: `🔓 Month Locked (+${res.score} pts)`,
+        tone: res.tone === 'amber' ? 'amber' : 'mint',
+      });
+      const updated: RoundProgress = {
+        ...round,
+        monthGuesses: nextGuesses,
+        monthLocked: targetMonth,
+        monthScore: res.score,
+        monthTone: res.tone,
+        monthDirectionHint: null,
+        stage: 'day',
+      };
+      onUpdateRound({ ...updated, stage: 'month' }, false);
+      scheduleStageTransition(updated);
+      return;
+    }
+
+    const newMin =
+      res.direction === 'later'
+        ? Math.max(round.minValidMonth, guessMonth + 1)
+        : round.minValidMonth;
+    const newMax =
+      res.direction === 'earlier'
+        ? Math.min(round.maxValidMonth, guessMonth - 1)
+        : round.maxValidMonth;
+
+    if (attemptNumber >= MAX_MONTH_TRIES) {
+      soundEngine.playLock('coral');
+      setFeedbackBanner({
+        text: `Month revealed (+0 pts)`,
+        tone: 'coral',
+      });
+      const updated: RoundProgress = {
+        ...round,
+        monthGuesses: nextGuesses,
+        monthLocked: targetMonth,
+        monthScore: 0,
+        monthTone: 'coral',
+        monthDirectionHint: res.direction,
+        minValidMonth: newMin,
+        maxValidMonth: newMax,
+        coTrendingRevealed: true,
+        stage: 'day',
+      };
+      onUpdateRound({ ...updated, stage: 'month' }, false);
+      scheduleStageTransition(updated);
+      return;
+    }
+
+    if (res.nearMiss) soundEngine.playNearMiss();
+    else soundEngine.playMiss();
+
+    setFeedbackBanner({
+      text: getMonthMissCallout(res.monthsOff, res.direction!),
+      tone: res.nearMiss ? 'amber' : 'coral',
+    });
+
+    onUpdateRound(
+      {
+        ...round,
+        monthGuesses: nextGuesses,
+        monthDirectionHint: res.direction,
+        minValidMonth: newMin,
+        maxValidMonth: newMax,
+        coTrendingRevealed: true,
+      },
+      false
+    );
+  }
+
+  function handleDayGuess(guessDay: number) {
+    if (isTransitioning || round.stage !== 'day') return;
+    const res = scoreDayGuess(guessDay, targetDay, round.isBoss);
+    soundEngine.playLock(res.tone);
+
+    const totalRoundScore = round.yearScore + round.monthScore + res.score;
+    const completedRound: RoundProgress = {
+      ...round,
+      dayGuess: guessDay,
+      dayScore: res.score,
+      dayTone: res.tone,
+      daysOff: res.daysOff,
+      totalRoundScore,
+      coTrendingRevealed: true,
+      completed: true,
+      stage: 'round_summary',
+    };
+    onUpdateRound(completedRound, true);
+  }
+
+  const cardClass = round.isBoss ? 'vault-card-boss' : 'vault-card';
+
+  return (
+    <section className="space-y-3" aria-live="polite">
+      {/* Top Progress + Live Score Row */}
+      {totalRounds > 1 && (
+        <div className="flex items-center justify-between gap-3 px-0.5">
+          <div className="flex items-center gap-1.5 flex-1" aria-label="Round progress">
+            {Array.from({ length: totalRounds }, (_, idx) => {
+              const isCurrent = idx === round.roundIndex;
+              const isPast = idx < round.roundIndex || (isCurrent && round.completed);
+              const isBossBar = idx === 4;
+              return (
+                <div
+                  key={idx}
+                  className={`h-2 flex-1 rounded-full transition-all ${
+                    isPast
+                      ? isBossBar
+                        ? 'bg-[#FFB020]'
+                        : 'bg-[#2EE59D]'
+                      : isCurrent
+                      ? isBossBar
+                        ? 'bg-[#FFB020]/55 ring-1 ring-[#FFB020]'
+                        : 'bg-[#2EE59D]/55 ring-1 ring-[#2EE59D]'
+                      : 'bg-white/[0.08]'
+                  }`}
+                />
+              );
+            })}
+          </div>
+          <div className="font-mono-num text-xs font-bold text-[#F4F7FB] shrink-0">
+            Score: <span className="text-[#2EE59D]">{gauntletScore.toLocaleString()}</span>
+          </div>
+        </div>
+      )}
+
+      {/* Main Vault Puzzle Card */}
+      <div className={`${cardClass} rounded-2xl p-3.5 sm:p-5 space-y-3.5`}>
+        {/* Breadcrumb Row */}
+        <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+          <div className="flex items-center gap-2">
+            {round.isBoss ? (
+              <span className="inline-flex items-center gap-1 font-mono-num font-bold text-[11px] px-2.5 py-1 rounded-full bg-[#FFB020]/15 text-[#FFB020] border border-[#FFB020]/35">
+                <Crown className="w-3.5 h-3.5" />
+                BOSS ROUND
+              </span>
+            ) : (
+              <span className="font-mono-num font-semibold text-[#F4F7FB]">
+                {labelPrefix ?? `Round ${round.roundIndex + 1} of ${totalRounds}`}
+              </span>
+            )}
+            <span className="text-[11px] px-2 py-0.5 rounded-md bg-white/[0.05] text-[#8E99B0] border border-white/[0.07]">
+              {trend.category}
+            </span>
+          </div>
+
+          {round.stage !== 'round_summary' && (
+            <div className="flex items-center gap-2.5 font-mono-num">
+              <div className="flex items-center gap-1 text-[#8E99B0]" title="Tries remaining in current stage">
+                <span className="text-[11px] hidden sm:inline">Tries:</span>
+                <span className="flex items-center gap-1" aria-label={`${triesInfo.left} tries remaining`}>
+                  {Array.from({ length: triesInfo.total }, (_, i) => (
+                    <span
+                      key={i}
+                      className={`w-2 h-2 rounded-full ${
+                        i < triesInfo.left ? 'bg-[#2EE59D]' : 'bg-white/15'
+                      }`}
+                    />
+                  ))}
+                </span>
+              </div>
+              <span className="text-[11px] font-semibold px-2 py-0.5 rounded-md bg-[#2EE59D]/12 text-[#2EE59D] border border-[#2EE59D]/25">
+                Up to +{triesInfo.potential} pts
+              </span>
+            </div>
+          )}
+        </div>
+
+        {/* Trend Title */}
+        <h1 className="font-display font-bold text-xl sm:text-2xl leading-tight text-[#F4F7FB] text-center px-1">
+          {trend.title}
+        </h1>
+
+        {/* Signature 3-Tumbler Date Lock */}
+        <DateTumbler
+          stage={round.stage}
+          yearLocked={round.yearLocked}
+          yearTone={round.yearTone}
+          monthLocked={round.monthLocked}
+          monthTone={round.monthTone}
+          dayDisplay={round.completed ? targetDay : round.dayGuess}
+          dayTone={round.dayTone}
+        />
+
+        {/* First-Time Coach Banner (Round 1 only) */}
+        {coachTip && (
+          <div className="flex items-start gap-2 rounded-xl bg-[#2EE59D]/10 border border-[#2EE59D]/25 px-3 py-2 text-xs text-[#F4F7FB]/95">
+            <Lightbulb className="w-4 h-4 text-[#2EE59D] shrink-0 mt-0.5" />
+            <span>{coachTip}</span>
+          </div>
+        )}
+
+        {/* Active Guess Feedback Pill */}
+        {feedbackBanner && (
+          <div
+            className={`text-center font-mono-num text-xs sm:text-sm font-bold px-3 py-2 rounded-xl border ${
+              feedbackBanner.tone === 'mint'
+                ? 'bg-[#2EE59D]/15 border-[#2EE59D]/40 text-[#2EE59D]'
+                : feedbackBanner.tone === 'amber'
+                ? 'bg-[#FFB020]/15 border-[#FFB020]/40 text-[#FFB020]'
+                : 'bg-[#FF4D6D]/15 border-[#FF4D6D]/40 text-[#FF4D6D]'
+            }`}
+          >
+            {feedbackBanner.text}
+          </div>
+        )}
+
+        {/* Stage Active Input */}
+        {round.stage === 'year' && (
+          <YearGrid
+            targetYear={targetYear}
+            guesses={round.yearGuesses}
+            minValidYear={round.minValidYear}
+            maxValidYear={round.maxValidYear}
+            disabled={isTransitioning}
+            onSelectYear={handleYearGuess}
+          />
+        )}
+
+        {round.stage === 'month' && (
+          <MonthGrid
+            targetMonth={targetMonth}
+            guesses={round.monthGuesses}
+            minValidMonth={round.minValidMonth}
+            maxValidMonth={round.maxValidMonth}
+            coTrendingRevealed={round.coTrendingRevealed}
+            coTrending={trend.coTrending}
+            disabled={isTransitioning}
+            onSelectMonth={handleMonthGuess}
+          />
+        )}
+
+        {round.stage === 'day' && (
+          <div className="space-y-3">
+            {round.coTrendingRevealed && (
+              <div
+                className="rounded-xl bg-[#FFB020]/10 border border-[#FFB020]/30 p-3"
+                role="region"
+                aria-label="Co-Trending Bonus Clue"
+              >
+                <div className="flex items-center gap-1.5 text-xs font-semibold text-[#FFB020] uppercase tracking-wider mb-1.5">
+                  <Sparkles className="w-3.5 h-3.5" />
+                  <span>Co-Trending That Same Week</span>
+                </div>
+                <div className="flex flex-wrap gap-2">
+                  {trend.coTrending.map((topic) => (
+                    <span
+                      key={topic}
+                      className="text-xs sm:text-sm font-medium px-2.5 py-1 rounded-lg bg-[#090B10]/70 border border-[#FFB020]/25 text-[#F4F7FB]"
+                    >
+                      {topic}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            )}
+            <DayCalendar
+              year={targetYear}
+              month={targetMonth}
+              targetDay={targetDay}
+              dayGuess={round.dayGuess}
+              revealed={round.completed}
+              disabled={isTransitioning}
+              onSelectDay={handleDayGuess}
+            />
+          </div>
+        )}
+
+        {round.stage === 'round_summary' && (
+          <div className="space-y-3">
+            <DayCalendar
+              year={targetYear}
+              month={targetMonth}
+              targetDay={targetDay}
+              dayGuess={round.dayGuess}
+              revealed={true}
+              disabled={true}
+              onSelectDay={() => {}}
+            />
+            <RoundSummary
+              trend={trend}
+              round={round}
+              ctaLabel={ctaLabel}
+              onNext={onAdvanceNext}
+            />
+          </div>
+        )}
+      </div>
+    </section>
+  );
+}

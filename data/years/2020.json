@@ -1,0 +1,482 @@
+[
+  {
+    "id": "2020-01-26-kobe-bryant-helicopter-tragedy",
+    "title": "Basketball Legend Kobe Bryant Dies in Crash",
+    "date": "2020-01-26",
+    "category": "Sports & Gaming",
+    "difficulty": 1,
+    "coTrending": [
+      "Grammys Billie Sweep",
+      "Calabasas Fog Memorial"
+    ],
+    "blurb": "Sports arenas and timelines fell silent in grief after the Lakers icon and daughter Gianna perished in Calabasas."
+  },
+  {
+    "id": "2020-01-31-uk-officially-leaves-european-union",
+    "title": "United Kingdom Formally Exits European Union",
+    "date": "2020-01-31",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "WHO Health Emergency",
+      "Super Bowl Miami"
+    ],
+    "blurb": "At 11 PM GMT, Big Ben fell silent as Britain ended 47 years of EU membership after years of political deadlock."
+  },
+  {
+    "id": "2020-02-02-super-bowl-liv-chiefs-jlo-shakira",
+    "title": "Chiefs Win Super Bowl LIV & JLo–Shakira Show",
+    "date": "2020-02-02",
+    "category": "Sports & Gaming",
+    "difficulty": 1,
+    "coTrending": [
+      "Shakira Tongue Meme",
+      "Patrick Mahomes Comeback"
+    ],
+    "blurb": "Kansas City rallied late to win its first title in fifty years after Shakira and Jennifer Lopez lit up Miami's halftime."
+  },
+  {
+    "id": "2020-02-09-parasite-sweeps-academy-awards",
+    "title": "Parasite Wins Historic Best Picture Oscar",
+    "date": "2020-02-09",
+    "category": "Pop Culture & Movies",
+    "difficulty": 1,
+    "coTrending": [
+      "Bong Joon Ho",
+      "Sonic Movie Week"
+    ],
+    "blurb": "Bong Joon Ho's masterpiece became the first non-English-language film ever to win Best Picture at the Oscars."
+  },
+  {
+    "id": "2020-09-20-schitts-creek-sweeps-emmy-awards",
+    "title": "Schitt's Creek Pulls Historic Emmys Comedy Sweep",
+    "date": "2020-09-20",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Among Us Boom",
+      "Virtual Zoom Speeches"
+    ],
+    "blurb": "In a virtual ceremony beamed to actors' homes, the Rose family swept all seven major comedy Emmys in one night."
+  },
+  {
+    "id": "2020-12-25-bridgerton-regency-netflix-phenomenon",
+    "title": "Bridgerton Regency Romance Captivates Netflix",
+    "date": "2020-12-25",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Christmas Streaming",
+      "Wonder Woman Sequel"
+    ],
+    "blurb": "String-quartet pop covers and Lady Whistledown gossip turned Shondaland's period drama into a record holiday binge."
+  },
+  {
+    "id": "2020-03-11-who-declares-global-pandemic-nba-halts",
+    "title": "WHO Declares Pandemic & NBA Suspends Season",
+    "date": "2020-03-11",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": [
+      "Tom Hanks Diagnosis",
+      "Toilet Paper Rush"
+    ],
+    "blurb": "Within hours, WHO called a global pandemic, Tom Hanks revealed his illness, and the NBA halted play indefinitely."
+  },
+  {
+    "id": "2020-03-13-bored-in-the-house-lockdown-anthem",
+    "title": "\"Bored in the House\" Becomes Quarantine Anthem",
+    "date": "2020-03-13",
+    "category": "Memes & Internet",
+    "difficulty": 3,
+    "coTrending": [
+      "Zoom Calls Surge",
+      "Grocery Shelves Empty"
+    ],
+    "blurb": "Curtis Roach's looping 15-second TikTok rap captured the collective cabin fever of millions entering lockdown."
+  },
+  {
+    "id": "2020-03-20-animal-crossing-new-horizons-tiger-king",
+    "title": "Animal Crossing: New Horizons & Tiger King Drop",
+    "date": "2020-03-20",
+    "category": "Sports & Gaming",
+    "difficulty": 1,
+    "coTrending": [
+      "Joe Exotic Memes",
+      "Doom Eternal Release"
+    ],
+    "blurb": "Locked inside, millions escaped simultaneously to Tom Nook's cozy island paradise and Carole Baskin conspiracy theories."
+  },
+  {
+    "id": "2020-03-20-doom-eternal-launches-same-day-isabelle",
+    "title": "DOOM Eternal & Isabelle Crossover Launches",
+    "date": "2020-03-20",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Tom Nook Memes",
+      "Carole Baskin Theories"
+    ],
+    "blurb": "Sharing an identical release Friday spawned wholesome fan art pairing Doom Slayer with gentle Shih Tzu secretary Isabelle."
+  },
+  {
+    "id": "2020-03-24-tokyo-olympics-officially-postponed",
+    "title": "IOC & Japan Postpone Tokyo Summer Olympics",
+    "date": "2020-03-24",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Tiger King Binge",
+      "Sourdough Starter Craze"
+    ],
+    "blurb": "For the first time in peacetime history, the Olympic Games were delayed by an entire year due to COVID-19."
+  },
+  {
+    "id": "2020-04-04-dalgona-whipped-coffee-tiktok-craze",
+    "title": "Whipped Dalgona Coffee Sweeps Quarantine Kitchens",
+    "date": "2020-04-04",
+    "category": "Memes & Internet",
+    "difficulty": 4,
+    "coTrending": [
+      "Tiger King Peak",
+      "Zoom Backgrounds"
+    ],
+    "blurb": "Arm-numbing whisking videos turned instant coffee, sugar, and hot water into fluffy amber foam over iced milk."
+  },
+  {
+    "id": "2020-04-06-quibi-mobile-streaming-launches",
+    "title": "Quibi Launches With $1.75B & Bite-Sized Shows",
+    "date": "2020-04-06",
+    "category": "News & Tech",
+    "difficulty": 4,
+    "coTrending": [
+      "Stay at Home",
+      "Dalgona Whisking"
+    ],
+    "blurb": "Built for smartphone commuters who suddenly stopped commuting, the costly ten-minute streamer folded within six months."
+  },
+  {
+    "id": "2020-04-07-megan-thee-stallion-savage-challenge",
+    "title": "TikTok Explodes With \"Savage\" Dance Challenge",
+    "date": "2020-04-07",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Classy Bougie Ratchet",
+      "Keara Wilson Choreo"
+    ],
+    "blurb": "Keara Wilson's crisp choreography to Megan Thee Stallion's track took over living rooms and earned a Beyoncé remix."
+  },
+  {
+    "id": "2020-04-19-espn-the-last-dance-jordan-doc",
+    "title": "The Last Dance Chronicles Michael Jordan's Bulls",
+    "date": "2020-04-19",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Took It Personally",
+      "Live Sports Drought"
+    ],
+    "blurb": "Starved of live sports, millions tuned in every Sunday night and turned Jordan's side-eye into \"and I took that personally.\""
+  },
+  {
+    "id": "2020-04-30-zoom-hits-300-million-daily-participants",
+    "title": "Zoom Hits 300 Million Daily Meeting Users",
+    "date": "2020-04-30",
+    "category": "News & Tech",
+    "difficulty": 4,
+    "coTrending": [
+      "Youre On Mute",
+      "Last Dance Episodes"
+    ],
+    "blurb": "Classrooms, happy hours, and boardrooms migrated onto grid screens, turning \"you're on mute\" into the phrase of the year."
+  },
+  {
+    "id": "2020-05-25-george-floyd-killing-sparks-global-protests",
+    "title": "Killing of George Floyd Sparks Global Protests",
+    "date": "2020-05-25",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": [
+      "Blackout Tuesday",
+      "SpaceX Launch Week"
+    ],
+    "blurb": "Bystander video from Minneapolis triggered historic demonstrations for racial justice across all fifty states and worldwide."
+  },
+  {
+    "id": "2020-05-30-spacex-crew-dragon-demo-2-launch",
+    "title": "SpaceX Launches First Crew Dragon Astronauts",
+    "date": "2020-05-30",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Hurley and Behnken",
+      "Nationwide Curfews"
+    ],
+    "blurb": "NASA astronauts lifted off from Cape Canaveral aboard a private spacecraft, ending a nine-year US launch gap."
+  },
+  {
+    "id": "2020-06-19-the-last-of-us-part-ii-launch",
+    "title": "The Last of Us Part II Ignites Intense Debate",
+    "date": "2020-06-19",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Juneteenth Celebrations",
+      "TikTok Tulsa Rally"
+    ],
+    "blurb": "Naughty Dog's emotionally brutal PS4 sequel broke sales records while sparking passionate discussions over its bold plot."
+  },
+  {
+    "id": "2020-07-03-hamilton-film-streams-on-disney-plus",
+    "title": "Hamilton Original Cast Film Streams on Disney+",
+    "date": "2020-07-03",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Independence Day Weekend",
+      "Cake Hyperrealism"
+    ],
+    "blurb": "Disney bumped its theatrical stage capture up by a year, turning Fourth of July weekend into a living-room Broadway singalong."
+  },
+  {
+    "id": "2020-07-10-everything-is-cake-hyperrealistic-bakes",
+    "title": "\"Everything Is Cake\" Illusion Clips Break Brains",
+    "date": "2020-07-10",
+    "category": "Memes & Internet",
+    "difficulty": 3,
+    "coTrending": [
+      "Hamilton Singalongs",
+      "Goya Beans Debate"
+    ],
+    "blurb": "Videos slicing open shoes, toilet paper, and potted plants to reveal fondant sponge sparked paranoid cake skepticism."
+  },
+  {
+    "id": "2020-07-24-taylor-swift-surprise-album-folklore",
+    "title": "Taylor Swift Surprise-Drops Quarantine Album folklore",
+    "date": "2020-07-24",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Cardigan Music Video",
+      "MLB Opening Weekend"
+    ],
+    "blurb": "Announced with just sixteen hours' notice, Swift's indie-folk pivot with Aaron Dessner captivated quarantine listeners."
+  },
+  {
+    "id": "2020-07-30-nasa-perseverance-rover-lifts-off-mars",
+    "title": "NASA Launches Perseverance & Ingenuity to Mars",
+    "date": "2020-07-30",
+    "category": "News & Tech",
+    "difficulty": 5,
+    "coTrending": [
+      "Folklore Chart Debut",
+      "Big Tech Hearing"
+    ],
+    "blurb": "An Atlas V rocket sent a car-sized rover and the first Mars helicopter soaring toward Jezero Crater."
+  },
+  {
+    "id": "2020-08-04-beirut-port-ammonium-nitrate-blast",
+    "title": "Massive Port Explosion Devastates Beirut",
+    "date": "2020-08-04",
+    "category": "News & Tech",
+    "difficulty": 5,
+    "coTrending": [
+      "Fall Guys Launch",
+      "Shockwave Videos"
+    ],
+    "blurb": "2,750 tonnes of stored ammonium nitrate detonated in Lebanon's capital, sending a terrifying shockwave across the city."
+  },
+  {
+    "id": "2020-08-04-fall-guys-jellybean-battle-royale",
+    "title": "Fall Guys Jellybean Chaos Dominates Twitch",
+    "date": "2020-08-04",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Beirut Relief Efforts",
+      "WAP Release Countdown"
+    ],
+    "blurb": "Clumsy pastel jellybeans tumbling down slime obstacle courses turned Devolver Digital's party game into an instant sensation."
+  },
+  {
+    "id": "2020-08-07-cardi-b-megan-thee-stallion-wap-drops",
+    "title": "Cardi B & Megan Thee Stallion Drop \"WAP\"",
+    "date": "2020-08-07",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Macaroni in Pot",
+      "Kylie Cameo Debate"
+    ],
+    "blurb": "No-holds-barred lyrics and a pastel mansion video fueled massive streaming records and viral cultural commentary."
+  },
+  {
+    "id": "2020-08-26-christopher-nolan-tenet-opens-theaters",
+    "title": "Christopher Nolan's Tenet Reopens Cinemas",
+    "date": "2020-08-26",
+    "category": "Pop Culture & Movies",
+    "difficulty": 4,
+    "coTrending": [
+      "Chadwick Boseman Tributes",
+      "NBA Bubble Boycott"
+    ],
+    "blurb": "Time-inverted action and famously booming sound mixing tested audiences returning cautiously to darkened theaters."
+  },
+  {
+    "id": "2020-04-28-coffin-dance-astronomia-lockdown-meme",
+    "title": "Ghanaian Pallbearers \"Coffin Dance\" Sweeps Feeds",
+    "date": "2020-04-28",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Last Dance Clips",
+      "Quarantine Haircuts"
+    ],
+    "blurb": "Dressed in sharp suits dancing to EDM track Astronomia, Ghana's cheerful pallbearers starred in endless fail edits."
+  },
+  {
+    "id": "2020-09-21-among-us-sus-crewmate-boom-peaks",
+    "title": "Among Us \"Red Is Sus\" Fever Peaks Globally",
+    "date": "2020-09-21",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": [
+      "Emergency Meeting Meme",
+      "Fleetwood Mac Skateboard"
+    ],
+    "blurb": "A two-year-old four-developer space deduction game exploded past 100 million downloads via Twitch lobbies."
+  },
+  {
+    "id": "2020-09-25-doggface-fleetwood-mac-dreams-skateboard",
+    "title": "Cranberry Juice Skateboarder Revives \"Dreams\"",
+    "date": "2020-09-25",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Ocean Spray Gift",
+      "Mick Fleetwood Recreates"
+    ],
+    "blurb": "Nathan Apodaca coasting down an Idaho highway sipping Ocean Spray sent Fleetwood Mac's 1977 hit rocketing back up the charts."
+  },
+  {
+    "id": "2020-10-11-lakers-win-nba-bubble-championship",
+    "title": "LeBron & Lakers Win Orlando Bubble NBA Title",
+    "date": "2020-10-11",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Jimmy Butler Exhausted",
+      "Mamba Jersey Tributes"
+    ],
+    "blurb": "Isolated inside Disney World for three months, Los Angeles defeated Miami in six games to tie Boston's 17 titles."
+  },
+  {
+    "id": "2020-10-23-the-queens-gambit-chess-boom-netflix",
+    "title": "The Queen's Gambit Sparks Global Chess Boom",
+    "date": "2020-10-23",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Chessboard Sales Spike",
+      "Borat Subsequent Moviefilm"
+    ],
+    "blurb": "Anya Taylor-Joy's sixties prodigy drama drove record Chess.com signups and cleared wooden chess sets off shelves."
+  },
+  {
+    "id": "2020-01-15-tiktok-renegade-dance-craze-peaks",
+    "title": "TikTok \"Renegade\" Dance Sweeps Every For You Page",
+    "date": "2020-01-15",
+    "category": "Memes & Internet",
+    "difficulty": 3,
+    "coTrending": [
+      "Oscar Nominations Out",
+      "Impeachment Trial Prep"
+    ],
+    "blurb": "Created by 14-year-old Jalaiah Harmon, the rapid-fire arm-and-hip sequence became TikTok's defining choreography."
+  },
+  {
+    "id": "2020-11-03-us-election-vote-count-memes-steve-kornacki",
+    "title": "US Presidential Vote Marathon & Khaki Map Guy",
+    "date": "2020-11-03",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Nevada Counting Memes",
+      "Four Seasons Landscaping"
+    ],
+    "blurb": "Exhausted viewers glued to county-by-county tallies turned MSNBC's Steve Kornacki into an unlikely khaki-clad folk hero."
+  },
+  {
+    "id": "2020-11-07-four-seasons-total-landscaping-press",
+    "title": "Four Seasons Total Landscaping Press Conference",
+    "date": "2020-11-07",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": [
+      "Biden Race Call",
+      "Philadelphia Parking Lot"
+    ],
+    "blurb": "Political history took an unforgettable detour into a Philadelphia strip mall wedged between a crematorium and an adult bookshop."
+  },
+  {
+    "id": "2020-11-10-xbox-series-x-and-apple-m1-reveal",
+    "title": "Xbox Series X Launches Same Day as Apple M1",
+    "date": "2020-11-10",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Next Gen Preorders",
+      "PS5 Launch Countdown"
+    ],
+    "blurb": "Microsoft ushered in 4K console gaming while Apple simultaneously unveiled its blazing ARM Mac chip."
+  },
+  {
+    "id": "2020-11-12-sony-playstation-5-launches-worldwide",
+    "title": "Sony PlayStation 5 Launches to Instant Sellouts",
+    "date": "2020-11-12",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Astros Playroom Praise",
+      "Scalper Bot Frustration"
+    ],
+    "blurb": "DualSense haptic triggers and towering white fins vanished from storefronts in seconds amidst global chip shortages."
+  },
+  {
+    "id": "2020-11-24-utah-desert-metal-monolith-mystery",
+    "title": "Mysterious Silver Monolith Found in Utah Desert",
+    "date": "2020-11-24",
+    "category": "Memes & Internet",
+    "difficulty": 4,
+    "coTrending": [
+      "Thanksgiving Travel Alerts",
+      "Copycat Steel Pillars"
+    ],
+    "blurb": "Biologists counting bighorn sheep from a helicopter spotted a gleaming sci-fi metal pillar wedged inside red-rock canyon walls."
+  },
+  {
+    "id": "2020-12-10-cyberpunk-2077-buggy-console-launch",
+    "title": "Cyberpunk 2077 Launches Amid Console Bugs",
+    "date": "2020-12-10",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "PS Store Delisting",
+      "T-Pose Glitches"
+    ],
+    "blurb": "Years of hype collided with jarring last-gen glitches that forced Sony to pull the sci-fi RPG off PlayStation Store."
+  },
+  {
+    "id": "2020-12-25-pixar-soul-streams-on-christmas-day",
+    "title": "Pixar's Soul & Wonder Woman Stream on Christmas",
+    "date": "2020-12-25",
+    "category": "Pop Culture & Movies",
+    "difficulty": 5,
+    "coTrending": [
+      "Bridgerton Debuts",
+      "Holiday Living Rooms"
+    ],
+    "blurb": "With theaters largely shuttered, families gathered on couches for Joe Gardner's jazzy existential journey."
+  }
+]

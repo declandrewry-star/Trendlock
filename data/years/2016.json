@@ -1,0 +1,482 @@
+[
+  {
+    "id": "2016-01-10-david-bowie-final-curtain",
+    "title": "David Bowie Passes Days After Blackstar",
+    "date": "2016-01-10",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Golden Globes Revenant",
+      "El Chapo Recaptured"
+    ],
+    "blurb": "The music icon died just two days after releasing his parting album Blackstar on his 69th birthday."
+  },
+  {
+    "id": "2016-01-19-planet-nine-discovery-buzz",
+    "title": "Caltech Proposes Giant Hidden Planet Nine",
+    "date": "2016-01-20",
+    "category": "News & Tech",
+    "difficulty": 4,
+    "coTrending": [
+      "Oscars Diversity Debate",
+      "Zika Virus Alert"
+    ],
+    "blurb": "Astronomers Batygin and Brown revealed orbital math pointing to a massive unseen ninth planet beyond Neptune."
+  },
+  {
+    "id": "2016-01-28-who-zika-emergency-warning",
+    "title": "WHO Declares Zika Public Health Alarm",
+    "date": "2016-01-28",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Iowa Caucus Prep",
+      "Rihanna Anti Album"
+    ],
+    "blurb": "Health officials sounded a global alarm as the mosquito-borne Zika virus spread rapidly across the Americas."
+  },
+  {
+    "id": "2016-08-05-rio-olympics-opening-ceremony",
+    "title": "Rio Summer Olympics Kick Off at Maracanã",
+    "date": "2016-08-05",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Suicide Squad Opens",
+      "Refugee Olympic Team"
+    ],
+    "blurb": "Brazil hosted South America's first Summer Olympics, spotlighting climate urgency and the historic Refugee Team."
+  },
+  {
+    "id": "2016-02-07-super-bowl-50-broncos-defense",
+    "title": "Super Bowl 50 & Coldplay Halftime Show",
+    "date": "2016-02-07",
+    "category": "Sports & Gaming",
+    "difficulty": 1,
+    "coTrending": [
+      "Beyoncé Formation Lyrics",
+      "Deadpool Ad Buzz"
+    ],
+    "blurb": "Von Miller's dominant defense carried Denver past Carolina 24–10 in the golden-anniversary NFL title game."
+  },
+  {
+    "id": "2016-02-11-ligo-gravitational-waves-confirmed",
+    "title": "LIGO Detects Einstein Gravitational Waves",
+    "date": "2016-02-11",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Deadpool Opening Buzz",
+      "Bernie New Hampshire"
+    ],
+    "blurb": "Physicists proved ripples in spacetime exist a century after Einstein's prediction using colliding black holes."
+  },
+  {
+    "id": "2016-02-12-deadpool-r-rated-box-office",
+    "title": "Deadpool Shatters R-Rated Box Office",
+    "date": "2016-02-12",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Kanye Pablo Listening",
+      "Spacetime Ripples News"
+    ],
+    "blurb": "Ryan Reynolds' fourth-wall-breaking antihero turned a risky R-rated comic movie into a Valentine weekend juggernaut."
+  },
+  {
+    "id": "2016-02-14-kanye-the-life-of-pablo-tidal",
+    "title": "The Life of Pablo Drops Exclusively on Tidal",
+    "date": "2016-02-14",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Valentines Grammys Prep",
+      "Zoolander Sequel Release"
+    ],
+    "blurb": "Kanye West kicked off a chaotic living-album rollout with live Madison Square Garden playback and continual edits."
+  },
+  {
+    "id": "2016-02-25-damn-daniel-white-vans-viral",
+    "title": "\"Damn, Daniel\" Back at It in White Vans",
+    "date": "2016-02-25",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": [
+      "Leonardo DiCaprio Oscar",
+      "Apple FBI Encryption"
+    ],
+    "blurb": "Two California teens turned a looping Snapchat compilation praising crisp white sneakers into an overnight catchphrase."
+  },
+  {
+    "id": "2016-02-26-stardew-valley-indie-farming-hit",
+    "title": "Stardew Valley Launches on Steam",
+    "date": "2016-02-26",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Spotlight Best Picture",
+      "White Vans Meme"
+    ],
+    "blurb": "Solo developer Eric Barone released his cozy pixel farming sim, winning millions of devoted players worldwide."
+  },
+  {
+    "id": "2016-02-28-leonardo-dicaprio-finally-wins-oscar",
+    "title": "Leonardo DiCaprio Finally Wins Best Actor",
+    "date": "2016-02-28",
+    "category": "Pop Culture & Movies",
+    "difficulty": 1,
+    "coTrending": [
+      "Spotlight Upset Win",
+      "Chris Rock Monologue"
+    ],
+    "blurb": "After five nominations and years of internet jokes, Leo took home gold for The Revenant to massive memes."
+  },
+  {
+    "id": "2016-03-09-alphago-beats-lee-sedol-seoul",
+    "title": "DeepMind AlphaGo Shocks Champion Lee Sedol",
+    "date": "2016-03-09",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Super Tuesday Results",
+      "Maria Sharapova Press"
+    ],
+    "blurb": "An artificial intelligence defeated a world-champion Go master in Seoul, marking a watershed moment for machine learning."
+  },
+  {
+    "id": "2016-03-17-boaty-mcboatface-poll-hijack",
+    "title": "Internet Votes to Name Ship Boaty McBoatface",
+    "date": "2016-03-20",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Batman v Superman",
+      "Cuba Presidential Visit"
+    ],
+    "blurb": "An open British polar-research naming poll went hilariously off the rails when voters crowned Boaty McBoatface."
+  },
+  {
+    "id": "2016-03-25-batman-v-superman-martha-meme",
+    "title": "Batman v Superman & \"Save Martha\" Memes",
+    "date": "2016-03-25",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Rolling Stones Havana",
+      "Boaty Naming Poll"
+    ],
+    "blurb": "Ben Affleck and Henry Cavill's superhero clash sparked Sad Affleck reaction videos and endless Martha jokes."
+  },
+  {
+    "id": "2016-04-03-panama-papers-offshore-leak",
+    "title": "Panama Papers Leak 11.5 Million Files",
+    "date": "2016-04-03",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Villanova Buzzer Beater",
+      "WrestleMania Dallas"
+    ],
+    "blurb": "Investigative journalists exposed global offshore shell companies in the largest data leak in history."
+  },
+  {
+    "id": "2016-04-21-prince-passes-away-paisley-park",
+    "title": "Pop Icon Prince Dies at Paisley Park",
+    "date": "2016-04-21",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Queen Elizabeth Ninetieth",
+      "Harriet Tubman Twenty"
+    ],
+    "blurb": "Fans flooded social feeds with Purple Rain tributes after the visionary musician died suddenly in Minnesota."
+  },
+  {
+    "id": "2016-04-23-beyonce-lemonade-hbo-visual-album",
+    "title": "Beyoncé Drops Lemonade Visual Album",
+    "date": "2016-04-23",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Becky Good Hair",
+      "Coachella Reunion Buzz"
+    ],
+    "blurb": "A surprise HBO film and album sent the BeyHive hunting for the identity of \"Becky with the good hair.\""
+  },
+  {
+    "id": "2016-04-27-running-man-challenge-my-boo",
+    "title": "Running Man Challenge Revives \"My Boo\"",
+    "date": "2016-04-27",
+    "category": "Memes & Internet",
+    "difficulty": 4,
+    "coTrending": [
+      "NFL Draft Chicago",
+      "Captain America Reviews"
+    ],
+    "blurb": "College basketball players turned a nineties Miami bass track into a locker-room dance craze sweeping police and pro teams."
+  },
+  {
+    "id": "2016-05-02-leicester-city-5000-to-1-title",
+    "title": "Leicester City Wins 5000-to-1 Premier League",
+    "date": "2016-05-02",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Civil War Premiere",
+      "Met Gala Tech"
+    ],
+    "blurb": "Against impossible preseason odds, Jamie Vardy and the Foxes clinched English football's greatest underdog fairy tale."
+  },
+  {
+    "id": "2016-05-06-captain-america-civil-war-airport",
+    "title": "Captain America: Civil War Hits US Theaters",
+    "date": "2016-05-06",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Tom Holland Spider-Man",
+      "Leicester Trophy Lift"
+    ],
+    "blurb": "Iron Man and Cap fractured the Avengers while Spider-Man's MCU airport cameo sent comic fans into overdrive."
+  },
+  {
+    "id": "2016-05-13-doom-reboot-heavy-metal-return",
+    "title": "DOOM Reboot Unleashes Rip-and-Tear Glory",
+    "date": "2016-05-13",
+    "category": "Sports & Gaming",
+    "difficulty": 4,
+    "coTrending": [
+      "Eurovision Ukraine Win",
+      "Uncharted Four Launch"
+    ],
+    "blurb": "id Software revived the grandfather of first-person shooters with blistering speed and Mick Gordon's synth-metal soundtrack."
+  },
+  {
+    "id": "2016-05-19-chewbacca-mom-facebook-live-record",
+    "title": "Chewbacca Mom Breaks Facebook Live Record",
+    "date": "2016-05-19",
+    "category": "Memes & Internet",
+    "difficulty": 4,
+    "coTrending": [
+      "EgyptAir Crash News",
+      "X-Men Apocalypse Trailer"
+    ],
+    "blurb": "Candace Payne's infectious laughter inside a talking Wookiee mask became Facebook Live's most-watched clip overnight."
+  },
+  {
+    "id": "2016-05-24-overwatch-launches-tracer-hype",
+    "title": "Blizzard Launches Overwatch Worldwide",
+    "date": "2016-05-24",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Play of the Game",
+      "French Open Clay"
+    ],
+    "blurb": "Blizzard's colorful hero shooter captured tens of millions of players and spawned Play of the Game memes everywhere."
+  },
+  {
+    "id": "2016-05-28-harambe-cincinnati-zoo-meme-wave",
+    "title": "Harambe Incident Ignites Endless Internet Lore",
+    "date": "2016-05-28",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": [
+      "Memorial Day Weekend",
+      "Champions League Madrid"
+    ],
+    "blurb": "The tragic Cincinnati Zoo shooting sparked months of surreal tributes, petitions, and relentless internet meme culture."
+  },
+  {
+    "id": "2016-06-17-finding-dory-pixar-opening-splash",
+    "title": "Finding Dory Breaks Animated Box Office",
+    "date": "2016-06-17",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Cleveland Finals Surge",
+      "Orlando Pulse Vigils"
+    ],
+    "blurb": "Ellen DeGeneres' forgetful blue tang drew huge family crowds thirteen years after Finding Nemo."
+  },
+  {
+    "id": "2016-06-19-cavs-comeback-from-3-1-deficit",
+    "title": "LeBron & Cavs Rally From 3–1 NBA Finals Hole",
+    "date": "2016-06-19",
+    "category": "Sports & Gaming",
+    "difficulty": 1,
+    "coTrending": [
+      "The Block Andre Iguodala",
+      "Kyrie Stepback Three"
+    ],
+    "blurb": "Cleveland ended a 52-year championship drought in Game 7 against the 73-win Warriors behind LeBron's iconic chase-down block."
+  },
+  {
+    "id": "2016-06-23-brexit-referendum-shocks-markets",
+    "title": "UK Votes for Brexit in Historic Referendum",
+    "date": "2016-06-23",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": [
+      "David Cameron Resigns",
+      "Pound Sterling Plunge"
+    ],
+    "blurb": "British voters narrowly backed leaving the European Union, jolting global stock markets and political timelines."
+  },
+  {
+    "id": "2016-07-05-nasa-juno-enters-jupiter-orbit",
+    "title": "NASA Juno Spacecraft Enters Jupiter Orbit",
+    "date": "2016-07-05",
+    "category": "News & Tech",
+    "difficulty": 4,
+    "coTrending": [
+      "Wimbledon Quarterfinals",
+      "Kevin Durant Warriors"
+    ],
+    "blurb": "After a five-year voyage, NASA's solar-powered probe fired its main engine to peer beneath Jupiter's swirling clouds."
+  },
+  {
+    "id": "2016-07-06-pokemon-go-takes-over-streets",
+    "title": "Pokémon Go Sparks Global AR Craze",
+    "date": "2016-07-06",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": [
+      "PokéStop Crowds",
+      "Server Crash Memes"
+    ],
+    "blurb": "Millions wandered parks and city streets staring at phones to catch Pidgeys and battle neighborhood Gyms."
+  },
+  {
+    "id": "2016-07-15-stranger-things-netflix-season-one",
+    "title": "Stranger Things Debuts on Netflix",
+    "date": "2016-07-15",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Eggo Waffles Nostalgia",
+      "Upside Down Lore"
+    ],
+    "blurb": "The Duffer Brothers' synth-soaked eighties sci-fi mystery turned Eleven and Hawkins into an instant word-of-mouth smash."
+  },
+  {
+    "id": "2016-07-29-arthur-clenched-fist-reaction-meme",
+    "title": "Arthur's Clenched Fist Becomes Peak Twitter",
+    "date": "2016-07-29",
+    "category": "Memes & Internet",
+    "difficulty": 3,
+    "coTrending": [
+      "DNC Convention Wrap",
+      "Pokémon Radar Apps"
+    ],
+    "blurb": "A tight closeup of a cartoon aardvark's yellow sweater and angry fist became the universal symbol for simmering petty rage."
+  },
+  {
+    "id": "2016-08-12-no-mans-sky-pc-launch-backlash",
+    "title": "No Man's Sky Launches to Massive Controversy",
+    "date": "2016-08-12",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Rio Gymnastics Gold",
+      "Phelps Swimming Finale"
+    ],
+    "blurb": "Hyper-ambitious procedural space exploration met fiery backlash over missing features before years of redemption updates."
+  },
+  {
+    "id": "2016-08-14-usain-bolt-smile-olympic-meme",
+    "title": "Usain Bolt Grins Mid-Sprint at Rio",
+    "date": "2016-08-14",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Simone Biles Vaults",
+      "Green Diving Pool"
+    ],
+    "blurb": "An iconic photo of Bolt looking back and smiling effortlessly during the 100-meter semifinal went instantly viral."
+  },
+  {
+    "id": "2016-08-25-ppap-pen-pineapple-apple-pen",
+    "title": "Pikotaro Releases \"Pen-Pineapple-Apple-Pen\"",
+    "date": "2016-08-25",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Frank Ocean Blonde",
+      "MTV VMAs Rihanna"
+    ],
+    "blurb": "A 45-second Japanese novelty earworm in leopard print racked up hundreds of millions of views and Guinness records."
+  },
+  {
+    "id": "2016-09-07-apple-kills-headphone-jack-airpods",
+    "title": "Apple Unveils AirPods & Drops Headphone Jack",
+    "date": "2016-09-07",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Courage Dongle Jokes",
+      "Super Mario Run"
+    ],
+    "blurb": "Removing the 3.5mm audio port on the iPhone 7 sparked fierce dongle jokes while debuting wireless AirPods."
+  },
+  {
+    "id": "2016-10-11-samsung-permanently-kills-galaxy-note-7",
+    "title": "Samsung Permanently Discontinues Galaxy Note 7",
+    "date": "2016-10-11",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Presidential Debate Memes",
+      "Hurricane Matthew Relief"
+    ],
+    "blurb": "After battery fires forced airline bans worldwide, Samsung pulled the plug on its flagship phablet."
+  },
+  {
+    "id": "2016-10-13-bob-dylan-wins-nobel-literature",
+    "title": "Bob Dylan Wins Nobel Prize in Literature",
+    "date": "2016-10-13",
+    "category": "News & Tech",
+    "difficulty": 5,
+    "coTrending": [
+      "Note Seven Recall",
+      "Kanye Saint Pablo"
+    ],
+    "blurb": "The Swedish Academy stunned the literary world by honoring a rock songwriter for poetic expressions in American song."
+  },
+  {
+    "id": "2016-11-02-chicago-cubs-break-108-year-curse",
+    "title": "Chicago Cubs Break 108-Year World Series Curse",
+    "date": "2016-11-02",
+    "category": "Sports & Gaming",
+    "difficulty": 1,
+    "coTrending": [
+      "Rain Delay Drama",
+      "Wrigley Field Tears"
+    ],
+    "blurb": "After a wild 10-inning Game 7 in Cleveland, the Cubs captured their first championship since 1908."
+  },
+  {
+    "id": "2016-11-07-evil-kermit-hooded-meme-explosion",
+    "title": "Evil Kermit Hooded Meme Takes Over Feeds",
+    "date": "2016-11-07",
+    "category": "Memes & Internet",
+    "difficulty": 5,
+    "coTrending": [
+      "Election Eve Polls",
+      "Mannequin Freeze Clips"
+    ],
+    "blurb": "A frame from Muppets Most Wanted pitted wholesome Kermit against his Sith-cloaked inner impulses."
+  },
+  {
+    "id": "2016-11-16-mannequin-challenge-black-beatles",
+    "title": "Mannequin Challenge Peaks With Black Beatles",
+    "date": "2016-11-16",
+    "category": "Memes & Internet",
+    "difficulty": 5,
+    "coTrending": [
+      "Fantastic Beasts Release",
+      "White House Freeze"
+    ],
+    "blurb": "Entire stadiums, locker rooms, and classrooms froze like statues to Rae Sremmurd's chart-topping anthem."
+  }
+]

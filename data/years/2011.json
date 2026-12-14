@@ -1,0 +1,494 @@
+[
+  {
+    "id": "tunisian-president-ben-ali-flees",
+    "title": "Tunisian President Ben Ali Flees Country",
+    "date": "2011-01-14",
+    "category": "News & Tech",
+    "difficulty": 4,
+    "coTrending": [
+      "Jasmine Revolution",
+      "Arab Spring Protests"
+    ],
+    "blurb": "Weeks of street demonstrations forced President Zine El Abidine Ben Ali to flee Tunisia, sparking the wider Arab Spring."
+  },
+  {
+    "id": "honey-badger-dont-care",
+    "title": "The Crazy Nastyass Honey Badger Goes Viral",
+    "date": "2011-01-18",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Randall Narration",
+      "YouTube Animal Parody"
+    ],
+    "blurb": "Comedian Randall's deadpan wildlife narration turned the fearless honey badger into a defining catchphrase across early YouTube."
+  },
+  {
+    "id": "adele-21-album-release",
+    "title": "Adele Releases Landmark Album '21'",
+    "date": "2011-01-24",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Rolling in the Deep",
+      "Someone Like You"
+    ],
+    "blurb": "Adele dropped her sophomore album '21', dominating global charts with heartbreak anthems and becoming one of the century's biggest sellers."
+  },
+  {
+    "id": "egyptian-revolution-tahrir-square",
+    "title": "Egyptian Revolution Erupts in Tahrir Square",
+    "date": "2011-01-25",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Hosni Mubarak Protests",
+      "Egypt Internet Blackout"
+    ],
+    "blurb": "Hundreds of thousands flooded Cairo's Tahrir Square demanding Hosni Mubarak's ouster in protests organized widely through social media."
+  },
+  {
+    "id": "scumbag-steve-meme-twitter",
+    "title": "Scumbag Steve Meme Takes Over Feeds",
+    "date": "2011-01-31",
+    "category": "Memes & Internet",
+    "difficulty": 3,
+    "coTrending": [
+      "Advice Animals",
+      "Blake Boston Cap"
+    ],
+    "blurb": "A teenage photo of Blake Boston in a sideways fitted cap exploded on Reddit and Twitter as the ultimate moocher image macro."
+  },
+  {
+    "id": "super-bowl-xlv-packers-steelers",
+    "title": "Green Bay Packers Win Super Bowl XLV",
+    "date": "2011-02-06",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Aaron Rodgers MVP",
+      "Black Eyed Peas Halftime"
+    ],
+    "blurb": "Aaron Rodgers led the Packers past Pittsburgh 31-25 in Arlington to claim Green Bay's fourth Vince Lombardi Trophy."
+  },
+  {
+    "id": "christchurch-earthquake-nz",
+    "title": "Deadly Earthquake Devastates Christchurch",
+    "date": "2011-02-22",
+    "category": "News & Tech",
+    "difficulty": 4,
+    "coTrending": [
+      "Canterbury Cathedral Collapse",
+      "New Zealand Quake Rescue"
+    ],
+    "blurb": "A shallow magnitude 6.3 tremor struck just outside Christchurch at lunchtime, collapsing buildings and reshaping the city."
+  },
+  {
+    "id": "nintendo-3ds-japan-launch",
+    "title": "Nintendo 3DS Launches in Japan",
+    "date": "2011-02-26",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Glasses-Free 3D Handheld",
+      "StreetPass Launch"
+    ],
+    "blurb": "Nintendo kicked off its next handheld era in Japan with glasses-free stereoscopic 3D screens and StreetPass social encounters."
+  },
+  {
+    "id": "charlie-sheen-winning-twitter",
+    "title": "Charlie Sheen Joins Twitter With '#Winning'",
+    "date": "2011-03-01",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": [
+      "Tiger Blood Quote",
+      "Two and a Half Men Feud"
+    ],
+    "blurb": "Charlie Sheen shattered Guinness records by hitting one million Twitter followers in 25 hours amid his viral 'tiger blood' interviews."
+  },
+  {
+    "id": "tohoku-earthquake-fukushima-crisis",
+    "title": "Tohoku 9.0 Quake Triggers Fukushima Crisis",
+    "date": "2011-03-11",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": [
+      "Pacific Tsunami Warning",
+      "Daiichi Nuclear Meltdown"
+    ],
+    "blurb": "The strongest earthquake in Japanese recorded history unleashed a massive tsunami and triggered a nuclear emergency at Fukushima."
+  },
+  {
+    "id": "rebecca-black-friday-single",
+    "title": "Rebecca Black's 'Friday' Sparks Internet Frenzy",
+    "date": "2011-03-14",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": [
+      "Ark Music Factory",
+      "Which Seat Can I Take"
+    ],
+    "blurb": "An Auto-Tuned teen pop video became an overnight sensation, drawing tens of millions of YouTube views and endless parodies."
+  },
+  {
+    "id": "nyan-cat-youtube-upload",
+    "title": "Nyan Cat Loops Into Internet Immortality",
+    "date": "2011-04-05",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Pop-Tart Space Cat",
+      "UTAU Nyanyanyanyanyanyanya"
+    ],
+    "blurb": "Merging a pixel-art Pop-Tart cat with a Japanese vocaloid melody created one of the most-watched viral loops of the decade."
+  },
+  {
+    "id": "game-of-thrones-hbo-premiere",
+    "title": "Game of Thrones Premieres on HBO",
+    "date": "2011-04-17",
+    "category": "Pop Culture & Movies",
+    "difficulty": 1,
+    "coTrending": [
+      "Winter Is Coming",
+      "Sean Bean Ned Stark"
+    ],
+    "blurb": "HBO debuted its adaptation of George R.R. Martin's fantasy saga, launching a global Sunday-night television juggernaut."
+  },
+  {
+    "id": "playstation-network-outage-hack",
+    "title": "PlayStation Network Breach Shuts Down Servers",
+    "date": "2011-04-17",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "77 Million Accounts Exposed",
+      "PSN Offline Crisis"
+    ],
+    "blurb": "An intrusion compromised roughly 77 million Sony accounts, forcing PlayStation Network offline for 23 days in one of gaming's biggest hacks."
+  },
+  {
+    "id": "portal-2-launches-steam",
+    "title": "Portal 2 Launches on PC and Consoles",
+    "date": "2011-04-18",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "GLaDOS Wheatly",
+      "Aperture Science Co-op"
+    ],
+    "blurb": "Valve expanded its cult puzzle hit with J.K. Simmons as Cave Johnson and Stephen Merchant voicing Wheatley to rave reviews."
+  },
+  {
+    "id": "william-and-kate-royal-wedding",
+    "title": "Prince William and Kate Middleton Wed",
+    "date": "2011-04-29",
+    "category": "Pop Culture & Movies",
+    "difficulty": 1,
+    "coTrending": [
+      "Westminster Abbey Ceremony",
+      "Pippa Middleton Dress"
+    ],
+    "blurb": "Hundreds of millions tuned in worldwide as Prince William married Catherine Middleton in a lavish Westminster Abbey ceremony."
+  },
+  {
+    "id": "osama-bin-laden-raid-pakistan",
+    "title": "Osama bin Laden Killed in US Raid",
+    "date": "2011-05-02",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": [
+      "Abbottabad Compound",
+      "SEAL Team Six"
+    ],
+    "blurb": "News of the Navy SEAL operation in Abbottabad broke first on Twitter before President Obama confirmed the al-Qaeda leader's death."
+  },
+  {
+    "id": "marvel-thor-theaters",
+    "title": "Thor Hits Theaters Worldwide",
+    "date": "2011-05-06",
+    "category": "Pop Culture & Movies",
+    "difficulty": 4,
+    "coTrending": [
+      "Chris Hemsworth Mjolnir",
+      "Kenneth Branagh Asgard"
+    ],
+    "blurb": "Chris Hemsworth and Tom Hiddleston introduced cosmic Asgard and Loki to the Marvel Cinematic Universe on US screens."
+  },
+  {
+    "id": "bridesmaids-comedy-theaters",
+    "title": "Bridesmaids Opens in US Theaters",
+    "date": "2011-05-13",
+    "category": "Pop Culture & Movies",
+    "difficulty": 4,
+    "coTrending": [
+      "Kristen Wiig Melissa McCarthy",
+      "Bridal Shop Scene"
+    ],
+    "blurb": "Paul Feig's R-rated ensemble comedy shattered box office expectations and earned Melissa McCarthy an Oscar nomination."
+  },
+  {
+    "id": "planking-photo-craze-headlines",
+    "title": "Planking Photo Craze Sweeps the Web",
+    "date": "2011-05-15",
+    "category": "Memes & Internet",
+    "difficulty": 3,
+    "coTrending": [
+      "Lying Face Down Game",
+      "Brisbane Balcony Incident"
+    ],
+    "blurb": "People lying rigid and face-down in bizarre public locations exploded into global headlines and debates over reckless stunts."
+  },
+  {
+    "id": "barcelona-wins-wembley-ucl",
+    "title": "FC Barcelona Wins Champions League at Wembley",
+    "date": "2011-05-28",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Pep Guardiola Tiki-Taka",
+      "Messi vs Man United"
+    ],
+    "blurb": "Pep Guardiola's dazzling Barcelona side outclassed Manchester United 3-1 at Wembley to lift the European Cup."
+  },
+  {
+    "id": "twitch-spins-off-justintv",
+    "title": "Twitch Launches as Dedicated Gaming Stream",
+    "date": "2011-06-06",
+    "category": "Memes & Internet",
+    "difficulty": 3,
+    "coTrending": [
+      "Justin.tv Spin-Off",
+      "Live Esports Streaming"
+    ],
+    "blurb": "Spun off from Justin.tv to focus purely on video game broadcasts, Twitch quietly laid the foundation for modern creator culture."
+  },
+  {
+    "id": "dallas-mavericks-nba-champions",
+    "title": "Dallas Mavericks Win First NBA Championship",
+    "date": "2011-06-12",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Dirk Nowitzki Finals MVP",
+      "Miami Heat Upset"
+    ],
+    "blurb": "Dirk Nowitzki powered Dallas past LeBron James and Miami's Big Three in six games for the franchise's maiden title."
+  },
+  {
+    "id": "bruins-stanley-cup-vancouver-riots",
+    "title": "Bruins Win Cup Game 7 Amid Vancouver Riots",
+    "date": "2011-06-15",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Tim Thomas Shutout",
+      "Vancouver Kissing Couple"
+    ],
+    "blurb": "Boston beat the Canucks 4-0 in Game 7 to hoist the Stanley Cup while chaos and an iconic kissing photo swept downtown Vancouver."
+  },
+  {
+    "id": "gotye-somebody-that-i-used-to-know",
+    "title": "Gotye Releases 'Somebody That I Used to Know'",
+    "date": "2011-07-05",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Kimbra Body Paint Video",
+      "Walk Off the Earth Cover"
+    ],
+    "blurb": "Gotye and Kimbra's stop-motion body-paint breakup duet became a sleeper hit that conquered radio and viral acoustic covers."
+  },
+  {
+    "id": "snapchat-debuts-as-picaboo",
+    "title": "Snapchat Quietly Debuts Under Name Picaboo",
+    "date": "2011-07-08",
+    "category": "Memes & Internet",
+    "difficulty": 5,
+    "coTrending": [
+      "Disappearing Photo App",
+      "Evan Spiegel Reggie Brown"
+    ],
+    "blurb": "Released on iOS in a Stanford dorm project as Picaboo, the disappearing-photo app would soon rebrand as Snapchat."
+  },
+  {
+    "id": "harry-potter-deathly-hallows-part-2",
+    "title": "Final Harry Potter Film Shatters Box Office",
+    "date": "2011-07-15",
+    "category": "Pop Culture & Movies",
+    "difficulty": 1,
+    "coTrending": [
+      "Battle of Hogwarts",
+      "Boy Who Lived Finale"
+    ],
+    "blurb": "The decade-spanning saga ended with 'Deathly Hallows – Part 2', setting a global opening-weekend box office record."
+  },
+  {
+    "id": "japan-womens-world-cup-upset",
+    "title": "Japan Wins Women's World Cup on Penalties",
+    "date": "2011-07-17",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Homare Sawa Equalizer",
+      "Abby Wambach Header"
+    ],
+    "blurb": "Months after the earthquake disaster, Nadeshiko Japan twice rallied from behind to stun the United States in a penalty shootout."
+  },
+  {
+    "id": "space-shuttle-atlantis-final-landing",
+    "title": "Space Shuttle Atlantis Completes Final Mission",
+    "date": "2011-07-21",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "STS-135 Touchdown",
+      "End of Shuttle Era"
+    ],
+    "blurb": "Atlantis touched down at Kennedy Space Center before dawn, closing NASA's 30-year Space Shuttle program."
+  },
+  {
+    "id": "captain-america-first-avenger-release",
+    "title": "Captain America: The First Avenger Releases",
+    "date": "2011-07-22",
+    "category": "Pop Culture & Movies",
+    "difficulty": 5,
+    "coTrending": [
+      "Chris Evans Steve Rogers",
+      "Vibranium Shield Origin"
+    ],
+    "blurb": "Chris Evans suited up as Steve Rogers in a World War II origin story leading directly into Marvel's Avengers crossover."
+  },
+  {
+    "id": "england-riots-blackberry-messenger",
+    "title": "Riots Erupt Across London and English Cities",
+    "date": "2011-08-06",
+    "category": "News & Tech",
+    "difficulty": 4,
+    "coTrending": [
+      "Tottenham Mark Duggan",
+      "BlackBerry Messenger Flashmobs"
+    ],
+    "blurb": "Unrest sparked in Tottenham spread across London and English cities as looters coordinated movements on BlackBerry Messenger."
+  },
+  {
+    "id": "one-direction-what-makes-you-beautiful",
+    "title": "One Direction Drops 'What Makes You Beautiful'",
+    "date": "2011-09-11",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "X Factor Boy Band",
+      "Up All Night Single"
+    ],
+    "blurb": "The British-Irish boy band topped the UK Singles Chart with their debut anthem, igniting an international teen pop wave."
+  },
+  {
+    "id": "occupy-wall-street-protests-begin",
+    "title": "Occupy Wall Street Camp Begins in Manhattan",
+    "date": "2011-09-17",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Zuccotti Park Encampment",
+      "We Are the 99 Percent"
+    ],
+    "blurb": "Protesters inspired by Adbusters set up camp in Zuccotti Park, popularizing the '99 Percent' slogan worldwide."
+  },
+  {
+    "id": "dark-souls-japan-release",
+    "title": "Dark Souls Punishes Players on Release",
+    "date": "2011-09-22",
+    "category": "Sports & Gaming",
+    "difficulty": 4,
+    "coTrending": [
+      "You Died Screen",
+      "Praise the Sun"
+    ],
+    "blurb": "FromSoftware launched Dark Souls in Japan, establishing an unforgiving action-RPG blueprint and countless 'You Died' memes."
+  },
+  {
+    "id": "apple-unveils-iphone-4s-siri",
+    "title": "Apple Unveils iPhone 4S With Siri Assistant",
+    "date": "2011-10-04",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Voice Assistant Debut",
+      "Tim Cook First Keynote"
+    ],
+    "blurb": "Tim Cook led Apple's autumn keynote introducing Siri voice intelligence alongside the dual-core iPhone 4S."
+  },
+  {
+    "id": "steve-jobs-passes-away",
+    "title": "Apple Co-Founder Steve Jobs Dies at 56",
+    "date": "2011-10-05",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": [
+      "Apple Store Memorials",
+      "Stay Hungry Stay Foolish"
+    ],
+    "blurb": "Tech tributes poured in worldwide and sticky notes covered Apple Store glass after Steve Jobs died just one day after the iPhone 4S reveal."
+  },
+  {
+    "id": "take-this-lollipop-viral-app",
+    "title": "Take This Lollipop Spooks Facebook Users",
+    "date": "2011-10-18",
+    "category": "Memes & Internet",
+    "difficulty": 5,
+    "coTrending": [
+      "Creepy Personalized Horror",
+      "Facebook Connect App"
+    ],
+    "blurb": "Jason Zada's viral horror app pulled visitors' own Facebook photos and maps into a chilling thriller, exposing social privacy risks."
+  },
+  {
+    "id": "cardinals-game-7-world-series",
+    "title": "Cardinals Rally to Win World Series Game 7",
+    "date": "2011-10-28",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "David Freese Heroics",
+      "Texas Rangers Heartbreak"
+    ],
+    "blurb": "One night after David Freese's historic Game 6 heroics, St. Louis beat Texas 6-2 in Game 7 to capture their 11th World Series title."
+  },
+  {
+    "id": "kim-kardashian-72-day-divorce",
+    "title": "Kim Kardashian Divorces Kris Humphries After 72 Days",
+    "date": "2011-10-31",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "E! Television Wedding",
+      "72-Day Marriage"
+    ],
+    "blurb": "Tabloids and comedy monologues lit up when Kim Kardashian filed for divorce just ten weeks after her televised fairytale wedding."
+  },
+  {
+    "id": "elder-scrolls-v-skyrim-launches",
+    "title": "Skyrim Launches Worldwide on 11/11/11",
+    "date": "2011-11-11",
+    "category": "Sports & Gaming",
+    "difficulty": 1,
+    "coTrending": [
+      "Arrow in the Knee",
+      "Fus Ro Dah"
+    ],
+    "blurb": "Bethesda released The Elder Scrolls V: Skyrim on a memorable palindrome date, spawning 'Fus Ro Dah' and 'arrow in the knee' memes."
+  },
+  {
+    "id": "uc-davis-pepper-spray-cop-meme",
+    "title": "UC Davis Pepper Spray Cop Sparks Outrage",
+    "date": "2011-11-18",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Lt. John Pike",
+      "Occupy Campus Protests"
+    ],
+    "blurb": "Video of a campus officer casually pepper-spraying seated students ignited national fury and spawned endless Photoshop satires."
+  }
+]

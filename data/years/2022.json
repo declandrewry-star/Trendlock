@@ -1,0 +1,482 @@
+[
+  {
+    "id": "2022-01-31-new-york-times-buys-wordle-boom",
+    "title": "New York Times Acquires Viral Puzzle Wordle",
+    "date": "2022-01-31",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": [
+      "Green Yellow Squares",
+      "Spotify Joe Rogan"
+    ],
+    "blurb": "Josh Wardle's five-letter guessing game exploded from 90 players to millions of emoji-grid shares before selling for seven figures."
+  },
+  {
+    "id": "2022-02-04-beijing-winter-olympics-bing-dwen-dwen",
+    "title": "Beijing Winter Olympics Open With Bing Dwen Dwen",
+    "date": "2022-02-04",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Nathan Chen Quad",
+      "Wordle Daily Streak"
+    ],
+    "blurb": "An ice-shelled panda mascot sparked souvenir shortages while Eileen Gu and Nathan Chen dazzled winter audiences."
+  },
+  {
+    "id": "2022-02-13-super-bowl-lvi-rams-dre-snoop-halftime",
+    "title": "Rams Win Super Bowl LVI & LA Hip-Hop Halftime",
+    "date": "2022-02-13",
+    "category": "Sports & Gaming",
+    "difficulty": 1,
+    "coTrending": [
+      "Upside Down 50Cent",
+      "Crypto Bowl Commercials"
+    ],
+    "blurb": "Cooper Kupp hauled in the late winner while Dr. Dre, Snoop Dogg, Eminem, Mary J. Blige, and Kendrick rocked SoFi Stadium."
+  },
+  {
+    "id": "2022-02-18-severance-lumon-office-thriller-premiere",
+    "title": "Severance Debuts Eerie Office Mystery on Apple TV+",
+    "date": "2022-02-18",
+    "category": "Pop Culture & Movies",
+    "difficulty": 4,
+    "coTrending": [
+      "Music Dance Experience",
+      "Uncharted Movie Opens"
+    ],
+    "blurb": "Ben Stiller and Adam Scott's corporate memory-splitting thriller built massive word-of-mouth buzz for its cliffhanger finale."
+  },
+  {
+    "id": "2022-02-22-goblin-mode-meme-goes-mainstream",
+    "title": "\"Goblin Mode\" Sweeps Feeds as Anti-Hustle Mood",
+    "date": "2022-02-22",
+    "category": "Memes & Internet",
+    "difficulty": 3,
+    "coTrending": [
+      "Twosday Date Palindrome",
+      "Elden Ring Countdown"
+    ],
+    "blurb": "A fabricated Julia Fox headline ignited universal celebration of unapologetically lazy snacking in sweatpants, later named Word of the Year."
+  },
+  {
+    "id": "2022-02-24-russia-launches-full-invasion-of-ukraine",
+    "title": "Russia Launches Full-Scale Invasion of Ukraine",
+    "date": "2022-02-24",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": [
+      "Kyiv Sirens Livestream",
+      "Swift Banking Sanctions"
+    ],
+    "blurb": "Armored columns and missile strikes began Europe's largest conflict since WWII, met with fierce Ukrainian resistance."
+  },
+  {
+    "id": "2022-02-25-elden-ring-lands-between-launch",
+    "title": "Elden Ring Launches & Spawns \"Let Me Solo Her\"",
+    "date": "2022-02-25",
+    "category": "Sports & Gaming",
+    "difficulty": 1,
+    "coTrending": [
+      "Maidenless Tarnished Jokes",
+      "Ukraine News Feeds"
+    ],
+    "blurb": "FromSoftware and George R.R. Martin's vast open-world RPG broke genre records and made Malenia helper Let Me Solo Her legendary."
+  },
+  {
+    "id": "2022-03-04-the-batman-robert-pattinson-something-in-way",
+    "title": "Robert Pattinson's The Batman Opens in Rain",
+    "date": "2022-03-04",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Nirvana Something Way",
+      "Vengeance Catchphrase Memes"
+    ],
+    "blurb": "Matt Reeves' rain-soaked noir detective take sent Nirvana's 1991 ballad surging back onto streaming charts."
+  },
+  {
+    "id": "2022-03-11-everything-everywhere-all-at-once-sxsw",
+    "title": "Everything Everywhere All at Once Premieres at SXSW",
+    "date": "2022-03-11",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Hot Dog Fingers",
+      "Googly Eye Rocks"
+    ],
+    "blurb": "The Daniels' multiverse laundromat epic bowled over SXSW audiences before snowballing into A24's biggest hit and Best Picture winner."
+  },
+  {
+    "id": "2022-03-16-tunic-isometric-fox-manual-launch",
+    "title": "Puzzle Adventure Tunic Captivates Indie Gamers",
+    "date": "2022-03-16",
+    "category": "Sports & Gaming",
+    "difficulty": 5,
+    "coTrending": [
+      "Game Pass Surprise",
+      "The Batman Holds"
+    ],
+    "blurb": "With an in-game instruction manual written in an undeciphered fox script, Tunic turned secret discovery into pure magic."
+  },
+  {
+    "id": "2022-03-25-rrr-nattu-nattu-global-sensation",
+    "title": "Indian Action Epic RRR & \"Naatu Naatu\" Explode",
+    "date": "2022-03-25",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Oscars Weekend Prep",
+      "Bridgerton Season Two"
+    ],
+    "blurb": "S.S. Rajamouli's gravity-defying bromance electrified audiences worldwide and danced all the way to an Oscar for Best Song."
+  },
+  {
+    "id": "2022-03-27-will-smith-slaps-chris-rock-at-oscars",
+    "title": "Will Smith Slaps Chris Rock Live at the Oscars",
+    "date": "2022-03-27",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": [
+      "CODA Best Picture",
+      "Keep My Wife"
+    ],
+    "blurb": "Viewers gasped when Will Smith strode onto the Dolby Theatre stage to slap Chris Rock moments before winning Best Actor."
+  },
+  {
+    "id": "2022-04-01-its-morbin-time-morbius-meme-sweep",
+    "title": "\"It's Morbin' Time\" Ironic Morbius Meme Sweep",
+    "date": "2022-04-01",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "One Morbillion Dollars",
+      "Sony Re-Release Flop"
+    ],
+    "blurb": "Fans sarcastically hailed Jared Leto's flop vampire movie as peak cinema, tricking Sony into re-releasing it to empty seats."
+  },
+  {
+    "id": "2022-04-25-twitter-board-accepts-elon-musk-bid",
+    "title": "Twitter Agrees to $44 Billion Elon Musk Buyout",
+    "date": "2022-04-25",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Edit Button Memes",
+      "Depp Heard Testimony"
+    ],
+    "blurb": "Months of corporate drama kicked off when Twitter's board accepted Elon Musk's $54.20-per-share takeover offer."
+  },
+  {
+    "id": "2022-05-06-doctor-strange-multiverse-illuminati-opens",
+    "title": "Doctor Strange in the Multiverse of Madness Opens",
+    "date": "2022-05-06",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Scarlet Witch Fans",
+      "Met Gala Gilded"
+    ],
+    "blurb": "Sam Raimi brought horror flair and surprise Illuminati cameos to the screen as Wanda Maximoff dominated fan edits."
+  },
+  {
+    "id": "2022-05-12-first-photo-milky-way-black-hole",
+    "title": "Astronomers Image Milky Way's Own Black Hole",
+    "date": "2022-05-12",
+    "category": "News & Tech",
+    "difficulty": 4,
+    "coTrending": [
+      "Sagittarius A Star",
+      "Kendrick Mr Morale"
+    ],
+    "blurb": "The Event Horizon Telescope captured Sagittarius A*, the fiery donut ring at the heart of our home galaxy."
+  },
+  {
+    "id": "2022-05-27-stranger-things-4-kate-bush-revival",
+    "title": "Stranger Things 4 Revives Kate Bush's 1985 Hit",
+    "date": "2022-05-27",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Vecna Clock Chimes",
+      "Maverick Dogfights"
+    ],
+    "blurb": "Max's nail-biting escape from Vecna catapulted \"Running Up That Hill\" to #1 worldwide 37 years after release."
+  },
+  {
+    "id": "2022-05-27-top-gun-maverick-roars-over-memorial-day",
+    "title": "Tom Cruise's Top Gun: Maverick Soars in IMAX",
+    "date": "2022-05-27",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Kate Bush Charting",
+      "Rooster Mustache"
+    ],
+    "blurb": "Shot inside real Navy cockpits, the thirty-six-years-later sequel roared past $1.4 billion and saved the summer box office."
+  },
+  {
+    "id": "2022-06-01-johnny-depp-amber-heard-verdict-livestream",
+    "title": "Jury Delivers Verdict in Depp vs. Heard Trial",
+    "date": "2022-06-01",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Courtroom TikTok Clips",
+      "Top Gun Hold"
+    ],
+    "blurb": "After six weeks of viral courtroom livestreams, millions watched the Fairfax verdict unfold in real time."
+  },
+  {
+    "id": "2022-06-16-warriors-beat-celtics-steph-curry-finals-mvp",
+    "title": "Steph Curry & Warriors Win Fourth Title in Boston",
+    "date": "2022-06-16",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Night Night Celebration",
+      "US Open Golf"
+    ],
+    "blurb": "Putting Boston to sleep with his signature \"Night Night\" gesture, Curry finally captured his first Finals MVP trophy."
+  },
+  {
+    "id": "2022-06-24-us-supreme-court-overturns-roe-v-wade",
+    "title": "Supreme Court Overturns Roe v. Wade",
+    "date": "2022-06-24",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Nationwide Demonstrations",
+      "Stranger Things Finale"
+    ],
+    "blurb": "The Dobbs ruling ended nearly fifty years of federal abortion rights, igniting intense nationwide protests and headlines."
+  },
+  {
+    "id": "2022-07-01-gentleminions-suits-swarm-rise-of-gru",
+    "title": "\"Gentleminions\" Wear Tuxedos to Rise of Gru",
+    "date": "2022-07-01",
+    "category": "Memes & Internet",
+    "difficulty": 3,
+    "coTrending": [
+      "Hawkins Season Finale",
+      "Formal Theater Bans"
+    ],
+    "blurb": "Hordes of teens in tailored suits cheered wildly at Minions screenings, forcing some UK cinemas to ban formalwear."
+  },
+  {
+    "id": "2022-07-11-james-webb-unveils-first-deep-field-image",
+    "title": "James Webb Telescope Unveils First Deep Field",
+    "date": "2022-07-11",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Thor Love Thunder",
+      "Carina Nebula Cliffs"
+    ],
+    "blurb": "Glittering galaxies warped by gravity in a grain-of-sand patch of sky offered humanity's deepest view of the cosmos."
+  },
+  {
+    "id": "2022-07-19-stray-cyberpunk-cat-game-charms-internet",
+    "title": "Cyberpunk Cat Adventure Stray Launches",
+    "date": "2022-07-19",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Dedicated Meow Button",
+      "Real Cats Watching"
+    ],
+    "blurb": "Pet cats swatted TV screens nationwide as gamers knocked over paint cans in a neon robot city with a dedicated meow button."
+  },
+  {
+    "id": "2022-07-22-little-miss-character-memes-take-over",
+    "title": "\"Little Miss\" Personality Memes Flood Instagram",
+    "date": "2022-07-22",
+    "category": "Memes & Internet",
+    "difficulty": 3,
+    "coTrending": [
+      "Comic Con Trailers",
+      "Heatwave Records Europe"
+    ],
+    "blurb": "Retro children's-book illustrations were remixed into hyper-specific \"Little Miss Iced Coffee\" self-roasts."
+  },
+  {
+    "id": "2022-08-19-dr-livesey-phonk-walk-meme-surge",
+    "title": "Dr. Livesey Phonk Walk Struts Across Edits",
+    "date": "2022-08-19",
+    "category": "Memes & Internet",
+    "difficulty": 3,
+    "coTrending": [
+      "House Dragon Premiere",
+      "She-Hulk Debut"
+    ],
+    "blurb": "A booming Soviet cartoon swagger loop paired with bass-heavy phonk turned a 1988 pirate doctor into a gigachad icon."
+  },
+  {
+    "id": "2022-08-21-house-of-the-dragon-returns-westeros",
+    "title": "House of the Dragon Reclaims HBO Sundays",
+    "date": "2022-08-21",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Negroni Sbagliato Clip",
+      "Targaryen Blonde Wigs"
+    ],
+    "blurb": "Targaryen civil war drew 10 million premiere viewers and spawned Emma D'Arcy's viral \"Negroni Sbagliato\" interview."
+  },
+  {
+    "id": "2022-08-28-corn-kid-tariq-it-has-the-juice-song",
+    "title": "Corn Kid Song \"It Has the Juice!\" Melts Hearts",
+    "date": "2022-08-28",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Recess Therapy Clip",
+      "MTV VMAs Night"
+    ],
+    "blurb": "Seven-year-old Tariq's pure passion for buttered corn on the cob became a joyful Gregory Brothers auto-tuned anthem."
+  },
+  {
+    "id": "2022-09-08-queen-elizabeth-ii-dies-at-balmoral",
+    "title": "Queen Elizabeth II Passes Away After 70-Year Reign",
+    "date": "2022-09-08",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": [
+      "London Bridge Protocol",
+      "King Charles Proclaimed"
+    ],
+    "blurb": "Britain's longest-reigning monarch died at age 96 at Balmoral, uniting millions in watching historic state pageantry."
+  },
+  {
+    "id": "2022-09-26-nasa-dart-spacecraft-smashes-asteroid",
+    "title": "NASA DART Probe Deliberately Slams Into Asteroid",
+    "date": "2022-09-26",
+    "category": "News & Tech",
+    "difficulty": 5,
+    "coTrending": [
+      "Dimorphos Orbit Shift",
+      "Hurricane Ian Track"
+    ],
+    "blurb": "Testing planetary defense for real, NASA steered a vending-machine-sized probe head-on into moonlet Dimorphos at 14,000 mph."
+  },
+  {
+    "id": "2022-10-27-elon-musk-carries-sink-into-twitter-hq",
+    "title": "Elon Musk Carries Kitchen Sink Into Twitter HQ",
+    "date": "2022-10-27",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Let That Sink",
+      "House Dragon Finale"
+    ],
+    "blurb": "Completing his $44B buyout, Musk strolled into San Francisco headquarters cradling a porcelain sink: \"Let that sink in!\""
+  },
+  {
+    "id": "2022-11-05-houston-astros-win-world-series-phillies",
+    "title": "Astros Defeat Phillies to Win Second World Series",
+    "date": "2022-11-05",
+    "category": "Sports & Gaming",
+    "difficulty": 4,
+    "coTrending": [
+      "Dusty Baker Ring",
+      "God War Countdown"
+    ],
+    "blurb": "Yordan Alvarez's towering three-run blast sealed a Game 6 triumph and beloved manager Dusty Baker's first World Series ring."
+  },
+  {
+    "id": "2022-11-09-god-of-war-ragnarok-launches-ps5",
+    "title": "God of War Ragnarök Launches Across PlayStation",
+    "date": "2022-11-09",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Midterm Election Results",
+      "Wakanda Forever Week"
+    ],
+    "blurb": "Kratos and teenage Atreus faced Thor and Odin as Santa Monica's Norse finale sold 5.1 million copies in week one."
+  },
+  {
+    "id": "2022-11-16-nasa-artemis-1-moon-rocket-lifts-off",
+    "title": "NASA Launches Giant Artemis I Rocket Around Moon",
+    "date": "2022-11-16",
+    "category": "News & Tech",
+    "difficulty": 4,
+    "coTrending": [
+      "Ticketmaster Eras Chaos",
+      "World Cup Countdown"
+    ],
+    "blurb": "The Space Launch System lit up Florida's night sky, sending an uncrewed Orion capsule looping beyond the lunar far side."
+  },
+  {
+    "id": "2022-11-22-goncharov-fake-scorsese-mafia-movie-tumblr",
+    "title": "Tumblr Invents Fake 1973 Mafia Film \"Goncharov\"",
+    "date": "2022-11-22",
+    "category": "Memes & Internet",
+    "difficulty": 5,
+    "coTrending": [
+      "World Cup Upsets",
+      "Wednesday Dance Prep"
+    ],
+    "blurb": "Inspired by a boot-tag misprint, Tumblr invented full lore, cast lists, and film criticism for a Scorsese classic that never existed."
+  },
+  {
+    "id": "2022-11-23-wednesday-addams-goo-goo-muck-dance",
+    "title": "Wednesday Addams' Cramps Dance Sweeps TikTok",
+    "date": "2022-11-23",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Bloody Mary Remix",
+      "Thanksgiving Eve"
+    ],
+    "blurb": "Jenna Ortega's deadpan choreography set Netflix viewership records and pushed Lady Gaga's \"Bloody Mary\" up global charts."
+  },
+  {
+    "id": "2022-11-30-openai-quietly-launches-chatgpt-boom",
+    "title": "OpenAI Releases ChatGPT to Public Browser Chat",
+    "date": "2022-11-30",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": [
+      "AI Essay Fear",
+      "World Cup Knockouts"
+    ],
+    "blurb": "A humble \"research preview\" chatbot crossed a million users in five days and ignited the generative AI era."
+  },
+  {
+    "id": "2022-12-16-avatar-the-way-of-water-hits-theaters",
+    "title": "Avatar: The Way of Water Arrives After 13 Years",
+    "date": "2022-12-16",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "World Cup Semifinals",
+      "Payakan Space Whale"
+    ],
+    "blurb": "James Cameron silenced doubters again as Pandora's shimmering oceans swept past $2.3 billion worldwide."
+  },
+  {
+    "id": "2022-12-18-messi-argentina-win-world-cup-penalties",
+    "title": "Messi & Argentina Win Epic World Cup Final",
+    "date": "2022-12-18",
+    "category": "Sports & Gaming",
+    "difficulty": 1,
+    "coTrending": [
+      "Mbappé Hat Trick",
+      "Instagram Egg Overtaken"
+    ],
+    "blurb": "After a breathless 3–3 thriller and penalty shootout against France, Lionel Messi lifted the trophy and broke Instagram's like record."
+  },
+  {
+    "id": "2022-12-20-lionel-messi-world-cup-photo-breaks-ig",
+    "title": "Messi World Cup Trophy Photo Tops Instagram Egg",
+    "date": "2022-12-20",
+    "category": "Sports & Gaming",
+    "difficulty": 4,
+    "coTrending": [
+      "Buenos Aires Parade",
+      "Holiday Travel Rush"
+    ],
+    "blurb": "Carrying the gold trophy aloft on teammates' shoulders, Messi surpassed 75 million likes to claim Instagram's all-time crown."
+  }
+]

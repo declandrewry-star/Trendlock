@@ -1,0 +1,482 @@
+[
+  {
+    "id": "2019-01-03-change-4-lands-far-side-moon",
+    "title": "China's Chang'e 4 Lands on Far Side of Moon",
+    "date": "2019-01-03",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Bird Box Warnings",
+      "Pelosi House Speaker"
+    ],
+    "blurb": "Humanity achieved its first soft landing on the lunar far side when China's robotic rover touched down in Von Kármán crater."
+  },
+  {
+    "id": "2019-01-14-world-record-egg-beats-kylie-jenner",
+    "title": "Plain Brown Egg Breaks Instagram Like Record",
+    "date": "2019-01-14",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": [
+      "Gillette Ad Debate",
+      "Fyre Docs Preview"
+    ],
+    "blurb": "A humble speckled stock egg posted by @world_record_egg dethroned Kylie Jenner's baby photo with 18+ million likes in ten days."
+  },
+  {
+    "id": "2019-01-18-fyre-festival-dueling-netflix-hulu-docs",
+    "title": "Netflix & Hulu Release Dueling Fyre Docs",
+    "date": "2019-01-18",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Evian Water Guy",
+      "Instagram Egg Surge"
+    ],
+    "blurb": "Two competing documentaries turned Andy King's jaw-dropping Evian water confession into instant viral folklore."
+  },
+  {
+    "id": "2019-01-25-resident-evil-2-remake-release",
+    "title": "Resident Evil 2 Remake Terrifies Modern Fans",
+    "date": "2019-01-25",
+    "category": "Sports & Gaming",
+    "difficulty": 4,
+    "coTrending": [
+      "Mr. X Memes",
+      "Government Shutdown Ends"
+    ],
+    "blurb": "Capcom rebuilt Raccoon City in over-the-shoulder photorealism, turning relentless tyrant Mr. X into a modding sensation."
+  },
+  {
+    "id": "2019-02-03-super-bowl-liii-low-scoring-patriots",
+    "title": "Patriots Win Lowest-Scoring Super Bowl LIII",
+    "date": "2019-02-03",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Sweet Victory Snub",
+      "Maroon Five Halftime"
+    ],
+    "blurb": "New England beat the Rams 13–3 while SpongeBob fans fumed over a three-second \"Sweet Victory\" halftime tease."
+  },
+  {
+    "id": "2019-02-04-apex-legends-surprise-shadow-drop",
+    "title": "EA Surprise-Drops Free-to-Play Apex Legends",
+    "date": "2019-02-04",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Ping System Praise",
+      "Super Bowl Hangover"
+    ],
+    "blurb": "Launching without prior marketing, Respawn's squad battle royale attracted 25 million players in a single week."
+  },
+  {
+    "id": "2019-03-10-boeing-737-max-global-grounding",
+    "title": "Boeing 737 MAX Grounded Worldwide After Crash",
+    "date": "2019-03-10",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Captain Marvel Box",
+      "College Admissions Scandal"
+    ],
+    "blurb": "Following Ethiopian Airlines Flight 302, aviation regulators worldwide grounded every Boeing 737 MAX jet."
+  },
+  {
+    "id": "2019-03-08-captain-marvel-brie-larson-opens",
+    "title": "Captain Marvel Flies Past One Billion",
+    "date": "2019-03-08",
+    "category": "Pop Culture & Movies",
+    "difficulty": 4,
+    "coTrending": [
+      "Goose Cat Flerken",
+      "R Kelly Interview"
+    ],
+    "blurb": "Setting up Endgame's final battle, Carol Danvers' nineties origin story soared past a billion dollars worldwide."
+  },
+  {
+    "id": "2019-03-22-sekiro-shadows-die-twice-launch",
+    "title": "FromSoftware Unleashes Sekiro: Shadows Die Twice",
+    "date": "2019-03-22",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Us Jordan Peele",
+      "Mueller Report Submitted"
+    ],
+    "blurb": "Precision sword-parrying and merciless bosses tested players' reflexes on the way to winning Game of the Year."
+  },
+  {
+    "id": "2019-03-29-billie-eilish-bad-guy-debut-album",
+    "title": "Billie Eilish Drops Debut Album & \"bad guy\"",
+    "date": "2019-03-29",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Duh Beat Drop",
+      "Article Thirteen Vote"
+    ],
+    "blurb": "Seventeen-year-old Billie Eilish swept pop radio and future Grammys with whispered basslines and neon-green flair."
+  },
+  {
+    "id": "2019-04-05-lil-nas-x-old-town-road-remix",
+    "title": "Lil Nas X & Billy Ray Cyrus Drop Yeehaw Remix",
+    "date": "2019-04-05",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Country Chart Dispute",
+      "Shazam Movie Opens"
+    ],
+    "blurb": "After Billboard yanked the song from Country charts, Billy Ray Cyrus hopped on the remix and broke the all-time Hot 100 record."
+  },
+  {
+    "id": "2019-04-10-first-ever-black-hole-photograph",
+    "title": "Scientists Unveil First Photo of a Black Hole",
+    "date": "2019-04-10",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": [
+      "Katie Bouman Coding",
+      "M87 Glowing Ring"
+    ],
+    "blurb": "The Event Horizon Telescope unveiled an eerie orange ring of light around supermassive black hole M87*."
+  },
+  {
+    "id": "2019-04-15-notre-dame-cathedral-roof-fire",
+    "title": "Notre-Dame Cathedral Spire Collapses in Fire",
+    "date": "2019-04-15",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": [
+      "Paris Vigil Hymns",
+      "Thrones Season Premiere"
+    ],
+    "blurb": "Billions watched in shock as flames consumed the 850-year-old Gothic spire in the heart of Paris."
+  },
+  {
+    "id": "2019-04-26-avengers-endgame-breaks-box-office",
+    "title": "Avengers: Endgame Shatters Global Box Office",
+    "date": "2019-04-26",
+    "category": "Pop Culture & Movies",
+    "difficulty": 1,
+    "coTrending": [
+      "Love You 3000",
+      "Battle of Winterfell"
+    ],
+    "blurb": "\"Portals\" and \"I am Iron Man\" fueled a staggering $1.2 billion opening weekend that crowned a decade of cinema."
+  },
+  {
+    "id": "2019-04-30-sonic-movie-trailer-teeth-backlash",
+    "title": "Original Sonic Trailer Teeth Spark Redesign",
+    "date": "2019-04-30",
+    "category": "Memes & Internet",
+    "difficulty": 4,
+    "coTrending": [
+      "Gangstas Paradise Trailer",
+      "Endgame Spoiler Ban"
+    ],
+    "blurb": "Frightened by uncanny human teeth and furry legs, fans roasted the CGI hedgehog so hard Paramount delayed and fixed him."
+  },
+  {
+    "id": "2019-05-01-woman-yelling-at-smudge-the-cat-meme",
+    "title": "Woman Yelling at Salad-Plate Cat Born",
+    "date": "2019-05-01",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Sonic Redesign Vow",
+      "Battle of Winterfell"
+    ],
+    "blurb": "A tweet pairing Real Housewives tears with unbothered dinner-table cat Smudge created one of Twitter's sharpest reaction combos."
+  },
+  {
+    "id": "2019-05-06-coffee-cup-left-on-game-of-thrones",
+    "title": "Modern Coffee Cup Spotted in Game of Thrones",
+    "date": "2019-05-05",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Met Gala Camp",
+      "Royal Baby Archie"
+    ],
+    "blurb": "Eagle-eyed viewers froze the Winterfell banquet scene to zoom in on a forgotten takeaway coffee cup beside Daenerys."
+  },
+  {
+    "id": "2019-05-19-game-of-thrones-series-finale-backlash",
+    "title": "Game of Thrones Airs Polarizing Series Finale",
+    "date": "2019-05-19",
+    "category": "Pop Culture & Movies",
+    "difficulty": 1,
+    "coTrending": [
+      "Bran the Broken",
+      "Petition Remake Season"
+    ],
+    "blurb": "Over 19 million watched Westeros wrap up as fans furiously debated Dany's arc and King Bran."
+  },
+  {
+    "id": "2019-05-30-parasite-cannes-palme-dor-korean-hit",
+    "title": "Bong Joon Ho's Parasite Opens After Cannes Gold",
+    "date": "2019-05-30",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Rocketman Film Release",
+      "Aladdin Box Office"
+    ],
+    "blurb": "Fresh off a unanimous Palme d'Or triumph, the razor-edged Korean class satire debuted before sweeping global awards."
+  },
+  {
+    "id": "2019-06-09-keanu-reeves-youre-breathtaking-e3",
+    "title": "Keanu Reeves Tells E3 Crowd \"You're Breathtaking!\"",
+    "date": "2019-06-09",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Cyberpunk Stage Reveal",
+      "Chernobyl Finale Buzz"
+    ],
+    "blurb": "Stepping onto Microsoft's E3 stage as Johnny Silverhand, Keanu won the entire internet with one spontaneous comeback."
+  },
+  {
+    "id": "2019-06-13-toronto-raptors-win-first-nba-title",
+    "title": "Kawhi & Raptors Win Canada's First NBA Title",
+    "date": "2019-06-13",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "We The North",
+      "St Louis Blues"
+    ],
+    "blurb": "Toronto stunned Golden State in Game 6 in Oakland, unleashing massive celebrations across Canada."
+  },
+  {
+    "id": "2019-06-21-toy-story-4-forky-hits-theaters",
+    "title": "Toy Story 4 & Forky Open in Theaters",
+    "date": "2019-06-21",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Spork Trash Jokes",
+      "NBA Draft Zion"
+    ],
+    "blurb": "A jittery googly-eyed spork named Forky stole the show in Pixar's heartfelt road-trip sequel."
+  },
+  {
+    "id": "2019-06-27-storm-area-51-facebook-event-created",
+    "title": "\"Storm Area 51, They Can't Stop All of Us\"",
+    "date": "2019-07-12",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": [
+      "Naruto Run Memes",
+      "FaceApp Old Filter"
+    ],
+    "blurb": "Over two million people RSVP'd to a satirical Facebook raid promising to \"see them aliens\" by Naruto-running past guards."
+  },
+  {
+    "id": "2019-07-02-bottle-cap-roundhouse-kick-challenge",
+    "title": "Slow-Mo Bottle Cap Kick Challenge Sweeps Feeds",
+    "date": "2019-07-02",
+    "category": "Memes & Internet",
+    "difficulty": 4,
+    "coTrending": [
+      "Stranger Things Three",
+      "Free Agency Frenzy"
+    ],
+    "blurb": "Everyone from Jason Statham to Ryan Reynolds filmed slow-motion spinning kicks popping loose bottle caps."
+  },
+  {
+    "id": "2019-07-07-uswnt-wins-womens-world-cup-lyon",
+    "title": "Rapinoe & USWNT Win Women's World Cup",
+    "date": "2019-07-07",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Equal Pay Chants",
+      "Spider-Man Far Home"
+    ],
+    "blurb": "Megan Rapinoe and Rose Lavelle scored in Lyon as the US defended its crown over the Netherlands 2–0."
+  },
+  {
+    "id": "2019-07-17-faceapp-aging-filter-selfie-wave",
+    "title": "FaceApp Aging Filter Turns Feeds Silver-Haired",
+    "date": "2019-07-17",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Area Fifty One",
+      "Moon Landing Anniversary"
+    ],
+    "blurb": "Celebrities and athletes flooded timelines with eerily realistic wrinkled portraits overnight before privacy debates erupted."
+  },
+  {
+    "id": "2019-08-22-amazon-rainforest-fires-global-alarm",
+    "title": "Amazon Rainforest Fires Spark Global Outcry",
+    "date": "2019-08-22",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Spider-Man Sony Split",
+      "Popeyes Chicken Sandwich"
+    ],
+    "blurb": "Smoke darkening São Paulo skies at afternoon triggered worldwide hashtags demanding protection of the Amazon basin."
+  },
+  {
+    "id": "2019-08-19-popeyes-chicken-sandwich-sellout-wars",
+    "title": "Popeyes vs Chick-fil-A Chicken Sandwich War",
+    "date": "2019-08-19",
+    "category": "Memes & Internet",
+    "difficulty": 5,
+    "coTrending": [
+      "Twitter Beef Claps",
+      "Taylor Lover Week"
+    ],
+    "blurb": "One snarky Chick-fil-A tweet set off miles-long drive-thru lines and sold out Popeyes' new crispy sandwich nationwide."
+  },
+  {
+    "id": "2019-09-20-greta-thunberg-global-climate-strike",
+    "title": "Millions Join Global Youth Climate Strikes",
+    "date": "2019-09-20",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Area Fifty One",
+      "iPhone Pro Cameras"
+    ],
+    "blurb": "Student walkouts inspired by Greta Thunberg filled streets in 150+ countries ahead of the UN Climate Summit."
+  },
+  {
+    "id": "2019-10-04-joker-joaquin-phoenix-stair-dance",
+    "title": "Joaquin Phoenix's Joker Dance Hits Theaters",
+    "date": "2019-10-04",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Bronx Stairs Tourism",
+      "El Camino Trailer"
+    ],
+    "blurb": "Todd Phillips' dark villain study became the first R-rated movie to cross $1 billion and turned Bronx steps into a photo spot."
+  },
+  {
+    "id": "2019-10-23-google-claims-quantum-supremacy-sycamore",
+    "title": "Google Claims Quantum Supremacy With Sycamore",
+    "date": "2019-10-23",
+    "category": "News & Tech",
+    "difficulty": 5,
+    "coTrending": [
+      "World Series Opener",
+      "Kanye Sunday Service"
+    ],
+    "blurb": "In Nature, Google announced a 53-qubit processor finished a sampling task in 200 seconds that would stump supercomputers."
+  },
+  {
+    "id": "2019-10-30-washington-nationals-win-world-series",
+    "title": "Nationals Win Road-Sweep World Series Game 7",
+    "date": "2019-10-30",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Baby Shark Anthem",
+      "Halloween Costume Rush"
+    ],
+    "blurb": "Every single game of the seven-game classic was won by the visiting team as Washington claimed its first title."
+  },
+  {
+    "id": "2019-11-04-ok-boomer-tiktok-phrase-peaks",
+    "title": "\"OK Boomer\" Gen Z Catchphrase Goes Viral",
+    "date": "2019-11-04",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Death Stranding Reviews",
+      "Popeyes Sandwich Return"
+    ],
+    "blurb": "A two-word TikTok retort mocking generational lectures exploded into parliament debates, hoodies, and op-eds."
+  },
+  {
+    "id": "2019-11-08-death-stranding-kojima-strand-game",
+    "title": "Hideo Kojima Releases Death Stranding",
+    "date": "2019-11-08",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Bridge Baby Pod",
+      "Disney Plus Countdown"
+    ],
+    "blurb": "Norman Reedus hauled cargo across eerie post-apocalyptic America in Kojima's fiercely original \"strand\" adventure."
+  },
+  {
+    "id": "2019-11-12-disney-plus-launches-with-baby-yoda",
+    "title": "Disney+ Launches & Introduces \"Baby Yoda\"",
+    "date": "2019-11-12",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": [
+      "The Mandalorian Pilot",
+      "Soup Sipping Meme"
+    ],
+    "blurb": "Ten million subscribers signed up on day one and instantly fell in love with a tiny green Force-sensitive surprise."
+  },
+  {
+    "id": "2019-11-15-star-wars-jedi-fallen-order-launch",
+    "title": "Star Wars Jedi: Fallen Order Releases",
+    "date": "2019-11-15",
+    "category": "Sports & Gaming",
+    "difficulty": 5,
+    "coTrending": [
+      "Baby Yoda Craze",
+      "Pokémon Sword Shield"
+    ],
+    "blurb": "Cal Kestis' single-player lightsaber adventure proved story-driven Star Wars games were alive and thriving."
+  },
+  {
+    "id": "2019-11-19-google-stadia-cloud-gaming-launch",
+    "title": "Google Stadia Cloud Gaming Service Launches",
+    "date": "2019-11-19",
+    "category": "News & Tech",
+    "difficulty": 4,
+    "coTrending": [
+      "Cybertruck Teasers",
+      "Frozen Sequel Week"
+    ],
+    "blurb": "Promising instant browser-based 4K play without consoles, Google's ambitious cloud venture stumbled out of the gate."
+  },
+  {
+    "id": "2019-11-21-tesla-cybertruck-shatters-armor-glass",
+    "title": "Tesla Cybertruck Unveiling Breaks \"Armor\" Glass",
+    "date": "2019-11-21",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": [
+      "Steel Ball Smash",
+      "Low Polygon Memes"
+    ],
+    "blurb": "Elon Musk's jagged stainless-steel pickup instantly went viral when a metal ball shattered two supposedly unbreakable windows."
+  },
+  {
+    "id": "2019-11-22-frozen-2-into-the-unknown-opens",
+    "title": "Elsa Sings \"Into the Unknown\" in Frozen II",
+    "date": "2019-11-22",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Cybertruck Window Meme",
+      "American Music Awards"
+    ],
+    "blurb": "Disney's long-awaited return to Arendelle smashed animated opening records with $358 million globally."
+  },
+  {
+    "id": "2019-11-29-the-weeknd-blinding-lights-single",
+    "title": "The Weeknd Drops 80s Anthem \"Blinding Lights\"",
+    "date": "2019-11-29",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Black Friday Shopping",
+      "Baby Yoda Soup"
+    ],
+    "blurb": "Built on pulsing analog synths, the track quietly debuted before spending a record-shattering 90 weeks on the Hot 100."
+  }
+]

@@ -1,0 +1,482 @@
+[
+  {
+    "id": "2003-01-07-50-cent-drops-in-da-club-anthem",
+    "title": "50 Cent Releases Party Anthem \"In da Club\"",
+    "date": "2003-01-07",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Upside Down Crunches",
+      "Dr Dre Beat"
+    ],
+    "blurb": "\"Go shorty, it's your birthday\" echoed from every car stereo while 50 Cent hung upside down in Dr. Dre's lab."
+  },
+  {
+    "id": "2003-01-13-trogdor-the-burninator-homestar-episode",
+    "title": "Strong Bad Draws \"Trogdor the Burninator\"",
+    "date": "2003-01-13",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Consummate Vs Dragon",
+      "Beefy Arm Sketch"
+    ],
+    "blurb": "Starting with an S and a more different S, Strong Bad sketched a one-armed peasant-burninating dragon that ruled geek tees."
+  },
+  {
+    "id": "2003-01-26-tampa-bay-buccaneers-win-super-bowl-xxxvii",
+    "title": "Buccaneers Pick Off Five Passes in Super Bowl XXXVII",
+    "date": "2003-01-26",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Jon Gruden Bowl",
+      "Shania Twain Halftime"
+    ],
+    "blurb": "Coach Jon Gruden faced his former Raiders team in San Diego as Tampa Bay's defense ran back three interceptions for scores."
+  },
+  {
+    "id": "2003-02-01-space-shuttle-columbia-tragedy-texas",
+    "title": "Space Shuttle Columbia Lost During Reentry",
+    "date": "2003-02-01",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": [
+      "Foam Tile Damage",
+      "NASA Grounding Shuttles"
+    ],
+    "blurb": "Just sixteen minutes before landing in Florida, Columbia broke apart over Texas, claiming all seven STS-107 astronauts."
+  },
+  {
+    "id": "2003-02-14-dolly-the-cloned-sheep-dies-scotland",
+    "title": "World's First Cloned Mammal Dolly Dies at Six",
+    "date": "2003-02-14",
+    "category": "News & Tech",
+    "difficulty": 4,
+    "coTrending": [
+      "Valentines Anti-War",
+      "Roslin Institute News"
+    ],
+    "blurb": "Born in Scotland from an adult somatic cell, famous cloned sheep Dolly was euthanized after progressive lung illness."
+  },
+  {
+    "id": "2003-03-20-us-coalition-launches-invasion-of-iraq",
+    "title": "US & Coalition Forces Launch Invasion of Iraq",
+    "date": "2003-03-20",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": [
+      "Shock and Awe",
+      "Baghdad Night Sky"
+    ],
+    "blurb": "Live cable feeds showed green night-vision explosions over Baghdad as Operation Iraqi Freedom began."
+  },
+  {
+    "id": "2003-04-14-human-genome-project-officially-complete",
+    "title": "Human Genome Project Completes DNA Map",
+    "date": "2003-04-14",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Baghdad Statue Toppled",
+      "SARS Outbreak Alerts"
+    ],
+    "blurb": "Two years ahead of schedule, scientists finished sequencing 99% of human genetic code to 99.99% accuracy."
+  },
+  {
+    "id": "2003-04-26-tron-guy-jay-maynard-spandex-viral",
+    "title": "Glowing \"Tron Guy\" Costume Stuns Slashdot & Fark",
+    "date": "2003-04-26",
+    "category": "Memes & Internet",
+    "difficulty": 4,
+    "coTrending": [
+      "Penguicon Detroit",
+      "iTunes Store Countdown"
+    ],
+    "blurb": "Minnesota programmer Jay Maynard sewed electroluminescent tape onto tight spandex and instantly became early web royalty."
+  },
+  {
+    "id": "2003-04-28-apple-launches-99-cent-itunes-music-store",
+    "title": "Apple Launches 99-Cent iTunes Music Store",
+    "date": "2003-04-28",
+    "category": "News & Tech",
+    "difficulty": 1,
+    "coTrending": [
+      "Legal Song Downloads",
+      "Star Wars Kid"
+    ],
+    "blurb": "Selling 200,000 legal single-song downloads for 99 cents each, Steve Jobs offered an alternative to LimeWire chaos."
+  },
+  {
+    "id": "2003-04-29-star-wars-kid-golf-ball-retriever-video",
+    "title": "\"Star Wars Kid\" Golf-Retriever Lightsaber Tape",
+    "date": "2003-04-29",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": [
+      "Kazaa Peer Sharing",
+      "iTunes Store Opening"
+    ],
+    "blurb": "A Quebec teen's private Darth Maul broomstick rehearsal leaked onto Kazaa, inspiring CGI lightsaber edits and media fame."
+  },
+  {
+    "id": "2003-05-05-linkedin-launches-online-career-network",
+    "title": "LinkedIn Launches Online Professional Network",
+    "date": "2003-05-05",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "X-Men Two Opening",
+      "Digital Resume Profiles"
+    ],
+    "blurb": "Reid Hoffman launched a network for digital resumes and job connections inside his living room."
+  },
+  {
+    "id": "2003-05-15-the-matrix-reloaded-burly-brawl-opens",
+    "title": "The Matrix Reloaded & Hundred-Smith Fight Open",
+    "date": "2003-05-15",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Freeway Chase Scene",
+      "American Idol Finale"
+    ],
+    "blurb": "Neo battled a hundred identical Agent Smiths while the Architect's monologue left moviegoers scratching their heads."
+  },
+  {
+    "id": "2003-05-18-beyonce-crazy-in-love-horn-fanfare",
+    "title": "Beyoncé Unleashes \"Crazy in Love\" Horn Drop",
+    "date": "2003-05-18",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Chi-Lites Sample",
+      "Matrix Box Hold"
+    ],
+    "blurb": "Opening her solo career with blazing Chi-Lites horns and a Jay-Z verse, Beyoncé ruled radio all summer."
+  },
+  {
+    "id": "2003-07-06-roger-federer-wins-first-wimbledon-title",
+    "title": "Roger Federer Wins First Grand Slam at Wimbledon",
+    "date": "2003-07-06",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "All England Lawn",
+      "Pirates Caribbean Eve"
+    ],
+    "blurb": "Serving past Mark Philippoussis on Centre Court, 21-year-old Federer kicked off an unforgettable tennis dynasty."
+  },
+  {
+    "id": "2003-05-30-pixar-finding-nemo-just-keep-swimming",
+    "title": "Finding Nemo & Dory Swim Into Theaters",
+    "date": "2003-05-30",
+    "category": "Pop Culture & Movies",
+    "difficulty": 1,
+    "coTrending": [
+      "Dentist Tank Escape",
+      "Bruce Shark Support"
+    ],
+    "blurb": "Marlin and forgetful Dory crossed the East Australian Current to become Pixar's biggest hit yet."
+  },
+  {
+    "id": "2003-06-15-spurs-win-nba-finals-over-new-jersey",
+    "title": "Tim Duncan & Spurs Win Second NBA Championship",
+    "date": "2003-06-15",
+    "category": "Sports & Gaming",
+    "difficulty": 4,
+    "coTrending": [
+      "David Robinson Farewell",
+      "Finding Nemo Box"
+    ],
+    "blurb": "Twin Towers Tim Duncan and retiring David Robinson shut down New Jersey in Game 6 in San Antonio."
+  },
+  {
+    "id": "2003-06-27-tommy-wiseau-the-room-midnight-premiere",
+    "title": "Tommy Wiseau's \"The Room\" Opens in Los Angeles",
+    "date": "2003-06-27",
+    "category": "Memes & Internet",
+    "difficulty": 3,
+    "coTrending": [
+      "Plastic Spoons Screenings",
+      "Black Pearl Countdown"
+    ],
+    "blurb": "\"You're tearing me apart, Lisa!\" began its improbable climb from a $6M flop into the Citizen Kane of bad movies."
+  },
+  {
+    "id": "2003-07-09-pirates-of-caribbean-jack-sparrow-opens",
+    "title": "Jack Sparrow Sails In Pirates of the Caribbean",
+    "date": "2003-07-09",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Theme Park Adaptation",
+      "SARS Contained WHO"
+    ],
+    "blurb": "Defying skepticism over a movie based on a Disneyland ride, Johnny Depp's swaggering pirate conquered the box office."
+  },
+  {
+    "id": "2003-08-01-myspace-launches-tom-becomes-first-friend",
+    "title": "MySpace Launches & Tom Becomes Everyone's Friend",
+    "date": "2003-08-01",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": [
+      "Top Eight Drama",
+      "Profile HTML Glitter"
+    ],
+    "blurb": "Tom Anderson smiled over his whiteboard as millions learned basic HTML just to embed auto-playing emo tracks on profiles."
+  },
+  {
+    "id": "2003-08-14-northeast-blackout-knocks-out-50-million",
+    "title": "Massive Northeast Blackout Darkens NYC & Toronto",
+    "date": "2003-08-14",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Stargazing Over Manhattan",
+      "Sleeping on Sidewalks"
+    ],
+    "blurb": "Overheated power lines cascaded offline, leaving 50 million people without electricity—and gifting Manhattan a rare Milky Way view."
+  },
+  {
+    "id": "2003-08-25-outkast-hey-ya-shake-like-polaroid",
+    "title": "OutKast Releases \"Hey Ya!\" Polaroid Anthem",
+    "date": "2003-08-25",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Ice Cold Catchphrase",
+      "VMAs Britney Madonna"
+    ],
+    "blurb": "André 3000 played all eight members of the Love Below in vibrant green velvet for an unstoppable multi-genre party smash."
+  },
+  {
+    "id": "2003-08-29-skype-launches-free-internet-voice-calls",
+    "title": "Skype Launches Free Peer-to-Peer Internet Calls",
+    "date": "2003-08-29",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Britney Madonna Kiss",
+      "Badger Flash Video"
+    ],
+    "blurb": "Estonian engineers built crystal-clear free international voice calling that crushed long-distance phone bills."
+  },
+  {
+    "id": "2003-09-02-badger-badger-mushroom-snake-flash-loop",
+    "title": "\"Badger Badger Badger, Mushroom!\" Flash Loop Viral",
+    "date": "2003-09-02",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Weebl Stuff Flash",
+      "Labor Day Weekend"
+    ],
+    "blurb": "Jonti Picking's hypnotic loop of bouncing calisthenics badgers, spotted mushrooms, and a snake melted early web brains."
+  },
+  {
+    "id": "2003-09-12-valve-launches-steam-client-for-pc",
+    "title": "Valve Launches Steam Client for Counter-Strike",
+    "date": "2003-09-12",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Olive Green UI",
+      "Johnny Cash Tributes"
+    ],
+    "blurb": "Initially mocked for patching hiccups, Valve's olive-green updater quietly grew into PC gaming's undisputed storehouse."
+  },
+  {
+    "id": "2003-09-29-the-killers-debut-mr-brightside-uk",
+    "title": "The Killers Release Eternal Anthem \"Mr. Brightside\"",
+    "date": "2003-09-29",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Coming Out Cage",
+      "4chan Launching Soon"
+    ],
+    "blurb": "Born in Las Vegas clubs, the soaring indie rock banger never left UK and global wedding playlists for decades."
+  },
+  {
+    "id": "2003-10-01-4chan-imageboard-launches-by-moot",
+    "title": "Fifteen-Year-Old \"moot\" Launches 4chan Imageboard",
+    "date": "2003-10-01",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Anime Image Board",
+      "Kill Bill Countdown"
+    ],
+    "blurb": "Modeled on Japan's Futaba Channel, anonymous board /b/ rapidly became a chaotic incubator for LOLcats and Rickrolling."
+  },
+  {
+    "id": "2003-10-10-tarantino-kill-bill-volume-1-opens",
+    "title": "Yellow-Tracksuit Bride Strikes in Kill Bill Vol. 1",
+    "date": "2003-10-10",
+    "category": "Pop Culture & Movies",
+    "difficulty": 4,
+    "coTrending": [
+      "Crazy 88 Fight",
+      "Schwarzenegger Recall Win"
+    ],
+    "blurb": "Uma Thurman sliced through the House of Blue Leaves in Quentin Tarantino's dazzling martial-arts revenge tribute."
+  },
+  {
+    "id": "2003-10-14-chicago-cubs-steve-bartman-foul-ball",
+    "title": "Steve Bartman Foul Ball Breaks Cubs Hearts at Wrigley",
+    "date": "2003-10-14",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Five Outs Away",
+      "Marlins NLCS Rally"
+    ],
+    "blurb": "One fan's instinctive reach down the left-field line triggered an eight-run collapse and instant national infamy."
+  },
+  {
+    "id": "2003-10-25-florida-marlins-upset-yankees-world-series",
+    "title": "Florida Marlins Shut Out Yankees to Win Series",
+    "date": "2003-10-25",
+    "category": "Sports & Gaming",
+    "difficulty": 5,
+    "coTrending": [
+      "Josh Beckett Gems",
+      "Call Duty Countdown"
+    ],
+    "blurb": "Josh Beckett pitched a three-day-rest shutout in the Bronx as the wild-card Marlins stunned New York in six games."
+  },
+  {
+    "id": "2003-10-29-call-of-duty-wwii-shooter-launches-pc",
+    "title": "Original Call of Duty Launches on PC",
+    "date": "2003-10-29",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Infinity Ward Debut",
+      "Pegasus Rocket Hype"
+    ],
+    "blurb": "Former Medal of Honor devs launched Infinity Ward's squad-based WWII shooter, sparking gaming's biggest blockbuster franchise."
+  },
+  {
+    "id": "2003-11-07-will-ferrell-elf-buddy-spaghetti-opens",
+    "title": "Will Ferrell's Elf Brings Maple-Syrup Chaos",
+    "date": "2003-11-07",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Smiling My Favorite",
+      "Matrix Revolutions Week"
+    ],
+    "blurb": "Jon Favreau's earnest holiday comedy became a perpetual December staple—complete with syrup-topped spaghetti."
+  },
+  {
+    "id": "2003-11-18-mario-kart-double-dash-two-racers-kart",
+    "title": "Mario Kart: Double Dash!! Puts Two Racers Per Kart",
+    "date": "2003-11-17",
+    "category": "Sports & Gaming",
+    "difficulty": 4,
+    "coTrending": [
+      "GameCube Co-Op",
+      "Gothika Box Week"
+    ],
+    "blurb": "Letting two friends steer and throw shells from the same kart created chaos on Baby Park."
+  },
+  {
+    "id": "2003-11-26-concorde-makes-final-supersonic-flight",
+    "title": "Supersonic Concorde Takes Final Flight Home",
+    "date": "2003-11-26",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Mach Two Farewell",
+      "Thanksgiving Travel Eve"
+    ],
+    "blurb": "Touching down in Bristol after 27 years of three-hour transatlantic hops, Concorde ended commercial supersonic travel."
+  },
+  {
+    "id": "2003-12-09-dave-chappelle-rick-james-sketch-buzz",
+    "title": "Little Fatty's Face Photoshops Sweeps Asian Forums",
+    "date": "2003-12-01",
+    "category": "Memes & Internet",
+    "difficulty": 5,
+    "coTrending": [
+      "Mona Lisa Edits",
+      "Return King Countdown"
+    ],
+    "blurb": "A candid sidelong stare from Shanghai student Qian Zhijun was pasted onto movie posters and artworks across early web forums."
+  },
+  {
+    "id": "2003-12-13-saddam-hussein-captured-ladies-we-got-him",
+    "title": "Saddam Captured: \"Ladies & Gentlemen, We Got Him\"",
+    "date": "2003-12-14",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Tikrit Spider Hole",
+      "Return King Premiere"
+    ],
+    "blurb": "Paul Bremer's triumphant press-conference announcement later became an iconic punchline remix across video memes."
+  },
+  {
+    "id": "2003-12-17-return-of-the-king-sweeps-middle-earth",
+    "title": "The Return of the King Caps Middle-earth Trilogy",
+    "date": "2003-12-17",
+    "category": "Pop Culture & Movies",
+    "difficulty": 1,
+    "coTrending": [
+      "Eleven Oscar Sweep",
+      "Frodo Mount Doom"
+    ],
+    "blurb": "Peter Jackson's sweeping finale grossed $1.1 billion and marched straight toward a perfect eleven-for-eleven Oscar sweep."
+  },
+  {
+    "id": "2003-12-17-spaceshipone-breaks-sound-barrier-centennial",
+    "title": "SpaceShipOne Breaks Sound Barrier on Wright Centennial",
+    "date": "2003-12-17",
+    "category": "News & Tech",
+    "difficulty": 5,
+    "coTrending": [
+      "Mojave Desert Flight",
+      "Middle-Earth Finale"
+    ],
+    "blurb": "One hundred years to the day after Kitty Hawk, Burt Rutan's private rocket plane pierced Mach 1.2."
+  },
+  {
+    "id": "2003-12-26-kobe-vs-lebron-rookie-christmas-clash",
+    "title": "Teen LeBron James Faces Orlando on First Christmas",
+    "date": "2003-12-25",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Tracy McGrady Duel",
+      "Holiday NBA Showcase"
+    ],
+    "blurb": "Eighteen-year-old phenom LeBron traded buckets with Tracy McGrady in his very first Christmas Day showcase."
+  },
+  {
+    "id": "2003-07-01-new-york-yankees-clemens-300th-win",
+    "title": "Roger Clemens Records 300th Win & 4,000th Strikeout",
+    "date": "2003-06-13",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Bronx Stadium Roar",
+      "Harry Potter Book Five"
+    ],
+    "blurb": "Pitching against St. Louis at Yankee Stadium, Roger Clemens notched two rare baseball milestones in the exact same night."
+  },
+  {
+    "id": "2003-03-01-khalid-sheikh-mohammed-and-bush-ultimatum",
+    "title": "Mushroom Badger & Early Fark Photoshop Battles",
+    "date": "2003-09-18",
+    "category": "Memes & Internet",
+    "difficulty": 1,
+    "coTrending": [
+      "Forum Image Contests",
+      "iTunes Windows Preview"
+    ],
+    "blurb": "Photoshop contests on Fark and B3ta turned absurd news photos into communal humor long before social feeds existed."
+  }
+]
