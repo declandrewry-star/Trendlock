@@ -1,6 +1,6 @@
-import { Crown, Lightbulb, Sparkles } from 'lucide-react';
+import { Crown, Film, Flame, Gamepad2, Globe, Lightbulb, Sparkles } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
-import type { DifficultyMode, RoundProgress, TrendEntry } from '../types/game';
+import type { DifficultyMode, RoundProgress, TrendCategory, TrendEntry } from '../types/game';
 import { parseUTCDate } from '../utils/date';
 import {
   DIFFICULTY_CONFIG,
@@ -323,22 +323,52 @@ export function GameBoard({
 
       {/* Main Vault Puzzle Card */}
       <div className={`${cardClass} rounded-2xl p-3.5 sm:p-5 space-y-3.5`}>
-        {/* Breadcrumb Row */}
+        {/* Breadcrumb Row: Theme Badge (with icon) first, then Round Number */}
         <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
+            {(() => {
+              const themeMeta: Record<
+                TrendCategory,
+                { icon: typeof Flame; cls: string }
+              > = {
+                'Memes & Internet': {
+                  icon: Flame,
+                  cls: 'bg-[#2EE59D]/12 text-[#2EE59D] border-[#2EE59D]/30',
+                },
+                'Pop Culture & Movies': {
+                  icon: Film,
+                  cls: 'bg-[#FFB020]/12 text-[#FFB020] border-[#FFB020]/30',
+                },
+                'Sports & Gaming': {
+                  icon: Gamepad2,
+                  cls: 'bg-sky-400/12 text-sky-300 border-sky-400/30',
+                },
+                'News & Tech': {
+                  icon: Globe,
+                  cls: 'bg-rose-400/12 text-rose-300 border-rose-400/30',
+                },
+              };
+              const meta = themeMeta[trend.category];
+              const ThemeIcon = meta.icon;
+              return (
+                <span
+                  className={`inline-flex items-center gap-1.5 font-display font-semibold text-xs px-2.5 py-1 rounded-lg border ${meta.cls}`}
+                >
+                  <ThemeIcon className="w-3.5 h-3.5 shrink-0" />
+                  <span>{trend.category}</span>
+                </span>
+              );
+            })()}
             {round.isBoss ? (
               <span className="inline-flex items-center gap-1 font-mono-num font-bold text-[11px] px-2.5 py-1 rounded-full bg-[#FFB020]/15 text-[#FFB020] border border-[#FFB020]/35">
                 <Crown className="w-3.5 h-3.5" />
                 BOSS ROUND
               </span>
             ) : (
-              <span className="font-mono-num font-semibold text-[#F4F7FB]">
+              <span className="font-mono-num font-medium text-[11px] text-[#8E99B0]">
                 {labelPrefix ?? `Round ${round.roundIndex + 1} of ${totalRounds}`}
               </span>
             )}
-            <span className="text-[11px] px-2 py-0.5 rounded-md bg-white/[0.05] text-[#8E99B0] border border-white/[0.07]">
-              {trend.category}
-            </span>
           </div>
 
           {round.stage !== 'round_summary' && (
