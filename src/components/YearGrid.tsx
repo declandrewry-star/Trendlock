@@ -3,8 +3,6 @@ import { useMemo } from 'react';
 interface YearGridProps {
   targetYear: number;
   guesses: number[];
-  minValidYear: number;
-  maxValidYear: number;
   disabled: boolean;
   onSelectYear: (year: number) => void;
 }
@@ -18,8 +16,6 @@ const DECADE_GROUPS = [
 export function YearGrid({
   targetYear,
   guesses,
-  minValidYear,
-  maxValidYear,
   disabled,
   onSelectYear,
 }: YearGridProps) {
@@ -38,10 +34,9 @@ export function YearGrid({
           <div className="grid grid-cols-5 gap-1.5 sm:gap-2">
             {group.years.map((year) => {
               const wasGuessed = guessedSet.has(year);
-              const isOutOfRange = year < minValidYear || year > maxValidYear;
               const isNearMiss = wasGuessed && Math.abs(year - targetYear) <= 2 && year !== targetYear;
               const isExact = wasGuessed && year === targetYear;
-              const isDisabled = disabled || wasGuessed || isOutOfRange;
+              const isDisabled = disabled || wasGuessed;
 
               let btnClass =
                 'bg-[#171C28] border-white/[0.09] text-[#F4F7FB] hover:border-[#2EE59D]/60 hover:bg-[#1C2332] active:scale-[0.97]';
@@ -53,9 +48,6 @@ export function YearGrid({
                   'bg-[#FFB020]/18 border-[#FFB020]/70 text-[#FFB020] animate-near-miss';
               } else if (wasGuessed) {
                 btnClass = 'bg-[#FF4D6D]/16 border-[#FF4D6D]/60 text-[#FF4D6D] line-through';
-              } else if (isOutOfRange) {
-                btnClass =
-                  'bg-[#0D1017] border-white/[0.03] text-[#8E99B0]/25 cursor-not-allowed';
               }
 
               return (
@@ -64,7 +56,7 @@ export function YearGrid({
                   type="button"
                   disabled={isDisabled}
                   onClick={() => onSelectYear(year)}
-                  aria-label={`Year ${year}${isOutOfRange ? ' eliminated' : ''}`}
+                  aria-label={`Year ${year}`}
                   className={`min-h-[44px] rounded-xl border font-mono-num text-sm font-semibold transition-all ${btnClass}`}
                 >
                   {year}

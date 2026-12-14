@@ -78,7 +78,7 @@ export function HowToPlayModal({ open, onClose }: HowToPlayModalProps) {
                 1. Crack the Year (3 tries)
               </h3>
               <p className="text-xs text-[#8E99B0] mt-0.5">
-                Pick from 2000–2026. Misses show <span className="text-[#F4F7FB]">EARLIER ⬅️ / LATER ➡️</span> arrows and automatically dim impossible years.
+                Pick from 2000–2026. Color clues guide you — <span className="text-[#FFB020] font-medium">yellow</span> means you&apos;re close, <span className="text-[#FF4D6D] font-medium">coral</span> means you&apos;re further off.
               </p>
             </div>
           </div>

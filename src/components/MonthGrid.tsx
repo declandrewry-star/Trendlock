@@ -4,8 +4,6 @@ import { MONTH_SHORT } from '../utils/date';
 interface MonthGridProps {
   targetMonth: number; // 1..12
   guesses: number[];
-  minValidMonth: number;
-  maxValidMonth: number;
   coTrendingRevealed: boolean;
   coTrending: [string, string];
   disabled: boolean;
@@ -15,8 +13,6 @@ interface MonthGridProps {
 export function MonthGrid({
   targetMonth,
   guesses,
-  minValidMonth,
-  maxValidMonth,
   coTrendingRevealed,
   coTrending,
   disabled,
@@ -57,11 +53,10 @@ export function MonthGrid({
         {MONTH_SHORT.map((label, idx) => {
           const monthNum = idx + 1;
           const wasGuessed = guessedSet.has(monthNum);
-          const isOutOfRange = monthNum < minValidMonth || monthNum > maxValidMonth;
           const isNearMiss =
             wasGuessed && Math.abs(monthNum - targetMonth) === 1 && monthNum !== targetMonth;
           const isExact = wasGuessed && monthNum === targetMonth;
-          const isDisabled = disabled || wasGuessed || isOutOfRange;
+          const isDisabled = disabled || wasGuessed;
 
           let cls =
             'bg-[#171C28] border-white/[0.09] text-[#F4F7FB] hover:border-[#2EE59D]/60 hover:bg-[#1C2332] active:scale-[0.97]';
@@ -72,8 +67,6 @@ export function MonthGrid({
             cls = 'bg-[#FFB020]/18 border-[#FFB020]/70 text-[#FFB020] animate-near-miss';
           } else if (wasGuessed) {
             cls = 'bg-[#FF4D6D]/16 border-[#FF4D6D]/60 text-[#FF4D6D] line-through';
-          } else if (isOutOfRange) {
-            cls = 'bg-[#0D1017] border-white/[0.03] text-[#8E99B0]/25 cursor-not-allowed';
           }
 
           return (
@@ -82,7 +75,7 @@ export function MonthGrid({
               type="button"
               disabled={isDisabled}
               onClick={() => onSelectMonth(monthNum)}
-              aria-label={`Month ${label}${isOutOfRange ? ' eliminated' : ''}`}
+              aria-label={`Month ${label}`}
               className={`min-h-[48px] rounded-xl border font-mono-num text-sm sm:text-base font-semibold tracking-wider transition-all ${cls}`}
             >
               {label}

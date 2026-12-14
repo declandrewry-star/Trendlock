@@ -3,11 +3,9 @@ import { useEffect, useRef, useState } from 'react';
 import type { RoundProgress, TrendEntry } from '../types/game';
 import { parseUTCDate } from '../utils/date';
 import {
-  getMonthMissCallout,
   getPotentialDayScore,
   getPotentialMonthScore,
   getPotentialYearScore,
-  getYearMissCallout,
   MAX_MONTH_TRIES,
   MAX_YEAR_TRIES,
   scoreDayGuess,
@@ -91,7 +89,7 @@ export function GameBoard({
   const coachTip = (() => {
     if (!showTutorialTip) return null;
     if (round.stage === 'year') {
-      return 'Tap the year you think this went viral — arrows will guide you if you miss.';
+      return 'Tap the year you think this went viral — yellow means you’re close!';
     }
     if (round.stage === 'month') {
       return 'Now pick the month! Miss once to reveal what else was trending that week.';
@@ -141,16 +139,7 @@ export function GameBoard({
       return;
     }
 
-    // Wrong year guess
-    const newMin =
-      res.direction === 'later'
-        ? Math.max(round.minValidYear, guessYear + 1)
-        : round.minValidYear;
-    const newMax =
-      res.direction === 'earlier'
-        ? Math.min(round.maxValidYear, guessYear - 1)
-        : round.maxValidYear;
-
+    // Wrong year guess — color-only feedback (no earlier/later or year blackout)
     if (attemptNumber >= MAX_YEAR_TRIES) {
       soundEngine.playLock('coral');
       setFeedbackBanner({
@@ -163,9 +152,7 @@ export function GameBoard({
         yearLocked: targetYear,
         yearScore: 0,
         yearTone: 'coral',
-        yearDirectionHint: res.direction,
-        minValidYear: newMin,
-        maxValidYear: newMax,
+        yearDirectionHint: null,
         stage: 'month',
       };
       onUpdateRound({ ...updated, stage: 'year' }, false);
@@ -176,18 +163,13 @@ export function GameBoard({
     if (res.nearMiss) soundEngine.playNearMiss();
     else soundEngine.playMiss();
 
-    setFeedbackBanner({
-      text: getYearMissCallout(res.yearsOff, res.direction!),
-      tone: res.nearMiss ? 'amber' : 'coral',
-    });
+    setFeedbackBanner(null);
 
     onUpdateRound(
       {
         ...round,
         yearGuesses: nextGuesses,
-        yearDirectionHint: res.direction,
-        minValidYear: newMin,
-        maxValidYear: newMax,
+        yearDirectionHint: null,
       },
       false
     );
@@ -221,15 +203,7 @@ export function GameBoard({
       return;
     }
 
-    const newMin =
-      res.direction === 'later'
-        ? Math.max(round.minValidMonth, guessMonth + 1)
-        : round.minValidMonth;
-    const newMax =
-      res.direction === 'earlier'
-        ? Math.min(round.maxValidMonth, guessMonth - 1)
-        : round.maxValidMonth;
-
+    // Wrong month guess — color-only feedback (no earlier/later or months-away text)
     if (attemptNumber >= MAX_MONTH_TRIES) {
       soundEngine.playLock('coral');
       setFeedbackBanner({
@@ -242,9 +216,7 @@ export function GameBoard({
         monthLocked: targetMonth,
         monthScore: 0,
         monthTone: 'coral',
-        monthDirectionHint: res.direction,
-        minValidMonth: newMin,
-        maxValidMonth: newMax,
+        monthDirectionHint: null,
         coTrendingRevealed: true,
         stage: 'day',
       };
@@ -256,18 +228,13 @@ export function GameBoard({
     if (res.nearMiss) soundEngine.playNearMiss();
     else soundEngine.playMiss();
 
-    setFeedbackBanner({
-      text: getMonthMissCallout(res.monthsOff, res.direction!),
-      tone: res.nearMiss ? 'amber' : 'coral',
-    });
+    setFeedbackBanner(null);
 
     onUpdateRound(
       {
         ...round,
         monthGuesses: nextGuesses,
-        monthDirectionHint: res.direction,
-        minValidMonth: newMin,
-        maxValidMonth: newMax,
+        monthDirectionHint: null,
         coTrendingRevealed: true,
       },
       false
@@ -416,8 +383,6 @@ export function GameBoard({
           <YearGrid
             targetYear={targetYear}
             guesses={round.yearGuesses}
-            minValidYear={round.minValidYear}
-            maxValidYear={round.maxValidYear}
             disabled={isTransitioning}
             onSelectYear={handleYearGuess}
           />
@@ -427,8 +392,6 @@ export function GameBoard({
           <MonthGrid
             targetMonth={targetMonth}
             guesses={round.monthGuesses}
-            minValidMonth={round.minValidMonth}
-            maxValidMonth={round.maxValidMonth}
             coTrendingRevealed={round.coTrendingRevealed}
             coTrending={trend.coTrending}
             disabled={isTransitioning}

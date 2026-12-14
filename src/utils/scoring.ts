@@ -200,15 +200,3 @@ export function computeDailyPar(rounds: TrendEntry[]): number {
   return Math.round(raw / 25) * 25;
 }
 
-export function getYearMissCallout(yearsOff: number, direction: 'earlier' | 'later'): string {
-  const arrow = direction === 'earlier' ? 'EARLIER ⬅️' : 'LATER ➡️';
-  if (yearsOff === 1) return `🔥 SO CLOSE — 1 YEAR OFF! Go ${arrow}`;
-  if (yearsOff === 2) return `🔥 WARM — 2 YEARS OFF! Go ${arrow}`;
-  return `${arrow} (${yearsOff} years away)`;
-}
-
-export function getMonthMissCallout(monthsOff: number, direction: 'earlier' | 'later'): string {
-  const arrow = direction === 'earlier' ? 'EARLIER ⬅️' : 'LATER ➡️';
-  if (monthsOff === 1) return `🔥 SO CLOSE — 1 MONTH OFF! Try ${arrow}`;
-  return `Go ${arrow} — Co-Trending Bonus Clue unlocked!`;
-}
