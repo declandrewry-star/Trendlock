@@ -3,6 +3,7 @@ import { getCalendarMatrix, getDaysInMonth } from '../src/utils/date';
 import {
   computeDailyPar,
   getRankTitle,
+  pickDecadeToEliminate,
   scoreDayGuess,
   scoreMonthGuess,
   scoreYearGuess,
@@ -26,12 +27,27 @@ describe('scoring & calendar precision', () => {
       score: 150,
       tone: 'amber',
     });
+    // 3rd try miss awards proximity points (150 - 1*25 = 125)
     expect(scoreYearGuess(2014, 2015, 3, false)).toMatchObject({
+      correct: false,
+      score: 125,
+      tone: 'amber',
+      nearMiss: true,
+    });
+    // Far 3rd try miss floors at 0 pts (coral)
+    expect(scoreYearGuess(2005, 2015, 3, false)).toMatchObject({
       correct: false,
       score: 0,
       tone: 'coral',
-      nearMiss: true,
+      nearMiss: false,
     });
+
+    // Decade elimination: 1st wrong eliminates 1 wrong decade, 2nd eliminates the other wrong decade
+    const elim1 = pickDecadeToEliminate(2004, 2015, []);
+    expect(elim1).toBe('2000s');
+    const elim2 = pickDecadeToEliminate(2012, 2015, [elim1!]);
+    expect(elim2).toBe('2020s');
+    expect(pickDecadeToEliminate(2014, 2015, [elim1!, elim2!])).toBeNull();
 
     expect(scoreMonthGuess(2, 2, 1, false)).toMatchObject({
       correct: true,
@@ -70,6 +86,16 @@ describe('scoring & calendar precision', () => {
     expect(scoreYearGuess(2020, 2020, 1, true).score).toBe(500);
     expect(scoreYearGuess(2020, 2020, 2, true).score).toBe(375);
     expect(scoreYearGuess(2020, 2020, 3, true).score).toBe(225);
+    expect(scoreYearGuess(2022, 2020, 3, true)).toMatchObject({
+      correct: false,
+      score: 145,
+      tone: 'amber',
+    });
+    expect(scoreYearGuess(2010, 2020, 3, true)).toMatchObject({
+      correct: false,
+      score: 0,
+      tone: 'coral',
+    });
 
     expect(scoreMonthGuess(7, 7, 1, true).score).toBe(450);
     expect(scoreMonthGuess(7, 7, 2, true).score).toBe(275);

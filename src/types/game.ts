@@ -54,6 +54,7 @@ export interface RoundProgress {
   yearDirectionHint: 'earlier' | 'later' | null;
   minValidYear: number;
   maxValidYear: number;
+  eliminatedDecades?: DecadeLabel[];
   monthGuesses: number[]; // 1..12
   monthLocked: number | null;
   monthScore: number;

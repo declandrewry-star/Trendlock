@@ -8,6 +8,7 @@ import {
   getPotentialYearScore,
   MAX_MONTH_TRIES,
   MAX_YEAR_TRIES,
+  pickDecadeToEliminate,
   scoreDayGuess,
   scoreMonthGuess,
   scoreYearGuess,
@@ -89,7 +90,7 @@ export function GameBoard({
   const coachTip = (() => {
     if (!showTutorialTip) return null;
     if (round.stage === 'year') {
-      return 'Tap the year you think this went viral — yellow means you’re close!';
+      return 'Tap the year — each miss eliminates a wrong decade. Yellow = close, and Try 3 scores proximity points!';
     }
     if (round.stage === 'month') {
       return 'Now pick the month! Miss once to reveal what else was trending that week.';
@@ -139,20 +140,31 @@ export function GameBoard({
       return;
     }
 
-    // Wrong year guess — color-only feedback (no earlier/later or year blackout)
+    // Wrong year guess: 1st & 2nd misses eliminate one wrong decade; 3rd try awards proximity points
+    const prevEliminated = round.eliminatedDecades ?? [];
+    const newlyEliminated = pickDecadeToEliminate(guessYear, targetYear, prevEliminated);
+    const nextEliminated = newlyEliminated
+      ? [...prevEliminated, newlyEliminated]
+      : prevEliminated;
+
     if (attemptNumber >= MAX_YEAR_TRIES) {
-      soundEngine.playLock('coral');
+      const finalTone: 'amber' | 'coral' = res.score > 0 ? 'amber' : 'coral';
+      soundEngine.playLock(finalTone);
       setFeedbackBanner({
-        text: `Year revealed: ${targetYear} (+0 pts)`,
-        tone: 'coral',
+        text:
+          res.score > 0
+            ? `Year: ${targetYear} (+${res.score} pts proximity)`
+            : `Year revealed: ${targetYear} (+0 pts)`,
+        tone: finalTone,
       });
       const updated: RoundProgress = {
         ...round,
         yearGuesses: nextGuesses,
         yearLocked: targetYear,
-        yearScore: 0,
-        yearTone: 'coral',
+        yearScore: res.score,
+        yearTone: finalTone,
         yearDirectionHint: null,
+        eliminatedDecades: nextEliminated,
         stage: 'month',
       };
       onUpdateRound({ ...updated, stage: 'year' }, false);
@@ -170,6 +182,7 @@ export function GameBoard({
         ...round,
         yearGuesses: nextGuesses,
         yearDirectionHint: null,
+        eliminatedDecades: nextEliminated,
       },
       false
     );
@@ -383,6 +396,7 @@ export function GameBoard({
           <YearGrid
             targetYear={targetYear}
             guesses={round.yearGuesses}
+            eliminatedDecades={round.eliminatedDecades ?? []}
             disabled={isTransitioning}
             onSelectYear={handleYearGuess}
           />

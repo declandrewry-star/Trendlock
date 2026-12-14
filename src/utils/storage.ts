@@ -125,6 +125,7 @@ export function createInitialRoundProgress(
     yearDirectionHint: null,
     minValidYear: MIN_YEAR,
     maxValidYear: MAX_YEAR,
+    eliminatedDecades: [],
     monthGuesses: [],
     monthLocked: null,
     monthScore: 0,

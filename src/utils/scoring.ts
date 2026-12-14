@@ -1,4 +1,4 @@
-import type { TrendEntry, TumblerTone } from '../types/game';
+import type { DecadeLabel, TrendEntry, TumblerTone } from '../types/game';
 
 export const MIN_YEAR = 2000;
 export const MAX_YEAR = 2026;
@@ -6,14 +6,41 @@ export const MAX_YEAR_TRIES = 3;
 export const MAX_MONTH_TRIES = 2;
 
 export const STANDARD_YEAR_POINTS = [350, 250, 150] as const;
+export const STANDARD_YEAR_PROXIMITY_PENALTY = 25;
 export const STANDARD_MONTH_POINTS = [275, 175] as const;
 export const STANDARD_DAY_MAX = 275;
 export const STANDARD_DAY_PENALTY = 20;
 
 export const BOSS_YEAR_POINTS = [500, 375, 225] as const;
+export const BOSS_YEAR_PROXIMITY_PENALTY = 40;
 export const BOSS_MONTH_POINTS = [450, 275] as const;
 export const BOSS_DAY_MAX = 450;
 export const BOSS_DAY_PENALTY = 30;
+
+const ALL_DECADES: readonly DecadeLabel[] = ['2000s', '2010s', '2020s'];
+
+export function getDecadeFromYear(year: number): DecadeLabel {
+  if (year < 2010) return '2000s';
+  if (year < 2020) return '2010s';
+  return '2020s';
+}
+
+export function pickDecadeToEliminate(
+  guessYear: number,
+  targetYear: number,
+  alreadyEliminated: readonly DecadeLabel[]
+): DecadeLabel | null {
+  const targetDecade = getDecadeFromYear(targetYear);
+  const guessDecade = getDecadeFromYear(guessYear);
+  const remainingWrong = ALL_DECADES.filter(
+    (d) => d !== targetDecade && !alreadyEliminated.includes(d)
+  );
+  if (remainingWrong.length === 0) return null;
+  if (guessDecade !== targetDecade && remainingWrong.includes(guessDecade)) {
+    return guessDecade;
+  }
+  return remainingWrong[targetYear % remainingWrong.length];
+}
 
 export function getRoundMaxScore(isBoss: boolean): number {
   return isBoss ? 1400 : 900;
@@ -62,10 +89,13 @@ export function scoreYearGuess(
   const direction = targetYear < guessYear ? 'earlier' : 'later';
   const nearMiss = yearsOff <= 2;
   if (attemptNumber >= MAX_YEAR_TRIES) {
+    const thirdTryMax = isBoss ? BOSS_YEAR_POINTS[2] : STANDARD_YEAR_POINTS[2];
+    const penalty = isBoss ? BOSS_YEAR_PROXIMITY_PENALTY : STANDARD_YEAR_PROXIMITY_PENALTY;
+    const proximityScore = Math.max(0, thirdTryMax - yearsOff * penalty);
     return {
       correct: false,
-      score: 0,
-      tone: 'coral',
+      score: proximityScore,
+      tone: proximityScore > 0 ? 'amber' : 'coral',
       direction,
       nearMiss,
       yearsOff,
