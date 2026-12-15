@@ -23,12 +23,12 @@ export function DayCalendar({
   const monthName = MONTH_FULL[month - 1];
 
   return (
-    <div className="space-y-2.5" role="group" aria-label={`Calendar for ${monthName} ${year}`}>
+    <div className="space-y-2" role="group" aria-label={`Calendar keypad for ${monthName} ${year}`}>
       <div className="flex items-center justify-between px-1">
-        <span className="font-display font-bold text-sm text-[#F4F7FB]">
+        <span className="font-mono-num font-bold text-xs uppercase tracking-[0.12em] text-[#F1F3F5]">
           {monthName} {year}
         </span>
-        <span className="text-xs font-medium text-[#B4BFD4]">1 shot — tap exact peak day</span>
+        <span className="font-mono-num text-[11px] text-[#B8C0CC]">FINAL PIN — 1 SHOT</span>
       </div>
 
       {/* Sun-Sat header */}
@@ -36,7 +36,7 @@ export function DayCalendar({
         {WEEKDAY_HEADERS.map((wd) => (
           <div
             key={wd}
-            className="text-[11px] font-semibold uppercase tracking-wider text-[#93A0B8] py-1"
+            className="font-mono-num text-[10px] font-semibold uppercase tracking-wider text-[#8B95A5] py-1"
           >
             {wd}
           </div>
@@ -57,20 +57,20 @@ export function DayCalendar({
               const isExactHit = isUserPick && isTruePeak;
 
               let cls =
-                'bg-[#192132] border-white/[0.14] text-[#F4F7FB] hover:border-[#34D399]/75 hover:bg-[#202B40]';
+                'bg-[#1E222B] border-[#323846] text-[#F1F3F5] hover:border-[#22C55E]/75 hover:bg-[#252A35]';
 
               if (revealed) {
                 if (isExactHit || isTruePeak) {
                   cls =
-                    'bg-[#34D399] border-[#34D399] text-[#05281B] font-bold shadow-[0_0_16px_rgba(52,211,153,0.35)]';
+                    'bg-[#22C55E] border-[#22C55E] text-[#052010] font-bold shadow-[0_0_14px_rgba(34,197,94,0.35)]';
                 } else if (isUserPick) {
                   const off = Math.abs(day - targetDay);
                   cls =
                     off <= 7
-                      ? 'bg-[#FFB020]/25 border-[#FFB020] text-[#FFB020] font-bold'
-                      : 'bg-[#FF4D6D]/25 border-[#FF4D6D] text-[#FF7A91] font-bold';
+                      ? 'bg-[#F59E0B]/25 border-[#F59E0B] text-[#FBBF24] font-bold'
+                      : 'bg-[#EF4444]/25 border-[#EF4444] text-[#FCA5A5] font-bold';
                 } else {
-                  cls = 'bg-[#0F131C] border-white/[0.05] text-[#93A0B8]/50 shadow-none';
+                  cls = 'bg-[#101216] border-[#1F232B] text-[#6B7280]/45 shadow-none';
                 }
               }
 
@@ -81,7 +81,7 @@ export function DayCalendar({
                   disabled={disabled || revealed}
                   onClick={() => onSelectDay(day)}
                   aria-label={`${monthName} ${day}, ${year}${isTruePeak ? ' (True peak day)' : ''}${isUserPick ? ' (Your pick)' : ''}`}
-                  className={`vault-keycap min-h-[44px] rounded-xl border font-mono-num text-sm font-semibold flex flex-col items-center justify-center relative ${cls}`}
+                  className={`vault-keycap min-h-[44px] rounded-lg border font-mono-num text-sm font-semibold flex flex-col items-center justify-center relative ${cls}`}
                 >
                   <span>{day}</span>
                   {revealed && isTruePeak && !isExactHit && (

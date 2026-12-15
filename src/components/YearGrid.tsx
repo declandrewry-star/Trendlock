@@ -1,3 +1,4 @@
+import { Lock } from 'lucide-react';
 import { useMemo } from 'react';
 import type { DecadeLabel, DifficultyMode } from '../types/game';
 import { DIFFICULTY_CONFIG, getDecadeFromYear } from '../utils/scoring';
@@ -34,25 +35,33 @@ export function YearGrid({
   );
 
   return (
-    <div className="space-y-2.5" role="group" aria-label="Select release or viral year">
+    <div className="space-y-2.5" role="group" aria-label="Enter year code on safe keypad">
       {visibleGroups.map((group) => {
         const isDecadeEliminated = eliminatedSet.has(group.label);
         return (
-          <div key={group.label} className="space-y-1.5">
+          <div
+            key={group.label}
+            className={`space-y-1.5 rounded-xl p-1.5 transition-colors ${
+              isDecadeEliminated
+                ? 'sector-locked-bg border border-[#EF4444]/20'
+                : ''
+            }`}
+          >
             <div className="flex items-center gap-2 px-0.5">
               <span
-                className={`font-mono-num text-[11px] font-bold tracking-[0.14em] uppercase ${
-                  isDecadeEliminated ? 'text-[#93A0B8]/40 line-through' : 'text-[#C2CCE0]'
+                className={`font-mono-num text-[10px] font-bold tracking-[0.14em] uppercase ${
+                  isDecadeEliminated ? 'text-[#EF4444]/70 line-through' : 'text-[#B8C0CC]'
                 }`}
               >
-                {group.label}
+                SECTOR {group.label}
               </span>
               {isDecadeEliminated && (
-                <span className="font-mono-num text-[10px] font-semibold tracking-wider uppercase text-[#FF4D6D]/80">
-                  eliminated
+                <span className="inline-flex items-center gap-1 font-mono-num text-[9px] font-bold tracking-wider uppercase px-1.5 py-0.5 rounded bg-[#EF4444]/15 text-[#FCA5A5] border border-[#EF4444]/30">
+                  <Lock className="w-2.5 h-2.5" />
+                  LOCKED OUT
                 </span>
               )}
-              <div className="h-px flex-1 bg-white/[0.1]" />
+              <div className="h-px flex-1 bg-[#272C36]" />
             </div>
             <div className="grid grid-cols-5 gap-1.5 sm:gap-2">
               {group.years.map((year) => {
@@ -65,18 +74,25 @@ export function YearGrid({
                 const isDisabled = disabled || wasGuessed || isDecadeEliminated;
 
                 let btnClass =
-                  'bg-[#192132] border-white/[0.14] text-[#F4F7FB] hover:border-[#34D399]/75 hover:bg-[#202B40]';
+                  'bg-[#1E222B] border-[#323846] text-[#F1F3F5] hover:border-[#22C55E]/70 hover:bg-[#252A35]';
+                let ledClass = 'bg-[#4B5563]/40';
 
                 if (isExact) {
-                  btnClass = 'bg-[#34D399] border-[#34D399] text-[#05281B] font-bold shadow-[0_0_16px_rgba(52,211,153,0.3)]';
+                  btnClass =
+                    'bg-[#22C55E] border-[#22C55E] text-[#052010] font-bold shadow-[0_0_14px_rgba(34,197,94,0.3)]';
+                  ledClass = 'bg-[#052010]';
                 } else if (isNearMiss) {
                   btnClass =
-                    'bg-[#FFB020]/20 border-[#FFB020]/75 text-[#FFB020] animate-near-miss';
+                    'bg-[#F59E0B]/18 border-[#F59E0B]/75 text-[#FBBF24] animate-near-miss';
+                  ledClass = 'bg-[#F59E0B] shadow-[0_0_5px_#F59E0B]';
                 } else if (wasGuessed) {
-                  btnClass = 'bg-[#FF4D6D]/16 border-[#FF4D6D]/60 text-[#FF7A91] line-through';
+                  btnClass =
+                    'bg-[#EF4444]/15 border-[#EF4444]/60 text-[#FCA5A5] line-through animate-keypad-shake';
+                  ledClass = 'bg-[#EF4444] shadow-[0_0_5px_#EF4444]';
                 } else if (isDecadeEliminated) {
                   btnClass =
-                    'bg-[#0D1119] border-white/[0.04] text-[#93A0B8]/25 cursor-not-allowed shadow-none';
+                    'bg-[#0D0F13] border-[#1F232B] text-[#6B7280]/30 cursor-not-allowed shadow-none';
+                  ledClass = 'bg-transparent';
                 }
 
                 return (
@@ -85,9 +101,10 @@ export function YearGrid({
                     type="button"
                     disabled={isDisabled}
                     onClick={() => onSelectYear(year)}
-                    aria-label={`Year ${year}${isDecadeEliminated ? ' eliminated decade' : ''}`}
-                    className={`vault-keycap min-h-[44px] rounded-xl border font-mono-num text-sm font-semibold ${btnClass}`}
+                    aria-label={`Year ${year}${isDecadeEliminated ? ' sector locked' : ''}`}
+                    className={`vault-keycap relative min-h-[44px] rounded-lg border font-mono-num text-sm font-semibold ${btnClass}`}
                   >
+                    <span className={`absolute top-1.5 right-1.5 w-1 h-1 rounded-full ${ledClass}`} />
                     {year}
                   </button>
                 );
