@@ -380,7 +380,7 @@ async function main() {
   }
 
   const maxAllowedAppearances = isBackfill ? 45 : 999999;
-  const maxPerDay = isBackfill ? 1 : 2;
+  const maxPerDay = isBackfill ? 1 : 6;
   const rawNewEntries = [];
 
   for (const { dateStr, articles } of dailyResults) {

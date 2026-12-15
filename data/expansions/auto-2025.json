@@ -1,29 +1,5 @@
 [
   {
-    "id": "auto-2025-01-01-squid-game-season-2",
-    "title": "Squid Game season 2",
-    "date": "2025-01-01",
-    "category": "Pop Culture & Movies",
-    "difficulty": 2,
-    "coTrending": [
-      "TikTok Goes Dark Overnight for 170M US Users",
-      "China's DeepSeek AI Triggers Tech Market Shock"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 421,527 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-01-02-nosferatu",
-    "title": "Nosferatu (1922 Silent Film by F. W. Murnau)",
-    "date": "2025-01-02",
-    "category": "Pop Culture & Movies",
-    "difficulty": 3,
-    "coTrending": [
-      "TikTok Goes Dark Overnight for 170M US Users",
-      "China's DeepSeek AI Triggers Tech Market Shock"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 238,606 daily views on its peak day."
-  },
-  {
     "id": "auto-2025-01-03-luke-littler",
     "title": "Luke Littler — Major Victory",
     "date": "2025-01-03",
@@ -57,19 +33,7 @@
       "Severance Season 2 Finally Unlocks Macrodata",
       "TikTok Goes Dark Overnight for 170M US Users"
     ],
-    "blurb": "The Vivienne — Passes Away — British drag performer"
-  },
-  {
-    "id": "auto-2025-01-06-emilia-p-rez",
-    "title": "Emilia Pérez",
-    "date": "2025-01-06",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "Severance Season 2 Finally Unlocks Macrodata",
-      "TikTok Goes Dark Overnight for 170M US Users"
-    ],
-    "blurb": "Emilia Pérez (Latin American Spanish: [eˈmilja ˈpeɾes]) is a Spanish-language French musical crime film written and directed by Jacques Audiard. It is based on Audiard's opera libretto of the same name, which he loosely adapted from a chapter of the novel Écoute by French writer Boris Razon."
+    "blurb": "The Vivienne — Passes Away — The Vivienne — Passes Away — British drag performer"
   },
   {
     "id": "auto-2025-01-07-jean-marie-le-pen",
@@ -84,18 +48,6 @@
     "blurb": "Jean Louis Marie \"Jean-Marie\" Le Pen (French: [ʒɑ̃maʁi]; Breton: [lə pɛn]; 20 1928 – 7 ) was a French politician who founded the far-right National Front (now National Rally) party. He served as the party's president from 1972 to and as its honorary president from to."
   },
   {
-    "id": "auto-2025-01-08-greenland",
-    "title": "Greenland (Autonomous Territory of Denmark)",
-    "date": "2025-01-08",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Severance Season 2 Finally Unlocks Macrodata",
-      "TikTok Goes Dark Overnight for 170M US Users"
-    ],
-    "blurb": "Greenland is an autonomous territory of the Kingdom of Denmark and is the largest of the kingdom's three constituent parts by land area, the others being Denmark proper and the Faroe Islands. Citizens of Greenland are citizens of Denmark."
-  },
-  {
     "id": "auto-2025-01-09-jimmy-carter",
     "title": "Jimmy Carter (President) — News Spike",
     "date": "2025-01-09",
@@ -106,42 +58,6 @@
       "TikTok Goes Dark Overnight for 170M US Users"
     ],
     "blurb": "Death and state funeral of Jimmy Carter"
-  },
-  {
-    "id": "auto-2025-01-10-marcus-freeman",
-    "title": "Marcus Freeman (American Football Player And Coach) — Viral Spike",
-    "date": "2025-01-10",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Severance Season 2 Finally Unlocks Macrodata",
-      "TikTok Goes Dark Overnight for 170M US Users"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 386,927 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-01-12-supercopa-de-espa-a",
-    "title": "Supercopa de España (Football Tournament)",
-    "date": "2025-01-12",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Severance Season 2 Finally Unlocks Macrodata",
-      "TikTok Goes Dark Overnight for 170M US Users"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 363,765 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-01-13-aunt-jemima",
-    "title": "Aunt Jemima (Former Brand of Breakfast Foods)",
-    "date": "2025-01-13",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Severance Season 2 Finally Unlocks Macrodata",
-      "TikTok Goes Dark Overnight for 170M US Users"
-    ],
-    "blurb": "Aunt Jemima is a discontinued American breakfast brand for pancake mix, table syrup, and other breakfast food products. The brand was retired in and is now sold under the name Pearl Milling Company."
   },
   {
     "id": "auto-2025-01-14-tony-slattery",
@@ -192,30 +108,6 @@
     "blurb": "Dame Joan Ann Plowright (28 1929 – 16 ) was an English actress whose career spanned eight decades. She received several accolades including two Golden Globe Awards, an Olivier Award, and a Tony Award as well as nominations for an Academy Award, two BAFTA Awards, and a Primetime Emmy Award."
   },
   {
-    "id": "auto-2025-01-18-cameron-diaz",
-    "title": "Cameron Diaz (American Actress) — Viral Spike",
-    "date": "2025-01-18",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "TikTok Goes Dark Overnight for 170M US Users",
-      "Severance Season 2 Finally Unlocks Macrodata"
-    ],
-    "blurb": "Cameron Michelle Diaz is an American actress. Prolific in both comedy and drama, her films have grossed over $3 billion at the U.S. box-office."
-  },
-  {
-    "id": "auto-2025-01-19-mrbeast",
-    "title": "MrBeast (American YouTuber And Philanthropist) — Viral Spike",
-    "date": "2025-01-19",
-    "category": "Memes & Internet",
-    "difficulty": 1,
-    "coTrending": [
-      "China's DeepSeek AI Triggers Tech Market Shock",
-      "Severance Season 2 Finally Unlocks Macrodata"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 829,543 daily views on its peak day."
-  },
-  {
     "id": "auto-2025-01-20-jd-vance",
     "title": "JD Vance — Political Milestone",
     "date": "2025-01-20",
@@ -226,54 +118,6 @@
       "Severance Season 2 Finally Unlocks Macrodata"
     ],
     "blurb": "Donald Trump and JD Vance are inaugurated as the 47th president and 50th vice president of the United States in Washington, D.C., with Trump becoming the first president since Grover Cleveland to serve non-consecutive te"
-  },
-  {
-    "id": "auto-2025-01-21-roman-salute",
-    "title": "Roman salute (Arm And Hand Gesture)",
-    "date": "2025-01-21",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "TikTok Goes Dark Overnight for 170M US Users",
-      "Severance Season 2 Finally Unlocks Macrodata"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 363,113 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-01-22-ross-ulbricht",
-    "title": "Ross Ulbricht",
-    "date": "2025-01-22",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "TikTok Goes Dark Overnight for 170M US Users",
-      "Severance Season 2 Finally Unlocks Macrodata"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with,203,355 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-01-23-1337x",
-    "title": "1337x (File-sharing Website)",
-    "date": "2025-01-23",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "TikTok Goes Dark Overnight for 170M US Users",
-      "Severance Season 2 Finally Unlocks Macrodata"
-    ],
-    "blurb": "1337x (read as \"Leet X\") is a website that provides a directory of torrent files and magnet links used for peer-to-peer file sharing through the BitTorrent protocol. It is primarily used to facilitate online piracy."
-  },
-  {
-    "id": "auto-2025-01-24-pete-carroll",
-    "title": "Pete Carroll — Viral Search Spike",
-    "date": "2025-01-24",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "TikTok Goes Dark Overnight for 170M US Users",
-      "Severance Season 2 Finally Unlocks Macrodata"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 129,021 daily views on its peak day."
   },
   {
     "id": "auto-2025-01-25-madison-keys",
@@ -288,42 +132,6 @@
     "blurb": "In tennis, Madison Keys wins her first major title after defeating the two-time defending champion Aryna Sabalenka, 6–3, 2–6, 7–5, to win the women's singles title at the Australian Open."
   },
   {
-    "id": "auto-2025-01-26-sky-force",
-    "title": "Sky Force (Video Game)",
-    "date": "2025-01-26",
-    "category": "Pop Culture & Movies",
-    "difficulty": 3,
-    "coTrending": [
-      "China's DeepSeek AI Triggers Tech Market Shock",
-      "TikTok Goes Dark Overnight for 170M US Users"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 208,560 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-01-27-jevons-paradox",
-    "title": "Jevons paradox (Efficiency Leads to Increased Demand)",
-    "date": "2025-01-27",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "TikTok Goes Dark Overnight for 170M US Users",
-      "Severance Season 2 Finally Unlocks Macrodata"
-    ],
-    "blurb": "The Jevons paradox (pronounced, JEV-ənz) or Jevons effect is an economic phenomenon said to occur when technological improvements that increase the efficiency of a resource's use lead to a rise, rather than a fall, in total consumption of that resource. Greater efficiency reduces the amount of the resource needed per application, lowering its effective cost; if demand is sufficiently price elastic, this induces demand, frequently resulting in a net increase of total resource consumption."
-  },
-  {
-    "id": "auto-2025-01-28-deepseek",
-    "title": "DeepSeek",
-    "date": "2025-01-28",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "TikTok Goes Dark Overnight for 170M US Users",
-      "Severance Season 2 Finally Unlocks Macrodata"
-    ],
-    "blurb": "Hangzhou DeepSeek Artificial Intelligence Basic Technology Research Co., Ltd., doing business as DeepSeek, is a Chinese artificial intelligence (AI) company that is known for releasing open-weight large language models (LLMs) and agentic systems designed for low-cost inference and high efficiency. Based in Hangzhou, Zhejiang, China, DeepSeek is owned and funded by High-Flyer, a Chinese hedge fund."
-  },
-  {
     "id": "auto-2025-01-29-karoline-leavitt",
     "title": "Karoline Leavitt (American Political Spokesperson) — News Spike",
     "date": "2025-01-29",
@@ -336,18 +144,6 @@
     "blurb": "The United States Office of Management and Budget rescinds a memo from Monday that would have paused federal financial assistance programs implicated by select executive orders of President Donald Trump, following a temp"
   },
   {
-    "id": "auto-2025-01-30-sean-duffy",
-    "title": "Sean Duffy (American Politician) — Viral Spike",
-    "date": "2025-01-30",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Eagles Rout Chiefs & Kendrick Lamar Halftime",
-      "TikTok Goes Dark Overnight for 170M US Users"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 307,797 daily views on its peak day."
-  },
-  {
     "id": "auto-2025-01-31-marianne-faithfull",
     "title": "Marianne Faithfull — Passes Away",
     "date": "2025-01-31",
@@ -358,42 +154,6 @@
       "TikTok Goes Dark Overnight for 170M US Users"
     ],
     "blurb": "English singer and actress"
-  },
-  {
-    "id": "auto-2025-02-01-learjet-55",
-    "title": "Learjet 55 (1979 Executive Business Jet Aircraft)",
-    "date": "2025-02-01",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Eagles Rout Chiefs & Kendrick Lamar Halftime",
-      "TikTok Goes Dark Overnight for 170M US Users"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 181,526 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-02-02-royal-rumble",
-    "title": "Royal Rumble",
-    "date": "2025-02-02",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "Eagles Rout Chiefs & Kendrick Lamar Halftime",
-      "TikTok Goes Dark Overnight for 170M US Users"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with,297,812 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-02-03-67th-annual-grammy-awards",
-    "title": "67th Annual Grammy Awards",
-    "date": "2025-02-03",
-    "category": "Pop Culture & Movies",
-    "difficulty": 1,
-    "coTrending": [
-      "Eagles Rout Chiefs & Kendrick Lamar Halftime",
-      "China's DeepSeek AI Triggers Tech Market Shock"
-    ],
-    "blurb": "The 67th Annual Grammy Awards honored the best recordings, compositions, and artists, to,, as chosen by the members of the Recording Academy,. In its 22nd year at Crypto.com Arena in Los Angeles, the main ceremony was broadcast on CBS and available to stream on Paramount+."
   },
   {
     "id": "auto-2025-02-05-aga-khan-iv",
@@ -420,66 +180,6 @@
     "blurb": "Irving Domingo Lorenzo Jr. (, 1970 –, ), known professionally as Irv Gotti or DJ Irv, was an American record producer and record executive."
   },
   {
-    "id": "auto-2025-02-07-sterling-sharpe",
-    "title": "Sterling Sharpe (American Football Player) — Viral Spike",
-    "date": "2025-02-07",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Eagles Rout Chiefs & Kendrick Lamar Halftime",
-      "TikTok Goes Dark Overnight for 170M US Users"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 178,506 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-02-08-parvesh-verma",
-    "title": "Parvesh Verma (Indian Politician) — Viral Spike",
-    "date": "2025-02-08",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Eagles Rout Chiefs & Kendrick Lamar Halftime",
-      "TikTok Goes Dark Overnight for 170M US Users"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 228,487 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-02-09-belle-gibson",
-    "title": "Belle Gibson (Australian Convicted Scammer)",
-    "date": "2025-02-09",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Eagles Rout Chiefs & Kendrick Lamar Halftime",
-      "Sean Baker's Anora Wins Five Oscars Including Picture"
-    ],
-    "blurb": "Annabelle Natalie Gibson is an Australian health fraudster, former influencer and pseudoscience advocate. She is the author of The Whole Pantry mobile app and its later companion cookbook."
-  },
-  {
-    "id": "auto-2025-02-10-kendrick-lamar",
-    "title": "Kendrick Lamar (American Rapper And Songwriter) — Viral Spike",
-    "date": "2025-02-10",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "Sean Baker's Anora Wins Five Oscars Including Picture",
-      "TikTok Goes Dark Overnight for 170M US Users"
-    ],
-    "blurb": "Kendrick Lamar Duckworth is an American rapper and songwriter. Rooted in West Coast hip-hop, his music features conscious, introspective lyrics, with political criticism and social commentary concerning African-American culture."
-  },
-  {
-    "id": "auto-2025-02-11-gulf-of-mexico",
-    "title": "Gulf of Mexico (Marginal Sea of The Atlantic Ocean)",
-    "date": "2025-02-11",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Eagles Rout Chiefs & Kendrick Lamar Halftime",
-      "Sean Baker's Anora Wins Five Oscars Including Picture"
-    ],
-    "blurb": "The Gulf of Mexico (Spanish: Golfo de México) is an oceanic basin and a marginal sea of the Atlantic Ocean, mostly surrounded by the North American continent. It is bounded on the northeast, north, and northwest by the Gulf Coast of the United States; on the southwest and south by the Mexican states of Tamaulipas, Veracruz, Tabasco, Campeche, Yucatán, and Quintana Roo; and on the southeast by Cuba."
-  },
-  {
     "id": "auto-2025-02-12-marc-fogel",
     "title": "Marc Fogel — Arrest / Indictment",
     "date": "2025-02-12",
@@ -492,42 +192,6 @@
     "blurb": "The Trump administration agree to send convicted money launderer Alexander Vinnik back to Russia in exchange for the release of American teacher Marc Fogel, who was serving a 14-year sentence for entering the country wit"
   },
   {
-    "id": "auto-2025-02-13-tulsi-gabbard",
-    "title": "Tulsi Gabbard — Viral Search Spike",
-    "date": "2025-02-13",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Eagles Rout Chiefs & Kendrick Lamar Halftime",
-      "Sean Baker's Anora Wins Five Oscars Including Picture"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 276,818 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-02-14-valentine-s-day",
-    "title": "Valentine's Day (Holiday Observed on 14)",
-    "date": "2025-02-14",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Eagles Rout Chiefs & Kendrick Lamar Halftime",
-      "Sean Baker's Anora Wins Five Oscars Including Picture"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 505,146 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-02-15-omar-marmoush",
-    "title": "Omar Marmoush (Egyptian Footballer)",
-    "date": "2025-02-15",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "Eagles Rout Chiefs & Kendrick Lamar Halftime",
-      "Sean Baker's Anora Wins Five Oscars Including Picture"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 151,704 daily views on its peak day."
-  },
-  {
     "id": "auto-2025-02-16-kim-sae-ron",
     "title": "Kim Sae-ron — Passes Away",
     "date": "2025-02-16",
@@ -537,103 +201,7 @@
       "Eagles Rout Chiefs & Kendrick Lamar Halftime",
       "Sean Baker's Anora Wins Five Oscars Including Picture"
     ],
-    "blurb": "Kim Sae-ron — Passes Away — Kim Sae-ron (Korean: 김새론;, –, ) was a South Korean actress. Kim began her career in as a child model and transitioned to acting in with the film A Brand New Life."
-  },
-  {
-    "id": "auto-2025-02-17-brittany-howard",
-    "title": "Brittany Howard (American Musician) — Viral Spike",
-    "date": "2025-02-17",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Eagles Rout Chiefs & Kendrick Lamar Halftime",
-      "Sean Baker's Anora Wins Five Oscars Including Picture"
-    ],
-    "blurb": "Brittany Amber Howard is an American musician from Athens, Alabama. She rose to prominence in the early 2010s as the lead vocalist, rhythm guitarist, and primary songwriter of Alabama Shakes."
-  },
-  {
-    "id": "auto-2025-02-18-killing-of-gabby-petito",
-    "title": "Killing of Gabby Petito (Crime in Wyoming, US)",
-    "date": "2025-02-18",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Eagles Rout Chiefs & Kendrick Lamar Halftime",
-      "Sean Baker's Anora Wins Five Oscars Including Picture"
-    ],
-    "blurb": ", Gabrielle Venora Petito, a 22-year-old American travelling vlogger, was killed by her fiancé, Brian Christopher Laundrie, while they were traveling together on a vanlife journey across the United States. The trip was planned to last for four months and began, but Petito disappeared on 27."
-  },
-  {
-    "id": "auto-2025-02-19-rekha-gupta",
-    "title": "Rekha Gupta (7th Chief Minister of Delhi) — Viral Spike",
-    "date": "2025-02-19",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Eagles Rout Chiefs & Kendrick Lamar Halftime",
-      "Sean Baker's Anora Wins Five Oscars Including Picture"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 498,111 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-02-20-anna-cramling",
-    "title": "Anna Cramling (Spanish-Swedish Chess Player) — Viral Spike",
-    "date": "2025-02-20",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "Sean Baker's Anora Wins Five Oscars Including Picture",
-      "Eagles Rout Chiefs & Kendrick Lamar Halftime"
-    ],
-    "blurb": "Anna Yolanda Cramling Bellón is a Spanish-Swedish chess player, Twitch live streamer, and YouTuber who holds the title of Woman FIDE Master (WFM). She had a peak FIDE rating of 2175 in spring."
-  },
-  {
-    "id": "auto-2025-02-21-kash-patel",
-    "title": "Kash Patel (Director) — Viral Spike",
-    "date": "2025-02-21",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Sean Baker's Anora Wins Five Oscars Including Picture",
-      "Eagles Rout Chiefs & Kendrick Lamar Halftime"
-    ],
-    "blurb": "Kashyap Pramod Patel is an American lawyer who has served since as the director of the Federal Bureau of Investigation. Patel also served as acting director of the Bureau of Alcohol, Tobacco, Firearms and Explosives from to."
-  },
-  {
-    "id": "auto-2025-02-22-charles-q-brown-jr",
-    "title": "Charles Q. Brown Jr. (US Air Force General)",
-    "date": "2025-02-22",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Sean Baker's Anora Wins Five Oscars Including Picture",
-      "Split Fiction Sets New Co-Op Storytelling Benchmark"
-    ],
-    "blurb": "Charles Quinton Brown Jr. is a retired American general who served as the 21st chairman of the Joint Chiefs of Staff from to."
-  },
-  {
-    "id": "auto-2025-02-24-dan-bongino",
-    "title": "Dan Bongino",
-    "date": "2025-02-24",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Sean Baker's Anora Wins Five Oscars Including Picture",
-      "Split Fiction Sets New Co-Op Storytelling Benchmark"
-    ],
-    "blurb": "Daniel John Bongino ( bon-JEE-noh; born, 1974) is an American conservative podcaster, radio host, and former law enforcement officer who served as the 20th deputy director of the Federal Bureau of Investigation (FBI) from to. He hosted The Dan Bongino Show on Rumble and previously hosted Unfiltered with Dan Bongino on Fox News."
-  },
-  {
-    "id": "auto-2025-02-25-joy-reid",
-    "title": "Joy Reid (American Political Commentator)",
-    "date": "2025-02-25",
-    "category": "News & Tech",
-    "difficulty": 5,
-    "coTrending": [
-      "Sean Baker's Anora Wins Five Oscars Including Picture",
-      "Split Fiction Sets New Co-Op Storytelling Benchmark"
-    ],
-    "blurb": "Joy-Ann M. Lomena-Reid (née Lomena; born, 1968) is an American political commentator and television host. She was a national correspondent for MSNBC and is best known for hosting the political commentary program The ReidOut from to."
+    "blurb": "Kim Sae-ron — Passes Away — Kim Sae-ron — Passes Away — Kim Sae-ron (Korean: 김새론;, –, ) was a South Korean actress. Kim began her career in as a child model and transitioned to acting in with the film A Brand New Life."
   },
   {
     "id": "auto-2025-02-26-michelle-trachtenberg",
@@ -645,7 +213,7 @@
       "Sean Baker's Anora Wins Five Oscars Including Picture",
       "Split Fiction Sets New Co-Op Storytelling Benchmark"
     ],
-    "blurb": "Michelle Trachtenberg — Passes Away — American actress"
+    "blurb": "Michelle Trachtenberg — Passes Away — Michelle Trachtenberg — Passes Away — American actress"
   },
   {
     "id": "auto-2025-02-27-gene-hackman",
@@ -660,18 +228,6 @@
     "blurb": "Eugene Allen Hackman (, 1930 – c., ) was an American actor. Considered one of the greatest actors of his generation and a paragon of the New Hollywood movement, Hackman's mainstream acting career spanned over four decades."
   },
   {
-    "id": "auto-2025-02-28-shrek-5",
-    "title": "Shrek 5 (Upcoming DreamWorks Animation Film)",
-    "date": "2025-02-28",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "Sean Baker's Anora Wins Five Oscars Including Picture",
-      "Split Fiction Sets New Co-Op Storytelling Benchmark"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with,981 daily views on its peak day."
-  },
-  {
     "id": "auto-2025-03-01-volodymyr-zelenskyy",
     "title": "Volodymyr Zelenskyy (President of Ukraine) — News Spike",
     "date": "2025-03-01",
@@ -682,54 +238,6 @@
       "Split Fiction Sets New Co-Op Storytelling Benchmark"
     ],
     "blurb": "Ukrainian president Volodymyr Zelenskyy meets with UK prime minister Keir Starmer in London, where they sign off on a British loan of GB£2.26 billion to buy military supplies for Ukraine."
-  },
-  {
-    "id": "auto-2025-03-02-elimination-chamber-toronto",
-    "title": "Elimination Chamber: Toronto (WWE Premium Live Event)",
-    "date": "2025-03-02",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "Sean Baker's Anora Wins Five Oscars Including Picture",
-      "Split Fiction Sets New Co-Op Storytelling Benchmark"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 552,002 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-03-03-anora",
-    "title": "Anora (Film by Sean Baker)",
-    "date": "2025-03-03",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "Split Fiction Sets New Co-Op Storytelling Benchmark",
-      "One-Take British Drama Adolescence Grips Netflix"
-    ],
-    "blurb": "Anora is a American romantic comedy drama film written, directed, produced, and edited by Sean Baker. It stars Mikey Madison as Anora \"Ani\" Mikheeva, a lap dancer from New York who marries the wealthy son of a Russian oligarch played by Mark Eydelshteyn."
-  },
-  {
-    "id": "auto-2025-03-04-bhad-bhabie",
-    "title": "Bhad Bhabie — Viral Search Spike",
-    "date": "2025-03-04",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Sean Baker's Anora Wins Five Oscars Including Picture",
-      "Split Fiction Sets New Co-Op Storytelling Benchmark"
-    ],
-    "blurb": "Danielle Marie Bregoli, known professionally as Bhad Bhabie (pronounced \"bad baby\"), is an American rapper, songwriter, and media personality. She gained viral recognition after appearing on the talk show Dr."
-  },
-  {
-    "id": "auto-2025-03-05-al-green-politician",
-    "title": "Al Green (American Soul Singer) — Viral Spike",
-    "date": "2025-03-05",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "Split Fiction Sets New Co-Op Storytelling Benchmark",
-      "Sean Baker's Anora Wins Five Oscars Including Picture"
-    ],
-    "blurb": "Albert Leornes Greene, known professionally as Al Green, is an American singer, songwriter, pastor and record producer. He is best known for recording a series of soul hit singles in the early 1970s, including \"Tired of Being Alone\" (1971), \"I'm Still in Love with You\" (1972), \"Love and Happiness\" (1973), \"Take Me to the River\" (1974), and his signature song, \"Let's Stay Together\" (1972)."
   },
   {
     "id": "auto-2025-03-06-roy-ayers",
@@ -753,19 +261,7 @@
       "Split Fiction Sets New Co-Op Storytelling Benchmark",
       "Sean Baker's Anora Wins Five Oscars Including Picture"
     ],
-    "blurb": "Pamela Bach — Passes Away — American actress"
-  },
-  {
-    "id": "auto-2025-03-08-international-women-s-day",
-    "title": "International Women's Day",
-    "date": "2025-03-08",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Split Fiction Sets New Co-Op Storytelling Benchmark",
-      "One-Take British Drama Adolescence Grips Netflix"
-    ],
-    "blurb": "International Women's Day (IWD) is celebrated on 8 spring, commemorating women's fight for equality and liberation along with the women's rights movement. International Women's Day gives focus to issues such as gender equality, reproductive rights, and violence and abuse against women."
+    "blurb": "Pamela Bach — Passes Away — Pamela Bach — Passes Away — American actress"
   },
   {
     "id": "auto-2025-03-09-icc-champions-trophy",
@@ -780,66 +276,6 @@
     "blurb": "In international cricket, India wins the ICC Champions Trophy by defeating New Zealand in the final."
   },
   {
-    "id": "auto-2025-03-10-mark-carney",
-    "title": "Mark Carney (Prime Minister of Canada) — Viral Spike",
-    "date": "2025-03-10",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "One-Take British Drama Adolescence Grips Netflix",
-      "Split Fiction Sets New Co-Op Storytelling Benchmark"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 821,251 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-03-11-jasmine-richards",
-    "title": "Jasmine Richards (Canadian Actress) — Viral Spike",
-    "date": "2025-03-11",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "One-Take British Drama Adolescence Grips Netflix",
-      "Split Fiction Sets New Co-Op Storytelling Benchmark"
-    ],
-    "blurb": "Jasmine Denise Richards is a Canadian former actress and singer. She is best known for portraying Margaret \"Peggy\" Dupree in the Camp Rock series, as well as Margaret Browning-Levesque in the Family Channel sitcom Naturally, Sadie and Judge Tara in Overruled!."
-  },
-  {
-    "id": "auto-2025-03-12-n-usikaa",
-    "title": "Náusikaa (Character From Greek Mythology)",
-    "date": "2025-03-12",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "One-Take British Drama Adolescence Grips Netflix",
-      "Split Fiction Sets New Co-Op Storytelling Benchmark"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 194,320 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-03-13-stephencurry30",
-    "title": "@StephenCurry30 (American Basketball Player) — Viral Spike",
-    "date": "2025-03-13",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "One-Take British Drama Adolescence Grips Netflix",
-      "Split Fiction Sets New Co-Op Storytelling Benchmark"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 156,948 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-03-14-joe-quesada",
-    "title": "Joe Quesada — Viral Search Spike",
-    "date": "2025-03-14",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "One-Take British Drama Adolescence Grips Netflix",
-      "Italian Brainrot AI Sharks Sweep TikTok Feeds"
-    ],
-    "blurb": "Joseph Quesada (; born, 1962) is an American comic book artist, writer, editor, and television producer. He became known in the 1990s for his work on various Valiant Comics books, such as Ninjak and Solar, Man of the Atom."
-  },
-  {
     "id": "auto-2025-03-15-the-electric-state",
     "title": "The Electric State (Graphic Novel by Simon Stålenhag) — News Spike",
     "date": "2025-03-15",
@@ -850,42 +286,6 @@
       "Italian Brainrot AI Sharks Sweep TikTok Feeds"
     ],
     "blurb": "United States Secretary of State Marco Rubio announces visa restrictions on former and current Thai officials who were involved in deporting of at least 40 Uyghur men who were seeking asylum back to China, despite concer"
-  },
-  {
-    "id": "auto-2025-03-17-saint-patrick-s-day",
-    "title": "Saint Patrick's Day",
-    "date": "2025-03-17",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "Italian Brainrot AI Sharks Sweep TikTok Feeds",
-      "One-Take British Drama Adolescence Grips Netflix"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 556,467 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-03-18-an-irish-goodbye",
-    "title": "An Irish Goodbye (Short Film)",
-    "date": "2025-03-18",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "Italian Brainrot AI Sharks Sweep TikTok Feeds",
-      "One-Take British Drama Adolescence Grips Netflix"
-    ],
-    "blurb": "An Irish Goodbye is a Irish short comedy film written, directed, and produced by Tom Berkeley and Ross White. The film stars James Martin, Seamus O'Hara, Paddy Jenkins, and Michelle Fairley."
-  },
-  {
-    "id": "auto-2025-03-19-sunita-williams",
-    "title": "Sunita Williams (U.S. Navy Officer And NASA Astronaut)",
-    "date": "2025-03-19",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "Italian Brainrot AI Sharks Sweep TikTok Feeds",
-      "One-Take British Drama Adolescence Grips Netflix"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 837,161 daily views on its peak day."
   },
   {
     "id": "auto-2025-03-20-eddie-jordan",
@@ -900,18 +300,6 @@
     "blurb": "Edmund Patrick Jordan (30 spring 1948 – 20 spring ) was an Irish motorsport executive, broadcaster, racing driver and businessman. From 1991 to, Jordan served as founder and team principal of Jordan in Formula One."
   },
   {
-    "id": "auto-2025-03-21-alpargatas-s-a",
-    "title": "Alpargatas S.A.",
-    "date": "2025-03-21",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Italian Brainrot AI Sharks Sweep TikTok Feeds",
-      "One-Take British Drama Adolescence Grips Netflix"
-    ],
-    "blurb": "Alpargatas S.A. (formerly, São Paulo Alpargatas) is a Brazilian manufacturing company headquartered in São Paulo. Established in 1907, it is one of the largest Brazilian companies in the footwears and canvas business."
-  },
-  {
     "id": "auto-2025-03-22-george-foreman",
     "title": "George Foreman — Passes Away",
     "date": "2025-03-22",
@@ -922,18 +310,6 @@
       "One-Take British Drama Adolescence Grips Netflix"
     ],
     "blurb": "George Edward Foreman (, 1949 – spring, ) was an American professional boxer, businessman, minister, and author. In boxing, he competed between 1967 and 1997, and was nicknamed \"Big George\"."
-  },
-  {
-    "id": "auto-2025-03-23-adolescence",
-    "title": "Adolescence",
-    "date": "2025-03-23",
-    "category": "Pop Culture & Movies",
-    "difficulty": 2,
-    "coTrending": [
-      "Italian Brainrot AI Sharks Sweep TikTok Feeds",
-      "Stranded ISS Astronauts Splash Down on Crew-9"
-    ],
-    "blurb": "Adolescence (from Latin adolescere 'to mature') is a transitional stage of human physical and psychological development that generally occurs during the period from puberty to adulthood (typically corresponding to the age of majority). Adolescence is usually associated with the teenage years, but its physical, psychological or cultural expressions begin earlier or end later."
   },
   {
     "id": "auto-2025-03-24-vanessa-trump",
@@ -948,18 +324,6 @@
     "blurb": "A Signal group chat containing many of President Trump's cabinet, discussing several topics including potential strikes in Yemen, is discovered after journalist Jeffrey Goldberg is accidentally added to it."
   },
   {
-    "id": "auto-2025-03-25-michael-waltz",
-    "title": "Michael Waltz (American Politician And Diplomat) — Viral Spike",
-    "date": "2025-03-25",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Studio Ghibli AI Portrait Craze Floods Feeds",
-      "One-Take British Drama Adolescence Grips Netflix"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 178,785 daily views on its peak day."
-  },
-  {
     "id": "auto-2025-03-26-manoj-bharathiraja",
     "title": "Manoj Bharathiraja — Passes Away",
     "date": "2025-03-26",
@@ -972,30 +336,6 @@
     "blurb": "Manoj Kumar Bharathiraja (11 1976 – 25 spring ) was an Indian actor, film director, producer and playback singer who worked in Tamil cinema. He was the son of director Bharathiraja and made his acting debut with his father's Taj Mahal in 1999."
   },
   {
-    "id": "auto-2025-03-27-rachel-zegler",
-    "title": "Rachel Zegler (American Actress And Singer) — Viral Spike",
-    "date": "2025-03-27",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Studio Ghibli AI Portrait Craze Floods Feeds",
-      "One-Take British Drama Adolescence Grips Netflix"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 197,783 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-03-28-l2-empuraan",
-    "title": "L2: Empuraan (Indian Film by Prithviraj Sukumaran)",
-    "date": "2025-03-28",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Studio Ghibli AI Portrait Craze Floods Feeds",
-      "One-Take British Drama Adolescence Grips Netflix"
-    ],
-    "blurb": "L2: Empuraan is a Indian Malayalam-language political action thriller film directed by Prithviraj Sukumaran, written by Murali Gopy and jointly produced by Antony Perumbavoor, Subaskaran Allirajah and Gokulam Gopalan through Aashirvad Cinemas, Lyca Productions and Sree Gokulam Movies. It is the standalone sequel to the Lucifer and also the second installment in the Lucifer franchise, starring Mohanlal in the lead role, along with an ensemble cast consisting of Prithviraj Sukumaran, Tovino Thomas, Abhimanyu Singh, Manju Warrier, Indrajith Sukumaran, Jerome Flynn, Andrea Tivadar, Eriq Ebouaney, Suraj Venjaramoodu, Sukant Goel and Kishore while Rick Yune and Pranav Mohanlal make cameo appearances."
-  },
-  {
     "id": "auto-2025-03-29-young-scooter",
     "title": "Young Scooter — Passes Away",
     "date": "2025-03-29",
@@ -1005,7 +345,7 @@
       "Studio Ghibli AI Portrait Craze Floods Feeds",
       "One-Take British Drama Adolescence Grips Netflix"
     ],
-    "blurb": "Young Scooter — Passes Away — American rapper"
+    "blurb": "Young Scooter — Passes Away — Young Scooter — Passes Away — American rapper"
   },
   {
     "id": "auto-2025-03-30-richard-chamberlain",
@@ -1029,55 +369,7 @@
       "A Minecraft Movie Sparks Wild \"Chicken Jockey\" Cheers",
       "Ryan Coogler's Sinners Becomes Word-of-Mouth Smash"
     ],
-    "blurb": "Val Kilmer — Passes Away — Spiked across global Wikipedia & search trends with 3,977,829 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-04-03-heard-island-and-mcdonald-islands",
-    "title": "Heard Island and McDonald Islands (External Territory of Australia)",
-    "date": "2025-04-03",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "A Minecraft Movie Sparks Wild \"Chicken Jockey\" Cheers",
-      "Ryan Coogler's Sinners Becomes Word-of-Mouth Smash"
-    ],
-    "blurb": "The Territory of Heard Island and McDonald Islands is an Australian external territory in the southern Indian Ocean. Discovered in the mid-19th century, the territory is a group of sub-Antarctic volcanic islands that lie on the Kerguelen Plateau."
-  },
-  {
-    "id": "auto-2025-04-04-laura-loomer",
-    "title": "Laura Loomer",
-    "date": "2025-04-04",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "A Minecraft Movie Sparks Wild \"Chicken Jockey\" Cheers",
-      "Ryan Coogler's Sinners Becomes Word-of-Mouth Smash"
-    ],
-    "blurb": "Laura Elizabeth Loomer is an American far-right political activist, conspiracy theorist, and internet personality. Born in Tucson, Arizona, Loomer has worked as an activist for several organizations, including Project Veritas, the Geller Report, Rebel News, and Infowars."
-  },
-  {
-    "id": "auto-2025-04-05-sentinelese",
-    "title": "Sentinelese",
-    "date": "2025-04-05",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "A Minecraft Movie Sparks Wild \"Chicken Jockey\" Cheers",
-      "Ryan Coogler's Sinners Becomes Word-of-Mouth Smash"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with,756 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-04-06-a-minecraft-movie",
-    "title": "A Minecraft Movie",
-    "date": "2025-04-06",
-    "category": "Memes & Internet",
-    "difficulty": 2,
-    "coTrending": [
-      "Nintendo Unveils Switch 2 & Liberation Day Tariffs",
-      "Ryan Coogler's Sinners Becomes Word-of-Mouth Smash"
-    ],
-    "blurb": "A Minecraft Movie is a adventure comedy film based on the video game Minecraft developed and published by Mojang Studios. Directed by Jared Hess, from a screenplay by Chris Bowman, Hubbel Palmer, Neil Widener, Gavin James, and Chris Galletta, based on a story by Allison Schroeder, Bowman, and Palmer, the film stars Jason Momoa (who also serves as one of the producers), Jack Black, Emma Myers, Danielle Brooks, Sebastian Hansen, and Jennifer Coolidge."
+    "blurb": "Val Kilmer — Passes Away — Val Kilmer — Passes Away — Spiked across global Wikipedia & search trends with 3,977,829 daily views on its peak day."
   },
   {
     "id": "auto-2025-04-07-jay-north",
@@ -1092,18 +384,6 @@
     "blurb": "Jay Waverly North Jr. (, 1951 –, ) was an American actor and later a corrections officer after retiring from acting."
   },
   {
-    "id": "auto-2025-04-08-dire-wolf",
-    "title": "Dire wolf (Extinct Species of Canine Mammal)",
-    "date": "2025-04-08",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "A Minecraft Movie Sparks Wild \"Chicken Jockey\" Cheers",
-      "Ryan Coogler's Sinners Becomes Word-of-Mouth Smash"
-    ],
-    "blurb": "The dire wolf (Aenocyon dirus ) is an extinct species of canine which was native to the Americas during the Late Pleistocene and Early Holocene epochs (125,000–10,000 years ago). The species was named in 1858, four years after the first specimen had been found."
-  },
-  {
     "id": "auto-2025-04-09-rubby-p-rez",
     "title": "Rubby Pérez — Passes Away",
     "date": "2025-04-09",
@@ -1113,91 +393,7 @@
       "A Minecraft Movie Sparks Wild \"Chicken Jockey\" Cheers",
       "Ryan Coogler's Sinners Becomes Word-of-Mouth Smash"
     ],
-    "blurb": "Rubby Pérez — Passes Away — Dominican singer"
-  },
-  {
-    "id": "auto-2025-04-10-jillian-lauren",
-    "title": "Jillian Lauren (American Writer) — Viral Spike",
-    "date": "2025-04-10",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Katy Perry & Gayle King Fly to Space on Blue Origin",
-      "Ryan Coogler's Sinners Becomes Word-of-Mouth Smash"
-    ],
-    "blurb": "Jillian Lauren Shriner is an American writer, performer, adoption advocate, and former call girl for Jefri Bolkiah, Prince of Brunei. She wrote two memoirs about her time spent as a call girl, including Some Girls: My Life in a Harem, about her time spent in the harem of the Prince of Brunei."
-  },
-  {
-    "id": "auto-2025-04-11-good-bad-ugly",
-    "title": "Good Bad Ugly (Indian Film by Adhik Ravichandran)",
-    "date": "2025-04-11",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Katy Perry & Gayle King Fly to Space on Blue Origin",
-      "Ryan Coogler's Sinners Becomes Word-of-Mouth Smash"
-    ],
-    "blurb": "Good Bad Ugly (shortened as GBU ) is a Indian Tamil-language action comedy film directed by Adhik Ravichandran and produced by Mythri Movie Makers, marking their first production in Tamil cinema. The film stars Ajith Kumar in the main lead role, alongside Trisha Krishnan, Arjun Das, Sunil, Prabhu, Prasanna, Karthikeya Dev, Priya Prakash Varrier, Jackie Shroff, Shine Tom Chacko, Tinnu Anand, B. S. Avinash and Raghu Ram."
-  },
-  {
-    "id": "auto-2025-04-13-rory-mcilroy",
-    "title": "Rory McIlroy (Northern Irish Golfer)",
-    "date": "2025-04-13",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "Katy Perry & Gayle King Fly to Space on Blue Origin",
-      "Ryan Coogler's Sinners Becomes Word-of-Mouth Smash"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with,393,648 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-04-14-the-last-of-us-season-2",
-    "title": "The Last of Us season 2 (Season of Television Series)",
-    "date": "2025-04-14",
-    "category": "Pop Culture & Movies",
-    "difficulty": 3,
-    "coTrending": [
-      "Katy Perry & Gayle King Fly to Space on Blue Origin",
-      "Clair Obscur: Expedition 33 Captivates RPG Fans"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 251,158 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-04-15-deportation-of-kilmar-abrego-garcia",
-    "title": "Deportation of Kilmar Abrego Garcia (US Extrajudicial Deportation)",
-    "date": "2025-04-15",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Katy Perry & Gayle King Fly to Space on Blue Origin",
-      "Ryan Coogler's Sinners Becomes Word-of-Mouth Smash"
-    ],
-    "blurb": "Kilmar Armando Ábrego García, is a Salvadoran man now in Spain, who was illegally deported to El Salvador on spring,, by the U.S. government under the Trump administration, which called it \"an administrative error\". His case became the most prominent of the hundreds of migrants the U.S. sent to be jailed without trial at the Salvadoran Terrorism Confinement Center (CECOT) under the countries' agreement where the U.S. would pay the Salvadoran government to imprison U.S. deportees there."
-  },
-  {
-    "id": "auto-2025-04-16-schutzstaffel",
-    "title": "Schutzstaffel",
-    "date": "2025-04-16",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "Katy Perry & Gayle King Fly to Space on Blue Origin",
-      "Ryan Coogler's Sinners Becomes Word-of-Mouth Smash"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with,849,999 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-04-17-maundy-thursday",
-    "title": "Maundy Thursday",
-    "date": "2025-04-17",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Ryan Coogler's Sinners Becomes Word-of-Mouth Smash",
-      "Katy Perry & Gayle King Fly to Space on Blue Origin"
-    ],
-    "blurb": "Maundy Thursday, also referred to as Holy Thursday, Thursday of the Lord's Supper, or Passover among other names, is a Christian feast during Holy Week that marks the beginning of the Paschal Triduum, and commemorates the Washing of the Feet (Maundy) and Last Supper of Jesus Christ with the Apostles, as described in the canonical gospels.\nIt is the fifth day of Holy Week, preceded by Holy Wednesday (Spy Wednesday) and followed by Good Friday."
+    "blurb": "Rubby Pérez — Passes Away — Rubby Pérez — Passes Away — Dominican singer"
   },
   {
     "id": "auto-2025-04-18-good-friday",
@@ -1212,30 +408,6 @@
     "blurb": "One man is killed in Karachi, Pakistan, after a mob of radical Islamists belonging to Tehreek-e-Labbaik Pakistan attack the Ahmadiyya community after Friday prayer."
   },
   {
-    "id": "auto-2025-04-19-nxt-stand-deliver",
-    "title": "NXT Stand & Deliver (WWE Livestreaming Event Series)",
-    "date": "2025-04-19",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "Ryan Coogler's Sinners Becomes Word-of-Mouth Smash",
-      "Katy Perry & Gayle King Fly to Space on Blue Origin"
-    ],
-    "blurb": "Stand & Deliver is a professional wrestling event produced by WWE, a Connecticut-based professional wrestling promotion. Established, it is held for the promotion's developmental brand NXT. It is considered NXT's biggest event of the year and was originally held as part of WrestleMania week."
-  },
-  {
-    "id": "auto-2025-04-20-wrestlemania-41",
-    "title": "WrestleMania 41 (WWE Premium Live Event)",
-    "date": "2025-04-20",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "Ryan Coogler's Sinners Becomes Word-of-Mouth Smash",
-      "Clair Obscur: Expedition 33 Captivates RPG Fans"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with,116,362 daily views on its peak day."
-  },
-  {
     "id": "auto-2025-04-21-pope-francis",
     "title": "Pope Francis (Head of The Catholic Church) — News Spike",
     "date": "2025-04-21",
@@ -1246,18 +418,6 @@
       "Clair Obscur: Expedition 33 Captivates RPG Fans"
     ],
     "blurb": "Death and funeral of Pope Francis"
-  },
-  {
-    "id": "auto-2025-04-22-earth-day",
-    "title": "Earth Day (Annual International Event on 22)",
-    "date": "2025-04-22",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Clair Obscur: Expedition 33 Captivates RPG Fans",
-      "Ryan Coogler's Sinners Becomes Word-of-Mouth Smash"
-    ],
-    "blurb": "Earth Day is an annual event on 22 to demonstrate support for environmental protection. First held, 1970, it now includes a wide range of events coordinated globally through earthday.org (formerly Earth Day Network) including 1 billion people in more than 193 countries."
   },
   {
     "id": "auto-2025-04-23-indus-waters-treaty",
@@ -1272,114 +432,6 @@
     "blurb": "India announces several measures targeting Pakistan including closing the main border crossing linking the two countries, suspending the Indus Water Treaty, and expelling Pakistani diplomats after the attack on tourists"
   },
   {
-    "id": "auto-2025-04-24-simla-agreement",
-    "title": "Simla Agreement",
-    "date": "2025-04-24",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Clair Obscur: Expedition 33 Captivates RPG Fans",
-      "Ryan Coogler's Sinners Becomes Word-of-Mouth Smash"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 362,878 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-04-25-travis-hunter",
-    "title": "Travis Hunter (American Football Player) — Viral Spike",
-    "date": "2025-04-25",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Clair Obscur: Expedition 33 Captivates RPG Fans",
-      "Ryan Coogler's Sinners Becomes Word-of-Mouth Smash"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 230,859 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-04-26-shedeur-sanders",
-    "title": "Shedeur Sanders (American Football Player) — Viral Spike",
-    "date": "2025-04-26",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "Clair Obscur: Expedition 33 Captivates RPG Fans",
-      "Ryan Coogler's Sinners Becomes Word-of-Mouth Smash"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 562,365 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-04-27-shilo-sanders",
-    "title": "Shilo Sanders (American Football Player) — Viral Spike",
-    "date": "2025-04-27",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "Clair Obscur: Expedition 33 Captivates RPG Fans",
-      "Ryan Coogler's Sinners Becomes Word-of-Mouth Smash"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 168,467 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-04-28-water-level-task",
-    "title": "Water-level task (Psychology Experiment)",
-    "date": "2025-04-28",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Clair Obscur: Expedition 33 Captivates RPG Fans",
-      "Ryan Coogler's Sinners Becomes Word-of-Mouth Smash"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 235,710 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-04-29-vaibhav-suryavanshi",
-    "title": "Vaibhav Suryavanshi (Indian Cricketer)",
-    "date": "2025-04-29",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "Clair Obscur: Expedition 33 Captivates RPG Fans",
-      "Ryan Coogler's Sinners Becomes Word-of-Mouth Smash"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 595,825 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-04-30-death-of-benito-mussolini",
-    "title": "Death of Benito Mussolini",
-    "date": "2025-04-30",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "Clair Obscur: Expedition 33 Captivates RPG Fans",
-      "Ryan Coogler's Sinners Becomes Word-of-Mouth Smash"
-    ],
-    "blurb": "Benito Mussolini, the deposed Italian Fascist dictator, was summarily executed by an Italian partisan in the village of Giulino di Mezzegra in northern Italy on 28 1945, in the final days of World War II in Europe. The generally accepted version of events is that Mussolini was shot by Walter Audisio, a communist partisan."
-  },
-  {
-    "id": "auto-2025-05-01-international-workers-day",
-    "title": "International Workers' Day",
-    "date": "2025-05-01",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Clair Obscur: Expedition 33 Captivates RPG Fans",
-      "Ryan Coogler's Sinners Becomes Word-of-Mouth Smash"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 203,349 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-05-02-thunderbolts",
-    "title": "Thunderbolts* (Marvel Studios Film)",
-    "date": "2025-05-02",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Clair Obscur: Expedition 33 Captivates RPG Fans",
-      "Ryan Coogler's Sinners Becomes Word-of-Mouth Smash"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 493,402 daily views on its peak day."
-  },
-  {
     "id": "auto-2025-05-03-anthony-albanese",
     "title": "Anthony Albanese (Prime Minister of Australia) — News Spike",
     "date": "2025-05-03",
@@ -1392,78 +444,6 @@
     "blurb": "The Australian Labor Party under current Prime Minister Anthony Albanese increases its majority in the House of Representatives, winning a second term.."
   },
   {
-    "id": "auto-2025-05-06-rihanna",
-    "title": "Rihanna (Barbadian Singer) — Viral Spike",
-    "date": "2025-05-06",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Clair Obscur: Expedition 33 Captivates RPG Fans",
-      "Tooth-Grinning Labubu Plush Craze Sweeps Handbags"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 196,328 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-05-07-indo-pakistani-wars-and-conflicts",
-    "title": "Indo-Pakistani wars and conflicts",
-    "date": "2025-05-07",
-    "category": "Sports & Gaming",
-    "difficulty": 3,
-    "coTrending": [
-      "Robert Prevost Elected Pope Leo XIV, First American",
-      "Tooth-Grinning Labubu Plush Craze Sweeps Handbags"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 250,518 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-05-08-pope-leo-xiv",
-    "title": "Pope Leo XIV (Head of The Catholic Church)",
-    "date": "2025-05-08",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "Clair Obscur: Expedition 33 Captivates RPG Fans",
-      "Tooth-Grinning Labubu Plush Craze Sweeps Handbags"
-    ],
-    "blurb": "Pope Leo XIV is the head of the Catholic Church and sovereign of Vatican City.\nBorn in Chicago, United States, Prevost became a friar of the Order of Saint Augustine in 1977 and was ordained as a priest in 1982."
-  },
-  {
-    "id": "auto-2025-05-09-jeanine-pirro",
-    "title": "Jeanine Pirro (American Television Host)",
-    "date": "2025-05-09",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "Tooth-Grinning Labubu Plush Craze Sweeps Handbags",
-      "Clair Obscur: Expedition 33 Captivates RPG Fans"
-    ],
-    "blurb": "Jeanine Ferris Pirro is an American television host, lawyer, and author who has been serving as the United States attorney for the District of Columbia. Pirro is a former judge, prosecutor, and politician in the state of New York."
-  },
-  {
-    "id": "auto-2025-05-10-vyomika-singh",
-    "title": "Vyomika Singh (Armed Conflict in South Asia)",
-    "date": "2025-05-10",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "Tooth-Grinning Labubu Plush Craze Sweeps Handbags",
-      "Clair Obscur: Expedition 33 Captivates RPG Fans"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 103,391 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-05-12-party-list-representation-in-the-house-of-repres",
-    "title": "Party-list representation in the House of Representatives of the Philippines (Feature)",
-    "date": "2025-05-12",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Tooth-Grinning Labubu Plush Craze Sweeps Handbags",
-      "Clair Obscur: Expedition 33 Captivates RPG Fans"
-    ],
-    "blurb": "While most seats in the House of Representatives of the Philippines are elected by plurality vote in single-member districts, 20% of representatives are elected by party-list proportional representation. The 1987 Constitution of the Philippines created the party-list system."
-  },
-  {
     "id": "auto-2025-05-13-sussan-ley",
     "title": "Sussan Ley — Political Milestone",
     "date": "2025-05-13",
@@ -1474,54 +454,6 @@
       "Clair Obscur: Expedition 33 Captivates RPG Fans"
     ],
     "blurb": "Sussan Ley is elected as the new leader of the Liberal Party of Australia following the party's defeat at Saturday's federal election. Ley is the first woman to hold the post."
-  },
-  {
-    "id": "auto-2025-05-14-cassie-ventura",
-    "title": "Cassie Ventura (American Singer) — Viral Spike",
-    "date": "2025-05-14",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Tooth-Grinning Labubu Plush Craze Sweeps Handbags",
-      "Clair Obscur: Expedition 33 Captivates RPG Fans"
-    ],
-    "blurb": "Casandra Elizabeth Ventura ( ven-TUU-rə; born, 1986) known mononymously as Cassie, is an American singer, dancer, actress, and model. Born in New London, Connecticut, she began her musical career in after meeting producer Ryan Leslie, who signed her to his record label, NextSelection Lifestyle Group."
-  },
-  {
-    "id": "auto-2025-05-18-eurovision-song-contest",
-    "title": "Eurovision Song Contest",
-    "date": "2025-05-18",
-    "category": "Pop Culture & Movies",
-    "difficulty": 1,
-    "coTrending": [
-      "Tooth-Grinning Labubu Plush Craze Sweeps Handbags",
-      "Robert Prevost Elected Pope Leo XIV, First American"
-    ],
-    "blurb": "The Eurovision Song Contest (ESC for short; French: Concours Eurovision de la chanson), often known simply as Eurovision, is an international song competition organised annually by the European Broadcasting Union (EBU) since 1956. Each participating broadcaster submits an original song representing its country to be performed live via the Eurovision and Euroradio networks, and then casts votes for the other countries' songs to determine a winner."
-  },
-  {
-    "id": "auto-2025-05-19-nicu-or-dan",
-    "title": "Nicușor Dan (President of Romania) — Viral Spike",
-    "date": "2025-05-19",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "Tooth-Grinning Labubu Plush Craze Sweeps Handbags",
-      "Nintendo Switch 2 & Mario Kart World Launch"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 117,569 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-05-20-sai-dhanshika",
-    "title": "Sai Dhanshika (Indian Actress) — Viral Spike",
-    "date": "2025-05-20",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "Tooth-Grinning Labubu Plush Craze Sweeps Handbags",
-      "Nintendo Switch 2 & Mario Kart World Launch"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 148,096 daily views on its peak day."
   },
   {
     "id": "auto-2025-05-21-george-wendt",
@@ -1548,18 +480,6 @@
     "blurb": "James Irsay (, 1959 –, ) was an American billionaire businessman who was the principal owner, chairman, and CEO of the Indianapolis Colts of the National Football League (NFL) from 1997 until his death, having previously served as general manager of the Colts from 1984 to 1996. At the time of his death, Forbes estimated his net worth at US$4.8 billion."
   },
   {
-    "id": "auto-2025-05-23-ezra-pound",
-    "title": "Ezra Pound (American Poet And Critic) — Viral Spike",
-    "date": "2025-05-23",
-    "category": "News & Tech",
-    "difficulty": 5,
-    "coTrending": [
-      "Tooth-Grinning Labubu Plush Craze Sweeps Handbags",
-      "Nintendo Switch 2 & Mario Kart World Launch"
-    ],
-    "blurb": "Ezra Weston Loomis Pound (30 1885 – 1 1972) was an American poet and critic, a major figure in the early modernist poetry movement, and a collaborator in Fascist Italy and the Salò Republic during World War II. His works include Ripostes (1912), Hugh Selwyn Mauberley (1920), and The Cantos (c. 1915–1962).\nPound's contribution to poetry began in the early 20th century with his role in developing Imagism, a movement stressing precision and economy of language."
-  },
-  {
     "id": "auto-2025-05-24-mukul-dev",
     "title": "Mukul Dev — Passes Away",
     "date": "2025-05-24",
@@ -1569,7 +489,7 @@
       "Tooth-Grinning Labubu Plush Craze Sweeps Handbags",
       "Nintendo Switch 2 & Mario Kart World Launch"
     ],
-    "blurb": "Mukul Dev — Passes Away — Spiked across global Wikipedia & search trends with 611,706 daily views on its peak day."
+    "blurb": "Mukul Dev — Passes Away — Mukul Dev — Passes Away — Spiked across global Wikipedia & search trends with 611,706 daily views on its peak day."
   },
   {
     "id": "auto-2025-05-26-phil-robertson",
@@ -1584,18 +504,6 @@
     "blurb": "American hunter, businessman and reality television personality"
   },
   {
-    "id": "auto-2025-05-27-brigitte-macron",
-    "title": "Brigitte Macron — Viral Search Spike",
-    "date": "2025-05-27",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Tooth-Grinning Labubu Plush Craze Sweeps Handbags",
-      "Nintendo Switch 2 & Mario Kart World Launch"
-    ],
-    "blurb": "Brigitte Marie-Claude Macron (née Trogneux, later Auzière; born 13 1953) is a French former teacher. She is married to Emmanuel Macron, who has served as President of France since 14."
-  },
-  {
     "id": "auto-2025-05-28-rick-derringer",
     "title": "Rick Derringer — Passes Away",
     "date": "2025-05-28",
@@ -1605,7 +513,7 @@
       "Tooth-Grinning Labubu Plush Craze Sweeps Handbags",
       "Nintendo Switch 2 & Mario Kart World Launch"
     ],
-    "blurb": "Rick Derringer — Passes Away — American rock musician"
+    "blurb": "Rick Derringer — Passes Away — Rick Derringer — Passes Away — American rock musician"
   },
   {
     "id": "auto-2025-05-29-larry-hoover",
@@ -1644,30 +552,6 @@
     "blurb": "Loretta Swit was an American stage and television actress. She was widely known for her character roles, especially her role as Major Margaret \"Hot Lips\" Houlihan on M*A*S*H, for which she was nominated for Emmy Awards in each season of the long-running show, and won two, in 1980 and 1982."
   },
   {
-    "id": "auto-2025-06-01-pascal-siakam",
-    "title": "Pascal Siakam (Cameroonian Basketball Player) — Viral Spike",
-    "date": "2025-06-01",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "Nintendo Switch 2 & Mario Kart World Launch",
-      "Tooth-Grinning Labubu Plush Craze Sweeps Handbags"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 137,262 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-06-02-karol-nawrocki",
-    "title": "Karol Nawrocki (President of Poland) — Viral Spike",
-    "date": "2025-06-02",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Nintendo Switch 2 & Mario Kart World Launch",
-      "Tooth-Grinning Labubu Plush Craze Sweeps Handbags"
-    ],
-    "blurb": "Karol Tadeusz Nawrocki is a Polish historian and politician who has served as the president of Poland. He served as the director of the Institute of National Remembrance (IPN) from to, and was the director of the Museum of the Second World War in Gdańsk from to."
-  },
-  {
     "id": "auto-2025-06-03-jonathan-joss",
     "title": "Jonathan Joss — Passes Away",
     "date": "2025-06-03",
@@ -1678,30 +562,6 @@
       "Tooth-Grinning Labubu Plush Craze Sweeps Handbags"
     ],
     "blurb": "Jonathan Joss Gonzales (, 1965 –, ) was an American actor and musician of Native American ancestry. He played Chief Ken Hotate in Parks and Recreation and was the voice of John Redcorn in King of the Hill."
-  },
-  {
-    "id": "auto-2025-06-04-lo-s-boisson",
-    "title": "Loïs Boisson (French Tennis Player) — Viral Spike",
-    "date": "2025-06-04",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Nintendo Switch 2 & Mario Kart World Launch",
-      "Tooth-Grinning Labubu Plush Craze Sweeps Handbags"
-    ],
-    "blurb": "Loïs Boisson (French pronunciation: [lɔis bwasɔ̃]; born 16 ) is a French professional tennis player. She has a career-high singles ranking of No."
-  },
-  {
-    "id": "auto-2025-06-06-tyrese-haliburton",
-    "title": "Tyrese Haliburton (American Basketball Player) — Viral Spike",
-    "date": "2025-06-06",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "Nintendo Switch 2 & Mario Kart World Launch",
-      "KPop Demon Hunters Sweeps Netflix & Streaming Charts"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 141,690 daily views on its peak day."
   },
   {
     "id": "auto-2025-06-07-coco-gauff",
@@ -1716,30 +576,6 @@
     "blurb": "In tennis, American player Coco Gauff defeats Belarusian player Aryna Sabalenka 65–77, 6–2, 6–4 in the women's singles final to win her first French Open title."
   },
   {
-    "id": "auto-2025-06-09-cole-escola",
-    "title": "Cole Escola (American Comedian, Actor, And Writer) — Viral Spike",
-    "date": "2025-06-09",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Nintendo Switch 2 & Mario Kart World Launch",
-      "KPop Demon Hunters Sweeps Netflix & Streaming Charts"
-    ],
-    "blurb": "Cole Escola is an American comedian, actor, and playwright. They are best known for writing and starring in the play Oh, Mary!"
-  },
-  {
-    "id": "auto-2025-06-10-mata-hari",
-    "title": "Mata Hari (Dutch Exotic Dancer) — Viral Spike",
-    "date": "2025-06-10",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Nintendo Switch 2 & Mario Kart World Launch",
-      "KPop Demon Hunters Sweeps Netflix & Streaming Charts"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 295,987 daily views on its peak day."
-  },
-  {
     "id": "auto-2025-06-11-brian-wilson",
     "title": "Brian Wilson — Passes Away",
     "date": "2025-06-11",
@@ -1750,18 +586,6 @@
       "KPop Demon Hunters Sweeps Netflix & Streaming Charts"
     ],
     "blurb": "Brian Douglas Wilson (, 1942 –, ) was an American musician, singer, songwriter and record producer who co-founded the Beach Boys. Widely regarded as one of the most innovative and significant figures in the history of popular music, his work was distinguished for its high production values and complex harmonies, orchestrations, and vocal arrangements."
-  },
-  {
-    "id": "auto-2025-06-12-vijay-rupani",
-    "title": "Vijay Rupani (Chief Minister of Gujarat) — Viral Spike",
-    "date": "2025-06-12",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "Nintendo Switch 2 & Mario Kart World Launch",
-      "KPop Demon Hunters Sweeps Netflix & Streaming Charts"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 767,567 daily views on its peak day."
   },
   {
     "id": "auto-2025-06-13-hossein-salami",
@@ -1788,30 +612,6 @@
     "blurb": "American lawyer and politician"
   },
   {
-    "id": "auto-2025-06-15-father-s-day",
-    "title": "Father's Day (Celebration Honoring Fathers)",
-    "date": "2025-06-15",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "KPop Demon Hunters Sweeps Netflix & Streaming Charts",
-      "Shai Gilgeous-Alexander & Thunder Win NBA Game 7"
-    ],
-    "blurb": "Father's Day is a day set aside for honoring one's father, as well as fatherhood, paternal bonds, and the influence of fathers in society. \"Father's Day\" complements similar celebrations honoring family members, such as Mother's Day and, in some countries, Siblings Day, Children's Day, and Grandparents' Day."
-  },
-  {
-    "id": "auto-2025-06-16-j-j-spaun",
-    "title": "J. J. Spaun (American Professional Golfer)",
-    "date": "2025-06-16",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "KPop Demon Hunters Sweeps Netflix & Streaming Charts",
-      "Shai Gilgeous-Alexander & Thunder Win NBA Game 7"
-    ],
-    "blurb": "John Michael \"J. J.\" Spaun Jr. is an American professional golfer who plays on the PGA Tour."
-  },
-  {
     "id": "auto-2025-06-17-kim-woodburn",
     "title": "Kim Woodburn — Passes Away",
     "date": "2025-06-17",
@@ -1836,66 +636,6 @@
     "blurb": "Anne W. Burrell (, 1969 –, ) was an American chef, television personality, and instructor at the Institute of Culinary Education. She hosted the Food Network show Secrets of a Restaurant Chef and was co-host of Worst Cooks in America."
   },
   {
-    "id": "auto-2025-06-19-juneteenth",
-    "title": "Juneteenth (U.S. Holiday, 19)",
-    "date": "2025-06-19",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "KPop Demon Hunters Sweeps Netflix & Streaming Charts",
-      "Shai Gilgeous-Alexander & Thunder Win NBA Game 7"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with,150,592 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-06-20-28-years-later",
-    "title": "28 Years Later (Film by Danny Boyle)",
-    "date": "2025-06-20",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "KPop Demon Hunters Sweeps Netflix & Streaming Charts",
-      "Shai Gilgeous-Alexander & Thunder Win NBA Game 7"
-    ],
-    "blurb": "28 Years Later is a post-apocalyptic coming-of-age horror film produced and directed by Danny Boyle, and written by Alex Garland. The third instalment in the 28 Days Later film series, it stars Jodie Comer, Aaron Taylor-Johnson, Jack O'Connell, Alfie Williams, and Ralph Fiennes."
-  },
-  {
-    "id": "auto-2025-06-21-28-days-later",
-    "title": "28 Days Later (Film by Danny Boyle)",
-    "date": "2025-06-21",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "KPop Demon Hunters Sweeps Netflix & Streaming Charts",
-      "Shai Gilgeous-Alexander & Thunder Win NBA Game 7"
-    ],
-    "blurb": "28 Days Later (sometimes stylized with an ellipsis as 28 Days Later...) is a British post-apocalyptic horror film directed by Danny Boyle and written by Alex Garland. It stars Cillian Murphy as a bicycle courier who awakens from a coma to discover that the accidental release of a highly contagious, aggression-inducing virus has caused the breakdown of society."
-  },
-  {
-    "id": "auto-2025-06-22-northrop-b-2-spirit",
-    "title": "Northrop B-2 Spirit (American Heavy Strategic Bomber)",
-    "date": "2025-06-22",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "Shai Gilgeous-Alexander & Thunder Win NBA Game 7",
-      "KPop Demon Hunters Sweeps Netflix & Streaming Charts"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 844,999 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-06-23-shai-gilgeous-alexander",
-    "title": "Shai Gilgeous-Alexander (Canadian Basketball Player) — Viral Spike",
-    "date": "2025-06-23",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "KPop Demon Hunters Sweeps Netflix & Streaming Charts",
-      "Nintendo Switch 2 & Mario Kart World Launch"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 356,570 daily views on its peak day."
-  },
-  {
     "id": "auto-2025-06-24-mick-ralphs",
     "title": "Mick Ralphs — Passes Away",
     "date": "2025-06-24",
@@ -1905,7 +645,7 @@
       "Shai Gilgeous-Alexander & Thunder Win NBA Game 7",
       "KPop Demon Hunters Sweeps Netflix & Streaming Charts"
     ],
-    "blurb": "Mick Ralphs — Passes Away — British guitarist"
+    "blurb": "Mick Ralphs — Passes Away — Mick Ralphs — Passes Away — British guitarist"
   },
   {
     "id": "auto-2025-06-25-bobby-sherman",
@@ -1920,30 +660,6 @@
     "blurb": "Robert Cabot Sherman Jr. (, 1943 –, ) was an American singer and actor who was a teen idol in the late 1960s and early 1970s."
   },
   {
-    "id": "auto-2025-06-26-dylan-harper",
-    "title": "Dylan Harper (American Basketball Player) — Viral Spike",
-    "date": "2025-06-26",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Shai Gilgeous-Alexander & Thunder Win NBA Game 7",
-      "KPop Demon Hunters Sweeps Netflix & Streaming Charts"
-    ],
-    "blurb": "Dylan Robert Harper is an American professional basketball player for the San Antonio Spurs of the National Basketball Association (NBA). He played college basketball for the Rutgers Scarlet Knights, and was drafted second overall in the NBA draft by the Spurs."
-  },
-  {
-    "id": "auto-2025-06-27-squid-game-season-3",
-    "title": "Squid Game season 3",
-    "date": "2025-06-27",
-    "category": "Pop Culture & Movies",
-    "difficulty": 2,
-    "coTrending": [
-      "Shai Gilgeous-Alexander & Thunder Win NBA Game 7",
-      "Coldplay Stadium Jumbotron Catches Awkward Hug"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 510,232 daily views on its peak day."
-  },
-  {
     "id": "auto-2025-06-28-shefali-jariwala",
     "title": "Shefali Jariwala — Passes Away",
     "date": "2025-06-28",
@@ -1953,43 +669,7 @@
       "Shai Gilgeous-Alexander & Thunder Win NBA Game 7",
       "KPop Demon Hunters Sweeps Netflix & Streaming Charts"
     ],
-    "blurb": "Shefali Jariwala — Passes Away — Spiked across global Wikipedia & search trends with 978,526 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-06-29-ilia-topuria",
-    "title": "Ilia Topuria",
-    "date": "2025-06-29",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Shai Gilgeous-Alexander & Thunder Win NBA Game 7",
-      "KPop Demon Hunters Sweeps Netflix & Streaming Charts"
-    ],
-    "blurb": "Ilia Topuria (Georgian: ილია თოფურია; born, 1997) is a Georgian and Spanish professional mixed martial artist. He currently competes in the Lightweight division of the Ultimate Fighting Championship (UFC)."
-  },
-  {
-    "id": "auto-2025-06-30-hess-triangle",
-    "title": "Hess triangle",
-    "date": "2025-06-30",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Shai Gilgeous-Alexander & Thunder Win NBA Game 7",
-      "KPop Demon Hunters Sweeps Netflix & Streaming Charts"
-    ],
-    "blurb": "The Hess triangle is a triangular, 500-square-inch (0.32 m2) plot of private land surrounded by a public sidewalk at the corner of Seventh Avenue South and Christopher Street in the West Village neighborhood of Manhattan in New York City. The plot is an isosceles triangle covered by a mosaic plaque that reads: PROPERTY OF THE HESS ESTATE WHICH HAS NEVER BEEN DEDICATED FOR PUBLIC PURPOSES\nThe Hess triangle is the result of a dispute between the city government and the estate of David Hess, a landlord from Philadelphia who owned the Voorhis, a five-story apartment building."
-  },
-  {
-    "id": "auto-2025-07-01-roman-von-ungern-sternberg",
-    "title": "Roman von Ungern-Sternberg (Russian General And Warlord)",
-    "date": "2025-07-01",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Shai Gilgeous-Alexander & Thunder Win NBA Game 7",
-      "James Gunn's Bright Superman & Krypto Fly High"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 245,772 daily views on its peak day."
+    "blurb": "Shefali Jariwala — Passes Away — Shefali Jariwala — Passes Away — Spiked across global Wikipedia & search trends with 978,526 daily views on its peak day."
   },
   {
     "id": "auto-2025-07-02-sean-combs",
@@ -2016,18 +696,6 @@
     "blurb": "Diogo José Teixeira da Silva (4 1996 – 3 ), commonly known as Diogo Jota, was a Portuguese professional footballer who played as a forward and winger. He was known for his finishing, pace, dribbling ability, and work rate."
   },
   {
-    "id": "auto-2025-07-04-emma-raducanu",
-    "title": "Emma Raducanu (British Tennis Player) — Viral Spike",
-    "date": "2025-07-04",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "James Gunn's Bright Superman & Krypto Fly High",
-      "Shai Gilgeous-Alexander & Thunder Win NBA Game 7"
-    ],
-    "blurb": "Emma Raducanu is a British professional tennis player. She has been ranked world No."
-  },
-  {
     "id": "auto-2025-07-05-julian-mcmahon",
     "title": "Julian McMahon — Passes Away",
     "date": "2025-07-05",
@@ -2038,66 +706,6 @@
       "Coldplay Stadium Jumbotron Catches Awkward Hug"
     ],
     "blurb": "Australian and American actor"
-  },
-  {
-    "id": "auto-2025-07-06-cameron-norrie",
-    "title": "Cameron Norrie (British Professional Tennis Player) — Viral Spike",
-    "date": "2025-07-06",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "James Gunn's Bright Superman & Krypto Fly High",
-      "Coldplay Stadium Jumbotron Catches Awkward Hug"
-    ],
-    "blurb": "Cameron Norrie (; born 23 1995) is a British professional tennis player. He has a career-high ATP singles ranking of world No."
-  },
-  {
-    "id": "auto-2025-07-07-mcdonalds-com",
-    "title": "Mcdonalds.com",
-    "date": "2025-07-07",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "James Gunn's Bright Superman & Krypto Fly High",
-      "Coldplay Stadium Jumbotron Catches Awkward Hug"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 395,842 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-07-09-belinda-bencic",
-    "title": "Belinda Bencic (Swiss Tennis Player) — Viral Spike",
-    "date": "2025-07-09",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "James Gunn's Bright Superman & Krypto Fly High",
-      "Coldplay Stadium Jumbotron Catches Awkward Hug"
-    ],
-    "blurb": "Belinda Bencic (pronounced [ˈbelinda ˈbentʂitʂ]; born 10 spring 1997) is a Swiss professional tennis player. She has been ranked as high as world No."
-  },
-  {
-    "id": "auto-2025-07-10-amanda-anisimova",
-    "title": "Amanda Anisimova (American Tennis Player) — Viral Spike",
-    "date": "2025-07-10",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "James Gunn's Bright Superman & Krypto Fly High",
-      "Coldplay Stadium Jumbotron Catches Awkward Hug"
-    ],
-    "blurb": "Amanda Kay Victoria Anisimova (; born, ) is an American professional tennis player. She has been ranked as high as world No."
-  },
-  {
-    "id": "auto-2025-07-11-taylor-fritz",
-    "title": "Taylor Fritz (American Tennis Player) — Viral Spike",
-    "date": "2025-07-11",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "James Gunn's Bright Superman & Krypto Fly High",
-      "Coldplay Stadium Jumbotron Catches Awkward Hug"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 181,063 daily views on its peak day."
   },
   {
     "id": "auto-2025-07-12-iga-wi-tek",
@@ -2122,30 +730,6 @@
       "Coldplay Stadium Jumbotron Catches Awkward Hug"
     ],
     "blurb": "In tennis, Jannik Sinner defeats his rival and defending champion Carlos Alcaraz in the men's singles final 4–6, 6–4, 6–4, 6–4 to win his first Wimbledon title. Sinner is the first Italian player to win a singles title a"
-  },
-  {
-    "id": "auto-2025-07-14-wwe-evolution",
-    "title": "WWE Evolution",
-    "date": "2025-07-14",
-    "category": "Sports & Gaming",
-    "difficulty": 2,
-    "coTrending": [
-      "Coldplay Stadium Jumbotron Catches Awkward Hug",
-      "James Gunn's Bright Superman & Krypto Fly High"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 303,744 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-07-15-fourteen-words",
-    "title": "Fourteen Words (White-supremacist Slogans)",
-    "date": "2025-07-15",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Coldplay Stadium Jumbotron Catches Awkward Hug",
-      "James Gunn's Bright Superman & Krypto Fly High"
-    ],
-    "blurb": "\"The Fourteen Words\" (also abbreviated \"14W\" or \"14\"; also combined with \"88\" to form \"14/88\" or \"1488\") is a reference to two slogans originated by the American neo-Nazi David Eden Lane, one of nine founding members of the defunct white supremacist terrorist organization The Order, and are accompanied by Lane's \"88 Precepts\". The slogans have served as a rallying cry for militant white nationalists internationally."
   },
   {
     "id": "auto-2025-07-16-druze",
@@ -2184,30 +768,6 @@
     "blurb": "Felix Baumgartner (German: [ˈfeːlɪks ˈbaʊ̯mˌɡaʁtnɐ]; 20 1969 – 17 ) was an Austrian skydiver, extreme sportsman, and BASE jumper. He was widely known for jumping to Earth from a helium balloon in the stratosphere on 14 and landing in New Mexico, United States, as part of the Red Bull Stratos project."
   },
   {
-    "id": "auto-2025-07-19-i-know-what-you-did-last-summer",
-    "title": "I Know What You Did Last Summer (1997 American Slasher Film)",
-    "date": "2025-07-19",
-    "category": "Pop Culture & Movies",
-    "difficulty": 3,
-    "coTrending": [
-      "Coldplay Stadium Jumbotron Catches Awkward Hug",
-      "Shai Gilgeous-Alexander & Thunder Win NBA Game 7"
-    ],
-    "blurb": "I Know What You Did Last Summer is a 1997 American slasher film starring Jennifer Love Hewitt, Sarah Michelle Gellar, Ryan Phillippe, and Freddie Prinze Jr. as four teenage friends who are stalked by a hook-wielding killer one year after covering up a car accident in which they supposedly killed a man."
-  },
-  {
-    "id": "auto-2025-07-20-scottie-scheffler",
-    "title": "Scottie Scheffler (American Professional Golfer)",
-    "date": "2025-07-20",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "Heavy Metal Pioneer Ozzy Osbourne Passes Away",
-      "Coldplay Stadium Jumbotron Catches Awkward Hug"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 597,344 daily views on its peak day."
-  },
-  {
     "id": "auto-2025-07-21-malcolm-jamal-warner",
     "title": "Malcolm-Jamal Warner — Passes Away",
     "date": "2025-07-21",
@@ -2217,7 +777,7 @@
       "Heavy Metal Pioneer Ozzy Osbourne Passes Away",
       "Coldplay Stadium Jumbotron Catches Awkward Hug"
     ],
-    "blurb": "Malcolm-Jamal Warner — Passes Away — Spiked across global Wikipedia & search trends with 1,906,205 daily views on its peak day."
+    "blurb": "Malcolm-Jamal Warner — Passes Away — Malcolm-Jamal Warner — Passes Away — Spiked across global Wikipedia & search trends with 1,906,205 daily views on its peak day."
   },
   {
     "id": "auto-2025-07-22-ozzy-osbourne",
@@ -2232,18 +792,6 @@
     "blurb": "English musician and media personality"
   },
   {
-    "id": "auto-2025-07-23-sharon-osbourne",
-    "title": "Sharon Osbourne — Viral Search Spike",
-    "date": "2025-07-23",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Coldplay Stadium Jumbotron Catches Awkward Hug",
-      "James Gunn's Bright Superman & Krypto Fly High"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 542,275 daily views on its peak day."
-  },
-  {
     "id": "auto-2025-07-24-hulk-hogan",
     "title": "Hulk Hogan — Passes Away",
     "date": "2025-07-24",
@@ -2254,42 +802,6 @@
       "Coldplay Stadium Jumbotron Catches Awkward Hug"
     ],
     "blurb": "Terry Gene Bollea (;, 1953 –, ), better known by his ring name Hulk Hogan, was an American professional wrestler and media personality. Widely regarded as one of the greatest and most recognized wrestlers of all time, Hogan won multiple championships worldwide, most notably being a six-time WWF/WWE Champion."
-  },
-  {
-    "id": "auto-2025-07-25-the-fantastic-four-first-steps",
-    "title": "The Fantastic Four: First Steps (Marvel Studios Film)",
-    "date": "2025-07-25",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Heavy Metal Pioneer Ozzy Osbourne Passes Away",
-      "Coldplay Stadium Jumbotron Catches Awkward Hug"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 462,062 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-07-26-happy-gilmore-2",
-    "title": "Happy Gilmore 2 (Film by Kyle Newacheck)",
-    "date": "2025-07-26",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "Heavy Metal Pioneer Ozzy Osbourne Passes Away",
-      "Coldplay Stadium Jumbotron Catches Awkward Hug"
-    ],
-    "blurb": "Happy Gilmore 2 is a American sports comedy film directed by Kyle Newacheck. Serving as a sequel to Happy Gilmore (1996), Happy Gilmore 2 was written and produced by Adam Sandler and Tim Herlihy, and stars Sandler, Julie Bowen, Christopher McDonald, and Ben Stiller who reprised their roles from the original film, while Benny Safdie and Bad Bunny star in new roles."
-  },
-  {
-    "id": "auto-2025-07-27-sarina-wiegman",
-    "title": "Sarina Wiegman (Dutch Footballer And Manager)",
-    "date": "2025-07-27",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Heavy Metal Pioneer Ozzy Osbourne Passes Away",
-      "Coldplay Stadium Jumbotron Catches Awkward Hug"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 311,845 daily views on its peak day."
   },
   {
     "id": "auto-2025-07-28-tom-lehrer",
@@ -2304,66 +816,6 @@
     "blurb": "American musician and mathematician"
   },
   {
-    "id": "auto-2025-07-30-liam-neeson",
-    "title": "Liam Neeson (Actor From Northern Ireland) — Viral Spike",
-    "date": "2025-07-30",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Heavy Metal Pioneer Ozzy Osbourne Passes Away",
-      "Coldplay Stadium Jumbotron Catches Awkward Hug"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 204,247 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-07-31-pamela-anderson",
-    "title": "Pamela Anderson (Canadian-American Actress And Model) — Viral Spike",
-    "date": "2025-07-31",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Heavy Metal Pioneer Ozzy Osbourne Passes Away",
-      "Taylor Swift Unveils Showgirl Era on Kelce Podcast"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 213,236 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-08-01-graham-thorpe",
-    "title": "Graham Thorpe (English Cricketer) — Viral Spike",
-    "date": "2025-08-01",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "Heavy Metal Pioneer Ozzy Osbourne Passes Away",
-      "Taylor Swift Unveils Showgirl Era on Kelce Podcast"
-    ],
-    "blurb": "Graham Paul Thorpe (1 1969 – 4 ) was an English cricketer who played first-class cricket for Surrey and represented England in 100 Test matches. He also played 82 One Day Internationals (ODIs) including appearances at the 1996 and 1999 World Cups and deputised as captain on three occasions."
-  },
-  {
-    "id": "auto-2025-08-02-the-naked-gun",
-    "title": "The Naked Gun (American Crime Comedy Film Series)",
-    "date": "2025-08-02",
-    "category": "Pop Culture & Movies",
-    "difficulty": 4,
-    "coTrending": [
-      "Taylor Swift Unveils Showgirl Era on Kelce Podcast",
-      "Assassination of Activist Charlie Kirk in Utah"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 168,109 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-08-03-summerslam",
-    "title": "SummerSlam",
-    "date": "2025-08-03",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "Taylor Swift Unveils Showgirl Era on Kelce Podcast",
-      "Heavy Metal Pioneer Ozzy Osbourne Passes Away"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 691,488 daily views on its peak day."
-  },
-  {
     "id": "auto-2025-08-04-loni-anderson",
     "title": "Loni Anderson — Passes Away",
     "date": "2025-08-04",
@@ -2373,19 +825,7 @@
       "Taylor Swift Unveils Showgirl Era on Kelce Podcast",
       "Heavy Metal Pioneer Ozzy Osbourne Passes Away"
     ],
-    "blurb": "Loni Anderson — Passes Away — American actress"
-  },
-  {
-    "id": "auto-2025-08-05-government-of-thailand",
-    "title": "Government of Thailand",
-    "date": "2025-08-05",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Taylor Swift Unveils Showgirl Era on Kelce Podcast",
-      "Heavy Metal Pioneer Ozzy Osbourne Passes Away"
-    ],
-    "blurb": "Government of Thailand, officially the Royal Thai Government (RTG; Thai: รัฐบาลไทย, RTGS: Ratthaban Thai, pronounced [rát.tʰā.bāːn tʰāj]), is the central executive authority of the Kingdom of Thailand. The government is led by the prime minister (Anutin Charnvirakul since 7 ) who selects all the other ministers."
+    "blurb": "Loni Anderson — Passes Away — Loni Anderson — Passes Away — American actress"
   },
   {
     "id": "auto-2025-08-06-kelley-mack",
@@ -2400,18 +840,6 @@
     "blurb": "Kelley Lynne Klebenow (, 1992 –, ), known professionally as Kelley Mack, was an American actress. She played Addy in season 9 of the series The Walking Dead."
   },
   {
-    "id": "auto-2025-08-08-victoria-mboko",
-    "title": "Victoria Mboko (Canadian Tennis Player) — Viral Spike",
-    "date": "2025-08-08",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Taylor Swift Unveils Showgirl Era on Kelce Podcast",
-      "Heavy Metal Pioneer Ozzy Osbourne Passes Away"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 197,237 daily views on its peak day."
-  },
-  {
     "id": "auto-2025-08-09-jim-lovell",
     "title": "Jim Lovell — Passes Away",
     "date": "2025-08-09",
@@ -2424,66 +852,6 @@
     "blurb": "James Arthur Lovell Jr. ( LUV-əl; spring, 1928 –, ) was an American astronaut, naval aviator, test pilot, and mechanical engineer."
   },
   {
-    "id": "auto-2025-08-10-cam-little",
-    "title": "Cam Little (American Football Player) — Viral Spike",
-    "date": "2025-08-10",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "Taylor Swift Unveils Showgirl Era on Kelce Podcast",
-      "Heavy Metal Pioneer Ozzy Osbourne Passes Away"
-    ],
-    "blurb": "Cameron Little is an American professional football placekicker for the Jacksonville Jaguars of the National Football League (NFL). He played college football for the Arkansas Razorbacks, with whom he holds the highest field goal percentage of any kicker in program history, and he finished his college career without having missed an extra point."
-  },
-  {
-    "id": "auto-2025-08-11-berners-street-hoax",
-    "title": "Berners Street hoax (1810 Hoax in London, England)",
-    "date": "2025-08-11",
-    "category": "News & Tech",
-    "difficulty": 5,
-    "coTrending": [
-      "Taylor Swift Unveils Showgirl Era on Kelce Podcast",
-      "Heavy Metal Pioneer Ozzy Osbourne Passes Away"
-    ],
-    "blurb": "The Berners Street hoax was perpetrated by the writer Theodore Hook in Westminster (now part of London) in 1810. After several weeks of preparation he made an apparently spontaneous bet with a friend that he could transform any property into the most talked-about address in London."
-  },
-  {
-    "id": "auto-2025-08-13-alien-earth",
-    "title": "Alien: Earth",
-    "date": "2025-08-13",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Taylor Swift Unveils Showgirl Era on Kelce Podcast",
-      "Heavy Metal Pioneer Ozzy Osbourne Passes Away"
-    ],
-    "blurb": "Alien: Earth is an American science fiction horror television series created by Noah Hawley. It is the first television series in the Alien franchise and is set two years before the events of the 1979 film Alien."
-  },
-  {
-    "id": "auto-2025-08-15-coolie",
-    "title": "Coolie",
-    "date": "2025-08-15",
-    "category": "Pop Culture & Movies",
-    "difficulty": 1,
-    "coTrending": [
-      "Taylor Swift Unveils Showgirl Era on Kelce Podcast",
-      "Assassination of Activist Charlie Kirk in Utah"
-    ],
-    "blurb": "Coolie is a term historically used for low-wage labourers, typically those of Indian descent in the Caribbean and parts of Africa. The term was first used in the 16th century by European traders across the Indian Subcontinent."
-  },
-  {
-    "id": "auto-2025-08-16-vladimir-putin",
-    "title": "Vladimir Putin (President of Russia (1999–; Since ))",
-    "date": "2025-08-16",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "Taylor Swift Unveils Showgirl Era on Kelce Podcast",
-      "Heavy Metal Pioneer Ozzy Osbourne Passes Away"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 141,186 daily views on its peak day."
-  },
-  {
     "id": "auto-2025-08-17-terence-stamp",
     "title": "Terence Stamp — Passes Away",
     "date": "2025-08-17",
@@ -2493,19 +861,7 @@
       "Taylor Swift Unveils Showgirl Era on Kelce Podcast",
       "Heavy Metal Pioneer Ozzy Osbourne Passes Away"
     ],
-    "blurb": "Terence Stamp — Passes Away — Spiked across global Wikipedia & search trends with 573,434 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-08-20-zhong-kui",
-    "title": "Zhong Kui (Chinese God of Vanquishing Ghosts)",
-    "date": "2025-08-20",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "Taylor Swift Unveils Showgirl Era on Kelce Podcast",
-      "Heavy Metal Pioneer Ozzy Osbourne Passes Away"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with,469 daily views on its peak day."
+    "blurb": "Terence Stamp — Passes Away — Terence Stamp — Passes Away — Spiked across global Wikipedia & search trends with 573,434 daily views on its peak day."
   },
   {
     "id": "auto-2025-08-21-frank-caprio",
@@ -2518,162 +874,6 @@
       "Heavy Metal Pioneer Ozzy Osbourne Passes Away"
     ],
     "blurb": "Francesco Caprio (, 1936 –, ) was an American judge and politician who served as the chief judge of the municipal court of Providence, Rhode Island, and chairman of the Rhode Island Board of Governors for Higher Education. His judicial work was televised on the program Caught in Providence."
-  },
-  {
-    "id": "auto-2025-08-22-john-bolton",
-    "title": "John Bolton (American Attorney And Diplomat)",
-    "date": "2025-08-22",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Taylor Swift Unveils Showgirl Era on Kelce Podcast",
-      "Heavy Metal Pioneer Ozzy Osbourne Passes Away"
-    ],
-    "blurb": "John Robert Bolton is an attorney, diplomat, Republican consultant, and political commentator. He served as the 25th United States ambassador to the United Nations from to, and as the 26th United States national security advisor from to."
-  },
-  {
-    "id": "auto-2025-08-23-max-dowman",
-    "title": "Max Dowman (English Footballer)",
-    "date": "2025-08-23",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "Taylor Swift Unveils Showgirl Era on Kelce Podcast",
-      "Heavy Metal Pioneer Ozzy Osbourne Passes Away"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 154,268 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-08-24-lee-majors",
-    "title": "Lee Majors (American Actor) — Viral Spike",
-    "date": "2025-08-24",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "Taylor Swift Unveils Showgirl Era on Kelce Podcast",
-      "Hades II Launches 1.0 With Princess Melinoë"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 798,824 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-08-25-harold-godwinson",
-    "title": "Harold Godwinson (King of England in 1066)",
-    "date": "2025-08-25",
-    "category": "News & Tech",
-    "difficulty": 5,
-    "coTrending": [
-      "Hollow Knight: Silksong Crashes Steam & eShop",
-      "Hades II Launches 1.0 With Princess Melinoë"
-    ],
-    "blurb": "Harold Godwinson (c. 1022/23 – 14 1066), also called Harold II, was the last crowned Anglo-Saxon king of England."
-  },
-  {
-    "id": "auto-2025-08-26-rio-ngumoha",
-    "title": "Rio Ngumoha (English Footballer)",
-    "date": "2025-08-26",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Hollow Knight: Silksong Crashes Steam & eShop",
-      "Hades II Launches 1.0 With Princess Melinoë"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 194,125 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-08-27-travis-kelce",
-    "title": "Travis Kelce (American Football Player) — Viral Spike",
-    "date": "2025-08-27",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Hollow Knight: Silksong Crashes Steam & eShop",
-      "Hades II Launches 1.0 With Princess Melinoë"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 267,834 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-08-28-nick-woltemade",
-    "title": "Nick Woltemade (German Footballer)",
-    "date": "2025-08-28",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Hollow Knight: Silksong Crashes Steam & eShop",
-      "Hades II Launches 1.0 With Princess Melinoë"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 214,976 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-08-29-micah-parsons",
-    "title": "Micah Parsons (American Football Player) — Viral Spike",
-    "date": "2025-08-29",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Hollow Knight: Silksong Crashes Steam & eShop",
-      "Hades II Launches 1.0 With Princess Melinoë"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 198,027 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-08-30-arch-manning",
-    "title": "Arch Manning (American Football Player) — Viral Spike",
-    "date": "2025-08-30",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Hollow Knight: Silksong Crashes Steam & eShop",
-      "Hades II Launches 1.0 With Princess Melinoë"
-    ],
-    "blurb": "Archibald Charles Manning is an American college football quarterback for the Texas Longhorns. He is a member of the Manning family of football players."
-  },
-  {
-    "id": "auto-2025-08-31-clash-in-paris",
-    "title": "Clash in Paris (WWE Premium Live Event)",
-    "date": "2025-08-31",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Hollow Knight: Silksong Crashes Steam & eShop",
-      "Hades II Launches 1.0 With Princess Melinoë"
-    ],
-    "blurb": "Clash in Paris was a professional wrestling premium live event (PLE) produced by the American company WWE, held for wrestlers from the promotion's main roster brands, Raw and SmackDown. It was the third Clash event, truncated from the previous title of Clash at the Castle, and took place on Sunday,,, at the Paris La Défense Arena in La Défense, Nanterre, France."
-  },
-  {
-    "id": "auto-2025-09-01-labor-day",
-    "title": "Labor Day",
-    "date": "2025-09-01",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Hollow Knight: Silksong Crashes Steam & eShop",
-      "Hades II Launches 1.0 With Princess Melinoë"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 339,418 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-09-02-graham-greene-actor",
-    "title": "Graham Greene (British Writer And Playwright) — Viral Spike",
-    "date": "2025-09-02",
-    "category": "Pop Culture & Movies",
-    "difficulty": 1,
-    "coTrending": [
-      "Hollow Knight: Silksong Crashes Steam & eShop",
-      "Assassination of Activist Charlie Kirk in Utah"
-    ],
-    "blurb": "Henry Graham Greene (2 1904 – 3 1991) was an English writer and journalist regarded by many as one of the leading novelists of the 20th century.\nCombining literary acclaim with widespread popularity, Greene acquired a reputation early in his lifetime as a major writer, both of serious Catholic novels, and of thrillers (or \"entertainments\" as he termed them)."
-  },
-  {
-    "id": "auto-2025-09-03-the-staff-ate-it-later",
-    "title": "The staff ate it later (Japanese TV Entertainment Term)",
-    "date": "2025-09-03",
-    "category": "News & Tech",
-    "difficulty": 5,
-    "coTrending": [
-      "Hollow Knight: Silksong Crashes Steam & eShop",
-      "Hades II Launches 1.0 With Princess Melinoë"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with,045 daily views on its peak day."
   },
   {
     "id": "auto-2025-09-04-giorgio-armani",
@@ -2700,18 +900,6 @@
     "blurb": "Katharine, Duchess of Kent, was a member of the British royal family. She was the wife of Prince Edward, Duke of Kent, a grandson of King George V.\nKatharine converted to Catholicism in 1994, becoming one of the few members of the royal family to convert since the passing of the Act of Settlement 1701."
   },
   {
-    "id": "auto-2025-09-06-aj-lee",
-    "title": "AJ Lee",
-    "date": "2025-09-06",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Hollow Knight: Silksong Crashes Steam & eShop",
-      "Hades II Launches 1.0 With Princess Melinoë"
-    ],
-    "blurb": "Jeanette Mendez is an American professional wrestler and author. As a wrestler, she has been signed to WWE, where she performs part time under the ring name AJ Lee."
-  },
-  {
     "id": "auto-2025-09-07-carlo-acutis",
     "title": "Carlo Acutis (Italian Saint) — News Spike",
     "date": "2025-09-07",
@@ -2722,30 +910,6 @@
       "Hades II Launches 1.0 With Princess Melinoë"
     ],
     "blurb": "Pope Leo XIV canonizes English-Italian teenager Carlo Acutis in St. Peter's Square, Vatican City, making Acutis the first millennial saint."
-  },
-  {
-    "id": "auto-2025-09-08-matt-prater",
-    "title": "Matt Prater (American Football Player) — Viral Spike",
-    "date": "2025-09-08",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Hollow Knight: Silksong Crashes Steam & eShop",
-      "Hades II Launches 1.0 With Princess Melinoë"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 300,244 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-09-09-j-j-mccarthy",
-    "title": "J. J. McCarthy (American Football Player) — Viral Spike",
-    "date": "2025-09-09",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Hollow Knight: Silksong Crashes Steam & eShop",
-      "Hades II Launches 1.0 With Princess Melinoë"
-    ],
-    "blurb": "Jonathan James McCarthy is an American professional football quarterback for the New York Giants of the National Football League (NFL). He played college football for the Michigan Wolverines, earning Big Ten Quarterback of the Year honors and leading the team to a 15–0 record and a national championship, the program's first since 1997."
   },
   {
     "id": "auto-2025-09-10-charlie-kirk",
@@ -2760,42 +924,6 @@
     "blurb": "Charles James Kirk (, 1993 –, ) was an American right-wing political activist and media personality. He founded the conservative student organization Turning Point USA (TPUSA) with Bill Montgomery in and served as its executive director until his assassination."
   },
   {
-    "id": "auto-2025-09-11-killing-of-charlie-kirk",
-    "title": "Killing of Charlie Kirk (Assassination in Orem, Utah, U.S.)",
-    "date": "2025-09-11",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "Hollow Knight: Silksong Crashes Steam & eShop",
-      "Hades II Launches 1.0 With Princess Melinoë"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with,027,725 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-09-12-killing-of-iryna-zarutska",
-    "title": "Killing of Iryna Zarutska (Stabbing)",
-    "date": "2025-09-12",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "Hollow Knight: Silksong Crashes Steam & eShop",
-      "Hades II Launches 1.0 With Princess Melinoë"
-    ],
-    "blurb": ", Iryna Zarutska, a 23-year-old Ukrainian woman, was killed at the East/West Boulevard station on the Lynx Blue Line, in Charlotte, North Carolina. Zarutska, a Ukrainian refugee who had fled her country because of the Russian invasion, was fatally stabbed from behind while seated on the train."
-  },
-  {
-    "id": "auto-2025-09-13-groypers",
-    "title": "Groypers (Far-right Internet Group)",
-    "date": "2025-09-13",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "Hollow Knight: Silksong Crashes Steam & eShop",
-      "Hades II Launches 1.0 With Princess Melinoë"
-    ],
-    "blurb": "The Groypers, or the Groyper Army, are an informal group of supporters of far-right activist and online streamer Nick Fuentes. They are named after a variant of Pepe the Frog, an Internet meme."
-  },
-  {
     "id": "auto-2025-09-14-ricky-hatton",
     "title": "Ricky Hatton — Passes Away",
     "date": "2025-09-14",
@@ -2806,18 +934,6 @@
       "Hades II Launches 1.0 With Princess Melinoë"
     ],
     "blurb": "British professional boxer"
-  },
-  {
-    "id": "auto-2025-09-15-stephen-graham",
-    "title": "Stephen Graham (English Actor) — Viral Spike",
-    "date": "2025-09-15",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "Hades II Launches 1.0 With Princess Melinoë",
-      "Hollow Knight: Silksong Crashes Steam & eShop"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 606,411 daily views on its peak day."
   },
   {
     "id": "auto-2025-09-16-robert-redford",
@@ -2832,30 +948,6 @@
     "blurb": "American actor and director"
   },
   {
-    "id": "auto-2025-09-17-stefon-diggs",
-    "title": "Stefon Diggs (American Football Player) — Viral Spike",
-    "date": "2025-09-17",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "Hades II Launches 1.0 With Princess Melinoë",
-      "Hollow Knight: Silksong Crashes Steam & eShop"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 168,707 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-09-18-d4vd",
-    "title": "D4vd (American Singer-songwriter) — Viral Spike",
-    "date": "2025-09-18",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Hades II Launches 1.0 With Princess Melinoë",
-      "Hollow Knight: Silksong Crashes Steam & eShop"
-    ],
-    "blurb": "David Anthony Burke, known professionally as D4vd (stylized in all lowercase), is an American former singer-songwriter. Born in Queens, New York City, and raised in Houston, Texas, Burke began composing music in for his Fortnite gameplay montages."
-  },
-  {
     "id": "auto-2025-09-19-zubeen-garg",
     "title": "Zubeen Garg — Passes Away",
     "date": "2025-09-19",
@@ -2868,30 +960,6 @@
     "blurb": "Indian musician and actor"
   },
   {
-    "id": "auto-2025-09-20-h-1b-visa",
-    "title": "H-1B visa",
-    "date": "2025-09-20",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Hades II Launches 1.0 With Princess Melinoë",
-      "Hollow Knight: Silksong Crashes Steam & eShop"
-    ],
-    "blurb": "The H-1B is a classification of non-immigrant visa in United States that allows U.S. employers to hire foreign workers in specialty occupations, as well as fashion models, or persons who are engaged in Department of Defense projects who meet certain conditions. The regulation and implementation of visa programs are carried out by the United States Citizenship and Immigration Services (USCIS), an agency within the United States Department of Homeland Security (DHS)."
-  },
-  {
-    "id": "auto-2025-09-21-wrestlepalooza",
-    "title": "Wrestlepalooza",
-    "date": "2025-09-21",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Hades II Launches 1.0 With Princess Melinoë",
-      "Hollow Knight: Silksong Crashes Steam & eShop"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 401,704 daily views on its peak day."
-  },
-  {
     "id": "auto-2025-09-22-international-recognition-of-palestine",
     "title": "International recognition of Palestine — Headline Spike",
     "date": "2025-09-22",
@@ -2902,18 +970,6 @@
       "Hollow Knight: Silksong Crashes Steam & eShop"
     ],
     "blurb": "International recognition of Palestine"
-  },
-  {
-    "id": "auto-2025-09-23-ousmane-demb-l",
-    "title": "Ousmane Dembélé (French Footballer)",
-    "date": "2025-09-23",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Hades II Launches 1.0 With Princess Melinoë",
-      "Hollow Knight: Silksong Crashes Steam & eShop"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 281,342 daily views on its peak day."
   },
   {
     "id": "auto-2025-09-24-claudia-cardinale",
@@ -2952,54 +1008,6 @@
     "blurb": "Assata Olugbala Shakur ( ə-SAH-tə shə-KOOR; born JoAnne Deborah Byron,, 1947 –, ) was a Black American political activist, revolutionary, and fugitive who was a member of the Black Panther Party, and later the Black Liberation Army. In 1977, she was convicted of the first-degree murder of New Jersey State Trooper Werner Foerster during a shootout on the New Jersey Turnpike in 1973."
   },
   {
-    "id": "auto-2025-09-28-mae-martin",
-    "title": "Mae Martin (Canadian Comedian And Actor) — Viral Spike",
-    "date": "2025-09-28",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Hades II Launches 1.0 With Princess Melinoë",
-      "Fake AI Game \"Bird Game 3\" Confuses TikTok"
-    ],
-    "blurb": "Mae Pearl Martin is a Canadian comedian, actor, screenwriter, and recording artist. They co-created, co-wrote, and starred in the Channel 4/Netflix comedy series Feel Good."
-  },
-  {
-    "id": "auto-2025-09-29-tilak-varma",
-    "title": "Tilak Varma (Indian Cricketer)",
-    "date": "2025-09-29",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Hades II Launches 1.0 With Princess Melinoë",
-      "Fake AI Game \"Bird Game 3\" Confuses TikTok"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 173,628 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-09-30-nicole-kidman",
-    "title": "Nicole Kidman (Australian And American Actress) — Viral Spike",
-    "date": "2025-09-30",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Hades II Launches 1.0 With Princess Melinoë",
-      "Fake AI Game \"Bird Game 3\" Confuses TikTok"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 203,724 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-10-01-tilly-norwood",
-    "title": "Tilly Norwood (AI-generated Character)",
-    "date": "2025-10-01",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "Hades II Launches 1.0 With Princess Melinoë",
-      "Fake AI Game \"Bird Game 3\" Confuses TikTok"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 109,291 daily views on its peak day."
-  },
-  {
     "id": "auto-2025-10-02-jane-goodall",
     "title": "Jane Goodall — Passes Away",
     "date": "2025-10-02",
@@ -3024,18 +1032,6 @@
     "blurb": "Taylor Swift released her record-breaking 12th studio album The Life Of A Showgirl, eventually becoming the best selling musician and album of the year respectively."
   },
   {
-    "id": "auto-2025-10-05-monster-the-ed-gein-story",
-    "title": "Monster: The Ed Gein Story (Season of Television Series)",
-    "date": "2025-10-05",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Hades II Launches 1.0 With Princess Melinoë",
-      "Fake AI Game \"Bird Game 3\" Confuses TikTok"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 464,032 daily views on its peak day."
-  },
-  {
     "id": "auto-2025-10-06-jilly-cooper",
     "title": "Jilly Cooper — Passes Away",
     "date": "2025-10-06",
@@ -3046,30 +1042,6 @@
       "Hades II Launches 1.0 With Princess Melinoë"
     ],
     "blurb": "Dame Jilly Cooper (née Sallitt; 21 1937 – 5 ) was an English author and journalist, best known for her long-running Rutshire Chronicles series. She began her career in journalism and published several works of non-fiction, including books on class, animals and marriage, before turning to fiction."
-  },
-  {
-    "id": "auto-2025-10-07-trevor-lawrence",
-    "title": "Trevor Lawrence (American Football Player) — Viral Spike",
-    "date": "2025-10-07",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "Fake AI Game \"Bird Game 3\" Confuses TikTok",
-      "Hades II Launches 1.0 With Princess Melinoë"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 167,302 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-10-08-ruth-codd",
-    "title": "Ruth Codd (Irish Actress) — Viral Spike",
-    "date": "2025-10-08",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "Fake AI Game \"Bird Game 3\" Confuses TikTok",
-      "Hades II Launches 1.0 With Princess Melinoë"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 157,507 daily views on its peak day."
   },
   {
     "id": "auto-2025-10-09-l-szl-krasznahorkai",
@@ -3108,30 +1080,6 @@
     "blurb": "Diane Keaton (née Hall;, 1946 –, ) was an American actress. Her career spanned more than five decades, during which she rose to prominence in the New Hollywood movement."
   },
   {
-    "id": "auto-2025-10-12-role-model-singer",
-    "title": "Role Model",
-    "date": "2025-10-12",
-    "category": "Pop Culture & Movies",
-    "difficulty": 3,
-    "coTrending": [
-      "Fake AI Game \"Bird Game 3\" Confuses TikTok",
-      "Brazen Daylight Crown Jewels Heist Hits the Louvre"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 204,356 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-10-13-columbus-day",
-    "title": "Columbus Day (National Holiday in The Americas)",
-    "date": "2025-10-13",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Fake AI Game \"Bird Game 3\" Confuses TikTok",
-      "Hades II Launches 1.0 With Princess Melinoë"
-    ],
-    "blurb": "Columbus Day is a national holiday in many countries of the Americas and elsewhere, and a federal holiday in the United States, intended to celebrate the anniversary of the arrival of Christopher Columbus in the Americas. He went ashore at Guanahaní, an island in the Bahamas,, 1492 [OS]."
-  },
-  {
     "id": "auto-2025-10-14-d-angelo",
     "title": "D'Angelo — Passes Away",
     "date": "2025-10-14",
@@ -3153,19 +1101,7 @@
       "Fake AI Game \"Bird Game 3\" Confuses TikTok",
       "Dodgers Defeat Blue Jays in Game 7 Thriller"
     ],
-    "blurb": "Pankaj Dheer — Passes Away — Spiked across global Wikipedia & search trends with 303,857 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-10-16-angela-lansbury",
-    "title": "Angela Lansbury (British Actress) — Viral Spike",
-    "date": "2025-10-16",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "Fake AI Game \"Bird Game 3\" Confuses TikTok",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "Dame Angela Brigid Lansbury (16 1925 – 11 ) was an Irish-British and American actress and singer. In a career spanning 80 years, she played various roles across film, stage, and television."
+    "blurb": "Pankaj Dheer — Passes Away — Pankaj Dheer — Passes Away — Spiked across global Wikipedia & search trends with 303,857 daily views on its peak day."
   },
   {
     "id": "auto-2025-10-17-ace-frehley",
@@ -3180,30 +1116,6 @@
     "blurb": "Paul Daniel \"Ace\" Frehley (, FRAY-lee;, 1951 –, ) was an American musician. He was the original lead guitarist, an occasional vocalist, and a founding member of the hard rock band Kiss."
   },
   {
-    "id": "auto-2025-10-18-george-santos",
-    "title": "George Santos — Viral Search Spike",
-    "date": "2025-10-18",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Fake AI Game \"Bird Game 3\" Confuses TikTok",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "George Anthony Devolder Santos is an American former politician and convicted fraudster who served as the U.S. representative for New York's 3rd congressional district from to, when he was expelled from Congress. He was elected in as a Republican, defeating Democrat Robert Zimmerman in the election for New York's 3rd district."
-  },
-  {
-    "id": "auto-2025-10-20-diwali",
-    "title": "Diwali (Hindu Festival)",
-    "date": "2025-10-20",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Fake AI Game \"Bird Game 3\" Confuses TikTok",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "Dipavali (IAST: Dīpāvalī), commonly known as Diwali (, Hindi: [d̪ɪʋaːliː, d̪iːpaːʋəliː]), is the Hindu festival of lights, with variations celebrated in other Indian religions such as Jainism and Sikhism. It is associated with the spiritual victory or triumph of Dharma over Adharma, light over darkness, good over evil, and knowledge over ignorance."
-  },
-  {
     "id": "auto-2025-10-21-daniel-naroditsky",
     "title": "Daniel Naroditsky — Passes Away",
     "date": "2025-10-21",
@@ -3216,18 +1128,6 @@
     "blurb": "Daniel Aaron \"Danya\" Naroditsky (, 1995 –, ) was an American chess grandmaster, commentator, and content creator. He was widely considered one of the best speed chess players in the world and was consistently ranked among the top 25 players."
   },
   {
-    "id": "auto-2025-10-22-thamma",
-    "title": "Thamma (Indian Film by Aditya Sarpotdar)",
-    "date": "2025-10-22",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Fake AI Game \"Bird Game 3\" Confuses TikTok",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 173,419 daily views on its peak day."
-  },
-  {
     "id": "auto-2025-10-23-chauncey-billups",
     "title": "Chauncey Billups — Arrest / Indictment",
     "date": "2025-10-23",
@@ -3238,18 +1138,6 @@
       "Dodgers Defeat Blue Jays in Game 7 Thriller"
     ],
     "blurb": "More than 30 people are arrested by United States law enforcement as part of an investigation into illegal gambling linked to the American mafia, including former professional basketball player Damon Jones, Miami Heat pl"
-  },
-  {
-    "id": "auto-2025-10-24-misty-copeland",
-    "title": "Misty Copeland (American Ballet Dancer And Author)",
-    "date": "2025-10-24",
-    "category": "News & Tech",
-    "difficulty": 5,
-    "coTrending": [
-      "Fake AI Game \"Bird Game 3\" Confuses TikTok",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "Misty Danielle Copeland is an American ballet dancer and author. She has danced primarily for American Ballet Theatre (ABT), one of the three leading classical ballet companies in the United States."
   },
   {
     "id": "auto-2025-10-25-satish-shah",
@@ -3285,43 +1173,7 @@
       "Dodgers Defeat Blue Jays in Game 7 Thriller",
       "Fake AI Game \"Bird Game 3\" Confuses TikTok"
     ],
-    "blurb": "Prunella Scales — Passes Away — English actress"
-  },
-  {
-    "id": "auto-2025-10-29-3i-atlas",
-    "title": "3I/ATLAS (Interstellar Comet)",
-    "date": "2025-10-29",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "Dodgers Defeat Blue Jays in Game 7 Thriller",
-      "Fake AI Game \"Bird Game 3\" Confuses TikTok"
-    ],
-    "blurb": "3I/ATLAS, also known as C/ N1 (ATLAS) and previously as A11pl3Z, is an interstellar comet discovered on 1 by the Asteroid Terrestrial-impact Last Alert System (ATLAS) station. The comet follows an unbound, hyperbolic trajectory past the Sun, and passed by Earth at 1.8 AU, posing no threat."
-  },
-  {
-    "id": "auto-2025-10-30-trey-yesavage",
-    "title": "Trey Yesavage (American Baseball Player) — Viral Spike",
-    "date": "2025-10-30",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "Dodgers Defeat Blue Jays in Game 7 Thriller",
-      "Fake AI Game \"Bird Game 3\" Confuses TikTok"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 562,310 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-10-31-prince-andrew",
-    "title": "Prince Andrew (Former British Prince) — Viral Spike",
-    "date": "2025-10-31",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Dodgers Defeat Blue Jays in Game 7 Thriller",
-      "Fake AI Game \"Bird Game 3\" Confuses TikTok"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 378,085 daily views on its peak day."
+    "blurb": "Prunella Scales — Passes Away — Prunella Scales — Passes Away — English actress"
   },
   {
     "id": "auto-2025-11-01-day-of-the-dead",
@@ -3348,42 +1200,6 @@
     "blurb": "Women's Cricket World Cup"
   },
   {
-    "id": "auto-2025-11-03-mithali-raj",
-    "title": "Mithali Raj (Indian Cricketer)",
-    "date": "2025-11-03",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "Dodgers Defeat Blue Jays in Game 7 Thriller",
-      "Fake AI Game \"Bird Game 3\" Confuses TikTok"
-    ],
-    "blurb": "Mithali Raj is an Indian former cricketer who captained the national team from to. She was the highest run-scorer in women's international cricket, and ESPN ranked her as one of the greatest female cricketers of all time."
-  },
-  {
-    "id": "auto-2025-11-04-dick-cheney",
-    "title": "Dick Cheney (Vice President of The United States) — Viral Spike",
-    "date": "2025-11-04",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "Dodgers Defeat Blue Jays in Game 7 Thriller",
-      "Wicked: For Good Concludes Broadway Film Epic"
-    ],
-    "blurb": "Richard Bruce Cheney (, 1941 –, ) was an American politician and businessman who served as the 46th vice president of the United States under George W. Bush from to. A member of the Republican Party, he played a central role in shaping U.S. foreign policy after the 11 attacks."
-  },
-  {
-    "id": "auto-2025-11-05-rama-duwaji",
-    "title": "Rama Duwaji (American Artist)",
-    "date": "2025-11-05",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "Dodgers Defeat Blue Jays in Game 7 Thriller",
-      "Wicked: For Good Concludes Broadway Film Epic"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with,281,707 daily views on its peak day."
-  },
-  {
     "id": "auto-2025-11-06-marshawn-kneeland",
     "title": "Marshawn Kneeland — Passes Away",
     "date": "2025-11-06",
@@ -3394,54 +1210,6 @@
       "Wicked: For Good Concludes Broadway Film Epic"
     ],
     "blurb": "Marshawn Kneeland (, –, ) was an American professional football defensive end for the Dallas Cowboys of the National Football League (NFL). He played two seasons with the Cowboys until his suicide."
-  },
-  {
-    "id": "auto-2025-11-07-antonio-brown",
-    "title": "Antonio Brown (American Football Player) — Viral Spike",
-    "date": "2025-11-07",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "Dodgers Defeat Blue Jays in Game 7 Thriller",
-      "Wicked: For Good Concludes Broadway Film Epic"
-    ],
-    "blurb": "Antonio Tavaris Brown Sr., known by his initials \"AB\", is an American former professional football wide receiver who played in the National Football League (NFL) for 12 seasons."
-  },
-  {
-    "id": "auto-2025-11-08-predator-badlands",
-    "title": "Predator: Badlands (Film by Dan Trachtenberg)",
-    "date": "2025-11-08",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Dodgers Defeat Blue Jays in Game 7 Thriller",
-      "Wicked: For Good Concludes Broadway Film Epic"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 183,896 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-11-09-frankenstein",
-    "title": "Frankenstein (1818 Novel by Mary Shelley)",
-    "date": "2025-11-09",
-    "category": "Pop Culture & Movies",
-    "difficulty": 2,
-    "coTrending": [
-      "US Mint Strikes Last Circulating Penny Coin",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "Frankenstein; or, The Modern Prometheus is an 1818 Gothic novel written by English author Mary Shelley. It tells the story of Victor Frankenstein, a young scientist who creates a sapient creature from different body parts in an unorthodox scientific experiment."
-  },
-  {
-    "id": "auto-2025-11-10-ss-edmund-fitzgerald",
-    "title": "SS Edmund Fitzgerald (Great Lakes Freighter Sunk)",
-    "date": "2025-11-10",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Dodgers Defeat Blue Jays in Game 7 Thriller",
-      "Wicked: For Good Concludes Broadway Film Epic"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 252,365 daily views on its peak day."
   },
   {
     "id": "auto-2025-11-11-dharmendra",
@@ -3468,42 +1236,6 @@
     "blurb": "Cleto Valentine Escobedo III (, 1966 –, ) was an American musician and bandleader. He led Cleto and the Cletones, the house band for Jimmy Kimmel Live!, appearing on the show from its inception in until his death."
   },
   {
-    "id": "auto-2025-11-13-eddie-murphy",
-    "title": "Eddie Murphy (American Comedian, Actor, And Singer) — Viral Spike",
-    "date": "2025-11-13",
-    "category": "News & Tech",
-    "difficulty": 5,
-    "coTrending": [
-      "Wicked: For Good Concludes Broadway Film Epic",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "Edward Regan Murphy is an American comedian, actor, and singer. He is widely recognized as one of the most influential African-American artists in the entertainment industry, and one of the greatest stand-up comedians of all time."
-  },
-  {
-    "id": "auto-2025-11-14-bihar-legislative-assembly",
-    "title": "Bihar Legislative Assembly (Lower House)",
-    "date": "2025-11-14",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Wicked: For Good Concludes Broadway Film Epic",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "The Bihar Legislative Assembly (ISO: Bihār Vidhān Sabhā) is the lower house of the bicameral Bihar Legislature of the state of Bihar in India. The first state elections were held in 1952."
-  },
-  {
-    "id": "auto-2025-11-16-troy-parrott",
-    "title": "Troy Parrott (Irish Footballer)",
-    "date": "2025-11-16",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Wicked: For Good Concludes Broadway Film Epic",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 364,546 daily views on its peak day."
-  },
-  {
     "id": "auto-2025-11-17-sheikh-hasina",
     "title": "Sheikh Hasina — Headline Spike",
     "date": "2025-11-17",
@@ -3514,30 +1246,6 @@
       "Dodgers Defeat Blue Jays in Game 7 Thriller"
     ],
     "blurb": "Capital punishment in Bangladesh, Trial of Sheikh Hasina"
-  },
-  {
-    "id": "auto-2025-11-18-lawrence-summers",
-    "title": "Lawrence Summers (American Economist) — Viral Spike",
-    "date": "2025-11-18",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Wicked: For Good Concludes Broadway Film Epic",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 232,594 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-11-19-jeffrey-epstein-client-list",
-    "title": "Jeffrey Epstein client list",
-    "date": "2025-11-19",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Wicked: For Good Concludes Broadway Film Epic",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 254,983 daily views on its peak day."
   },
   {
     "id": "auto-2025-11-21-miss-universe",
@@ -3552,30 +1260,6 @@
     "blurb": "Fátima Bosch of Mexico is crowned Miss Universe in Nonthaburi, Thailand, becoming the fourth Mexican woman to win the title."
   },
   {
-    "id": "auto-2025-11-22-marjorie-taylor-greene",
-    "title": "Marjorie Taylor Greene (American Politician) — Viral Spike",
-    "date": "2025-11-22",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Wicked: For Good Concludes Broadway Film Epic",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "Marjorie Taylor Greene (née Taylor; born, 1974), also known by her initials MTG, is an American politician, businesswoman, and conspiracy theorist who served as the U.S. representative for Georgia's 14th congressional district from until her resignation. A former member of the Republican Party, she was elected to Congress in following the retirement of Republican incumbent Tom Graves and was reelected in and."
-  },
-  {
-    "id": "auto-2025-11-23-wicked-for-good",
-    "title": "Wicked: For Good (Film Directed by Jon M. Chu)",
-    "date": "2025-11-23",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Stranger Things Final Season Opens in Hawkins",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 231,066 daily views on its peak day."
-  },
-  {
     "id": "auto-2025-11-24-udo-kier",
     "title": "Udo Kier — Passes Away",
     "date": "2025-11-24",
@@ -3585,55 +1269,7 @@
       "Stranger Things Final Season Opens in Hawkins",
       "Dodgers Defeat Blue Jays in Game 7 Thriller"
     ],
-    "blurb": "Udo Kier — Passes Away — Spiked across global Wikipedia & search trends with 297,979 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-11-25-sawyer-sweeten",
-    "title": "Sawyer Sweeten (American Child Actor) — Viral Spike",
-    "date": "2025-11-25",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Stranger Things Final Season Opens in Hawkins",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 314,428 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-11-26-dancing-with-the-stars-american-tv-series-season",
-    "title": "Dancing with the Stars (American TV series) season 34",
-    "date": "2025-11-26",
-    "category": "Pop Culture & Movies",
-    "difficulty": 3,
-    "coTrending": [
-      "US Mint Strikes Last Circulating Penny Coin",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "Season thirty-four of Dancing with the Stars premiered on ABC and Disney+, and concluded. This season, marking the twentieth anniversary of the series, was the third to air live on both networks simultaneously and the first of ABC's unscripted programs to earn an official renewal for their –26 schedule."
-  },
-  {
-    "id": "auto-2025-11-27-stranger-things-season-5",
-    "title": "Stranger Things season 5 (Season of Television Series)",
-    "date": "2025-11-27",
-    "category": "Pop Culture & Movies",
-    "difficulty": 1,
-    "coTrending": [
-      "US Mint Strikes Last Circulating Penny Coin",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 655,701 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-11-28-john-madden",
-    "title": "John Madden — Viral Search Spike",
-    "date": "2025-11-28",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "Stranger Things Final Season Opens in Hawkins",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "John Earl Madden (, 1936 –, ) was an American professional football coach and sports commentator in the National Football League (NFL). He was the head coach of the Oakland Raiders from 1969 to 1978, leading them to eight playoff appearances, seven division titles, seven AFL/AFC Championship Game appearances, and the franchise's first Super Bowl title in Super Bowl XI. Never having a losing season, Madden holds the highest winning percentage among NFL head coaches who coached at least 100 games."
+    "blurb": "Udo Kier — Passes Away — Udo Kier — Passes Away — Spiked across global Wikipedia & search trends with 297,979 daily views on its peak day."
   },
   {
     "id": "auto-2025-11-29-tom-stoppard",
@@ -3645,55 +1281,7 @@
       "Stranger Things Final Season Opens in Hawkins",
       "Dodgers Defeat Blue Jays in Game 7 Thriller"
     ],
-    "blurb": "Tom Stoppard — Passes Away — British playwright"
-  },
-  {
-    "id": "auto-2025-11-30-survivor-series-wargames",
-    "title": "Survivor Series: WarGames",
-    "date": "2025-11-30",
-    "category": "Pop Culture & Movies",
-    "difficulty": 2,
-    "coTrending": [
-      "US Mint Strikes Last Circulating Penny Coin",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 420,997 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-12-01-raj-dk",
-    "title": "Raj & DK (Indian Film-making Duo)",
-    "date": "2025-12-01",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Stranger Things Final Season Opens in Hawkins",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 363,462 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-12-02-frank-m-bradley",
-    "title": "Frank M. Bradley (U.S. Navy Admiral)",
-    "date": "2025-12-02",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "Stranger Things Final Season Opens in Hawkins",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "Frank Mitchell Bradley is a United States Navy admiral who has commanded the United States Special Operations Command.\nBradley was the commander of Joint Special Operations Command (JSOC), to,."
-  },
-  {
-    "id": "auto-2025-12-03-aftyn-behn",
-    "title": "Aftyn Behn (American Politician) — Viral Spike",
-    "date": "2025-12-03",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "Stranger Things Final Season Opens in Hawkins",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "Aftyn Alyssa Behn ( BAYN; born, 1989) is an American politician who has represented the 51st district of the Tennessee House of Representatives. Before being elected to office, Behn worked in social services and community advocacy, including serving as a healthcare organizer for the Tennessee Justice Center."
+    "blurb": "Tom Stoppard — Passes Away — Tom Stoppard — Passes Away — British playwright"
   },
   {
     "id": "auto-2025-12-04-steve-cropper",
@@ -3732,66 +1320,6 @@
     "blurb": "In auto racing, McLaren's Lando Norris wins his first Formula One World Drivers' Championship after outscoring the defending champion, Red Bull's Max Verstappen, by two points at the end of the season's final race in Abu"
   },
   {
-    "id": "auto-2025-12-08-fran-lebowitz",
-    "title": "Fran Lebowitz (American Author And Public Speaker)",
-    "date": "2025-12-08",
-    "category": "News & Tech",
-    "difficulty": 5,
-    "coTrending": [
-      "Avatar: Fire and Ash Introduces Mangkwan Ash Clan",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "Frances Ann Lebowitz (; born, 1950) is an American writer, public speaker, cultural critic, and actor. She is known for her sardonic social commentary on American life, particularly from a New York City perspective, and for her association with prominent figures in the city's art and cultural scenes during the 1970s and 1980s."
-  },
-  {
-    "id": "auto-2025-12-09-dividend-policy",
-    "title": "Dividend policy (Policies in Finance)",
-    "date": "2025-12-09",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "Avatar: Fire and Ash Introduces Mangkwan Ash Clan",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "Dividend policy, in financial management and corporate finance, is concerned with the policies regarding dividends; more specifically paying a cash dividend in the present, as opposed to, presumably, paying an increased dividend at a later stage. Practical and theoretical considerations will inform this thinking."
-  },
-  {
-    "id": "auto-2025-12-10-e-government-in-saudi-arabia",
-    "title": "E-Government in Saudi Arabia (Government Digitisation Policy)",
-    "date": "2025-12-10",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Avatar: Fire and Ash Introduces Mangkwan Ash Clan",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 389,259 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-12-11-sherrone-moore",
-    "title": "Sherrone Moore (American Football Player And Coach) — Viral Spike",
-    "date": "2025-12-11",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Avatar: Fire and Ash Introduces Mangkwan Ash Clan",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 443,032 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-12-12-the-game-awards",
-    "title": "The Game Awards",
-    "date": "2025-12-12",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Avatar: Fire and Ash Introduces Mangkwan Ash Clan",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 404,869 daily views on its peak day."
-  },
-  {
     "id": "auto-2025-12-13-peter-greene",
     "title": "Peter Greene — Passes Away",
     "date": "2025-12-13",
@@ -3801,19 +1329,7 @@
       "Avatar: Fire and Ash Introduces Mangkwan Ash Clan",
       "Dodgers Defeat Blue Jays in Game 7 Thriller"
     ],
-    "blurb": "Peter Greene — Passes Away — Spiked across global Wikipedia & search trends with 608,277 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-12-14-john-cena",
-    "title": "John Cena — Viral Search Spike",
-    "date": "2025-12-14",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Avatar: Fire and Ash Introduces Mangkwan Ash Clan",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "John Felix Anthony Cena ( SEE-nə; born, 1977) is an American actor, retired professional wrestler, and former rapper. He is signed to WWE as a brand ambassador."
+    "blurb": "Peter Greene — Passes Away — Peter Greene — Passes Away — Spiked across global Wikipedia & search trends with 608,277 daily views on its peak day."
   },
   {
     "id": "auto-2025-12-15-rob-reiner",
@@ -3826,18 +1342,6 @@
       "Dodgers Defeat Blue Jays in Game 7 Thriller"
     ],
     "blurb": "American filmmaker and actor"
-  },
-  {
-    "id": "auto-2025-12-16-category-redirects-from-moves",
-    "title": "category:redirects from moves",
-    "date": "2025-12-16",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Avatar: Fire and Ash Introduces Mangkwan Ash Clan",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 392,769 daily views on its peak day."
   },
   {
     "id": "auto-2025-12-17-gil-gerard",
@@ -3864,42 +1368,6 @@
     "blurb": "Gregory Jack Biffle (, 1969 –, ), nicknamed \"the Biff\", was an American professional stock car racing driver. He most notably raced from to in the NASCAR Cup Series, most notably driving the No."
   },
   {
-    "id": "auto-2025-12-19-puka-nacua",
-    "title": "Puka Nacua (American Football Player) — Viral Spike",
-    "date": "2025-12-19",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Avatar: Fire and Ash Introduces Mangkwan Ash Clan",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 220,903 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-12-20-anthony-joshua",
-    "title": "Anthony Joshua (British Boxer)",
-    "date": "2025-12-20",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "Avatar: Fire and Ash Introduces Mangkwan Ash Clan",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "Anthony Oluwafemi Olaseni Joshua is a British professional boxer. He is a three-time heavyweight champion, having held the World Boxing Association (Super) title."
-  },
-  {
-    "id": "auto-2025-12-21-chase-demoor",
-    "title": "Chase DeMoor",
-    "date": "2025-12-21",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Avatar: Fire and Ash Introduces Mangkwan Ash Clan",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "Chase Douglas DeMoor is an American professional boxer, actor, reality television personality, and former football player. He currently holds the MFB and WBC US Silver heavyweight championships."
-  },
-  {
     "id": "auto-2025-12-22-james-ransone",
     "title": "James Ransone — Passes Away",
     "date": "2025-12-22",
@@ -3912,66 +1380,6 @@
     "blurb": "James Finley Ransone III (, 1979 –, ) was an American actor. Known for his roles in horror and drama, he played Ziggy Sobotka in the second season of the drama series The Wire, Cpl."
   },
   {
-    "id": "auto-2025-12-23-philip-rivers",
-    "title": "Philip Rivers (American Football Coach & Player) — Viral Spike",
-    "date": "2025-12-23",
-    "category": "News & Tech",
-    "difficulty": 1,
-    "coTrending": [
-      "Avatar: Fire and Ash Introduces Mangkwan Ash Clan",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 687,232 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-12-24-6-7-meme",
-    "title": "6-7 meme (Internet Meme And Slang Term)",
-    "date": "2025-12-24",
-    "category": "Memes & Internet",
-    "difficulty": 5,
-    "coTrending": [
-      "Avatar: Fire and Ash Introduces Mangkwan Ash Clan",
-      "US Mint Strikes Last Circulating Penny Coin"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with,547 daily views on its peak day."
-  },
-  {
-    "id": "auto-2025-12-25-it-s-a-wonderful-life",
-    "title": "It's a Wonderful Life (1946 Film by Frank Capra)",
-    "date": "2025-12-25",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "Avatar: Fire and Ash Introduces Mangkwan Ash Clan",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "It's a Wonderful Life is a 1946 American Christmas fantasy drama film directed and produced by Frank Capra. It is based on the short story and booklet \"The Greatest Gift\", self-published by Philip Van Doren Stern in 1943, which itself is loosely based on the 1843 Charles Dickens novella A Christmas Carol."
-  },
-  {
-    "id": "auto-2025-12-26-boxing-day",
-    "title": "Boxing Day (British-origin Holiday on 26)",
-    "date": "2025-12-26",
-    "category": "Sports & Gaming",
-    "difficulty": 2,
-    "coTrending": [
-      "Avatar: Fire and Ash Introduces Mangkwan Ash Clan",
-      "US Mint Strikes Last Circulating Penny Coin"
-    ],
-    "blurb": "Boxing Day, also known as Offering Day, is a holiday celebrated, the day after Christmas Day. Boxing Day was once a day to donate gifts to those in need, but it has evolved to become a part of Christmas festivities."
-  },
-  {
-    "id": "auto-2025-12-27-somaliland",
-    "title": "Somaliland (Partially Recognised State)",
-    "date": "2025-12-27",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Avatar: Fire and Ash Introduces Mangkwan Ash Clan",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "Spiked across global Wikipedia & search trends with 258,936 daily views on its peak day."
-  },
-  {
     "id": "auto-2025-12-28-brigitte-bardot",
     "title": "Brigitte Bardot — Passes Away",
     "date": "2025-12-28",
@@ -3982,30 +1390,6 @@
       "Dodgers Defeat Blue Jays in Game 7 Thriller"
     ],
     "blurb": "Brigitte Anne-Marie Bardot (English: bar-DOH, French: [bʁiʒit anmaʁi baʁdo]; 28 1934 – 28 ), often referred to by her initials B.B., was a French actress, singer, model, and animal rights activist. She became one of the best-known symbols of the sexual revolution and gained international fame for portraying characters associated with hedonistic lifestyles."
-  },
-  {
-    "id": "auto-2025-12-29-brock-purdy",
-    "title": "Brock Purdy (American Football Player) — Viral Spike",
-    "date": "2025-12-29",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Avatar: Fire and Ash Introduces Mangkwan Ash Clan",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "Brock Richard Purdy is an American professional football quarterback for the San Francisco 49ers of the National Football League (NFL). He played college football for the Iowa State Cyclones and was selected by the 49ers with the last pick of the NFL draft, becoming that year's Mr."
-  },
-  {
-    "id": "auto-2025-12-30-khaleda-zia",
-    "title": "Khaleda Zia — Viral Search Spike",
-    "date": "2025-12-30",
-    "category": "News & Tech",
-    "difficulty": 4,
-    "coTrending": [
-      "Avatar: Fire and Ash Introduces Mangkwan Ash Clan",
-      "Dodgers Defeat Blue Jays in Game 7 Thriller"
-    ],
-    "blurb": "Begum Khaleda Zia was a Bangladeshi politician who twice served as prime minister of Bangladesh, from 1991 to 1996 and again from to. She was the first female prime minister of Bangladesh and the second female prime minister in the Muslim world."
   },
   {
     "id": "auto-2025-12-31-tatiana-schlossberg",

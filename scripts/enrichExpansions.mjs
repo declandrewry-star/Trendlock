@@ -261,39 +261,8 @@ function buildContextSuffix(baseName, entry, meta, dayBullets) {
     }
   }
 
-  // 3. Otherwise use Wikipedia description + extract
-  const shortRole = shortenDescription(desc);
-  const isPerson =
-    cats.some((c) => c === 'Living people' || /\bbirths$/.test(c)) ||
-    /\b(actor|actress|singer|rapper|musician|politician|player|athlete|director|writer|youtuber|streamer|president|minister|coach)\b/i.test(
-      desc
-    );
-
-  const blurbCore = stripSpoilers(extract);
-  if (isPerson) {
-    const title = shortRole
-      ? `${baseName} (${shortRole}) — Viral Spike`
-      : `${baseName} — Viral Search Spike`;
-    return {
-      title,
-      blurb: blurbCore || entry.blurb,
-    };
-  }
-
-  // Non-person (movie, show, game, event)
-  const alreadyDescriptive =
-    /\b(film|movie|series|game|awards|cup|olympics|festival|war|conflict|earthquake|election|album|song|championship|strike|protests)\b/i.test(
-      baseName
-    );
-  const title =
-    !alreadyDescriptive && shortRole
-      ? `${baseName} (${shortRole})`
-      : baseName;
-
-  return {
-    title,
-    blurb: blurbCore || entry.blurb,
-  };
+  // 3. Drop generic other people and media (only keep deaths and current events)
+  return null;
 }
 
 async function main() {
@@ -325,6 +294,7 @@ async function main() {
 
   let enrichedCount = 0;
   let removedDisambig = 0;
+  let removedOther = 0;
   const seenTitles = new Set();
 
   for (const file of files) {
@@ -340,7 +310,12 @@ async function main() {
       }
 
       const dayBullets = eventsByDate.get(entry.date);
-      const { title, blurb } = buildContextSuffix(baseName, entry, meta, dayBullets);
+      const context = buildContextSuffix(baseName, entry, meta, dayBullets);
+      if (!context) {
+        removedOther++;
+        continue;
+      }
+      const { title, blurb } = context;
 
       // Ensure title is unique and spoiler-free
       let finalTitle = stripSpoilers(title);
@@ -373,7 +348,9 @@ async function main() {
     await fs.writeFile(fullPath, `${JSON.stringify(updated, null, 2)}\n`, 'utf8');
   }
 
-  console.log(`Done! Enriched ${enrichedCount} entries, removed ${removedDisambig} disambiguation pages.`);
+  console.log(
+    `Done! Enriched ${enrichedCount} entries, removed ${removedDisambig} disambiguation pages and ${removedOther} non-death/non-news entries.`
+  );
 }
 
 main().catch((err) => {
