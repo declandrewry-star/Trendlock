@@ -2,14 +2,16 @@
 
 @layer base {
   :root {
-    --bg-obsidian: #090b10;
-    --bg-elevated: #121620;
-    --accent-mint: #2ee59d;
-    --accent-mint-ink: #062b1d;
+    --bg-obsidian: #080a0f;
+    --bg-elevated: #121722;
+    --accent-mint: #34d399;
+    --accent-mint-bright: #2ee59d;
+    --accent-mint-ink: #05281b;
     --accent-amber: #ffb020;
     --accent-coral: #ff4d6d;
     --text-primary: #f4f7fb;
-    --text-muted: #8e99b0;
+    --text-secondary: #b4bfd4;
+    --text-muted: #93a0b8;
   }
 
   html,
@@ -24,47 +26,57 @@
 }
 
 .vault-bg {
-  background-color: #080a0f;
+  background-color: #07090e;
   background-image:
-    radial-gradient(ellipse 85% 38% at 50% -4%, rgba(46, 229, 157, 0.095), transparent 68%),
-    radial-gradient(ellipse 60% 30% at 85% 100%, rgba(255, 176, 32, 0.045), transparent 65%);
+    radial-gradient(ellipse 80% 34% at 50% -6%, rgba(52, 211, 153, 0.11), transparent 68%),
+    radial-gradient(ellipse 55% 28% at 88% 100%, rgba(255, 176, 32, 0.04), transparent 65%),
+    radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 24px 24px;
 }
 
 .vault-card {
-  background: linear-gradient(180deg, #141926 0%, #10141f 100%);
-  border: 1px solid rgba(255, 255, 255, 0.09);
+  background: linear-gradient(180deg, #151b28 0%, #101520 55%, #0d111b 100%);
+  border: 1px solid rgba(255, 255, 255, 0.11);
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.08),
-    inset 0 -1px 0 rgba(0, 0, 0, 0.35),
-    0 20px 48px -20px rgba(0, 0, 0, 0.85);
+    inset 0 1px 0 rgba(255, 255, 255, 0.1),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.45),
+    0 24px 54px -22px rgba(0, 0, 0, 0.9);
 }
 
 .vault-card-boss {
-  background: linear-gradient(180deg, rgba(255, 176, 32, 0.1) 0%, #141824 38%, #10131e 100%);
-  border: 1px solid rgba(255, 176, 32, 0.32);
+  background: linear-gradient(180deg, rgba(255, 176, 32, 0.12) 0%, #151926 36%, #0e121c 100%);
+  border: 1px solid rgba(255, 176, 32, 0.36);
   box-shadow:
-    inset 0 1px 0 rgba(255, 176, 32, 0.22),
-    inset 0 -1px 0 rgba(0, 0, 0, 0.4),
-    0 20px 52px -18px rgba(255, 176, 32, 0.18),
-    0 20px 48px -20px rgba(0, 0, 0, 0.9);
+    inset 0 1px 0 rgba(255, 176, 32, 0.26),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.45),
+    0 22px 54px -18px rgba(255, 176, 32, 0.2),
+    0 24px 54px -22px rgba(0, 0, 0, 0.92);
 }
 
+/* Tactile Digital Safe Tumbler Housing */
 .vault-tumbler-well {
-  background: linear-gradient(180deg, #07090e 0%, #0b0e16 100%);
-  border: 1px solid rgba(255, 255, 255, 0.07);
+  background: linear-gradient(180deg, #0b0f18 0%, #070a10 100%);
+  border: 1px solid rgba(255, 255, 255, 0.11);
   box-shadow:
-    inset 0 2px 8px rgba(0, 0, 0, 0.65),
-    0 1px 0 rgba(255, 255, 255, 0.05);
+    inset 0 3px 10px rgba(0, 0, 0, 0.8),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.05),
+    0 1px 0 rgba(255, 255, 255, 0.06);
 }
 
 .tumbler-slot {
   position: relative;
   overflow: hidden;
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.08),
-    inset 0 -2px 6px rgba(0, 0, 0, 0.45);
+    inset 0 2px 7px rgba(0, 0, 0, 0.65),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.06);
+  transition:
+    border-color 0.22s ease,
+    background-color 0.22s ease,
+    box-shadow 0.22s ease,
+    color 0.2s ease;
 }
 
+/* Mechanical split-drum hairline seam */
 .tumbler-slot::after {
   content: '';
   position: absolute;
@@ -75,34 +87,51 @@
   background: linear-gradient(
     90deg,
     transparent 0%,
-    rgba(255, 255, 255, 0.06) 20%,
-    rgba(255, 255, 255, 0.06) 80%,
+    rgba(255, 255, 255, 0.09) 18%,
+    rgba(255, 255, 255, 0.09) 82%,
     transparent 100%
   );
   pointer-events: none;
 }
 
+/* Subtle top glass sheen on tumblers */
+.tumbler-slot::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 52% 0;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.05) 0%, transparent 100%);
+  pointer-events: none;
+}
+
+/* Tactile Vault Keycaps */
 .vault-keycap {
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.055) 0%, rgba(0, 0, 0, 0.12) 100%);
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.08),
-    0 2px 0 rgba(0, 0, 0, 0.48);
-  transition: transform 0.12s cubic-bezier(0.22, 1, 0.36, 1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.35),
+    0 2px 0 rgba(5, 7, 11, 0.85),
+    0 4px 10px -4px rgba(0, 0, 0, 0.65);
+  transition:
+    transform 0.1s cubic-bezier(0.22, 1, 0.36, 1),
     background-color 0.15s ease,
     border-color 0.15s ease,
-    box-shadow 0.15s ease;
+    box-shadow 0.15s ease,
+    color 0.15s ease;
 }
 
 .vault-keycap:not(:disabled):hover {
   transform: translateY(-1px);
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.12),
-    0 4px 10px -2px rgba(0, 0, 0, 0.55);
+    inset 0 1px 0 rgba(255, 255, 255, 0.18),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.35),
+    0 3px 0 rgba(5, 7, 11, 0.9),
+    0 6px 14px -4px rgba(52, 211, 153, 0.22);
 }
 
 .vault-keycap:not(:disabled):active {
   transform: translateY(1px);
   box-shadow:
-    inset 0 1px 2px rgba(0, 0, 0, 0.4),
+    inset 0 2px 4px rgba(0, 0, 0, 0.55),
     0 0 0 rgba(0, 0, 0, 0);
 }
 
@@ -119,22 +148,30 @@
 @keyframes tumblerPulse {
   0%,
   100% {
-    box-shadow: 0 0 0 0 rgba(46, 229, 157, 0.3), inset 0 1px 0 rgba(46, 229, 157, 0.18);
+    box-shadow:
+      0 0 0 0 rgba(52, 211, 153, 0.32),
+      inset 0 2px 7px rgba(0, 0, 0, 0.55),
+      inset 0 1px 0 rgba(52, 211, 153, 0.22);
   }
   50% {
-    box-shadow: 0 0 0 4px rgba(46, 229, 157, 0.12), inset 0 1px 0 rgba(46, 229, 157, 0.28);
+    box-shadow:
+      0 0 0 4px rgba(52, 211, 153, 0.12),
+      inset 0 2px 7px rgba(0, 0, 0, 0.55),
+      inset 0 1px 0 rgba(52, 211, 153, 0.34);
   }
 }
 
 @keyframes tumblerSnap {
   0% {
-    transform: perspective(420px) rotateX(-18deg) scale(0.95);
+    transform: perspective(420px) rotateX(-24deg) scale(0.93);
+    filter: brightness(1.25);
   }
   55% {
-    transform: perspective(420px) rotateX(4deg) scale(1.03);
+    transform: perspective(420px) rotateX(6deg) scale(1.04);
   }
   100% {
     transform: perspective(420px) rotateX(0deg) scale(1);
+    filter: brightness(1);
   }
 }
 
@@ -151,7 +188,7 @@
 
 @keyframes nearMissGlow {
   0% {
-    box-shadow: 0 0 0 0 rgba(255, 176, 32, 0.4);
+    box-shadow: 0 0 0 0 rgba(255, 176, 32, 0.45);
   }
   100% {
     box-shadow: 0 0 0 8px rgba(255, 176, 32, 0);
@@ -159,15 +196,15 @@
 }
 
 .animate-tumbler-pulse {
-  animation: tumblerPulse 2.2s ease-in-out infinite;
+  animation: tumblerPulse 2.1s ease-in-out infinite;
 }
 
 .animate-tumbler-snap {
-  animation: tumblerSnap 0.34s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation: tumblerSnap 0.36s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
 .animate-clue-slide {
-  animation: clueSlide 0.28s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation: clueSlide 0.26s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
 .animate-near-miss {

@@ -17,21 +17,21 @@ function slotClasses(
   hasValue: boolean
 ): string {
   if (isActive) {
-    return 'bg-[#0C121B] border-[#2EE59D] text-[#2EE59D] animate-tumbler-pulse';
+    return 'bg-gradient-to-b from-[#0E1824] to-[#0A111A] border-[#34D399] text-[#34D399] animate-tumbler-pulse';
   }
   if (!hasValue) {
-    return 'bg-[#0B0E15] border-white/[0.08] text-[#8E99B0]/45';
+    return 'bg-gradient-to-b from-[#0D111A] to-[#080B11] border-white/[0.13] text-[#93A0B8]/70';
   }
   if (tone === 'mint') {
-    return 'bg-[#2EE59D]/14 border-[#2EE59D]/60 text-[#2EE59D] animate-tumbler-snap';
+    return 'bg-gradient-to-b from-[#34D399]/20 to-[#34D399]/10 border-[#34D399]/70 text-[#34D399] animate-tumbler-snap';
   }
   if (tone === 'amber') {
-    return 'bg-[#FFB020]/14 border-[#FFB020]/60 text-[#FFB020] animate-tumbler-snap';
+    return 'bg-gradient-to-b from-[#FFB020]/20 to-[#FFB020]/10 border-[#FFB020]/70 text-[#FFB020] animate-tumbler-snap';
   }
   if (tone === 'coral') {
-    return 'bg-[#FF4D6D]/14 border-[#FF4D6D]/60 text-[#FF4D6D] animate-tumbler-snap';
+    return 'bg-gradient-to-b from-[#FF4D6D]/20 to-[#FF4D6D]/10 border-[#FF4D6D]/70 text-[#FF4D6D] animate-tumbler-snap';
   }
-  return 'bg-[#0B0E15] border-white/[0.1] text-[#F4F7FB]';
+  return 'bg-[#0B0E15] border-white/[0.14] text-[#F4F7FB]';
 }
 
 export function DateTumbler({
@@ -49,83 +49,82 @@ export function DateTumbler({
   const dayVal =
     dayDisplay !== null ? String(dayDisplay).padStart(2, '0') : '??';
 
+  const slots = [
+    {
+      key: 'year',
+      label: 'YEAR',
+      value: yearVal,
+      isActive: stage === 'year',
+      tone: yearTone,
+      hasValue: yearLocked !== null,
+      maxWidth: 'max-w-[126px]',
+    },
+    {
+      key: 'month',
+      label: 'MONTH',
+      value: monthVal,
+      isActive: stage === 'month',
+      tone: monthTone,
+      hasValue: monthLocked !== null,
+      maxWidth: 'max-w-[108px]',
+    },
+    {
+      key: 'day',
+      label: 'DAY',
+      value: dayVal,
+      isActive: stage === 'day',
+      tone: dayTone,
+      hasValue: dayDisplay !== null,
+      maxWidth: 'max-w-[94px]',
+    },
+  ] as const;
+
   return (
     <div
-      className="vault-tumbler-well rounded-2xl px-3 py-2.5 sm:px-4 sm:py-3 flex items-center justify-center gap-2 sm:gap-3"
+      className="vault-tumbler-well rounded-2xl px-3 py-2.5 sm:px-4 sm:py-3 flex items-center justify-center gap-2 sm:gap-3 relative"
       aria-label={`Date Lock: Year ${yearVal}, Month ${monthVal}, Day ${dayVal}`}
     >
-      {/* YEAR SLOT */}
-      <div className="flex flex-col items-center gap-1.5 flex-1 max-w-[120px]">
-        <span
-          className={`inline-flex items-center gap-1.5 text-[10px] font-mono-num font-semibold tracking-[0.16em] uppercase ${
-            stage === 'year' ? 'text-[#2EE59D]' : 'text-[#8E99B0]/85'
-          }`}
-        >
-          {stage === 'year' && (
-            <span className="w-1.5 h-1.5 rounded-full bg-[#2EE59D] shadow-[0_0_6px_#2EE59D]" />
+      {/* Subtle brushed-metal corner rivets */}
+      <span className="hidden sm:block absolute top-2 left-2 w-1 h-1 rounded-full bg-white/15" />
+      <span className="hidden sm:block absolute top-2 right-2 w-1 h-1 rounded-full bg-white/15" />
+      <span className="hidden sm:block absolute bottom-2 left-2 w-1 h-1 rounded-full bg-white/15" />
+      <span className="hidden sm:block absolute bottom-2 right-2 w-1 h-1 rounded-full bg-white/15" />
+
+      {slots.map((slot, index) => (
+        <div key={slot.key} className="contents">
+          <div className={`flex flex-col items-center gap-1 flex-1 ${slot.maxWidth}`}>
+            <span
+              className={`inline-flex items-center gap-1.5 text-[10px] font-mono-num font-bold tracking-[0.16em] uppercase transition-colors ${
+                slot.isActive
+                  ? 'text-[#34D399]'
+                  : slot.hasValue
+                  ? 'text-[#C2CCE0]'
+                  : 'text-[#93A0B8]'
+              }`}
+            >
+              {slot.isActive && (
+                <span className="w-1.5 h-1.5 rounded-full bg-[#34D399] shadow-[0_0_8px_#34D399]" />
+              )}
+              {slot.label}
+            </span>
+            <div
+              className={`tumbler-slot w-full h-11 sm:h-12 rounded-xl border-2 flex items-center justify-center font-mono-num font-bold text-lg sm:text-xl tracking-widest ${slotClasses(
+                slot.isActive,
+                slot.tone,
+                slot.hasValue
+              )}`}
+            >
+              <span className="relative z-10">{slot.value}</span>
+            </div>
+          </div>
+
+          {index < slots.length - 1 && (
+            <span className="text-white/30 font-mono-num font-bold text-base pt-4 select-none">
+              /
+            </span>
           )}
-          YEAR
-        </span>
-        <div
-          className={`tumbler-slot w-full h-12 sm:h-13 rounded-xl border-2 flex items-center justify-center font-mono-num font-bold text-lg sm:text-xl tracking-wider transition-colors ${slotClasses(
-            stage === 'year',
-            yearTone,
-            yearLocked !== null
-          )}`}
-        >
-          {yearVal}
         </div>
-      </div>
-
-      <span className="text-white/20 font-mono-num font-bold text-base pt-4 select-none">/</span>
-
-      {/* MONTH SLOT */}
-      <div className="flex flex-col items-center gap-1.5 flex-1 max-w-[104px]">
-        <span
-          className={`inline-flex items-center gap-1.5 text-[10px] font-mono-num font-semibold tracking-[0.16em] uppercase ${
-            stage === 'month' ? 'text-[#2EE59D]' : 'text-[#8E99B0]/85'
-          }`}
-        >
-          {stage === 'month' && (
-            <span className="w-1.5 h-1.5 rounded-full bg-[#2EE59D] shadow-[0_0_6px_#2EE59D]" />
-          )}
-          MONTH
-        </span>
-        <div
-          className={`tumbler-slot w-full h-12 sm:h-13 rounded-xl border-2 flex items-center justify-center font-mono-num font-bold text-lg sm:text-xl tracking-wider transition-colors ${slotClasses(
-            stage === 'month',
-            monthTone,
-            monthLocked !== null
-          )}`}
-        >
-          {monthVal}
-        </div>
-      </div>
-
-      <span className="text-white/20 font-mono-num font-bold text-base pt-4 select-none">/</span>
-
-      {/* DAY SLOT */}
-      <div className="flex flex-col items-center gap-1.5 flex-1 max-w-[92px]">
-        <span
-          className={`inline-flex items-center gap-1.5 text-[10px] font-mono-num font-semibold tracking-[0.16em] uppercase ${
-            stage === 'day' ? 'text-[#2EE59D]' : 'text-[#8E99B0]/85'
-          }`}
-        >
-          {stage === 'day' && (
-            <span className="w-1.5 h-1.5 rounded-full bg-[#2EE59D] shadow-[0_0_6px_#2EE59D]" />
-          )}
-          DAY
-        </span>
-        <div
-          className={`tumbler-slot w-full h-12 sm:h-13 rounded-xl border-2 flex items-center justify-center font-mono-num font-bold text-lg sm:text-xl tracking-wider transition-colors ${slotClasses(
-            stage === 'day',
-            dayTone,
-            dayDisplay !== null
-          )}`}
-        >
-          {dayVal}
-        </div>
-      </div>
+      ))}
     </div>
   );
 }

@@ -25,10 +25,10 @@ export function DayCalendar({
   return (
     <div className="space-y-2.5" role="group" aria-label={`Calendar for ${monthName} ${year}`}>
       <div className="flex items-center justify-between px-1">
-        <span className="font-display font-semibold text-sm text-[#F4F7FB]">
+        <span className="font-display font-bold text-sm text-[#F4F7FB]">
           {monthName} {year}
         </span>
-        <span className="text-xs text-[#8E99B0]">1 shot — tap exact peak day</span>
+        <span className="text-xs font-medium text-[#B4BFD4]">1 shot — tap exact peak day</span>
       </div>
 
       {/* Sun-Sat header */}
@@ -36,7 +36,7 @@ export function DayCalendar({
         {WEEKDAY_HEADERS.map((wd) => (
           <div
             key={wd}
-            className="text-[11px] font-medium uppercase tracking-wider text-[#8E99B0]/75 py-1"
+            className="text-[11px] font-semibold uppercase tracking-wider text-[#93A0B8] py-1"
           >
             {wd}
           </div>
@@ -57,20 +57,20 @@ export function DayCalendar({
               const isExactHit = isUserPick && isTruePeak;
 
               let cls =
-                'bg-[#171C28] border-white/[0.09] text-[#F4F7FB] hover:border-[#2EE59D]/70 hover:bg-[#1C2332] active:scale-[0.96]';
+                'bg-[#192132] border-white/[0.14] text-[#F4F7FB] hover:border-[#34D399]/75 hover:bg-[#202B40]';
 
               if (revealed) {
                 if (isExactHit || isTruePeak) {
                   cls =
-                    'bg-[#2EE59D] border-[#2EE59D] text-[#062B1D] font-bold shadow-[0_0_16px_rgba(46,229,157,0.35)]';
+                    'bg-[#34D399] border-[#34D399] text-[#05281B] font-bold shadow-[0_0_16px_rgba(52,211,153,0.35)]';
                 } else if (isUserPick) {
                   const off = Math.abs(day - targetDay);
                   cls =
                     off <= 7
                       ? 'bg-[#FFB020]/25 border-[#FFB020] text-[#FFB020] font-bold'
-                      : 'bg-[#FF4D6D]/25 border-[#FF4D6D] text-[#FF4D6D] font-bold';
+                      : 'bg-[#FF4D6D]/25 border-[#FF4D6D] text-[#FF7A91] font-bold';
                 } else {
-                  cls = 'bg-[#0F131C] border-white/[0.04] text-[#8E99B0]/45';
+                  cls = 'bg-[#0F131C] border-white/[0.05] text-[#93A0B8]/50 shadow-none';
                 }
               }
 

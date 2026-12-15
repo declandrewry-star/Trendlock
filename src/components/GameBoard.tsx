@@ -1,4 +1,4 @@
-import { Crown, Film, Flame, Gamepad2, Globe, Lightbulb, Sparkles } from 'lucide-react';
+import { Check, Crown, Film, Flame, Gamepad2, Globe, Lightbulb, Sparkles } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import type { DifficultyMode, RoundProgress, TrendCategory, TrendEntry } from '../types/game';
 import { parseUTCDate } from '../utils/date';
@@ -288,44 +288,53 @@ export function GameBoard({
   const cardClass = round.isBoss ? 'vault-card-boss' : 'vault-card';
 
   return (
-    <section className="space-y-3" aria-live="polite">
+    <section className="space-y-2.5" aria-live="polite">
       {/* Top Progress + Live Score Row */}
       {totalRounds > 1 && (
         <div className="flex items-center justify-between gap-3 px-0.5">
           <div className="flex items-center gap-1.5 flex-1" aria-label="Round progress">
             {Array.from({ length: totalRounds }, (_, idx) => {
-              const isCurrent = idx === round.roundIndex;
-              const isPast = idx < round.roundIndex || (isCurrent && round.completed);
+              const isCurrent = idx === round.roundIndex && !round.completed;
+              const isPast = idx < round.roundIndex || (idx === round.roundIndex && round.completed);
               const isBossBar = idx === 4;
               return (
                 <div
                   key={idx}
-                  className={`h-2 flex-1 rounded-full transition-all ${
+                  className={`h-6 flex-1 rounded-lg border font-mono-num text-[11px] font-bold flex items-center justify-center gap-1 transition-all duration-300 ${
                     isPast
                       ? isBossBar
-                        ? 'bg-[#FFB020]'
-                        : 'bg-[#2EE59D]'
+                        ? 'bg-[#FFB020] border-[#FFB020] text-[#281600] shadow-[0_0_12px_rgba(255,176,32,0.3)]'
+                        : 'bg-[#34D399] border-[#34D399] text-[#05281B] shadow-[0_0_12px_rgba(52,211,153,0.25)]'
                       : isCurrent
                       ? isBossBar
-                        ? 'bg-[#FFB020]/55 ring-1 ring-[#FFB020]'
-                        : 'bg-[#2EE59D]/55 ring-1 ring-[#2EE59D]'
-                      : 'bg-white/[0.08]'
+                        ? 'bg-[#FFB020]/18 border-[#FFB020] text-[#FFB020] shadow-[0_0_12px_rgba(255,176,32,0.2)]'
+                        : 'bg-[#34D399]/18 border-[#34D399] text-[#34D399] shadow-[0_0_12px_rgba(52,211,153,0.18)]'
+                      : 'bg-[#141A28] border-white/[0.12] text-[#93A0B8]'
                   }`}
-                />
+                >
+                  {isPast ? (
+                    <Check className="w-3.5 h-3.5 stroke-[2.75]" />
+                  ) : isBossBar ? (
+                    <Crown className="w-3 h-3" />
+                  ) : (
+                    <span>{idx + 1}</span>
+                  )}
+                </div>
               );
             })}
           </div>
-          <div className="font-mono-num text-xs font-bold text-[#F4F7FB] shrink-0">
-            Score: <span className="text-[#2EE59D]">{gauntletScore.toLocaleString()}</span>
+          <div className="font-mono-num text-xs font-bold text-[#F4F7FB] shrink-0 bg-[#121723] border border-white/[0.1] px-2.5 py-1 rounded-lg">
+            <span className="text-[#93A0B8] font-medium mr-1">Score</span>
+            <span className="text-[#34D399]">{gauntletScore.toLocaleString()}</span>
           </div>
         </div>
       )}
 
       {/* Main Vault Puzzle Card */}
-      <div className={`${cardClass} rounded-2xl p-3.5 sm:p-5 space-y-3.5`}>
-        {/* Breadcrumb Row: Theme Badge (with icon) first, then Round Number */}
-        <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
-          <div className="flex flex-wrap items-center gap-2">
+      <div className={`${cardClass} rounded-2xl p-3.5 sm:p-5 space-y-3`}>
+        {/* Breadcrumb Row: Theme Badge (with icon) + Round Number | Tries + Potential */}
+        <div className="flex items-center justify-between gap-2 text-xs">
+          <div className="flex items-center gap-1.5 min-w-0">
             {(() => {
               const themeMeta: Record<
                 TrendCategory,
@@ -333,7 +342,7 @@ export function GameBoard({
               > = {
                 'Memes & Internet': {
                   icon: Flame,
-                  cls: 'bg-[#2EE59D]/12 text-[#2EE59D] border-[#2EE59D]/30',
+                  cls: 'bg-[#34D399]/12 text-[#34D399] border-[#34D399]/30',
                 },
                 'Pop Culture & Movies': {
                   icon: Film,
@@ -352,51 +361,53 @@ export function GameBoard({
               const ThemeIcon = meta.icon;
               return (
                 <span
-                  className={`inline-flex items-center gap-1.5 font-display font-semibold text-xs px-2.5 py-1 rounded-lg border ${meta.cls}`}
+                  className={`inline-flex items-center gap-1.5 font-display font-semibold text-[11px] sm:text-xs px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-lg border truncate ${meta.cls}`}
                 >
                   <ThemeIcon className="w-3.5 h-3.5 shrink-0" />
-                  <span>{trend.category}</span>
+                  <span className="truncate">{trend.category}</span>
                 </span>
               );
             })()}
             {round.isBoss ? (
-              <span className="inline-flex items-center gap-1 font-mono-num font-bold text-[11px] px-2.5 py-1 rounded-full bg-[#FFB020]/15 text-[#FFB020] border border-[#FFB020]/35">
-                <Crown className="w-3.5 h-3.5" />
-                BOSS ROUND
+              <span className="inline-flex items-center gap-1 font-mono-num font-bold text-[10px] sm:text-[11px] px-2 py-0.5 rounded-full bg-[#FFB020]/16 text-[#FFB020] border border-[#FFB020]/40 shrink-0">
+                <Crown className="w-3 h-3" />
+                BOSS
               </span>
             ) : (
-              <span className="font-mono-num font-medium text-[11px] text-[#8E99B0]">
-                {labelPrefix ?? `Round ${round.roundIndex + 1} of ${totalRounds}`}
+              <span className="font-mono-num font-semibold text-[11px] text-[#93A0B8] shrink-0">
+                {labelPrefix ?? `R${round.roundIndex + 1}/${totalRounds}`}
               </span>
             )}
           </div>
 
           {round.stage !== 'round_summary' && (
-            <div className="flex items-center gap-2.5 font-mono-num">
-              <div className="flex items-center gap-1 text-[#8E99B0]" title="Tries remaining in current stage">
-                <span className="text-[11px] hidden sm:inline">Tries:</span>
+            <div className="flex items-center gap-2 font-mono-num shrink-0">
+              <div className="flex items-center gap-1" title="Tries remaining in current stage">
+                <span className="text-[11px] text-[#93A0B8] hidden sm:inline">Tries</span>
                 <span className="flex items-center gap-1" aria-label={`${triesInfo.left} tries remaining`}>
                   {Array.from({ length: triesInfo.total }, (_, i) => (
                     <span
                       key={i}
-                      className={`w-2 h-2 rounded-full ${
-                        i < triesInfo.left ? 'bg-[#2EE59D]' : 'bg-white/15'
+                      className={`w-2 h-2 rounded-full transition-colors ${
+                        i < triesInfo.left ? 'bg-[#34D399] shadow-[0_0_6px_rgba(52,211,153,0.5)]' : 'bg-white/15'
                       }`}
                     />
                   ))}
                 </span>
               </div>
-              <span className="text-[11px] font-semibold px-2 py-0.5 rounded-md bg-[#2EE59D]/12 text-[#2EE59D] border border-[#2EE59D]/25">
-                Up to +{triesInfo.potential} pts
+              <span className="text-[11px] font-bold px-2 py-0.5 rounded-md bg-[#34D399]/12 text-[#34D399] border border-[#34D399]/30">
+                +{triesInfo.potential}
               </span>
             </div>
           )}
         </div>
 
-        {/* Trend Title */}
-        <h1 className="font-display font-bold text-xl sm:text-2xl leading-tight text-[#F4F7FB] text-center px-1">
-          {trend.title}
-        </h1>
+        {/* Elevated Event Prompt Stage */}
+        <div className="py-2 sm:py-2.5 px-2 border-y border-white/[0.07] bg-white/[0.015] rounded-xl">
+          <h1 className="font-display font-bold text-[21px] sm:text-[26px] leading-snug tracking-tight text-[#F8FAFC] text-center text-balance">
+            {trend.title}
+          </h1>
+        </div>
 
         {/* Signature 3-Tumbler Date Lock */}
         <DateTumbler
@@ -411,8 +422,8 @@ export function GameBoard({
 
         {/* First-Time Coach Banner (Round 1 only) */}
         {coachTip && (
-          <div className="flex items-start gap-2 rounded-xl bg-[#2EE59D]/10 border border-[#2EE59D]/25 px-3 py-2 text-xs text-[#F4F7FB]/95">
-            <Lightbulb className="w-4 h-4 text-[#2EE59D] shrink-0 mt-0.5" />
+          <div className="flex items-start gap-2 rounded-xl bg-[#34D399]/[0.07] border border-[#34D399]/20 px-3 py-2 text-xs text-[#D5E1F2]">
+            <Lightbulb className="w-4 h-4 text-[#34D399] shrink-0 mt-0.5" />
             <span>{coachTip}</span>
           </div>
         )}

@@ -38,21 +38,21 @@ export function YearGrid({
       {visibleGroups.map((group) => {
         const isDecadeEliminated = eliminatedSet.has(group.label);
         return (
-          <div key={group.label} className="space-y-1">
+          <div key={group.label} className="space-y-1.5">
             <div className="flex items-center gap-2 px-0.5">
               <span
-                className={`font-mono-num text-[10px] font-semibold tracking-widest uppercase ${
-                  isDecadeEliminated ? 'text-[#8E99B0]/35 line-through' : 'text-[#8E99B0]/80'
+                className={`font-mono-num text-[11px] font-bold tracking-[0.14em] uppercase ${
+                  isDecadeEliminated ? 'text-[#93A0B8]/40 line-through' : 'text-[#C2CCE0]'
                 }`}
               >
                 {group.label}
               </span>
               {isDecadeEliminated && (
-                <span className="font-mono-num text-[9px] font-semibold tracking-wider uppercase text-[#FF4D6D]/60">
+                <span className="font-mono-num text-[10px] font-semibold tracking-wider uppercase text-[#FF4D6D]/80">
                   eliminated
                 </span>
               )}
-              <div className="h-px flex-1 bg-white/[0.06]" />
+              <div className="h-px flex-1 bg-white/[0.1]" />
             </div>
             <div className="grid grid-cols-5 gap-1.5 sm:gap-2">
               {group.years.map((year) => {
@@ -65,18 +65,18 @@ export function YearGrid({
                 const isDisabled = disabled || wasGuessed || isDecadeEliminated;
 
                 let btnClass =
-                  'bg-[#171C28] border-white/[0.09] text-[#F4F7FB] hover:border-[#2EE59D]/60 hover:bg-[#1C2332] active:scale-[0.97]';
+                  'bg-[#192132] border-white/[0.14] text-[#F4F7FB] hover:border-[#34D399]/75 hover:bg-[#202B40]';
 
                 if (isExact) {
-                  btnClass = 'bg-[#2EE59D] border-[#2EE59D] text-[#062B1D] font-bold';
+                  btnClass = 'bg-[#34D399] border-[#34D399] text-[#05281B] font-bold shadow-[0_0_16px_rgba(52,211,153,0.3)]';
                 } else if (isNearMiss) {
                   btnClass =
-                    'bg-[#FFB020]/18 border-[#FFB020]/70 text-[#FFB020] animate-near-miss';
+                    'bg-[#FFB020]/20 border-[#FFB020]/75 text-[#FFB020] animate-near-miss';
                 } else if (wasGuessed) {
-                  btnClass = 'bg-[#FF4D6D]/16 border-[#FF4D6D]/60 text-[#FF4D6D] line-through';
+                  btnClass = 'bg-[#FF4D6D]/16 border-[#FF4D6D]/60 text-[#FF7A91] line-through';
                 } else if (isDecadeEliminated) {
                   btnClass =
-                    'bg-[#0D1017] border-white/[0.03] text-[#8E99B0]/25 cursor-not-allowed';
+                    'bg-[#0D1119] border-white/[0.04] text-[#93A0B8]/25 cursor-not-allowed shadow-none';
                 }
 
                 return (

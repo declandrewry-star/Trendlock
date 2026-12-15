@@ -26,11 +26,11 @@ export function MonthGrid({
     <div className="space-y-3">
       {coTrendingRevealed && (
         <div
-          className="animate-clue-slide rounded-xl bg-gradient-to-b from-[#FFB020]/12 to-[#FFB020]/6 border border-[#FFB020]/30 p-3 shadow-[inset_0_1px_0_rgba(255,176,32,0.18)]"
+          className="animate-clue-slide rounded-xl bg-gradient-to-b from-[#FFB020]/14 to-[#FFB020]/6 border border-[#FFB020]/35 p-3 shadow-[inset_0_1px_0_rgba(255,176,32,0.2)]"
           role="region"
           aria-label="Co-Trending Bonus Clue"
         >
-          <div className="flex items-center gap-1.5 text-[11px] font-mono-num font-semibold text-[#FFB020] uppercase tracking-wider mb-2">
+          <div className="flex items-center gap-1.5 text-[11px] font-mono-num font-bold text-[#FFB020] uppercase tracking-wider mb-2">
             <Sparkles className="w-3.5 h-3.5" />
             <span>Also Trending Around Then</span>
           </div>
@@ -38,7 +38,7 @@ export function MonthGrid({
             {coTrending.map((topic) => (
               <span
                 key={topic}
-                className="flex-1 text-xs font-medium px-2.5 py-1.5 rounded-lg bg-[#090C13]/85 border border-white/[0.08] text-[#F4F7FB] leading-snug"
+                className="flex-1 text-xs font-medium px-2.5 py-1.5 rounded-lg bg-[#090C13]/90 border border-white/[0.1] text-[#F4F7FB] leading-snug"
               >
                 {topic}
               </span>
@@ -63,14 +63,14 @@ export function MonthGrid({
           const isDisabled = disabled || wasGuessed;
 
           let cls =
-            'bg-[#171C28] border-white/[0.09] text-[#F4F7FB] hover:border-[#2EE59D]/60 hover:bg-[#1C2332]';
+            'bg-[#192132] border-white/[0.14] text-[#F4F7FB] hover:border-[#34D399]/75 hover:bg-[#202B40]';
 
           if (isExact) {
-            cls = 'bg-[#2EE59D] border-[#2EE59D] text-[#062B1D] font-bold';
+            cls = 'bg-[#34D399] border-[#34D399] text-[#05281B] font-bold shadow-[0_0_16px_rgba(52,211,153,0.3)]';
           } else if (isNearMiss) {
-            cls = 'bg-[#FFB020]/18 border-[#FFB020]/70 text-[#FFB020] animate-near-miss';
+            cls = 'bg-[#FFB020]/20 border-[#FFB020]/75 text-[#FFB020] animate-near-miss';
           } else if (wasGuessed) {
-            cls = 'bg-[#FF4D6D]/16 border-[#FF4D6D]/60 text-[#FF4D6D] line-through';
+            cls = 'bg-[#FF4D6D]/16 border-[#FF4D6D]/60 text-[#FF7A91] line-through';
           }
 
           return (
