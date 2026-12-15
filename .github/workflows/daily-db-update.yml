@@ -29,6 +29,9 @@ jobs:
       - name: Pull daily trending topics
         run: node scripts/pullDailyTrends.mjs --daily
 
+      - name: Enrich daily trends with Wikipedia context
+        run: node scripts/enrichExpansions.mjs
+
       - name: Validate and rebuild database
         run: npm run validate:data && npm run build:data
 
