@@ -99,8 +99,6 @@ export interface DailyCompletionRecord {
   dailyPar: number;
   roundSummaries: {
     trendId: string;
-    title?: string;
-    date?: string;
     yearTone: TumblerTone;
     monthTone: TumblerTone;
     dayTone: TumblerTone;
