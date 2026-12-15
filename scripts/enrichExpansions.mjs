@@ -216,6 +216,7 @@ function buildContextSuffix(baseName, entry, meta, dayBullets) {
     return {
       title: `${baseName} — ${suffix}`,
       blurb: blurbCore || `${baseName} (${shortRole || 'public figure'}) passed away, sparking a massive search surge.`,
+      isDeath: true,
     };
   }
 
@@ -234,10 +235,12 @@ function buildContextSuffix(baseName, entry, meta, dayBullets) {
       // Try to extract a crisp short action tag from the bullet
       const lower = cleanBullet.toLowerCase();
       let tag = 'In the News';
+      let isDeath = false;
       if (/\b(wins|won|defeats|defeated|captures|captured title|championship|gold medal)\b/.test(lower)) {
         tag = 'Major Victory';
       } else if (/\b(dies|died|killed|assassinated|passed away)\b/.test(lower)) {
         tag = 'Passes Away';
+        isDeath = true;
       } else if (/\b(arrested|captured|indicted|charged|convicted|sentenced)\b/.test(lower)) {
         tag = 'Arrest / Indictment';
       } else if (/\b(elected|sworn in|inaugurated|appointed|resigns|resigned|impeached)\b/.test(lower)) {
@@ -257,6 +260,7 @@ function buildContextSuffix(baseName, entry, meta, dayBullets) {
       return {
         title,
         blurb: cleanBullet.slice(0, 220),
+        isDeath,
       };
     }
   }
@@ -295,7 +299,9 @@ async function main() {
   let enrichedCount = 0;
   let removedDisambig = 0;
   let removedOther = 0;
+  let removedExcessDeaths = 0;
   const seenTitles = new Set();
+  const deathsPerMonth = new Set();
 
   for (const file of files) {
     const entries = allByFile.get(file);
@@ -315,7 +321,15 @@ async function main() {
         removedOther++;
         continue;
       }
-      const { title, blurb } = context;
+      const { title, blurb, isDeath } = context;
+      if (isDeath) {
+        const monthKey = entry.date.slice(0, 7);
+        if (entry.difficulty > 1 || deathsPerMonth.has(monthKey)) {
+          removedExcessDeaths++;
+          continue;
+        }
+        deathsPerMonth.add(monthKey);
+      }
 
       // Ensure title is unique and spoiler-free
       let finalTitle = stripSpoilers(title);
@@ -349,7 +363,7 @@ async function main() {
   }
 
   console.log(
-    `Done! Enriched ${enrichedCount} entries, removed ${removedDisambig} disambiguation pages and ${removedOther} non-death/non-news entries.`
+    `Done! Enriched ${enrichedCount} entries, removed ${removedDisambig} disambiguation pages, ${removedOther} non-death/non-news entries, and ${removedExcessDeaths} minor/excess deaths.`
   );
 }
 
