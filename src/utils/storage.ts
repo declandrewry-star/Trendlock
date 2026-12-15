@@ -247,6 +247,8 @@ export function recordGauntletCompletion(
       const t = session.trends[idx];
       return {
         trendId: t.id,
+        title: t.title,
+        date: t.date,
         yearTone: r.yearTone ?? 'coral',
         monthTone: r.monthTone ?? 'coral',
         dayTone: r.dayTone ?? 'coral',
