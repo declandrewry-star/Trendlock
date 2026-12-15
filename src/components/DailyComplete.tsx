@@ -3,7 +3,6 @@ import {
   Check,
   Clock,
   Copy,
-  Crown,
   Download,
   EyeOff,
   Flame,
@@ -23,7 +22,12 @@ import type {
   UserProfile,
 } from '../types/game';
 import { formatCountdown, formatDisplayDate, getMsUntilNextUTC } from '../utils/date';
-import { computeTimeSenseInsights, getLevelProgress } from '../utils/progression';
+import {
+  calculateRoundXp,
+  computeTimeSenseInsights,
+  GAUNTLET_BONUS_XP,
+  getLevelProgress,
+} from '../utils/progression';
 import { getRankTitle } from '../utils/scoring';
 import { buildChallengeUrl, copyTextToClipboard, formatScorecardText } from '../utils/share';
 import { generateShareCardDataUrl, shareOrDownloadCard } from '../utils/shareCard';
@@ -51,6 +55,53 @@ function pipClass(tone: TumblerTone): string {
   return 'bg-[#FF4D6D] text-[#090B10]';
 }
 
+function humanizeSlug(slug: string): string {
+  return slug
+    .replace(/^auto-\d{4}-\d{2}-\d{2}-/, '')
+    .replace(/^\d{4}-/, '')
+    .split('-')
+    .filter(Boolean)
+    .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
+    .join(' ');
+}
+
+function resolveVaultItemDisplay(
+  summary: DailyCompletionRecord['roundSummaries'][number],
+  trends: TrendEntry[]
+): { title: string; dateLabel: string } {
+  const trend = trends.find((t) => t.id === summary.trendId);
+  if (trend) {
+    return {
+      title: trend.title,
+      dateLabel: formatDisplayDate(trend.date),
+    };
+  }
+  if (summary.title && summary.date) {
+    return {
+      title: summary.title,
+      dateLabel: formatDisplayDate(summary.date),
+    };
+  }
+  const autoMatch = summary.trendId.match(/^auto-(\d{4}-\d{2}-\d{2})-(.+)$/);
+  if (autoMatch) {
+    return {
+      title: summary.title ?? humanizeSlug(autoMatch[2]),
+      dateLabel: formatDisplayDate(autoMatch[1]),
+    };
+  }
+  const yearMatch = summary.trendId.match(/^(\d{4})-(.+)$/);
+  if (yearMatch) {
+    return {
+      title: summary.title ?? humanizeSlug(yearMatch[2]),
+      dateLabel: summary.date ? formatDisplayDate(summary.date) : yearMatch[1],
+    };
+  }
+  return {
+    title: summary.title ?? humanizeSlug(summary.trendId),
+    dateLabel: summary.date ? formatDisplayDate(summary.date) : '',
+  };
+}
+
 export function DailyComplete({
   record,
   trends,
@@ -72,6 +123,9 @@ export function DailyComplete({
   const parDiff = record.totalScore - record.dailyPar;
   const lvl = getLevelProgress(profile.career.xp);
   const insights = computeTimeSenseInsights(profile.career);
+  const xpGained =
+    record.roundSummaries.reduce((sum, r) => sum + calculateRoundXp(r.score), 0) +
+    GAUNTLET_BONUS_XP;
 
   useEffect(() => {
     const id = window.setInterval(() => {
@@ -274,26 +328,31 @@ export function DailyComplete({
         </h2>
         <div className="space-y-2">
           {record.roundSummaries.map((r, idx) => {
-            const trend = trends.find((t) => t.id === r.trendId);
             const isBoss = idx === 4;
+            const { title, dateLabel } = resolveVaultItemDisplay(r, trends);
             return (
               <div
-                key={r.trendId}
+                key={`${r.trendId}-${idx}`}
                 className={`rounded-xl p-2.5 border flex items-center justify-between gap-2.5 ${
                   isBoss
-                    ? 'bg-[#FFB020]/08 border-[#FFB020]/30'
+                    ? 'bg-[#FFB020]/08 border-[#FFB020]/30 border-l-2 border-l-[#FFB020]'
                     : 'bg-[#0C1018] border-white/[0.06]'
                 }`}
               >
                 <div className="min-w-0 flex-1">
                   <div className="flex items-center gap-1.5">
-                    {isBoss && <Crown className="w-3.5 h-3.5 text-[#FFB020] shrink-0" />}
                     <span className="text-xs sm:text-sm font-semibold text-[#F4F7FB] truncate">
-                      {trend?.title ?? r.trendId}
+                      {title}
                     </span>
+                    {isBoss && (
+                      <span className="font-mono-num text-[10px] font-bold uppercase tracking-wider px-1.5 py-0.5 rounded bg-[#FFB020]/20 text-[#FFB020] shrink-0">
+                        BOSS
+                      </span>
+                    )}
                   </div>
                   <div className="font-mono-num text-[11px] text-[#8E99B0] mt-0.5">
-                    {trend ? formatDisplayDate(trend.date) : ''} •{' '}
+                    {dateLabel}
+                    {dateLabel ? ' • ' : ''}
                     {r.daysOff === 0 ? 'Exact day!' : `${r.daysOff}d off`}
                   </div>
                 </div>
@@ -320,8 +379,13 @@ export function DailyComplete({
           <div className="flex items-center gap-2">
             <Award className="w-5 h-5 text-[#2EE59D]" />
             <div>
-              <div className="font-display font-bold text-sm sm:text-base text-[#F4F7FB]">
-                Lv {lvl.level} • {lvl.title}
+              <div className="flex items-center gap-2 flex-wrap">
+                <span className="font-display font-bold text-sm sm:text-base text-[#F4F7FB]">
+                  Lv {lvl.level} • {lvl.title}
+                </span>
+                <span className="font-mono-num text-[11px] font-bold px-2 py-0.5 rounded bg-[#2EE59D]/15 text-[#2EE59D]">
+                  +{xpGained.toLocaleString()} XP
+                </span>
               </div>
               <div className="font-mono-num text-xs text-[#8E99B0]">
                 {lvl.xp.toLocaleString()} XP
