@@ -1,7 +1,7 @@
 import type { DecadeLabel, DifficultyMode, TrendEntry, TumblerTone } from '../types/game';
 
 export const MIN_YEAR = 2000;
-export const MAX_YEAR = 2026;
+export const MAX_YEAR = Math.max(2026, new Date().getUTCFullYear());
 export const MAX_YEAR_TRIES = 3;
 export const MAX_MONTH_TRIES = 2;
 
@@ -41,7 +41,7 @@ export const DIFFICULTY_CONFIG: Record<DifficultyMode, DifficultyConfig> = {
     id: 'easy',
     label: 'Easy',
     tagline: 'Modern Viral',
-    eraSummary: '2012–2026 viral memes, pop & gaming',
+    eraSummary: `2012–${MAX_YEAR} viral memes, pop & gaming`,
     decades: ['2010s', '2020s'],
     maxYearTries: 3,
     yearNearMissWindow: 3,
@@ -77,7 +77,7 @@ export const DIFFICULTY_CONFIG: Record<DifficultyMode, DifficultyConfig> = {
     id: 'hard',
     label: 'Hard',
     tagline: 'Full Vault',
-    eraSummary: 'All 2000–2026 trends & deep cuts',
+    eraSummary: `All 2000–${MAX_YEAR} trends & deep cuts`,
     decades: ['2000s', '2010s', '2020s'],
     maxYearTries: 3,
     yearNearMissWindow: 2,

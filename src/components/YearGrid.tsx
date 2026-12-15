@@ -1,7 +1,7 @@
 import { Lock } from 'lucide-react';
 import { useMemo } from 'react';
 import type { DecadeLabel, DifficultyMode } from '../types/game';
-import { DIFFICULTY_CONFIG, getDecadeFromYear } from '../utils/scoring';
+import { DIFFICULTY_CONFIG, getDecadeFromYear, MAX_YEAR } from '../utils/scoring';
 
 interface YearGridProps {
   targetYear: number;
@@ -12,11 +12,8 @@ interface YearGridProps {
   onSelectYear: (year: number) => void;
 }
 
-const DECADE_GROUPS: readonly { label: DecadeLabel; years: readonly number[] }[] = [
-  { label: '2000s', years: [2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009] },
-  { label: '2010s', years: [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019] },
-  { label: '2020s', years: [2020, 2021, 2022, 2023, 2024, 2025, 2026] },
-];
+const YEARS_2000S = [2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009] as const;
+const YEARS_2010S = [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019] as const;
 
 export function YearGrid({
   targetYear,
@@ -30,7 +27,16 @@ export function YearGrid({
   const eliminatedSet = useMemo(() => new Set(eliminatedDecades), [eliminatedDecades]);
   const cfg = DIFFICULTY_CONFIG[difficulty];
   const targetDecade = getDecadeFromYear(targetYear);
-  const visibleGroups = DECADE_GROUPS.filter(
+  const top2020sYear = Math.min(2029, Math.max(MAX_YEAR, targetYear));
+  const decadeGroups: readonly { label: DecadeLabel; years: readonly number[] }[] = [
+    { label: '2000s', years: YEARS_2000S },
+    { label: '2010s', years: YEARS_2010S },
+    {
+      label: '2020s',
+      years: Array.from({ length: top2020sYear - 2020 + 1 }, (_, i) => 2020 + i),
+    },
+  ];
+  const visibleGroups = decadeGroups.filter(
     (g) => cfg.decades.includes(g.label) || g.label === targetDecade
   );
 
