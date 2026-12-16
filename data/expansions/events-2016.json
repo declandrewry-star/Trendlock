@@ -1,7 +1,7 @@
 [
   {
     "id": "evt-2016-01-03-in-the-united-states-new-york-governor-andre",
-    "title": "In the United States, New York Governor Andrew M",
+    "title": "In the United States, New York Governor Andrew M — Headline Spike",
     "date": "2016-01-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -13,7 +13,7 @@
   },
   {
     "id": "evt-2016-01-08-three-people-are-unaccounted-for-and-at-leas",
-    "title": "Three people are unaccounted for and at least 135 structures are",
+    "title": "Three people are unaccounted for and at least 135 structures are — Headline Spike",
     "date": "2016-01-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -24,20 +24,8 @@
     "blurb": "Three people are unaccounted for and at least 135 structures are destroyed, including the historic Yarloop Workshops, following a bushfire in the small Western Australian town of Yarloop. Reports coming out of the area s"
   },
   {
-    "id": "evt-2016-01-13-subtropical-storm-alex-is-located-785-miles-",
-    "title": "Subtropical Storm Alex is located 785 miles (1",
-    "date": "2016-01-13",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "David Bowie Passes Days After Blackstar",
-      "Super Bowl 50 & Coldplay Halftime Show"
-    ],
-    "blurb": "Subtropical Storm Alex is located 785 miles (1,260 km) south-southwest of the Azores. Alex is one of just four tropical or subtropical storms to occur in since 1851, the first year records were kept. The hurricane season"
-  },
-  {
     "id": "evt-2016-01-18-reuters-reports-that-xiao-gang",
-    "title": "Reuters reports that Xiao Gang",
+    "title": "Reuters reports that Xiao Gang — Headline Spike",
     "date": "2016-01-18",
     "category": "News & Tech",
     "difficulty": 3,
@@ -49,7 +37,7 @@
   },
   {
     "id": "evt-2016-02-03-china-s-state-owned-chemchina-offers-to-buy-",
-    "title": "China's state owned ChemChina offers to buy Swiss pesticide and seed",
+    "title": "China's state owned ChemChina offers to buy Swiss pesticide and seed — Headline Spike",
     "date": "2016-02-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -61,7 +49,7 @@
   },
   {
     "id": "evt-2016-02-08-united-nations-investigators-accuse-the-gove",
-    "title": "United Nations investigators accuse the Government of Syria of",
+    "title": "United Nations investigators accuse the Government of Syria of — Headline Spike",
     "date": "2016-02-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -73,7 +61,7 @@
   },
   {
     "id": "evt-2016-02-13-a-dangerous-cold-snap-hits-the-northeastern-",
-    "title": "A dangerous cold snap hits the northeastern United States with the city",
+    "title": "A dangerous cold snap hits the northeastern United States with the city — Headline Spike",
     "date": "2016-02-13",
     "category": "News & Tech",
     "difficulty": 3,
@@ -85,7 +73,7 @@
   },
   {
     "id": "evt-2016-02-18-the-government-shuts-down-social-media-at-th",
-    "title": "The government shuts down social media at the request of the electoral",
+    "title": "The government shuts down social media at the request of the electoral — Headline Spike",
     "date": "2016-02-18",
     "category": "News & Tech",
     "difficulty": 2,
@@ -93,11 +81,11 @@
       "The Life of Pablo Drops Exclusively on Tidal",
       "\"Damn, Daniel\" Back at It in White Vans"
     ],
-    "blurb": "The government shuts down social media at the request of the electoral commission which says it is a security matter. Many Ugandans access Twitter and Facebook via a Virtual private network (VPN) which masks a user's loc"
+    "blurb": "The government shuts down social media at the request of the electoral commission which says it is a security matter. Many Ugandans access Twitter and Facebook via a Virtual private network which masks a user's location."
   },
   {
     "id": "evt-2016-03-03-south-korea-claims-that-north-korea-has-laun",
-    "title": "South Korea claims that North Korea has launched several short range",
+    "title": "South Korea claims that North Korea has launched several short range — Major Release",
     "date": "2016-03-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -109,7 +97,7 @@
   },
   {
     "id": "evt-2016-03-08-export-restrictions-placed-by-the-commerce-d",
-    "title": "Export restrictions placed by the commerce department of the United",
+    "title": "Export restrictions placed by the commerce department of the United — Headline Spike",
     "date": "2016-03-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -120,20 +108,8 @@
     "blurb": "Export restrictions placed by the commerce department of the United States against China's state-owned ZTE for alleged violations of U.S.-imposed export controls on Iran takes effect."
   },
   {
-    "id": "evt-2016-03-13-china-s-people-s-liberation-army-pla-will-be",
-    "title": "China's People's Liberation Army (PLA) will be deployed in Pakistan to",
-    "date": "2016-03-13",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Internet Votes to Name Ship Boaty McBoatface",
-      "Batman v Superman & \"Save Martha\" Memes"
-    ],
-    "blurb": "China's People's Liberation Army (PLA) will be deployed in Pakistan to protect the China–Pakistan Economic Corridor that connects the Chinese-operated Gwadar Port in Balochistan, Pakistan to China's Xinjiang region. Neig"
-  },
-  {
     "id": "evt-2016-03-18-apple-says-it-will-bring-two-key-personnel-t",
-    "title": "Apple says it will bring two key personnel to a hearing next week",
+    "title": "Apple says it will bring two key personnel to a hearing next week — Headline Spike",
     "date": "2016-03-18",
     "category": "News & Tech",
     "difficulty": 2,
@@ -145,7 +121,7 @@
   },
   {
     "id": "evt-2016-04-03-the-health-information-trust-alliance",
-    "title": "The Health Information Trust Alliance",
+    "title": "The Health Information Trust Alliance — Headline Spike",
     "date": "2016-04-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -153,11 +129,11 @@
       "Batman v Superman & \"Save Martha\" Memes",
       "In basketball, the –16 Golden State Warriors team sets a new NBA"
     ],
-    "blurb": "The Health Information Trust Alliance, a nonprofit industry group, warns that hospitals in the United States must prepare for more ransomware attacks. A review late last year of some 30 mid-sized U.S. hospitals found 52 "
+    "blurb": "The Health Information Trust Alliance, a nonprofit industry group, warns that hospitals in the United States must prepare for more ransomware attacks. A review late last year of some 30 mid-sized U.S. hospitals found 52"
   },
   {
     "id": "evt-2016-04-08-spacex-launches-a-nasa-cargo-run-to-the-inte",
-    "title": "SpaceX launches a NASA cargo run to the International Space Station",
+    "title": "SpaceX launches a NASA cargo run to the International Space Station — Major Release",
     "date": "2016-04-08",
     "category": "News & Tech",
     "difficulty": 2,
@@ -169,7 +145,7 @@
   },
   {
     "id": "evt-2016-04-13-in-basketball-the-16-golden-state-warriors-t",
-    "title": "In basketball, the –16 Golden State Warriors team sets a new NBA record",
+    "title": "In basketball, the –16 Golden State Warriors team sets a new NBA record — Major Victory",
     "date": "2016-04-13",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -177,11 +153,11 @@
       "SpaceX launches a NASA cargo run to the International Space Stat",
       "Pop Icon Prince Dies at Paisley Park"
     ],
-    "blurb": "In basketball, the –16 Golden State Warriors team sets a new NBA record for regular season wins with 73 wins this season. The –96 Chicago Bulls previously held the record with 72."
+    "blurb": "In basketball, the –16 Golden State Warriors team sets a new NBA record for regular season wins with 73 wins this season. The 1995–96 Chicago Bulls previously held the record with 72."
   },
   {
     "id": "evt-2016-04-18-syrian-rebels-launch-new-offensives-against-",
-    "title": "Syrian rebels launch new offensives against government forces in the",
+    "title": "Syrian rebels launch new offensives against government forces in the — Headline Spike",
     "date": "2016-04-18",
     "category": "News & Tech",
     "difficulty": 3,
@@ -193,7 +169,7 @@
   },
   {
     "id": "evt-2016-05-03-cho-yang-ho-resigns-as-president-of-the-pyeo",
-    "title": "Cho Yang-ho resigns as President of the PyeongChang Organizing",
+    "title": "Cho Yang-ho resigns as President of the PyeongChang Organizing — Political Milestone",
     "date": "2016-05-03",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -205,7 +181,7 @@
   },
   {
     "id": "evt-2016-05-08-at-least-41-people-are-missing-in-taining-co",
-    "title": "At least 41 people are missing in Taining County of China's Fujian",
+    "title": "At least 41 people are missing in Taining County of China's Fujian — Headline Spike",
     "date": "2016-05-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -217,7 +193,7 @@
   },
   {
     "id": "evt-2016-05-13-fatma-samoura-a-senegalese-united-nations-of",
-    "title": "Fatma Samoura, a Senegalese United Nations official, is appointed as",
+    "title": "Fatma Samoura, a Senegalese United Nations official, is appointed as — Political Milestone",
     "date": "2016-05-13",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -229,7 +205,7 @@
   },
   {
     "id": "evt-2016-05-27-in-basketball-the-cleveland-cavaliers-defeat",
-    "title": "In basketball, the Cleveland Cavaliers defeat the Toronto Raptors",
+    "title": "In basketball, the Cleveland Cavaliers defeat the Toronto Raptors — Headline Spike",
     "date": "2016-05-27",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -237,11 +213,11 @@
       "Harambe Incident Ignites Endless Internet Lore",
       "Microsoft agrees to buy professional networking site LinkedIn fo"
     ],
-    "blurb": "In basketball, the Cleveland Cavaliers defeat the Toronto Raptors 113–87 in Game 6 of the Eastern Conference Finals to win the series 4–2 and advance to the NBA Finals for the second straight season. The Cavaliers await "
+    "blurb": "In basketball, the Cleveland Cavaliers defeat the Toronto Raptors 113–87 in Game 6 of the Eastern Conference Finals to win the series 4–2 and advance to the NBA Finals for the second straight season. The Cavaliers await"
   },
   {
     "id": "evt-2016-06-03-fifa-shares-results-of-their-investigation-w",
-    "title": "FIFA shares results of their investigation with legal authorities",
+    "title": "FIFA shares results of their investigation with legal authorities — Headline Spike",
     "date": "2016-06-03",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -253,7 +229,7 @@
   },
   {
     "id": "evt-2016-06-13-microsoft-agrees-to-buy-professional-network",
-    "title": "Microsoft agrees to buy professional networking site LinkedIn for $26.2",
+    "title": "Microsoft agrees to buy professional networking site LinkedIn for $26.2 — Headline Spike",
     "date": "2016-06-13",
     "category": "News & Tech",
     "difficulty": 2,
@@ -261,11 +237,11 @@
       "Finding Dory Breaks Animated Box Office",
       "LeBron & Cavs Rally From 3–1 NBA Finals Hole"
     ],
-    "blurb": "Microsoft agrees to buy professional networking site LinkedIn for $26.2 billion (£18 billion)."
+    "blurb": "Microsoft agrees to buy professional networking site LinkedIn for $26.2 billion."
   },
   {
     "id": "evt-2016-06-18-three-astronauts-return-from-a-mission-to-th",
-    "title": "Three astronauts return from a mission to the International Space",
+    "title": "Three astronauts return from a mission to the International Space — Headline Spike",
     "date": "2016-06-18",
     "category": "News & Tech",
     "difficulty": 2,
@@ -277,7 +253,7 @@
   },
   {
     "id": "evt-2016-06-23-the-government-of-kuwait-sues-the-internatio",
-    "title": "The government of Kuwait sues the International Olympic Committee (IOC)",
+    "title": "The government of Kuwait sues the International Olympic Committee — Headline Spike",
     "date": "2016-06-23",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -285,11 +261,11 @@
       "UK Votes for Brexit in Historic Referendum",
       "Finding Dory Breaks Animated Box Office"
     ],
-    "blurb": "The government of Kuwait sues the International Olympic Committee (IOC) for US$1.3 billion in damages over the suspension of its Olympic committee last due to the government's interference in sports."
+    "blurb": "The government of Kuwait sues the International Olympic Committee for US$1.3 billion in damages over the suspension of its Olympic committee last due to the government's interference in sports."
   },
   {
     "id": "evt-2016-07-03-lewis-hamilton-wins-the-austrian-grand-prix-",
-    "title": "Lewis Hamilton wins the Austrian Grand Prix at the Red Bull Ring in",
+    "title": "Lewis Hamilton wins the Austrian Grand Prix at the Red Bull Ring in — Major Victory",
     "date": "2016-07-03",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -301,7 +277,7 @@
   },
   {
     "id": "evt-2016-07-08-thisflag-protest-leader-pastor-evan-mawarire",
-    "title": "#ThisFlag protest leader Pastor Evan Mawarire says the movement",
+    "title": "#ThisFlag protest leader Pastor Evan Mawarire says the movement — Headline Spike",
     "date": "2016-07-08",
     "category": "News & Tech",
     "difficulty": 2,
@@ -313,7 +289,7 @@
   },
   {
     "id": "evt-2016-07-18-the-world-anti-doping-agency-finds-that-the-",
-    "title": "The World Anti-Doping Agency finds that the Government of Russia was",
+    "title": "The World Anti-Doping Agency finds that the Government of Russia was — Headline Spike",
     "date": "2016-07-18",
     "category": "News & Tech",
     "difficulty": 2,
@@ -325,7 +301,7 @@
   },
   {
     "id": "evt-2016-07-27-taylor-swift-is-snubbed-while-adele-and-beyo",
-    "title": "Taylor Swift is snubbed while Adele and Beyoncé lead in nominations.",
+    "title": "Taylor Swift is snubbed while Adele and Beyoncé lead in nominations. — Headline Spike",
     "date": "2016-07-27",
     "category": "News & Tech",
     "difficulty": 2,
@@ -337,7 +313,7 @@
   },
   {
     "id": "evt-2016-08-03-the-united-states-federal-aviation-administr",
-    "title": "The United States Federal Aviation Administration approves private",
+    "title": "The United States Federal Aviation Administration approves private — Headline Spike",
     "date": "2016-08-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -349,7 +325,7 @@
   },
   {
     "id": "evt-2016-08-08-remnants-of-hurricane-earl-helped-form-tropi",
-    "title": "Remnants of Hurricane Earl helped form Tropical Storm Javier which is",
+    "title": "Remnants of Hurricane Earl helped form Tropical Storm Javier which is — Headline Spike",
     "date": "2016-08-08",
     "category": "News & Tech",
     "difficulty": 2,
@@ -361,7 +337,7 @@
   },
   {
     "id": "evt-2016-08-13-the-united-states-becomes-the-first-nation-t",
-    "title": "The United States becomes the first nation to win 1000 gold medals at",
+    "title": "The United States becomes the first nation to win 1000 gold medals at — Major Victory",
     "date": "2016-08-13",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -373,7 +349,7 @@
   },
   {
     "id": "evt-2016-08-18-twitter-announces-235-000-terror-linked-acco",
-    "title": "Twitter announces 235,000 terror-linked accounts have been suspended",
+    "title": "Twitter announces 235,000 terror-linked accounts have been suspended — Headline Spike",
     "date": "2016-08-18",
     "category": "News & Tech",
     "difficulty": 2,
@@ -385,7 +361,7 @@
   },
   {
     "id": "evt-2016-09-08-the-united-launch-alliance-successfully-laun",
-    "title": "The United Launch Alliance successfully launches NASA's OSIRIS-REx from",
+    "title": "The United Launch Alliance successfully launches NASA's OSIRIS-REx from — Major Release",
     "date": "2016-09-08",
     "category": "News & Tech",
     "difficulty": 2,
@@ -397,7 +373,7 @@
   },
   {
     "id": "evt-2016-09-13-the-world-anti-doping-agency-reveals-that-ru",
-    "title": "The World Anti-Doping Agency reveals that Russian hackers broke into",
+    "title": "The World Anti-Doping Agency reveals that Russian hackers broke into — Headline Spike",
     "date": "2016-09-13",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -405,11 +381,11 @@
       "The United Launch Alliance successfully launches NASA's OSIRIS-R",
       "Game of Thrones wins three Emmy Awards to become the most succes"
     ],
-    "blurb": "The World Anti-Doping Agency reveals that Russian hackers broke into one of its databases and published confidential medical information on several prominent American female athletes who competed at the Summer Olympics, "
+    "blurb": "The World Anti-Doping Agency reveals that Russian hackers broke into one of its databases and published confidential medical information on several prominent American female athletes who competed at the Summer Olympics,"
   },
   {
     "id": "evt-2016-09-18-game-of-thrones-wins-three-emmy-awards-to-be",
-    "title": "Game of Thrones wins three Emmy Awards to become the most successful",
+    "title": "Game of Thrones wins three Emmy Awards to become the most successful — Major Victory",
     "date": "2016-09-18",
     "category": "Pop Culture & Movies",
     "difficulty": 2,
@@ -421,7 +397,7 @@
   },
   {
     "id": "evt-2016-09-23-spacex-believes-that-the-1-florida-launch-pa",
-    "title": "SpaceX believes that the 1 Florida launch pad malfunction and explosion",
+    "title": "SpaceX believes that the 1 Florida launch pad malfunction and explosion — Headline Spike",
     "date": "2016-09-23",
     "category": "News & Tech",
     "difficulty": 2,
@@ -429,11 +405,11 @@
       "Game of Thrones wins three Emmy Awards to become the most succes",
       "The World Anti-Doping Agency reveals that Russian hackers broke"
     ],
-    "blurb": "SpaceX believes that the 1 Florida launch pad malfunction and explosion of its Falcon 9 rocket and the Facebook payload during routine preparation was likely due to a large breach in its upper-stage oxygen tank's helium "
+    "blurb": "SpaceX believes that the 1 Florida launch pad malfunction and explosion of its Falcon 9 rocket and the Facebook payload during routine preparation was likely due to a large breach in its upper-stage oxygen tank's helium"
   },
   {
     "id": "evt-2016-10-03-japan-s-yoshinori-ohsumi-wins-the-nobel-priz",
-    "title": "Japan's Yoshinori Ohsumi wins the Nobel Prize in Physiology or Medicine",
+    "title": "Japan's Yoshinori Ohsumi wins the Nobel Prize in Physiology or Medicine — Major Victory",
     "date": "2016-10-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -445,7 +421,7 @@
   },
   {
     "id": "evt-2016-10-08-russia-vetoes-a-french-drafted-united-nation",
-    "title": "Russia vetoes a French-drafted United Nations Security Council",
+    "title": "Russia vetoes a French-drafted United Nations Security Council — Headline Spike",
     "date": "2016-10-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -457,7 +433,7 @@
   },
   {
     "id": "evt-2016-10-13-american-singer-songwriter-bob-dylan-wins-th",
-    "title": "American singer-songwriter Bob Dylan wins the Nobel Prize in Literature",
+    "title": "American singer-songwriter Bob Dylan wins the Nobel Prize in Literature — Major Victory",
     "date": "2016-10-13",
     "category": "News & Tech",
     "difficulty": 2,
@@ -469,7 +445,7 @@
   },
   {
     "id": "evt-2016-10-27-nasa-announces-the-return-of-the-final-piece",
-    "title": "NASA announces the return of the final piece of data collected during",
+    "title": "NASA announces the return of the final piece of data collected during — Headline Spike",
     "date": "2016-10-27",
     "category": "News & Tech",
     "difficulty": 2,
@@ -477,11 +453,11 @@
       "Chicago Cubs Break 108-Year World Series Curse",
       "Evil Kermit Hooded Meme Takes Over Feeds"
     ],
-    "blurb": "NASA announces the return of the final piece of data collected during New Horizons flyby of Pluto. The data, taking about five hours at light speed to travel across 5.5 billion kilometers (3.4 billion miles), arrived at "
+    "blurb": "NASA announces the return of the final piece of data collected during New Horizons flyby of Pluto. The data, taking about five hours at light speed to travel across 5.5 billion kilometers, arrived at the Johns Hopkins Ap"
   },
   {
     "id": "evt-2016-11-03-the-united-nations-believes-that-at-least-23",
-    "title": "The United Nations believes that at least 239 migrants drowned in",
+    "title": "The United Nations believes that at least 239 migrants drowned in — Headline Spike",
     "date": "2016-11-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -493,7 +469,7 @@
   },
   {
     "id": "evt-2016-11-23-astronomers-announce-the-discovery-of-a-near",
-    "title": "Astronomers announce the discovery of a near 3000 cubic mile",
+    "title": "Astronomers announce the discovery of a near 3000 cubic mile — Headline Spike",
     "date": "2016-11-23",
     "category": "News & Tech",
     "difficulty": 2,
@@ -505,7 +481,7 @@
   },
   {
     "id": "evt-2016-11-27-in-motor-sport-nico-rosberg-wins-the-drivers",
-    "title": "In motor sport, Nico Rosberg wins the Drivers Championship finishing",
+    "title": "In motor sport, Nico Rosberg wins the Drivers Championship finishing — Major Victory",
     "date": "2016-11-27",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -517,7 +493,7 @@
   },
   {
     "id": "evt-2016-12-13-google-and-cuba-forge-a-deal-about-better-ac",
-    "title": "Google and Cuba forge a deal about better access to the Internet for",
+    "title": "Google and Cuba forge a deal about better access to the Internet for — Headline Spike",
     "date": "2016-12-13",
     "category": "News & Tech",
     "difficulty": 2,

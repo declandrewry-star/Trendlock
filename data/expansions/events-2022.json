@@ -1,7 +1,7 @@
 [
   {
     "id": "evt-2022-01-03-scotland-reports-a-record-217-new-cases-of-c",
-    "title": "Scotland reports a record,217 new cases of COVID-19 in the past 24 hours",
+    "title": "Scotland reports a record,217 new cases of COVID-19 in the past 24 hours — Headline Spike",
     "date": "2022-01-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -13,7 +13,7 @@
   },
   {
     "id": "evt-2022-01-08-the-number-of-confirmed-covid-19-cases-in-au",
-    "title": "The number of confirmed COVID-19 cases in Australia surpasses 100",
+    "title": "The number of confirmed COVID-19 cases in Australia surpasses 100 — Headline Spike",
     "date": "2022-01-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -25,7 +25,7 @@
   },
   {
     "id": "evt-2022-01-13-russo-ukrainian-crisis-russia-united-states-",
-    "title": "– Russo-Ukrainian crisis, Russia–United States relations",
+    "title": "– Russo-Ukrainian crisis, Russia–United States relations — Headline Spike",
     "date": "2022-01-13",
     "category": "News & Tech",
     "difficulty": 3,
@@ -37,7 +37,7 @@
   },
   {
     "id": "evt-2022-01-18-microsoft-announces-that-it-will-acquire-gam",
-    "title": "Microsoft announces that it will acquire gaming company Activision",
+    "title": "Microsoft announces that it will acquire gaming company Activision — Headline Spike",
     "date": "2022-01-18",
     "category": "Memes & Internet",
     "difficulty": 2,
@@ -49,7 +49,7 @@
   },
   {
     "id": "evt-2022-02-08-unexpectedly-undefeated-in-all-11-competitio",
-    "title": "Unexpectedly undefeated in all 11 competitions at the Olympic curling",
+    "title": "Unexpectedly undefeated in all 11 competitions at the Olympic curling — Major Victory",
     "date": "2022-02-08",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -61,7 +61,7 @@
   },
   {
     "id": "evt-2022-02-13-the-los-angeles-rams-defeat-the-cincinnati-b",
-    "title": "The Los Angeles Rams defeat the Cincinnati Bengals",
+    "title": "The Los Angeles Rams defeat the Cincinnati Bengals — Headline Spike",
     "date": "2022-02-13",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -73,7 +73,7 @@
   },
   {
     "id": "evt-2022-02-18-timothy-leduc-becomes-the-first-openly-non-b",
-    "title": "Timothy LeDuc becomes the first openly non-binary athlete to compete at",
+    "title": "Timothy LeDuc becomes the first openly non-binary athlete to compete at — Headline Spike",
     "date": "2022-02-18",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -85,7 +85,7 @@
   },
   {
     "id": "evt-2022-02-27-fifa-prohibits-russia-from-playing-under-its",
-    "title": "FIFA prohibits Russia from playing under its own flag",
+    "title": "FIFA prohibits Russia from playing under its own flag — Headline Spike",
     "date": "2022-02-27",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -97,7 +97,7 @@
   },
   {
     "id": "evt-2022-03-03-media-freedom-in-the-european-union-censorsh",
-    "title": "Media freedom in the European Union, Censorship in the United Kingdom",
+    "title": "Media freedom in the European Union, Censorship in the United Kingdom — Headline Spike",
     "date": "2022-03-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -109,7 +109,7 @@
   },
   {
     "id": "evt-2022-03-08-white-house-press-secretary-jen-psaki-reaffi",
-    "title": "White House Press Secretary Jen Psaki reaffirms that the U.S",
+    "title": "White House Press Secretary Jen Psaki reaffirms that the U.S — Headline Spike",
     "date": "2022-03-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -121,7 +121,7 @@
   },
   {
     "id": "evt-2022-03-13-the-75th-british-academy-film-awards-is-held",
-    "title": "The 75th British Academy Film Awards is held",
+    "title": "The 75th British Academy Film Awards is held — Headline Spike",
     "date": "2022-03-13",
     "category": "Pop Culture & Movies",
     "difficulty": 2,
@@ -133,7 +133,7 @@
   },
   {
     "id": "evt-2022-03-18-internet-censorship-in-russia-censorship-of-",
-    "title": "Internet censorship in Russia, Censorship of YouTube",
+    "title": "Internet censorship in Russia, Censorship of YouTube — Headline Spike",
     "date": "2022-03-18",
     "category": "Memes & Internet",
     "difficulty": 2,
@@ -144,20 +144,8 @@
     "blurb": "Internet censorship in Russia, Censorship of YouTube"
   },
   {
-    "id": "evt-2022-04-03-qatar-bans-lgbt-symbols-at-the-fifa-world-cu",
-    "title": "Qatar bans LGBT symbols at the FIFA World Cup",
-    "date": "2022-04-03",
-    "category": "Sports & Gaming",
-    "difficulty": 2,
-    "coTrending": [
-      "\"It's Morbin' Time\" Ironic Morbius Meme Sweep",
-      "Indian Action Epic RRR & \"Naatu Naatu\" Explode"
-    ],
-    "blurb": "Qatar bans LGBT symbols at the FIFA World Cup."
-  },
-  {
     "id": "evt-2022-04-13-disney-announces-that-it-shut-down-club-peng",
-    "title": "Disney announces that it shut down Club Penguin Rewritten",
+    "title": "Disney announces that it shut down Club Penguin Rewritten — Arrest / Indictment",
     "date": "2022-04-13",
     "category": "Pop Culture & Movies",
     "difficulty": 2,
@@ -169,7 +157,7 @@
   },
   {
     "id": "evt-2022-04-23-tyson-fury-retains-the-wbc-world-heavyweight",
-    "title": "Tyson Fury retains the WBC world heavyweight title after defeating",
+    "title": "Tyson Fury retains the WBC world heavyweight title after defeating — Headline Spike",
     "date": "2022-04-23",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -181,7 +169,7 @@
   },
   {
     "id": "evt-2022-04-27-the-central-african-republic-adopts-bitcoin-",
-    "title": "The Central African Republic adopts bitcoin as legal tender",
+    "title": "The Central African Republic adopts bitcoin as legal tender — Headline Spike",
     "date": "2022-04-27",
     "category": "News & Tech",
     "difficulty": 2,
@@ -193,7 +181,7 @@
   },
   {
     "id": "evt-2022-05-03-based-on-its-preliminary-findings",
-    "title": "Based on its preliminary findings",
+    "title": "Based on its preliminary findings — Headline Spike",
     "date": "2022-05-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -205,7 +193,7 @@
   },
   {
     "id": "evt-2022-05-08-carlos-alcaraz-defeats-defending-champion-al",
-    "title": "Carlos Alcaraz defeats defending champion Alexander Zverev to win the",
+    "title": "Carlos Alcaraz defeats defending champion Alexander Zverev to win the — Major Victory",
     "date": "2022-05-08",
     "category": "Sports & Gaming",
     "difficulty": 3,
@@ -217,7 +205,7 @@
   },
   {
     "id": "evt-2022-05-13-elon-musk-temporarily-suspends-his-44-billio",
-    "title": "Elon Musk temporarily suspends his $44 billion takeover deal of Twitter",
+    "title": "Elon Musk temporarily suspends his $44 billion takeover deal of Twitter — Headline Spike",
     "date": "2022-05-13",
     "category": "News & Tech",
     "difficulty": 2,
@@ -229,7 +217,7 @@
   },
   {
     "id": "evt-2022-05-18-google-s-russian-subsidiary-announces-its-in",
-    "title": "Google's Russian subsidiary announces its intention to file for",
+    "title": "Google's Russian subsidiary announces its intention to file for — Headline Spike",
     "date": "2022-05-18",
     "category": "News & Tech",
     "difficulty": 2,
@@ -241,7 +229,7 @@
   },
   {
     "id": "evt-2022-06-03-the-special-olympics-lift-their-covid-19-vac",
-    "title": "The Special Olympics lift their COVID-19 vaccine mandate for the",
+    "title": "The Special Olympics lift their COVID-19 vaccine mandate for the — Headline Spike",
     "date": "2022-06-03",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -253,7 +241,7 @@
   },
   {
     "id": "evt-2022-06-08-monkeypox-outbreak-in-the-united-states",
-    "title": "monkeypox outbreak in the United States",
+    "title": "monkeypox outbreak in the United States — Headline Spike",
     "date": "2022-06-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -265,7 +253,7 @@
   },
   {
     "id": "evt-2022-06-23-in-basketball-the-76th-nba-draft-is-held-at-",
-    "title": "In basketball, the 76th NBA draft is held at the Barclays Center in",
+    "title": "In basketball, the 76th NBA draft is held at the Barclays Center in — Headline Spike",
     "date": "2022-06-23",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -277,7 +265,7 @@
   },
   {
     "id": "evt-2022-06-27-world-rugby-rejects-the-spanish-rugby-federa",
-    "title": "World Rugby rejects the Spanish Rugby Federation's appeal against their",
+    "title": "World Rugby rejects the Spanish Rugby Federation's appeal against their — Headline Spike",
     "date": "2022-06-27",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -289,7 +277,7 @@
   },
   {
     "id": "evt-2022-07-03-spanish-racing-driver-carlos-sainz-jr",
-    "title": "Spanish racing driver Carlos Sainz Jr",
+    "title": "Spanish racing driver Carlos Sainz Jr — Major Victory",
     "date": "2022-07-03",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -301,7 +289,7 @@
   },
   {
     "id": "evt-2022-07-08-proposed-acquisition-of-twitter-by-elon-musk",
-    "title": "Proposed acquisition of Twitter by Elon Musk",
+    "title": "Proposed acquisition of Twitter by Elon Musk (Business Acquisition) — News Spike",
     "date": "2022-07-08",
     "category": "News & Tech",
     "difficulty": 2,
@@ -313,7 +301,7 @@
   },
   {
     "id": "evt-2022-07-18-the-united-kingdom-issues-a-red-extreme-heat",
-    "title": "The United Kingdom issues a \"red extreme heat warning\" as temperatures",
+    "title": "The United Kingdom issues a \"red extreme heat warning\" as temperatures — Headline Spike",
     "date": "2022-07-18",
     "category": "News & Tech",
     "difficulty": 3,
@@ -325,7 +313,7 @@
   },
   {
     "id": "evt-2022-07-27-the-google-street-view-service-is-launched-i",
-    "title": "The Google Street View service is launched in India 11 years after the",
+    "title": "The Google Street View service is launched in India 11 years after the — Major Release",
     "date": "2022-07-27",
     "category": "News & Tech",
     "difficulty": 2,
@@ -337,7 +325,7 @@
   },
   {
     "id": "evt-2022-08-03-eight-people-are-injured-after-an-explosion-",
-    "title": "Eight people are injured after an explosion at a factory in Bergerac",
+    "title": "Eight people are injured after an explosion at a factory in Bergerac — Headline Spike",
     "date": "2022-08-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -349,7 +337,7 @@
   },
   {
     "id": "evt-2022-08-13-romanian-swimmer-david-popovici-breaks-the-1",
-    "title": "Romanian swimmer David Popovici breaks the 13-year-old world record for",
+    "title": "Romanian swimmer David Popovici breaks the 13-year-old world record for — Headline Spike",
     "date": "2022-08-13",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -361,7 +349,7 @@
   },
   {
     "id": "evt-2022-09-03-nasa-suspends-the-inaugural-launch-of-the-ar",
-    "title": "NASA suspends the inaugural launch of the Artemis 1 rocket for a second",
+    "title": "NASA suspends the inaugural launch of the Artemis 1 rocket for a second — Headline Spike",
     "date": "2022-09-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -373,7 +361,7 @@
   },
   {
     "id": "evt-2022-09-18-hurricane-fiona-makes-landfall-in-puerto-ric",
-    "title": "Hurricane Fiona makes landfall in Puerto Rico causing the entire island",
+    "title": "Hurricane Fiona makes landfall in Puerto Rico causing the entire island — Headline Spike",
     "date": "2022-09-18",
     "category": "News & Tech",
     "difficulty": 2,
@@ -385,7 +373,7 @@
   },
   {
     "id": "evt-2022-09-27-hurricane-ian-makes-landfall-in-western-cuba",
-    "title": "Hurricane Ian makes landfall in Western Cuba as a Category 3 hurricane",
+    "title": "Hurricane Ian makes landfall in Western Cuba as a Category 3 hurricane — Headline Spike",
     "date": "2022-09-27",
     "category": "News & Tech",
     "difficulty": 2,
@@ -397,7 +385,7 @@
   },
   {
     "id": "evt-2022-10-03-nobel-prize-in-physiology-or-medicine",
-    "title": "Nobel Prize in Physiology or Medicine",
+    "title": "Nobel Prize in Physiology or Medicine (Annual Prize Awarded) — News Spike",
     "date": "2022-10-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -409,7 +397,7 @@
   },
   {
     "id": "evt-2022-10-23-red-bull-racing-win-their-5th-f1-constructor",
-    "title": "Red Bull Racing win their 5th F1 Constructors' Championship after",
+    "title": "Red Bull Racing win their 5th F1 Constructors' Championship after — Major Victory",
     "date": "2022-10-23",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -421,7 +409,7 @@
   },
   {
     "id": "evt-2022-10-27-entrepreneur-elon-musk-acquires-twitter-inc",
-    "title": "Entrepreneur Elon Musk acquires Twitter, Inc",
+    "title": "Entrepreneur Elon Musk acquires Twitter, Inc — Headline Spike",
     "date": "2022-10-27",
     "category": "News & Tech",
     "difficulty": 2,
@@ -433,7 +421,7 @@
   },
   {
     "id": "evt-2022-11-03-after-a-year-s-delay-the-wheelchair-rugby-le",
-    "title": "After a year's delay, the Wheelchair Rugby League World Cup begins in",
+    "title": "After a year's delay, the Wheelchair Rugby League World Cup begins in — Headline Spike",
     "date": "2022-11-03",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -444,20 +432,8 @@
     "blurb": "After a year's delay, the Wheelchair Rugby League World Cup begins in England, with Ireland beating Spain 32–55 in the opening game at the Copper Box Arena in London."
   },
   {
-    "id": "evt-2022-11-08-former-fifa-president-sepp-blatter-says-that",
-    "title": "Former FIFA President Sepp Blatter says that awarding Qatar the FIFA",
-    "date": "2022-11-08",
-    "category": "Sports & Gaming",
-    "difficulty": 2,
-    "coTrending": [
-      "NASA Launches Giant Artemis I Rocket Around Moon",
-      "Elon Musk Carries Kitchen Sink Into Twitter HQ"
-    ],
-    "blurb": "Former FIFA President Sepp Blatter says that awarding Qatar the FIFA World Cup was a \"mistake\", citing the country's small size and human rights record. Blatter was President of FIFA when Qatar was controversially awarde"
-  },
-  {
     "id": "evt-2022-11-13-british-racing-driver-george-russell-of-merc",
-    "title": "British racing driver George Russell of Mercedes wins the first Formula",
+    "title": "British racing driver George Russell of Mercedes wins the first Formula — Major Victory",
     "date": "2022-11-13",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -469,7 +445,7 @@
   },
   {
     "id": "evt-2022-11-18-qatar-bans-alcohol-from-world-cup-host-stadi",
-    "title": "Qatar bans alcohol from World Cup host stadiums two days before the",
+    "title": "Qatar bans alcohol from World Cup host stadiums two days before the — Major Victory",
     "date": "2022-11-18",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -481,7 +457,7 @@
   },
   {
     "id": "evt-2022-12-03-internal-documents-released-by-twitter-ceo-e",
-    "title": "Internal documents released by Twitter CEO Elon Musk show that staff at",
+    "title": "Internal documents released by Twitter CEO Elon Musk show that staff at — Major Release",
     "date": "2022-12-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -493,7 +469,7 @@
   },
   {
     "id": "evt-2022-12-08-the-united-states-federal-trade-commission-a",
-    "title": "The United States Federal Trade Commission announces that they will sue",
+    "title": "The United States Federal Trade Commission announces that they will sue — Headline Spike",
     "date": "2022-12-08",
     "category": "News & Tech",
     "difficulty": 2,
@@ -505,7 +481,7 @@
   },
   {
     "id": "evt-2022-12-13-argentina-defeats-croatia-3-0-and-advances-t",
-    "title": "Argentina defeats Croatia 3–0 and advances to the final",
+    "title": "Argentina defeats Croatia 3–0 and advances to the final — Major Victory",
     "date": "2022-12-13",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -517,7 +493,7 @@
   },
   {
     "id": "evt-2022-12-18-argentina-defeats-the-reigning-champions-fra",
-    "title": "Argentina defeats the reigning champions France 4–2 on penalties after",
+    "title": "Argentina defeats the reigning champions France 4–2 on penalties after — Major Victory",
     "date": "2022-12-18",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -525,6 +501,6 @@
       "Avatar: The Way of Water Arrives After 13 Years",
       "The United States Federal Trade Commission announces that they w"
     ],
-    "blurb": "Argentina defeats the reigning champions France 4–2 on penalties after a 3–3 draw to win their third World Cup title, and first."
+    "blurb": "Argentina defeats the reigning champions France 4–2 on penalties after a 3–3 draw to win their third World Cup title, and first since 1986."
   }
 ]

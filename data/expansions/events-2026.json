@@ -1,7 +1,7 @@
 [
   {
     "id": "evt-2026-01-11-at-this-year-s-golden-globe-awards",
-    "title": "At this year's Golden Globe Awards",
+    "title": "At this year's Golden Globe Awards — Headline Spike",
     "date": "2026-01-11",
     "category": "Pop Culture & Movies",
     "difficulty": 2,
@@ -13,7 +13,7 @@
   },
   {
     "id": "evt-2026-01-22-nominations-for-the-academy-awards-are-relea",
-    "title": "Nominations for the Academy Awards are released",
+    "title": "Nominations for the Academy Awards are released — Major Release",
     "date": "2026-01-22",
     "category": "Pop Culture & Movies",
     "difficulty": 2,
@@ -25,7 +25,7 @@
   },
   {
     "id": "evt-2026-02-01-at-the-grammy-awards-kendrick-lamar-wins-fiv",
-    "title": "At the Grammy Awards, Kendrick Lamar wins five awards and surpasses",
+    "title": "At the Grammy Awards, Kendrick Lamar wins five awards and surpasses — Major Victory",
     "date": "2026-02-01",
     "category": "Pop Culture & Movies",
     "difficulty": 2,
@@ -37,7 +37,7 @@
   },
   {
     "id": "evt-2026-02-06-the-opening-ceremony-for-the-winter-olympics",
-    "title": "The opening ceremony for the Winter Olympics in Milan and Cortina",
+    "title": "The opening ceremony for the Winter Olympics in Milan and Cortina — Headline Spike",
     "date": "2026-02-06",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -48,20 +48,8 @@
     "blurb": "The opening ceremony for the Winter Olympics in Milan and Cortina d'Ampezzo, Italy, is held."
   },
   {
-    "id": "evt-2026-03-08-india-wins-the-men-s-t20-world-cup",
-    "title": "India wins the Men's T20 World Cup",
-    "date": "2026-03-08",
-    "category": "Sports & Gaming",
-    "difficulty": 2,
-    "coTrending": [
-      "The Inter-Services Public Relations announces that the Pakistan",
-      "\"Tomer White Glasses\" Photobombs Every News Hit"
-    ],
-    "blurb": "India wins the Men's T20 World Cup, beating New Zealand by 96 runs in the final. They become the first team to win back-to-back T20 World Cups, the first team to win the title at home as hosts, and the first team to win"
-  },
-  {
     "id": "evt-2026-03-10-in-basketball-miami-heat-player-bam-adebayo-",
-    "title": "In basketball, Miami Heat player Bam Adebayo scores 83 points in a",
+    "title": "In basketball, Miami Heat player Bam Adebayo scores 83 points in a — Headline Spike",
     "date": "2026-03-10",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -69,11 +57,11 @@
       "\"Tomer White Glasses\" Photobombs Every News Hit",
       "The Inter-Services Public Relations announces that the Pakistan"
     ],
-    "blurb": "In basketball, Miami Heat player Bam Adebayo scores 83 points in a 150–129 win over the Washington Wizards, marking the second-most points in a game in NBA history and most since Wilt Chamberlain's 100-point game. Adebay"
+    "blurb": "In basketball, Miami Heat player Bam Adebayo scores 83 points in a 150–129 win over the Washington Wizards, marking the second-most points in a game in NBA history and most since Wilt Chamberlain's 100-point game in 1962"
   },
   {
     "id": "evt-2026-04-01-nasa-launches-artemis-ii-from-kennedy-space-",
-    "title": "NASA launches Artemis II from Kennedy Space Center in Florida",
+    "title": "NASA launches Artemis II from Kennedy Space Center in Florida — Major Release",
     "date": "2026-04-01",
     "category": "News & Tech",
     "difficulty": 3,
@@ -85,7 +73,7 @@
   },
   {
     "id": "evt-2026-04-06-nasa-s-artemis-ii-spacecraft-carrying-four-a",
-    "title": "NASA's Artemis II spacecraft carrying four astronauts breaks the record",
+    "title": "NASA's Artemis II spacecraft carrying four astronauts breaks the record — Headline Spike",
     "date": "2026-04-06",
     "category": "News & Tech",
     "difficulty": 3,
@@ -93,11 +81,11 @@
       "NCAA Division I women's basketball championship game",
       "The semi-official Mehr News Agency reports that a suspected Isra"
     ],
-    "blurb": "NASA's Artemis II spacecraft carrying four astronauts breaks the record for furthest distance humans have ever travelled from Earth surpassing the previous 248,655 miles (400,171 kilometers) record set by Apollo 13."
+    "blurb": "NASA's Artemis II spacecraft carrying four astronauts breaks the record for furthest distance humans have ever travelled from Earth surpassing the previous 248,655 miles record set by Apollo 13 in 1970."
   },
   {
     "id": "evt-2026-05-14-it-is-announced-that-south-korean-boy-band-b",
-    "title": "It is announced that South Korean boy band BTS",
+    "title": "It is announced that South Korean boy band BTS — Headline Spike",
     "date": "2026-05-14",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -105,11 +93,11 @@
       "Wes Streeting — Political Milestone",
       "The Camera Nazionale della Moda Italiana"
     ],
-    "blurb": "It is announced that South Korean boy band BTS, American singer Madonna and Colombian singer Shakira will headline the ​first-ever FIFA World Cup final halftime show at the ‌MetLife Stadium in New Jersey, United States,."
+    "blurb": "It is announced that South Korean boy band BTS, American singer Madonna and Colombian singer Shakira will headline the ​first-ever FIFA World Cup final halftime show at the ‌MetLife Stadium in New Jersey, United States,"
   },
   {
     "id": "evt-2026-05-28-canada-mexico-and-the-united-states-announce",
-    "title": "Canada, Mexico, and the United States announce coordinated travel",
+    "title": "Canada, Mexico, and the United States announce coordinated travel — Headline Spike",
     "date": "2026-05-28",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -121,7 +109,7 @@
   },
   {
     "id": "evt-2026-06-11-in-association-football-the-fifa-world-cup-c",
-    "title": "In association football, the FIFA World Cup consisting of 48 national",
+    "title": "In association football, the FIFA World Cup consisting of 48 national — Headline Spike",
     "date": "2026-06-11",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -133,7 +121,7 @@
   },
   {
     "id": "evt-2026-06-16-the-recording-academy-of-the-united-states-a",
-    "title": "The Recording Academy of the United States announces five new Grammy",
+    "title": "The Recording Academy of the United States announces five new Grammy — Headline Spike",
     "date": "2026-06-16",
     "category": "Pop Culture & Movies",
     "difficulty": 2,
@@ -145,7 +133,7 @@
   },
   {
     "id": "evt-2026-07-11-the-quarterfinals-end-with-the-four-highest-",
-    "title": "The quarterfinals end with the four highest-ranked teams in the FIFA",
+    "title": "The quarterfinals end with the four highest-ranked teams in the FIFA — Headline Spike",
     "date": "2026-07-11",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -157,7 +145,7 @@
   },
   {
     "id": "evt-2026-07-12-in-tennis-jannik-sinner-of-italy-successfull",
-    "title": "In tennis, Jannik Sinner of Italy successfully defends his gentlemen's",
+    "title": "In tennis, Jannik Sinner of Italy successfully defends his gentlemen's — Headline Spike",
     "date": "2026-07-12",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -165,11 +153,11 @@
       "A Ramesside period tomb that belonged to Theban mayor Paser is",
       "OpenAI releases the large language model tool GPT-5.6"
     ],
-    "blurb": "In tennis, Jannik Sinner of Italy successfully defends his gentlemen's singles title at the Wimbledon Championships after defeating Alexander Zverev of Germany in the final, 6–7(7–9), 7–6(7–2), 6–3, 6–4."
+    "blurb": "In tennis, Jannik Sinner of Italy successfully defends his gentlemen's singles title at the Wimbledon Championships after defeating Alexander Zverev of Germany in the final, 6–7, 7–6, 6–3, 6–4."
   },
   {
     "id": "evt-2026-08-09-in-association-football-malawi-s-women-s-nat",
-    "title": "In association football, Malawi's women's national football team",
+    "title": "In association football, Malawi's women's national football team — Major Victory",
     "date": "2026-08-09",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -181,7 +169,7 @@
   },
   {
     "id": "evt-2026-08-16-ifaf-women-s-flag-football-world-championshi",
-    "title": "IFAF Women's Flag Football World Championship",
+    "title": "IFAF Women's Flag Football World Championship — Major Victory",
     "date": "2026-08-16",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -193,7 +181,7 @@
   },
   {
     "id": "evt-2026-09-05-in-formula-one-aston-martin-driver-lance-str",
-    "title": "In Formula One, Aston Martin driver Lance Stroll becomes the first",
+    "title": "In Formula One, Aston Martin driver Lance Stroll becomes the first — Headline Spike",
     "date": "2026-09-05",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -205,7 +193,7 @@
   },
   {
     "id": "evt-2026-09-06-78th-primetime-creative-arts-emmy-awards",
-    "title": "78th Primetime Creative Arts Emmy Awards",
+    "title": "78th Primetime Creative Arts Emmy Awards — Headline Spike",
     "date": "2026-09-06",
     "category": "Pop Culture & Movies",
     "difficulty": 2,
@@ -217,7 +205,7 @@
   },
   {
     "id": "evt-2026-10-01-the-spacex-crew-13-mission-to-the-internatio",
-    "title": "The SpaceX Crew-13 mission to the International Space Station launches",
+    "title": "The SpaceX Crew-13 mission to the International Space Station launches — Major Release",
     "date": "2026-10-01",
     "category": "News & Tech",
     "difficulty": 3,
@@ -229,7 +217,7 @@
   },
   {
     "id": "evt-2026-10-04-it-is-reported-that-saudi-arabia-has-cancell",
-    "title": "It is reported that Saudi Arabia has cancelled plans for the proposed",
+    "title": "It is reported that Saudi Arabia has cancelled plans for the proposed — Headline Spike",
     "date": "2026-10-04",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -241,7 +229,7 @@
   },
   {
     "id": "evt-2026-11-01-in-figure-skating-japan-s-mao-shimada-wins-t",
-    "title": "In figure skating, Japan's Mao Shimada wins the women's singles title",
+    "title": "In figure skating, Japan's Mao Shimada wins the women's singles title — Major Victory",
     "date": "2026-11-01",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -252,20 +240,8 @@
     "blurb": "In figure skating, Japan's Mao Shimada wins the women's singles title at Skate Canada in her senior Grand Prix debut, finishing ahead of Estonia's Niina Petrõkina and American Isabeau Levito."
   },
   {
-    "id": "evt-2026-11-08-formula-one-world-championship-s-o-paulo-gra",
-    "title": "Formula One World Championship, São Paulo Grand Prix",
-    "date": "2026-11-08",
-    "category": "Sports & Gaming",
-    "difficulty": 2,
-    "coTrending": [
-      "Russell Brand — Arrest / Indictment",
-      "English author M"
-    ],
-    "blurb": "Formula One World Championship, São Paulo Grand Prix"
-  },
-  {
     "id": "evt-2026-12-06-in-formula-one-racing-red-bull-racing-driver",
-    "title": "In Formula One racing, Red Bull Racing driver Max Verstappen wins the",
+    "title": "In Formula One racing, Red Bull Racing driver Max Verstappen wins the — Major Victory",
     "date": "2026-12-06",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -276,8 +252,44 @@
     "blurb": "In Formula One racing, Red Bull Racing driver Max Verstappen wins the Abu Dhabi Grand Prix for the sixth time, breaking Lewis Hamilton's world record of five wins at the Yas Marina Circuit in Yas Island, Abu Dhabi, Unite"
   },
   {
+    "id": "evt-2026-12-09-the-houthis-launch-a-missile-attack-on-the-k",
+    "title": "The Houthis launch a missile attack on the Kingdom Centre skyscraper in",
+    "date": "2026-12-09",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "The Game Awards takes place at the Peacock Theater in Los Angele",
+      "In figure skating, American skater Ilia Malinin wins his fourth"
+    ],
+    "blurb": "The Houthis launch a missile attack on the Kingdom Centre skyscraper in Riyadh, Saudi Arabia, damaging it and injuring 13 people."
+  },
+  {
+    "id": "evt-2026-12-10-the-game-awards-takes-place-at-the-peacock-t",
+    "title": "The Game Awards takes place at the Peacock Theater in Los Angeles",
+    "date": "2026-12-10",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "The Houthis launch a missile attack on the Kingdom Centre skyscr",
+      "In badminton, Danish player Anders Antonsen and Chinese player W"
+    ],
+    "blurb": "The Game Awards takes place at the Peacock Theater in Los Angeles, California, United States, with Rockstar Games' Grand Theft Auto VI winning eight awards, including Game of the Year, from nine nominations."
+  },
+  {
+    "id": "evt-2026-12-11-in-figure-skating-american-skater-ilia-malin",
+    "title": "In figure skating, American skater Ilia Malinin wins his fourth",
+    "date": "2026-12-11",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "The Houthis launch a missile attack on the Kingdom Centre skyscr",
+      "Merriam-Webster declares the word \"agency\" their word of the yea"
+    ],
+    "blurb": "In figure skating, American skater Ilia Malinin wins his fourth consecutive ISU Grand Prix Final men's singles title in Chongqing, China, with 298.23 points, equalling compatriot Nathan Chen's record of ten consecutive G"
+  },
+  {
     "id": "evt-2026-12-12-in-figure-skating-japanese-skater-mao-shimad",
-    "title": "In figure skating, Japanese skater Mao Shimada wins her first senior",
+    "title": "In figure skating, Japanese skater Mao Shimada wins her first senior — Major Victory",
     "date": "2026-12-12",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -286,5 +298,29 @@
       "Indonesian president Prabowo Subianto directs security forces to"
     ],
     "blurb": "In figure skating, Japanese skater Mao Shimada wins her first senior ISU Grand Prix Final women's singles title in Chongqing, China, with a personal best of 247.42 points, ahead of compatriots Ami Nakai and Mone Chiba."
+  },
+  {
+    "id": "evt-2026-12-13-in-badminton-danish-player-anders-antonsen-a",
+    "title": "In badminton, Danish player Anders Antonsen and Chinese player Wang",
+    "date": "2026-12-13",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Merriam-Webster declares the word \"agency\" their word of the yea",
+      "Dune: Part Three (Film by Denis Villeneuve) — News Spike"
+    ],
+    "blurb": "In badminton, Danish player Anders Antonsen and Chinese player Wang Zhiyi win their second BWF World Tour Finals men's and women's singles titles, respectively, in Hangzhou, China, defeating Indonesian player Alwi Farhan"
+  },
+  {
+    "id": "evt-2026-12-14-merriam-webster-declares-the-word-agency-the",
+    "title": "Merriam-Webster declares the word \"agency\" their word of the year for",
+    "date": "2026-12-14",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Dune: Part Three (Film by Denis Villeneuve) — News Spike",
+      "In badminton, Danish player Anders Antonsen and Chinese player W"
+    ],
+    "blurb": "Merriam-Webster declares the word \"agency\" their word of the year for."
   }
 ]

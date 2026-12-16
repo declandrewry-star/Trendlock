@@ -1,7 +1,7 @@
 [
   {
     "id": "evt-2009-01-03-satoshi-nakamoto-creates-the-genesis-block-o",
-    "title": "Satoshi Nakamoto creates the genesis block of bitcoin",
+    "title": "Satoshi Nakamoto creates the genesis block of bitcoin — Headline Spike",
     "date": "2009-01-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -13,7 +13,7 @@
   },
   {
     "id": "evt-2009-01-08-the-united-states-congress-certifies-the-res",
-    "title": "The United States Congress certifies the results of the presidential",
+    "title": "The United States Congress certifies the results of the presidential — Headline Spike",
     "date": "2009-01-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -25,7 +25,7 @@
   },
   {
     "id": "evt-2009-01-13-despite-an-agreement-to-resume-delivery-of-n",
-    "title": "Despite an agreement to resume delivery of natural gas from Russia to",
+    "title": "Despite an agreement to resume delivery of natural gas from Russia to — Headline Spike",
     "date": "2009-01-13",
     "category": "News & Tech",
     "difficulty": 3,
@@ -37,7 +37,7 @@
   },
   {
     "id": "evt-2009-01-18-09-national-football-league-playoffs-super-b",
-    "title": "09 National Football League playoffs (Super Bowl XLIII)",
+    "title": "09 National Football League playoffs — Headline Spike",
     "date": "2009-01-18",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -45,11 +45,11 @@
       "Barack Obama Sworn In as 44th US President",
       "\"David After Dentist\" Kid Asks \"Is This Real Life?\""
     ],
-    "blurb": "-09 National Football League playoffs (Super Bowl XLIII):"
+    "blurb": "-09 National Football League playoffs:"
   },
   {
     "id": "evt-2009-02-03-tom-daschle-withdraws-his-nomination-to-serv",
-    "title": "Tom Daschle withdraws his nomination to serve as United States",
+    "title": "Tom Daschle withdraws his nomination to serve as United States — Headline Spike",
     "date": "2009-02-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -61,7 +61,7 @@
   },
   {
     "id": "evt-2009-02-08-51st-grammy-awards-robert-plant-and-alison-k",
-    "title": "51st Grammy Awards: Robert Plant and Alison Krauss win Record of the",
+    "title": "51st Grammy Awards: Robert Plant and Alison Krauss win Record of the — Major Victory",
     "date": "2009-02-08",
     "category": "Pop Culture & Movies",
     "difficulty": 2,
@@ -73,7 +73,7 @@
   },
   {
     "id": "evt-2009-02-13-the-united-states-congress-approves-the-amer",
-    "title": "The United States Congress approves the American Recovery and",
+    "title": "The United States Congress approves the American Recovery and — Headline Spike",
     "date": "2009-02-13",
     "category": "News & Tech",
     "difficulty": 3,
@@ -84,20 +84,8 @@
     "blurb": "The United States Congress approves the American Recovery and Reinvestment Act of."
   },
   {
-    "id": "evt-2009-02-18-stefane-3g-will-represent-georgia-at-the-eur",
-    "title": "Stefane & 3G will represent Georgia at the Eurovision Song Contest in",
-    "date": "2009-02-18",
-    "category": "Pop Culture & Movies",
-    "difficulty": 2,
-    "coTrending": [
-      "Unix Time Clock Hits Exact 1234567890 Milestone",
-      "The United States Congress approves the American Recovery and"
-    ],
-    "blurb": "Stefane & 3G will represent Georgia at the Eurovision Song Contest in Moscow with \"We Don't Wanna Put In\", a song allegedly against Russian Prime Minister Vladimir Putin."
-  },
-  {
     "id": "evt-2009-03-03-united-states-president-barack-obama-and-uni",
-    "title": "United States President Barack Obama and United Kingdom Prime Minister",
+    "title": "United States President Barack Obama and United Kingdom Prime Minister — Headline Spike",
     "date": "2009-03-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -109,7 +97,7 @@
   },
   {
     "id": "evt-2009-03-13-the-united-states-abandons-the-term-enemy-co",
-    "title": "The United States abandons the term \"enemy combatant\" for detainees at",
+    "title": "The United States abandons the term \"enemy combatant\" for detainees at — Headline Spike",
     "date": "2009-03-13",
     "category": "News & Tech",
     "difficulty": 3,
@@ -121,7 +109,7 @@
   },
   {
     "id": "evt-2009-03-18-china-s-ministry-of-commerce-rejects-coca-co",
-    "title": "China's Ministry of Commerce rejects Coca-Cola's bid to acquire the",
+    "title": "China's Ministry of Commerce rejects Coca-Cola's bid to acquire the — Headline Spike",
     "date": "2009-03-18",
     "category": "News & Tech",
     "difficulty": 3,
@@ -133,7 +121,7 @@
   },
   {
     "id": "evt-2009-03-23-the-united-states-treasury-department-announ",
-    "title": "The United States Treasury Department announces that it will purchase",
+    "title": "The United States Treasury Department announces that it will purchase — Headline Spike",
     "date": "2009-03-23",
     "category": "News & Tech",
     "difficulty": 3,
@@ -145,7 +133,7 @@
   },
   {
     "id": "evt-2009-04-03-the-united-states-economy-lost-663",
-    "title": "The United States economy lost 663",
+    "title": "The United States economy lost 663 — Headline Spike",
     "date": "2009-04-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -157,7 +145,7 @@
   },
   {
     "id": "evt-2009-04-08-thousands-of-people-in-pyongyang",
-    "title": "Thousands of people in Pyongyang",
+    "title": "Thousands of people in Pyongyang — Headline Spike",
     "date": "2009-04-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -169,7 +157,7 @@
   },
   {
     "id": "evt-2009-04-13-china-s-government-publishes-a-national-huma",
-    "title": "China's government publishes a National Human Rights Action Plan",
+    "title": "China's government publishes a National Human Rights Action Plan — Headline Spike",
     "date": "2009-04-13",
     "category": "News & Tech",
     "difficulty": 3,
@@ -181,7 +169,7 @@
   },
   {
     "id": "evt-2009-04-18-france-s-national-police-arrest-eta-military",
-    "title": "France's National Police arrest ETA military leader Jurdan Martitegi in",
+    "title": "France's National Police arrest ETA military leader Jurdan Martitegi in — Headline Spike",
     "date": "2009-04-18",
     "category": "News & Tech",
     "difficulty": 3,
@@ -193,7 +181,7 @@
   },
   {
     "id": "evt-2009-05-03-iraq-will-not-extend-the-deadline-for-the-un",
-    "title": "Iraq will not extend the deadline for the United States Armed Forces to",
+    "title": "Iraq will not extend the deadline for the United States Armed Forces to — Headline Spike",
     "date": "2009-05-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -205,7 +193,7 @@
   },
   {
     "id": "evt-2009-05-08-thunderstorms-throughout-the-midwestern-unit",
-    "title": "Thunderstorms throughout the Midwestern United States kill five people",
+    "title": "Thunderstorms throughout the Midwestern United States kill five people — Headline Spike",
     "date": "2009-05-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -217,7 +205,7 @@
   },
   {
     "id": "evt-2009-05-13-pixar-s-up-becomes-the-first-animated-film-t",
-    "title": "Pixar's Up becomes the first animated film to open the Cannes Film",
+    "title": "Pixar's Up becomes the first animated film to open the Cannes Film — Headline Spike",
     "date": "2009-05-13",
     "category": "Pop Culture & Movies",
     "difficulty": 2,
@@ -229,7 +217,7 @@
   },
   {
     "id": "evt-2009-05-23-united-nations-secretary-general-ban-ki-moon",
-    "title": "United Nations Secretary-General Ban Ki-moon demands better",
+    "title": "United Nations Secretary-General Ban Ki-moon demands better — Headline Spike",
     "date": "2009-05-23",
     "category": "News & Tech",
     "difficulty": 2,
@@ -241,7 +229,7 @@
   },
   {
     "id": "evt-2009-06-03-microsoft-bing-is-fully-deployed-worldwide",
-    "title": "Microsoft Bing is fully deployed worldwide",
+    "title": "Microsoft Bing is fully deployed worldwide — Headline Spike",
     "date": "2009-06-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -253,7 +241,7 @@
   },
   {
     "id": "evt-2009-06-08-the-supreme-court-of-the-united-states-stays",
-    "title": "The Supreme Court of the United States stays the sale of Chrysler to",
+    "title": "The Supreme Court of the United States stays the sale of Chrysler to — Headline Spike",
     "date": "2009-06-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -265,7 +253,7 @@
   },
   {
     "id": "evt-2009-06-18-an-atlas-v-rocket-launches-the-lro-and-lcros",
-    "title": "An Atlas V rocket launches the LRO and LCROSS spacecraft to explore the",
+    "title": "An Atlas V rocket launches the LRO and LCROSS spacecraft to explore the — Major Release",
     "date": "2009-06-18",
     "category": "News & Tech",
     "difficulty": 2,
@@ -277,7 +265,7 @@
   },
   {
     "id": "evt-2009-06-23-iran-accuses-u-n",
-    "title": "Iran accuses U.N",
+    "title": "Iran accuses U.N — Headline Spike",
     "date": "2009-06-23",
     "category": "News & Tech",
     "difficulty": 2,
@@ -289,7 +277,7 @@
   },
   {
     "id": "evt-2009-07-03-united-nations-secretary-general-ban-ki-moon",
-    "title": "United Nations Secretary-General Ban Ki-moon arrives in Burma",
+    "title": "United Nations Secretary-General Ban Ki-moon arrives in Burma — Headline Spike",
     "date": "2009-07-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -313,7 +301,7 @@
   },
   {
     "id": "evt-2009-07-13-twelve-european-companies-launch-the-400-nbs",
-    "title": "Twelve European companies launch the €400&nbsp;billion Desertec project",
+    "title": "Twelve European companies launch the €400&nbsp;billion Desertec project — Headline Spike",
     "date": "2009-07-13",
     "category": "News & Tech",
     "difficulty": 3,
@@ -325,7 +313,7 @@
   },
   {
     "id": "evt-2009-07-18-three-people-are-missing-in-nachterstedt",
-    "title": "Three people are missing in Nachterstedt",
+    "title": "Three people are missing in Nachterstedt — Headline Spike",
     "date": "2009-07-18",
     "category": "News & Tech",
     "difficulty": 3,
@@ -337,7 +325,7 @@
   },
   {
     "id": "evt-2009-08-03-water-supplies-in-chifeng-inner-mongolia-chi",
-    "title": "Water supplies in Chifeng, Inner Mongolia, China, are cut off to over",
+    "title": "Water supplies in Chifeng, Inner Mongolia, China, are cut off to over — Headline Spike",
     "date": "2009-08-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -349,7 +337,7 @@
   },
   {
     "id": "evt-2009-08-08-a-small-plane-and-a-tour-helicopter-collide-",
-    "title": "A small plane and a tour helicopter collide over the Hudson River in",
+    "title": "A small plane and a tour helicopter collide over the Hudson River in — Headline Spike",
     "date": "2009-08-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -361,7 +349,7 @@
   },
   {
     "id": "evt-2009-08-13-ousted-honduran-president-manuel-zelaya-prai",
-    "title": "Ousted Honduran President Manuel Zelaya praises Chile for its “great",
+    "title": "Ousted Honduran President Manuel Zelaya praises Chile for its “great — Headline Spike",
     "date": "2009-08-13",
     "category": "News & Tech",
     "difficulty": 3,
@@ -373,7 +361,7 @@
   },
   {
     "id": "evt-2009-08-23-a-severe-drought-in-northern-china-leaves-5-",
-    "title": "A severe drought in northern China leaves 5 million people short of",
+    "title": "A severe drought in northern China leaves 5 million people short of — Headline Spike",
     "date": "2009-08-23",
     "category": "News & Tech",
     "difficulty": 3,
@@ -385,7 +373,7 @@
   },
   {
     "id": "evt-2009-09-03-english-premier-league-football-club-chelsea",
-    "title": "English Premier League football club Chelsea F.C",
+    "title": "English Premier League football club Chelsea F.C — Headline Spike",
     "date": "2009-09-03",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -397,7 +385,7 @@
   },
   {
     "id": "evt-2009-09-13-kim-clijsters-of-belgium-defeats-caroline-wo",
-    "title": "Kim Clijsters of Belgium defeats Caroline Wozniacki of Denmark to win",
+    "title": "Kim Clijsters of Belgium defeats Caroline Wozniacki of Denmark to win — Major Victory",
     "date": "2009-09-13",
     "category": "News & Tech",
     "difficulty": 2,
@@ -409,7 +397,7 @@
   },
   {
     "id": "evt-2009-09-18-germany-s-foreign-minister-frank-walter-stei",
-    "title": "Germany's Foreign Minister Frank-Walter Steinmeier condemns",
+    "title": "Germany's Foreign Minister Frank-Walter Steinmeier condemns — Headline Spike",
     "date": "2009-09-18",
     "category": "News & Tech",
     "difficulty": 3,
@@ -421,7 +409,7 @@
   },
   {
     "id": "evt-2009-09-23-india-successfully-launches-seven-satellites",
-    "title": "India successfully launches seven satellites in a single mission one",
+    "title": "India successfully launches seven satellites in a single mission one — Major Release",
     "date": "2009-09-23",
     "category": "News & Tech",
     "difficulty": 2,
@@ -433,7 +421,7 @@
   },
   {
     "id": "evt-2009-10-08-the-nobel-prize-in-literature-goes-to-the-ro",
-    "title": "The Nobel Prize in Literature goes to the Romanian-German novelist",
+    "title": "The Nobel Prize in Literature goes to the Romanian-German novelist — Headline Spike",
     "date": "2009-10-08",
     "category": "News & Tech",
     "difficulty": 2,
@@ -445,7 +433,7 @@
   },
   {
     "id": "evt-2009-10-13-members-of-the-norwegian-nobel-peace-prize-j",
-    "title": "Members of the Norwegian Nobel Peace Prize jury speak out in defense of",
+    "title": "Members of the Norwegian Nobel Peace Prize jury speak out in defense of — Headline Spike",
     "date": "2009-10-13",
     "category": "News & Tech",
     "difficulty": 2,
@@ -457,7 +445,7 @@
   },
   {
     "id": "evt-2009-10-18-jenson-button-wins-the-formula-one-world-cha",
-    "title": "Jenson Button wins the Formula One World Championship in Interlagos",
+    "title": "Jenson Button wins the Formula One World Championship in Interlagos — Major Victory",
     "date": "2009-10-18",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -469,7 +457,7 @@
   },
   {
     "id": "evt-2009-10-27-nasa-announces-a-delay-in-the-launch-of-the-",
-    "title": "NASA announces a delay in the launch of the Ares I-X test rocket",
+    "title": "NASA announces a delay in the launch of the Ares I-X test rocket — Headline Spike",
     "date": "2009-10-27",
     "category": "News & Tech",
     "difficulty": 2,
@@ -481,7 +469,7 @@
   },
   {
     "id": "evt-2009-11-13-microsoft-admits-that-the-windows-7-usb-dvd-",
-    "title": "Microsoft admits that the Windows 7 USB/DVD download tool contains code",
+    "title": "Microsoft admits that the Windows 7 USB/DVD download tool contains code — Headline Spike",
     "date": "2009-11-13",
     "category": "News & Tech",
     "difficulty": 2,
@@ -493,7 +481,7 @@
   },
   {
     "id": "evt-2009-11-18-the-france-national-football-team-beat-the-r",
-    "title": "The France national football team beat the Republic of Ireland at the",
+    "title": "The France national football team beat the Republic of Ireland at the — Headline Spike",
     "date": "2009-11-18",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -505,7 +493,7 @@
   },
   {
     "id": "evt-2009-12-08-president-of-serbia-boris-tadi",
-    "title": "President of Serbia Boris Tadić",
+    "title": "President of Serbia Boris Tadić — Headline Spike",
     "date": "2009-12-08",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -517,7 +505,7 @@
   },
   {
     "id": "evt-2009-12-18-a-paris-court-rules-that-google-is-infringin",
-    "title": "A Paris court rules that Google is infringing copyright",
+    "title": "A Paris court rules that Google is infringing copyright — Headline Spike",
     "date": "2009-12-18",
     "category": "News & Tech",
     "difficulty": 2,

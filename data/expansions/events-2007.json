@@ -1,7 +1,7 @@
 [
   {
     "id": "evt-2007-01-03-former-united-states-president-gerald-ford-i",
-    "title": "Former United States President Gerald Ford is buried in his hometown of",
+    "title": "Former United States President Gerald Ford is buried in his hometown of — Headline Spike",
     "date": "2007-01-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -13,7 +13,7 @@
   },
   {
     "id": "evt-2007-01-08-the-united-states-supreme-court-declines-to-",
-    "title": "The United States Supreme Court declines to hear an appeal of Gilmore v",
+    "title": "The United States Supreme Court declines to hear an appeal of Gilmore v — Headline Spike",
     "date": "2007-01-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -25,7 +25,7 @@
   },
   {
     "id": "evt-2007-01-13-a-major-earthquake-measuring-approximately-8",
-    "title": "A major earthquake measuring approximately 8.2 magnitude occurs in the",
+    "title": "A major earthquake measuring approximately 8.2 magnitude occurs in the — Headline Spike",
     "date": "2007-01-13",
     "category": "News & Tech",
     "difficulty": 3,
@@ -37,7 +37,7 @@
   },
   {
     "id": "evt-2007-01-27-serena-williams-defeats-maria-sharapova",
-    "title": "Serena Williams defeats Maria Sharapova",
+    "title": "Serena Williams defeats Maria Sharapova — Major Victory",
     "date": "2007-01-27",
     "category": "News & Tech",
     "difficulty": 2,
@@ -49,7 +49,7 @@
   },
   {
     "id": "evt-2007-02-03-the-spring-festival-travel-season-in-china-b",
-    "title": "The Spring Festival travel season in China begins",
+    "title": "The Spring Festival travel season in China begins — Headline Spike",
     "date": "2007-02-03",
     "category": "Pop Culture & Movies",
     "difficulty": 3,
@@ -61,7 +61,7 @@
   },
   {
     "id": "evt-2007-02-13-the-tgv-beats-the-record-of-the-world-s-fast",
-    "title": "The TGV beats the record of the world's fastest conventional train with",
+    "title": "The TGV beats the record of the world's fastest conventional train with — Headline Spike",
     "date": "2007-02-13",
     "category": "News & Tech",
     "difficulty": 3,
@@ -69,11 +69,11 @@
       "Prince Plays \"Purple Rain\" in Rainy Super Bowl XLI",
       "300 Opens & \"THIS IS SPARTA!\" Remixes Explode"
     ],
-    "blurb": "The TGV beats the record of the world's fastest conventional train with a speed of 553 &nbsp;km/h (344&nbsp;mph) reached during a test run on the LGV Est."
+    "blurb": "The TGV beats the record of the world's fastest conventional train with a speed of 553 &nbsp;km/h reached during a test run on the LGV Est."
   },
   {
     "id": "evt-2007-02-18-bangladeshi-nobel-peace-prize-winner-muhamma",
-    "title": "Bangladeshi Nobel Peace Prize winner Muhammad Yunus announces the name",
+    "title": "Bangladeshi Nobel Peace Prize winner Muhammad Yunus announces the name — Headline Spike",
     "date": "2007-02-18",
     "category": "News & Tech",
     "difficulty": 2,
@@ -85,7 +85,7 @@
   },
   {
     "id": "evt-2007-02-23-the-federal-communication-commission-of-the-",
-    "title": "The Federal Communication Commission of the United States removes the",
+    "title": "The Federal Communication Commission of the United States removes the — Headline Spike",
     "date": "2007-02-23",
     "category": "News & Tech",
     "difficulty": 3,
@@ -97,7 +97,7 @@
   },
   {
     "id": "evt-2007-03-03-a-total-lunar-eclipse-is-visible-from-the-mi",
-    "title": "A total lunar eclipse is visible from the Midwestern United States to",
+    "title": "A total lunar eclipse is visible from the Midwestern United States to — Headline Spike",
     "date": "2007-03-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -109,7 +109,7 @@
   },
   {
     "id": "evt-2007-03-08-national-people-s-congress-the-people-s-repu",
-    "title": "National People's Congress: The People's Republic of China launches a",
+    "title": "National People's Congress: The People's Republic of China launches a — Major Release",
     "date": "2007-03-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -120,20 +120,8 @@
     "blurb": "National People's Congress: The People's Republic of China launches a property law designed to better protect individual property rights."
   },
   {
-    "id": "evt-2007-03-13-the-first-match-of-the-cricket-world-cup",
-    "title": "The first match of the Cricket World Cup",
-    "date": "2007-03-13",
-    "category": "Sports & Gaming",
-    "difficulty": 2,
-    "coTrending": [
-      "Keyboard-Tapping \"Numa\" & Early YouTube Poops",
-      "300 Opens & \"THIS IS SPARTA!\" Remixes Explode"
-    ],
-    "blurb": "The first match of the Cricket World Cup, between West Indies and Pakistan, takes place at Sabina Park in Jamaica. The West Indies win by 54 runs."
-  },
-  {
     "id": "evt-2007-03-18-a-gas-explosion-in-a-coal-mine-in-shanxi-pro",
-    "title": "A gas explosion in a coal mine in Shanxi province in northern China",
+    "title": "A gas explosion in a coal mine in Shanxi province in northern China — Headline Spike",
     "date": "2007-03-18",
     "category": "News & Tech",
     "difficulty": 3,
@@ -145,7 +133,7 @@
   },
   {
     "id": "evt-2007-04-03-colorado-state-university-experts-forecast-a",
-    "title": "Colorado State University experts forecast a very active Atlantic",
+    "title": "Colorado State University experts forecast a very active Atlantic — Headline Spike",
     "date": "2007-04-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -157,7 +145,7 @@
   },
   {
     "id": "evt-2007-04-08-voters-go-to-the-polls-in-japan-for-local-el",
-    "title": "Voters go to the polls in Japan for local elections including 13",
+    "title": "Voters go to the polls in Japan for local elections including 13 — Headline Spike",
     "date": "2007-04-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -169,7 +157,7 @@
   },
   {
     "id": "evt-2007-04-13-a-nasa-review-board-finds-that-the-mars-glob",
-    "title": "A NASA Review Board finds that the Mars Global Surveyor stopped working",
+    "title": "A NASA Review Board finds that the Mars Global Surveyor stopped working — Headline Spike",
     "date": "2007-04-13",
     "category": "News & Tech",
     "difficulty": 2,
@@ -181,7 +169,7 @@
   },
   {
     "id": "evt-2007-04-23-nasa-releases-the-first-3d-images-of-the-sun",
-    "title": "NASA releases the first 3D images of the Sun acquired by the STEREO",
+    "title": "NASA releases the first 3D images of the Sun acquired by the STEREO — Headline Spike",
     "date": "2007-04-23",
     "category": "News & Tech",
     "difficulty": 2,
@@ -193,7 +181,7 @@
   },
   {
     "id": "evt-2007-05-03-united-states-presidential-election-republic",
-    "title": "United States presidential election: Republican presidential candidates",
+    "title": "United States presidential election: Republican presidential candidates — Headline Spike",
     "date": "2007-05-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -205,7 +193,7 @@
   },
   {
     "id": "evt-2007-05-08-andr-boisclair-resigns-as-the-leader-of-cana",
-    "title": "André Boisclair resigns as the leader of Canada's Parti Québécois",
+    "title": "André Boisclair resigns as the leader of Canada's Parti Québécois — Political Milestone",
     "date": "2007-05-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -216,20 +204,8 @@
     "blurb": "André Boisclair resigns as the leader of Canada's Parti Québécois."
   },
   {
-    "id": "evt-2007-05-13-team-canada-wins-the-iihf-world-hockey-champ",
-    "title": "Team Canada wins the IIHF World Hockey Championship after a 4-2 win",
-    "date": "2007-05-13",
-    "category": "Sports & Gaming",
-    "difficulty": 3,
-    "coTrending": [
-      "Rickrolling Born Baiting GTA IV Trailer Links",
-      "Spider-Man 3 & Emo Peter Parker Finger-Gun Strut"
-    ],
-    "blurb": "Team Canada wins the IIHF World Hockey Championship after a 4-2 win over Finland in the gold medal game in Moscow, Russia."
-  },
-  {
     "id": "evt-2007-05-27-china-claims-all-gold-and-silver-medals-in-t",
-    "title": "China claims all gold and silver medals in the Table Tennis World",
+    "title": "China claims all gold and silver medals in the Table Tennis World — Headline Spike",
     "date": "2007-05-27",
     "category": "Sports & Gaming",
     "difficulty": 3,
@@ -241,7 +217,7 @@
   },
   {
     "id": "evt-2007-06-08-chinese-police-rescue-31-workers-kept-as-sla",
-    "title": "Chinese police rescue 31 workers kept as slaves at a brickworks in",
+    "title": "Chinese police rescue 31 workers kept as slaves at a brickworks in — Headline Spike",
     "date": "2007-06-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -253,7 +229,7 @@
   },
   {
     "id": "evt-2007-06-18-the-european-union-and-united-states-restore",
-    "title": "The European Union and United States restore foreign aid to the",
+    "title": "The European Union and United States restore foreign aid to the — Headline Spike",
     "date": "2007-06-18",
     "category": "News & Tech",
     "difficulty": 3,
@@ -265,7 +241,7 @@
   },
   {
     "id": "evt-2007-06-27-tony-blair-takes-the-chiltern-hundreds-to-st",
-    "title": "Tony Blair takes the Chiltern Hundreds to stand down as MP for",
+    "title": "Tony Blair takes the Chiltern Hundreds to stand down as MP for — Headline Spike",
     "date": "2007-06-27",
     "category": "News & Tech",
     "difficulty": 3,
@@ -289,7 +265,7 @@
   },
   {
     "id": "evt-2007-07-08-roger-federer-defeats-rafael-nadal-7-6",
-    "title": "Roger Federer defeats Rafael Nadal 7–6",
+    "title": "Roger Federer defeats Rafael Nadal 7–6 — Major Victory",
     "date": "2007-07-08",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -297,11 +273,11 @@
       "Optimus Prime & Bay's Transformers Explode Open",
       "United States counterterrorism experts say some of the men arres"
     ],
-    "blurb": "Roger Federer defeats Rafael Nadal 7–6, 4–6, 7–6, 2–6, 6–2 to claim his fifth consecutive Wimbledon title, equaling an Open Era record set by Björn Borg. Borg was in attendance to present the Wimbledon trophy to Federer."
+    "blurb": "Roger Federer defeats Rafael Nadal 7–6, 4–6, 7–6, 2–6, 6–2 to claim his fifth consecutive Wimbledon title, equaling an Open Era record set by Björn Borg in 1980. Borg was in attendance to present the Wimbledon trophy to"
   },
   {
     "id": "evt-2007-07-23-democratic-party-candidates-in-the-united-st",
-    "title": "Democratic Party candidates in the United States presidential election",
+    "title": "Democratic Party candidates in the United States presidential election — Headline Spike",
     "date": "2007-07-23",
     "category": "Memes & Internet",
     "difficulty": 2,
@@ -313,7 +289,7 @@
   },
   {
     "id": "evt-2007-07-27-an-independent-review-set-up-by-nasa-finds-o",
-    "title": "An independent review set up by NASA finds out that astronauts were",
+    "title": "An independent review set up by NASA finds out that astronauts were — Headline Spike",
     "date": "2007-07-27",
     "category": "News & Tech",
     "difficulty": 2,
@@ -325,7 +301,7 @@
   },
   {
     "id": "evt-2007-08-03-two-cuban-boxers-guillermo-rigondeaux-olympi",
-    "title": "Two Cuban boxers, Guillermo Rigondeaux Olympic bantamweight champion",
+    "title": "Two Cuban boxers, Guillermo Rigondeaux Olympic bantamweight champion — Headline Spike",
     "date": "2007-08-03",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -333,11 +309,11 @@
       "An independent review set up by NASA finds out that astronauts w",
       "Democratic Party candidates in the United States presidential el"
     ],
-    "blurb": "Two Cuban boxers, Guillermo Rigondeaux Olympic bantamweight champion and amateur welterweight world champion Erislandi Lara, who deserted their team at the Pan American Games are found in Rio de Janeiro, Brazil and will "
+    "blurb": "Two Cuban boxers, Guillermo Rigondeaux Olympic bantamweight champion and amateur welterweight world champion Erislandi Lara, who deserted their team at the Pan American Games are found in Rio de Janeiro, Brazil and will"
   },
   {
     "id": "evt-2007-08-13-pacific-hurricane-season-a-state-of-emergenc",
-    "title": "Pacific hurricane season: A state of emergency is declared on the",
+    "title": "Pacific hurricane season: A state of emergency is declared on the — Headline Spike",
     "date": "2007-08-13",
     "category": "News & Tech",
     "difficulty": 2,
@@ -349,7 +325,7 @@
   },
   {
     "id": "evt-2007-08-18-hurricane-dean-has-already-claimed-three-liv",
-    "title": "Hurricane Dean has already claimed three lives in the Lesser Antilles",
+    "title": "Hurricane Dean has already claimed three lives in the Lesser Antilles — Headline Spike",
     "date": "2007-08-18",
     "category": "News & Tech",
     "difficulty": 2,
@@ -361,7 +337,7 @@
   },
   {
     "id": "evt-2007-08-23-the-governor-general-of-jamaica-kenneth-octa",
-    "title": "The Governor General of Jamaica Kenneth Octavius Hall announces that",
+    "title": "The Governor General of Jamaica Kenneth Octavius Hall announces that — Headline Spike",
     "date": "2007-08-23",
     "category": "News & Tech",
     "difficulty": 2,
@@ -373,7 +349,7 @@
   },
   {
     "id": "evt-2007-09-03-the-people-s-republic-of-china-charges-human",
-    "title": "The People's Republic of China charges human rights activist Yang",
+    "title": "The People's Republic of China charges human rights activist Yang — Headline Spike",
     "date": "2007-09-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -385,7 +361,7 @@
   },
   {
     "id": "evt-2007-09-13-formula-one-season-the-f-d-ration-internatio",
-    "title": "Formula One Season: The Fédération Internationale de l'Automobile (FIA)",
+    "title": "Formula One Season: The Fédération Internationale de l'Automobile — Major Victory",
     "date": "2007-09-13",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -393,11 +369,11 @@
       "\"LEAVE BRITNEY ALONE!\" Blanket Vlog Goes Viral",
       "The People's Republic of China charges human rights activist Yan"
     ],
-    "blurb": "Formula One Season: The Fédération Internationale de l'Automobile (FIA) fines the McLaren Formula One team $US100 million and removes all its points in the Constructors' Championship."
+    "blurb": "Formula One Season: The Fédération Internationale de l'Automobile fines the McLaren Formula One team $US100 million and removes all its points in the Constructors' Championship."
   },
   {
     "id": "evt-2007-09-23-atlantic-hurricane-season-subtropical-depres",
-    "title": "Atlantic hurricane season: Subtropical Depression 11 is upgraded to",
+    "title": "Atlantic hurricane season: Subtropical Depression 11 is upgraded to — Headline Spike",
     "date": "2007-09-23",
     "category": "News & Tech",
     "difficulty": 2,
@@ -405,11 +381,11 @@
       "Halo 3 \"Finish the Fight\" Breaks Sales Records",
       "\"Don't Tase Me, Bro!\" Campus Video Sweeps Web"
     ],
-    "blurb": "Atlantic hurricane season: Subtropical Depression 11 is upgraded to Subtropical Storm Jerry, 1070 miles (1725 km) west of the Azores."
+    "blurb": "Atlantic hurricane season: Subtropical Depression 11 is upgraded to Subtropical Storm Jerry, 1070 miles west of the Azores."
   },
   {
     "id": "evt-2007-09-27-the-spacecraft-dawn-is-launched-by-nasa-on-a",
-    "title": "The spacecraft Dawn is launched by NASA on a mission to explore",
+    "title": "The spacecraft Dawn is launched by NASA on a mission to explore — Major Release",
     "date": "2007-09-27",
     "category": "News & Tech",
     "difficulty": 2,
@@ -421,7 +397,7 @@
   },
   {
     "id": "evt-2007-10-03-the-united-states-and-russia-sign-a-pact-to-",
-    "title": "The United States and Russia sign a pact to use Russian technology on",
+    "title": "The United States and Russia sign a pact to use Russian technology on — Headline Spike",
     "date": "2007-10-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -433,7 +409,7 @@
   },
   {
     "id": "evt-2007-10-08-the-prime-minister-of-the-united-kingdom-gor",
-    "title": "The Prime Minister of the United Kingdom Gordon Brown announces that",
+    "title": "The Prime Minister of the United Kingdom Gordon Brown announces that — Headline Spike",
     "date": "2007-10-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -445,7 +421,7 @@
   },
   {
     "id": "evt-2007-10-13-tens-of-thousands-of-people-participate-in-a",
-    "title": "Tens of thousands of people participate in a pro-government rally in",
+    "title": "Tens of thousands of people participate in a pro-government rally in — Headline Spike",
     "date": "2007-10-13",
     "category": "News & Tech",
     "difficulty": 3,
@@ -457,7 +433,7 @@
   },
   {
     "id": "evt-2007-10-23-space-shuttle-discovery-successfully-lifts-o",
-    "title": "Space Shuttle Discovery successfully lifts off from Kennedy Space",
+    "title": "Space Shuttle Discovery successfully lifts off from Kennedy Space — Headline Spike",
     "date": "2007-10-23",
     "category": "News & Tech",
     "difficulty": 3,
@@ -469,7 +445,7 @@
   },
   {
     "id": "evt-2007-11-08-the-united-states-senate-confirms-michael-mu",
-    "title": "The United States Senate confirms Michael Mukasey as the Attorney",
+    "title": "The United States Senate confirms Michael Mukasey as the Attorney — Headline Spike",
     "date": "2007-11-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -481,7 +457,7 @@
   },
   {
     "id": "evt-2007-11-13-in-france-rail-workers-and-paris-m-tro-perso",
-    "title": "In France, rail workers and Paris Métro personnel go on strike in the",
+    "title": "In France, rail workers and Paris Métro personnel go on strike in the — Headline Spike",
     "date": "2007-11-13",
     "category": "News & Tech",
     "difficulty": 3,
@@ -493,7 +469,7 @@
   },
   {
     "id": "evt-2007-11-18-japan-resumes-whaling-of-humpbacks-for-the-f",
-    "title": "Japan resumes whaling of humpbacks for the first time in 40 years",
+    "title": "Japan resumes whaling of humpbacks for the first time in 40 years — Headline Spike",
     "date": "2007-11-18",
     "category": "News & Tech",
     "difficulty": 3,
@@ -504,20 +480,8 @@
     "blurb": "Japan resumes whaling of humpbacks for the first time in 40 years. Greenpeace and other environmentalist groups condemn the decision."
   },
   {
-    "id": "evt-2007-11-27-the-mascots-for-the-winter-olympics-and-the-",
-    "title": "The mascots for the Winter Olympics and the Winter Paralympics are",
-    "date": "2007-11-27",
-    "category": "Sports & Gaming",
-    "difficulty": 2,
-    "coTrending": [
-      "Amazon Unveils Original White E-Ink Kindle",
-      "The Junior Eurovision Song Contest was held in Rotterdam, The Ne"
-    ],
-    "blurb": "The mascots for the Winter Olympics and the Winter Paralympics are introduced. This is the first time that both Olympic and Paralympic mascots are unveiled at the same time."
-  },
-  {
     "id": "evt-2007-12-08-the-junior-eurovision-song-contest-was-held-",
-    "title": "The Junior Eurovision Song Contest was held in Rotterdam, The Netherlands",
+    "title": "The Junior Eurovision Song Contest was held in Rotterdam, The Netherlands — Headline Spike",
     "date": "2007-12-08",
     "category": "Pop Culture & Movies",
     "difficulty": 2,

@@ -1,19 +1,7 @@
 [
   {
-    "id": "evt-2002-02-03-american-football-super-bowl-nbsp-xxxvi-new-",
-    "title": "American football: Super Bowl&nbsp;XXXVI: New England Patriots, St",
-    "date": "2002-02-03",
-    "category": "Sports & Gaming",
-    "difficulty": 2,
-    "coTrending": [
-      "Euro Banknotes & Coins Enter Circulation",
-      "Salt Lake City Winter Olympics Open"
-    ],
-    "blurb": "American football: Super Bowl&nbsp;XXXVI: New England Patriots, St. Louis Rams 17—one of the most astonishing upsets in Super Bowl history."
-  },
-  {
     "id": "evt-2002-02-08-the-opening-ceremony-of-the-winter-olympic-g",
-    "title": "The opening ceremony of the Winter Olympic Games",
+    "title": "The opening ceremony of the Winter Olympic Games — Headline Spike",
     "date": "2002-02-08",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -24,20 +12,8 @@
     "blurb": "The opening ceremony of the Winter Olympic Games, which are held in Salt Lake City."
   },
   {
-    "id": "evt-2002-06-08-croatia-beats-italy-2-1-at-the-fifa-world-cu",
-    "title": "Croatia beats Italy 2–1 at the FIFA World Cup",
-    "date": "2002-06-08",
-    "category": "Sports & Gaming",
-    "difficulty": 2,
-    "coTrending": [
-      "\"Badger\" & Flash Forum Remix Culture Explodes",
-      "Simon Cowell & American Idol Premiere on Fox"
-    ],
-    "blurb": "Croatia beats Italy 2–1 at the FIFA World Cup."
-  },
-  {
     "id": "evt-2002-06-27-finance-the-euro-approaches-parity-with-the-",
-    "title": "Finance – The euro approaches parity with the United States dollar",
+    "title": "Finance – The euro approaches parity with the United States dollar — Headline Spike",
     "date": "2002-06-27",
     "category": "News & Tech",
     "difficulty": 3,
@@ -49,7 +25,7 @@
   },
   {
     "id": "evt-2002-07-03-columbia-pictures-publicly-distributed-men-i",
-    "title": "Columbia Pictures publicly distributed Men in Black II into movie",
+    "title": "Columbia Pictures publicly distributed Men in Black II into movie — Headline Spike",
     "date": "2002-07-03",
     "category": "Pop Culture & Movies",
     "difficulty": 3,
@@ -61,7 +37,7 @@
   },
   {
     "id": "evt-2002-07-18-this-morning-spain-launches-operation-romeo-",
-    "title": "This morning, Spain launches Operation Romeo-Sierra, a military attempt",
+    "title": "This morning, Spain launches Operation Romeo-Sierra, a military attempt — Major Release",
     "date": "2002-07-18",
     "category": "News & Tech",
     "difficulty": 3,
@@ -73,7 +49,7 @@
   },
   {
     "id": "evt-2002-07-27-the-homeland-security-bill-passes-the-united",
-    "title": "The Homeland Security Bill passes the United States House of",
+    "title": "The Homeland Security Bill passes the United States House of — Headline Spike",
     "date": "2002-07-27",
     "category": "News & Tech",
     "difficulty": 3,
@@ -85,7 +61,7 @@
   },
   {
     "id": "evt-2002-09-03-us-open-lindsay-davenport-defeated-yelena-bo",
-    "title": "US Open: Lindsay Davenport defeated Yelena Bovina to advance to the",
+    "title": "US Open: Lindsay Davenport defeated Yelena Bovina to advance to the — Major Victory",
     "date": "2002-09-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -93,11 +69,11 @@
       "Kelly Clarkson Crowned First American Idol",
       "Dancing Pixel Banana \"Peanut Butter Jelly Time\""
     ],
-    "blurb": "US Open: Lindsay Davenport defeated Yelena Bovina to advance to the semi-finals against the winner of Serena Williams vs. Daniela Hantuchová; Monica Seles defeated Martina Hingis to advance to the quarter-finals against "
+    "blurb": "US Open: Lindsay Davenport defeated Yelena Bovina to advance to the semi-finals against the winner of Serena Williams vs. Daniela Hantuchová; Monica Seles defeated Martina Hingis to advance to the quarter-finals against"
   },
   {
     "id": "evt-2002-09-08-us-open-pete-sampras-defeats-andre-agassi-in",
-    "title": "US Open: Pete Sampras defeats Andre Agassi in four sets to win his",
+    "title": "US Open: Pete Sampras defeats Andre Agassi in four sets to win his — Major Victory",
     "date": "2002-09-08",
     "category": "News & Tech",
     "difficulty": 2,
@@ -109,7 +85,7 @@
   },
   {
     "id": "evt-2002-09-23-stock-market-downturn-of-global-indices-sink",
-    "title": "Stock market downturn of: Global indices sink heavily today",
+    "title": "Stock market downturn of: Global indices sink heavily today — Headline Spike",
     "date": "2002-09-23",
     "category": "News & Tech",
     "difficulty": 3,
@@ -117,11 +93,11 @@
       "Kingdom Hearts Unites Disney & Final Fantasy",
       "Strong Bad Drops \"Everybody to the Limit\" Flash"
     ],
-    "blurb": "Stock market downturn of: Global indices sink heavily today, with the Nasdaq falling 3% to a 6-year low of,184.94. The yield of the U.S. Treasury's 10-year bond sank to a 40-year low of 3.70%, with the 2-year bond yield "
+    "blurb": "Stock market downturn of: Global indices sink heavily today, with the Nasdaq falling 3% to a 6-year low of,184.94. The yield of the U.S. Treasury's 10-year bond sank to a 40-year low of 3.70%, with the 2-year bond yield"
   },
   {
     "id": "evt-2002-09-27-sports-the-best-golfers-in-europe-and-the-un",
-    "title": "Sports: The best golfers in Europe and the United States begin",
+    "title": "Sports: The best golfers in Europe and the United States begin — Headline Spike",
     "date": "2002-09-27",
     "category": "News & Tech",
     "difficulty": 3,
@@ -133,7 +109,7 @@
   },
   {
     "id": "evt-2002-10-03-hurricane-lili-strikes-near-intercoastal-cit",
-    "title": "Hurricane Lili strikes near Intercoastal City",
+    "title": "Hurricane Lili strikes near Intercoastal City — Headline Spike",
     "date": "2002-10-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -145,7 +121,7 @@
   },
   {
     "id": "evt-2002-10-18-an-armed-individual-entered-a-school-in-stut",
-    "title": "An armed individual entered a school in Stuttgart",
+    "title": "An armed individual entered a school in Stuttgart — Major Release",
     "date": "2002-10-18",
     "category": "News & Tech",
     "difficulty": 3,
@@ -157,7 +133,7 @@
   },
   {
     "id": "evt-2002-10-27-the-anaheim-angels-win-the-world-series-by-f",
-    "title": "The Anaheim Angels win the World Series by four games to three",
+    "title": "The Anaheim Angels win the World Series by four games to three — Headline Spike",
     "date": "2002-10-27",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -169,7 +145,7 @@
   },
   {
     "id": "evt-2002-11-08-general-secretary-of-the-communist-party-of-",
-    "title": "General Secretary of the Communist Party of China Jiang Zemin announced",
+    "title": "General Secretary of the Communist Party of China Jiang Zemin announced — Headline Spike",
     "date": "2002-11-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -181,7 +157,7 @@
   },
   {
     "id": "evt-2002-11-13-the-democratic-caucus-of-the-united-states-h",
-    "title": "The Democratic Caucus of the United States House of Representatives",
+    "title": "The Democratic Caucus of the United States House of Representatives — Headline Spike",
     "date": "2002-11-13",
     "category": "News & Tech",
     "difficulty": 3,
@@ -193,7 +169,7 @@
   },
   {
     "id": "evt-2002-11-18-the-first-team-of-united-nations-weapons-ins",
-    "title": "The first team of United Nations weapons inspectors arrive in Iraq",
+    "title": "The first team of United Nations weapons inspectors arrive in Iraq — Headline Spike",
     "date": "2002-11-18",
     "category": "News & Tech",
     "difficulty": 3,
@@ -205,7 +181,7 @@
   },
   {
     "id": "evt-2002-12-13-the-european-union-invited-poland",
-    "title": "The European Union invited Poland",
+    "title": "The European Union invited Poland — Headline Spike",
     "date": "2002-12-13",
     "category": "News & Tech",
     "difficulty": 3,
@@ -217,7 +193,7 @@
   },
   {
     "id": "evt-2002-12-23-bill-frist-was-voted-to-succeed-trent-lott-a",
-    "title": "Bill Frist was voted to succeed Trent Lott as United States Senate",
+    "title": "Bill Frist was voted to succeed Trent Lott as United States Senate — Headline Spike",
     "date": "2002-12-23",
     "category": "News & Tech",
     "difficulty": 3,
@@ -229,7 +205,7 @@
   },
   {
     "id": "evt-2002-12-27-clonaid-the-medical-arm-of-a-cult-called-ra-",
-    "title": "Clonaid, the medical arm of a cult called Raëlism, who believe that",
+    "title": "Clonaid, the medical arm of a cult called Raëlism, who believe that — Headline Spike",
     "date": "2002-12-27",
     "category": "News & Tech",
     "difficulty": 3,
