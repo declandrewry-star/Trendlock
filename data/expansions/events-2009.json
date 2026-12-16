@@ -1,0 +1,530 @@
+[
+  {
+    "id": "evt-2009-01-03-satoshi-nakamoto-creates-the-genesis-block-o",
+    "title": "Satoshi Nakamoto creates the genesis block of bitcoin",
+    "date": "2009-01-03",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "09 National Football League playoffs (Super Bowl XLIII)",
+      "\"David After Dentist\" Kid Asks \"Is This Real Life?\""
+    ],
+    "blurb": "Satoshi Nakamoto creates the genesis block of bitcoin."
+  },
+  {
+    "id": "evt-2009-01-08-the-united-states-congress-certifies-the-res",
+    "title": "The United States Congress certifies the results of the presidential",
+    "date": "2009-01-08",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "09 National Football League playoffs (Super Bowl XLIII)",
+      "\"David After Dentist\" Kid Asks \"Is This Real Life?\""
+    ],
+    "blurb": "The United States Congress certifies the results of the presidential election, confirming Barack Obama as President-elect."
+  },
+  {
+    "id": "evt-2009-01-13-despite-an-agreement-to-resume-delivery-of-n",
+    "title": "Despite an agreement to resume delivery of natural gas from Russia to",
+    "date": "2009-01-13",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "09 National Football League playoffs (Super Bowl XLIII)",
+      "\"David After Dentist\" Kid Asks \"Is This Real Life?\""
+    ],
+    "blurb": "Despite an agreement to resume delivery of natural gas from Russia to Europe, the European Union says that \"very limited\" amounts were transmitted."
+  },
+  {
+    "id": "evt-2009-01-18-09-national-football-league-playoffs-super-b",
+    "title": "09 National Football League playoffs (Super Bowl XLIII)",
+    "date": "2009-01-18",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Barack Obama Sworn In as 44th US President",
+      "\"David After Dentist\" Kid Asks \"Is This Real Life?\""
+    ],
+    "blurb": "-09 National Football League playoffs (Super Bowl XLIII):"
+  },
+  {
+    "id": "evt-2009-02-03-tom-daschle-withdraws-his-nomination-to-serv",
+    "title": "Tom Daschle withdraws his nomination to serve as United States",
+    "date": "2009-02-03",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Santonio Holmes Toe-Tap Wins Super Bowl XLIII",
+      "\"David After Dentist\" Kid Asks \"Is This Real Life?\""
+    ],
+    "blurb": "Tom Daschle withdraws his nomination to serve as United States Secretary of Health and Human Services and Nancy Killefer withdraws her nomination to serve as Chief Performance Officer."
+  },
+  {
+    "id": "evt-2009-02-08-51st-grammy-awards-robert-plant-and-alison-k",
+    "title": "51st Grammy Awards: Robert Plant and Alison Krauss win Record of the",
+    "date": "2009-02-08",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "FromSoftware Launches Demon's Souls on PS3 in Japan",
+      "Unix Time Clock Hits Exact 1234567890 Milestone"
+    ],
+    "blurb": "51st Grammy Awards: Robert Plant and Alison Krauss win Record of the Year for \"Please Read the Letter\" and Coldplay wins Song of the Year for \"Viva la Vida.\""
+  },
+  {
+    "id": "evt-2009-02-13-the-united-states-congress-approves-the-amer",
+    "title": "The United States Congress approves the American Recovery and",
+    "date": "2009-02-13",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Unix Time Clock Hits Exact 1234567890 Milestone",
+      "51st Grammy Awards: Robert Plant and Alison Krauss win Record of"
+    ],
+    "blurb": "The United States Congress approves the American Recovery and Reinvestment Act of."
+  },
+  {
+    "id": "evt-2009-02-18-stefane-3g-will-represent-georgia-at-the-eur",
+    "title": "Stefane & 3G will represent Georgia at the Eurovision Song Contest in",
+    "date": "2009-02-18",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Unix Time Clock Hits Exact 1234567890 Milestone",
+      "The United States Congress approves the American Recovery and"
+    ],
+    "blurb": "Stefane & 3G will represent Georgia at the Eurovision Song Contest in Moscow with \"We Don't Wanna Put In\", a song allegedly against Russian Prime Minister Vladimir Putin."
+  },
+  {
+    "id": "evt-2009-03-03-united-states-president-barack-obama-and-uni",
+    "title": "United States President Barack Obama and United Kingdom Prime Minister",
+    "date": "2009-03-03",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Unix Time Clock Hits Exact 1234567890 Milestone",
+      "51st Grammy Awards: Robert Plant and Alison Krauss win Record of"
+    ],
+    "blurb": "United States President Barack Obama and United Kingdom Prime Minister Gordon Brown meet at the White House."
+  },
+  {
+    "id": "evt-2009-03-13-the-united-states-abandons-the-term-enemy-co",
+    "title": "The United States abandons the term \"enemy combatant\" for detainees at",
+    "date": "2009-03-13",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Stefane & 3G will represent Georgia at the Eurovision Song Conte",
+      "Unix Time Clock Hits Exact 1234567890 Milestone"
+    ],
+    "blurb": "The United States abandons the term \"enemy combatant\" for detainees at Guantánamo Bay Naval Base's detention camp."
+  },
+  {
+    "id": "evt-2009-03-18-china-s-ministry-of-commerce-rejects-coca-co",
+    "title": "China's Ministry of Commerce rejects Coca-Cola's bid to acquire the",
+    "date": "2009-03-18",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Susan Boyle Silences Skeptics on Britain's Got Talent",
+      "Stefane & 3G will represent Georgia at the Eurovision Song Conte"
+    ],
+    "blurb": "China's Ministry of Commerce rejects Coca-Cola's bid to acquire the Huiyuan Juice Group."
+  },
+  {
+    "id": "evt-2009-03-23-the-united-states-treasury-department-announ",
+    "title": "The United States Treasury Department announces that it will purchase",
+    "date": "2009-03-23",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Susan Boyle Silences Skeptics on Britain's Got Talent",
+      "Stefane & 3G will represent Georgia at the Eurovision Song Conte"
+    ],
+    "blurb": "The United States Treasury Department announces that it will purchase high-yield debts from banks."
+  },
+  {
+    "id": "evt-2009-04-03-the-united-states-economy-lost-663",
+    "title": "The United States economy lost 663",
+    "date": "2009-04-03",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Susan Boyle Silences Skeptics on Britain's Got Talent",
+      "L'Aquila Earthquake Strikes Central Italy"
+    ],
+    "blurb": "The United States economy lost 663,000 jobs in spring, raising the unemployment rate to 8.5%."
+  },
+  {
+    "id": "evt-2009-04-08-thousands-of-people-in-pyongyang",
+    "title": "Thousands of people in Pyongyang",
+    "date": "2009-04-08",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Susan Boyle Silences Skeptics on Britain's Got Talent",
+      "Somali Pirates Hijack Cargo Ship Maersk Alabama"
+    ],
+    "blurb": "Thousands of people in Pyongyang, North Korea, celebrate the “successful” launch of the Bright Star-2 communications satellite into Earth's orbit."
+  },
+  {
+    "id": "evt-2009-04-13-china-s-government-publishes-a-national-huma",
+    "title": "China's government publishes a National Human Rights Action Plan",
+    "date": "2009-04-13",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Susan Boyle Silences Skeptics on Britain's Got Talent",
+      "Pixar's Up becomes the first animated film to open the Cannes Fi"
+    ],
+    "blurb": "China's government publishes a National Human Rights Action Plan."
+  },
+  {
+    "id": "evt-2009-04-18-france-s-national-police-arrest-eta-military",
+    "title": "France's National Police arrest ETA military leader Jurdan Martitegi in",
+    "date": "2009-04-18",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Susan Boyle Silences Skeptics on Britain's Got Talent",
+      "Pixar's Up becomes the first animated film to open the Cannes Fi"
+    ],
+    "blurb": "France's National Police arrest ETA military leader Jurdan Martitegi in Montauriol."
+  },
+  {
+    "id": "evt-2009-05-03-iraq-will-not-extend-the-deadline-for-the-un",
+    "title": "Iraq will not extend the deadline for the United States Armed Forces to",
+    "date": "2009-05-03",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Pixar's Up becomes the first animated film to open the Cannes Fi",
+      "Notch Publishes Very First Public Build of Minecraft"
+    ],
+    "blurb": "Iraq will not extend the deadline for the United States Armed Forces to withdraw from the Iraq War."
+  },
+  {
+    "id": "evt-2009-05-08-thunderstorms-throughout-the-midwestern-unit",
+    "title": "Thunderstorms throughout the Midwestern United States kill five people",
+    "date": "2009-05-08",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Pixar's Up becomes the first animated film to open the Cannes Fi",
+      "Notch Publishes Very First Public Build of Minecraft"
+    ],
+    "blurb": "Thunderstorms throughout the Midwestern United States kill five people."
+  },
+  {
+    "id": "evt-2009-05-13-pixar-s-up-becomes-the-first-animated-film-t",
+    "title": "Pixar's Up becomes the first animated film to open the Cannes Film",
+    "date": "2009-05-13",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Notch Publishes Very First Public Build of Minecraft",
+      "\"Play Him Off, Keyboard Cat\" Remixes Take Over YouTube"
+    ],
+    "blurb": "Pixar's Up becomes the first animated film to open the Cannes Film Festival."
+  },
+  {
+    "id": "evt-2009-05-23-united-nations-secretary-general-ban-ki-moon",
+    "title": "United Nations Secretary-General Ban Ki-moon demands better",
+    "date": "2009-05-23",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Musical Comedy Series Glee Debuts Pilot on Fox",
+      "\"Play Him Off, Keyboard Cat\" Remixes Take Over YouTube"
+    ],
+    "blurb": "United Nations Secretary-General Ban Ki-moon demands better humanitarian aid for 250,000 war refugees in Sri Lanka."
+  },
+  {
+    "id": "evt-2009-06-03-microsoft-bing-is-fully-deployed-worldwide",
+    "title": "Microsoft Bing is fully deployed worldwide",
+    "date": "2009-06-03",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "The Hangover Brings Missing Groom Vegas Chaos",
+      "Slender Man Mythos Born in Forum Photoshop Contest"
+    ],
+    "blurb": "Microsoft Bing is fully deployed worldwide."
+  },
+  {
+    "id": "evt-2009-06-08-the-supreme-court-of-the-united-states-stays",
+    "title": "The Supreme Court of the United States stays the sale of Chrysler to",
+    "date": "2009-06-08",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Slender Man Mythos Born in Forum Photoshop Contest",
+      "The Hangover Brings Missing Groom Vegas Chaos"
+    ],
+    "blurb": "The Supreme Court of the United States stays the sale of Chrysler to Fiat in Indiana State Police Pension Trust v. Chrysler."
+  },
+  {
+    "id": "evt-2009-06-18-an-atlas-v-rocket-launches-the-lro-and-lcros",
+    "title": "An Atlas V rocket launches the LRO and LCROSS spacecraft to explore the",
+    "date": "2009-06-18",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Zynga Launches FarmVille Craze on Facebook",
+      "Marble Hornets Launches Slender Man YouTube ARG"
+    ],
+    "blurb": "An Atlas V rocket launches the LRO and LCROSS spacecraft to explore the Moon."
+  },
+  {
+    "id": "evt-2009-06-23-iran-accuses-u-n",
+    "title": "Iran accuses U.N",
+    "date": "2009-06-23",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Death of Michael Jackson Shocks Global Fans & Web",
+      "Zynga Launches FarmVille Craze on Facebook"
+    ],
+    "blurb": "Iran accuses U.N. Secretary-General Ban Ki-moon of meddling in its affairs after he urged the Islamic state to stop its crackdown on opposition protesters."
+  },
+  {
+    "id": "evt-2009-07-03-united-nations-secretary-general-ban-ki-moon",
+    "title": "United Nations Secretary-General Ban Ki-moon arrives in Burma",
+    "date": "2009-07-03",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Strikes by,000 workers in South Africa halt work on the World Cu",
+      "Death of Michael Jackson Shocks Global Fans & Web"
+    ],
+    "blurb": "United Nations Secretary-General Ban Ki-moon arrives in Burma, meeting junta leader Senior General Than Shwe and calling for the release of political prisoners."
+  },
+  {
+    "id": "evt-2009-07-08-strikes-by-000-workers-in-south-africa-halt-",
+    "title": "Strikes by,000 workers in South Africa halt work on the World Cup stadiums",
+    "date": "2009-07-08",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "United Nations Secretary-General Ban Ki-moon arrives in Burma",
+      "JK Wedding Entrance Dance Goes Instantly Viral"
+    ],
+    "blurb": "Strikes by,000 workers in South Africa halt work on the World Cup stadiums."
+  },
+  {
+    "id": "evt-2009-07-13-twelve-european-companies-launch-the-400-nbs",
+    "title": "Twelve European companies launch the €400&nbsp;billion Desertec project",
+    "date": "2009-07-13",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "JK Wedding Entrance Dance Goes Instantly Viral",
+      "Death of Michael Jackson Shocks Global Fans & Web"
+    ],
+    "blurb": "Twelve European companies launch the €400&nbsp;billion Desertec project to build solar thermal power stations in North Africa."
+  },
+  {
+    "id": "evt-2009-07-18-three-people-are-missing-in-nachterstedt",
+    "title": "Three people are missing in Nachterstedt",
+    "date": "2009-07-18",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "JK Wedding Entrance Dance Goes Instantly Viral",
+      "Strikes by,000 workers in South Africa halt work on the World Cu"
+    ],
+    "blurb": "Three people are missing in Nachterstedt, Germany, after their home collapses into a lake."
+  },
+  {
+    "id": "evt-2009-08-03-water-supplies-in-chifeng-inner-mongolia-chi",
+    "title": "Water supplies in Chifeng, Inner Mongolia, China, are cut off to over",
+    "date": "2009-08-03",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Neill Blomkamp's Alien Sci-Fi Film District 9 Opens",
+      "Usain Bolt Runs Untouchable 9.58s World Record"
+    ],
+    "blurb": "Water supplies in Chifeng, Inner Mongolia, China, are cut off to over 580,000 people after contaminants caused the hospitalization of,125 people due to gastrointestinal illness."
+  },
+  {
+    "id": "evt-2009-08-08-a-small-plane-and-a-tour-helicopter-collide-",
+    "title": "A small plane and a tour helicopter collide over the Hudson River in",
+    "date": "2009-08-08",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Neill Blomkamp's Alien Sci-Fi Film District 9 Opens",
+      "Usain Bolt Runs Untouchable 9.58s World Record"
+    ],
+    "blurb": "A small plane and a tour helicopter collide over the Hudson River in the United States."
+  },
+  {
+    "id": "evt-2009-08-13-ousted-honduran-president-manuel-zelaya-prai",
+    "title": "Ousted Honduran President Manuel Zelaya praises Chile for its “great",
+    "date": "2009-08-13",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Neill Blomkamp's Alien Sci-Fi Film District 9 Opens",
+      "Usain Bolt Runs Untouchable 9.58s World Record"
+    ],
+    "blurb": "Ousted Honduran President Manuel Zelaya praises Chile for its “great image” as he meets its President Michelle Bachelet in Santiago and says he expects the United States to take \"more drastic actions\" against the de fact"
+  },
+  {
+    "id": "evt-2009-08-23-a-severe-drought-in-northern-china-leaves-5-",
+    "title": "A severe drought in northern China leaves 5 million people short of",
+    "date": "2009-08-23",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Tarantino's Inglourious Basterds Debuts in US Theaters",
+      "Usain Bolt Runs Untouchable 9.58s World Record"
+    ],
+    "blurb": "A severe drought in northern China leaves 5 million people short of water and damages 8.7 million hectares of farmland."
+  },
+  {
+    "id": "evt-2009-09-03-english-premier-league-football-club-chelsea",
+    "title": "English Premier League football club Chelsea F.C",
+    "date": "2009-09-03",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "\"Imma Let You Finish\": Kanye Interrupts Taylor Swift",
+      "Kim Clijsters of Belgium defeats Caroline Wozniacki of Denmark t"
+    ],
+    "blurb": "English Premier League football club Chelsea F.C. are barred from purchasing players on transfer until by FIFA for inducing Gaël Kakuta to illegally break his contract with French Ligue 1 club RC Lens."
+  },
+  {
+    "id": "evt-2009-09-13-kim-clijsters-of-belgium-defeats-caroline-wo",
+    "title": "Kim Clijsters of Belgium defeats Caroline Wozniacki of Denmark to win",
+    "date": "2009-09-13",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "\"Imma Let You Finish\": Kanye Interrupts Taylor Swift",
+      "ABC Premieres Mockumentary Family Sitcom Modern Family"
+    ],
+    "blurb": "Kim Clijsters of Belgium defeats Caroline Wozniacki of Denmark to win the US Open Women's Singles."
+  },
+  {
+    "id": "evt-2009-09-18-germany-s-foreign-minister-frank-walter-stei",
+    "title": "Germany's Foreign Minister Frank-Walter Steinmeier condemns",
+    "date": "2009-09-18",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "\"Imma Let You Finish\": Kanye Interrupts Taylor Swift",
+      "ABC Premieres Mockumentary Family Sitcom Modern Family"
+    ],
+    "blurb": "Germany's Foreign Minister Frank-Walter Steinmeier condemns Ahmadinejad's remarks, calling him a disgrace to his country."
+  },
+  {
+    "id": "evt-2009-09-23-india-successfully-launches-seven-satellites",
+    "title": "India successfully launches seven satellites in a single mission one",
+    "date": "2009-09-23",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "ABC Premieres Mockumentary Family Sitcom Modern Family",
+      "\"Imma Let You Finish\": Kanye Interrupts Taylor Swift"
+    ],
+    "blurb": "India successfully launches seven satellites in a single mission one month after its inaugural Moon mission is aborted. Included are six smaller satellites from Germany, Switzerland and Turkey."
+  },
+  {
+    "id": "evt-2009-10-08-the-nobel-prize-in-literature-goes-to-the-ro",
+    "title": "The Nobel Prize in Literature goes to the Romanian-German novelist",
+    "date": "2009-10-08",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "\"Hey Apple!\" Annoying Orange Debuts on YouTube",
+      "Zombieland Opens With Rule #1 Cardio & Twinkies"
+    ],
+    "blurb": "The Nobel Prize in Literature goes to the Romanian-German novelist Herta Müller, \"who, with the concentration of poetry and the frankness of prose, depicts the landscape of the dispossessed\". She becomes the twelfth woma"
+  },
+  {
+    "id": "evt-2009-10-13-members-of-the-norwegian-nobel-peace-prize-j",
+    "title": "Members of the Norwegian Nobel Peace Prize jury speak out in defense of",
+    "date": "2009-10-13",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Balloon Boy Flying Saucer Hoax Grips Live TV",
+      "Lady Gaga Drops Pop Phenomenon \"Bad Romance\""
+    ],
+    "blurb": "Members of the Norwegian Nobel Peace Prize jury speak out in defense of selecting U.S. President Barack Obama for the award."
+  },
+  {
+    "id": "evt-2009-10-18-jenson-button-wins-the-formula-one-world-cha",
+    "title": "Jenson Button wins the Formula One World Championship in Interlagos",
+    "date": "2009-10-18",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Lady Gaga Drops Pop Phenomenon \"Bad Romance\"",
+      "Balloon Boy Flying Saucer Hoax Grips Live TV"
+    ],
+    "blurb": "Jenson Button wins the Formula One World Championship in Interlagos, São Paulo, Brazil, by finishing fifth in the Brazilian Grand Prix."
+  },
+  {
+    "id": "evt-2009-10-27-nasa-announces-a-delay-in-the-launch-of-the-",
+    "title": "NASA announces a delay in the launch of the Ares I-X test rocket",
+    "date": "2009-10-27",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Riot Games Launches Free-to-Play League of Legends",
+      "Lady Gaga Drops Pop Phenomenon \"Bad Romance\""
+    ],
+    "blurb": "NASA announces a delay in the launch of the Ares I-X test rocket, developed to replace the Space Shuttle, due to poor weather conditions."
+  },
+  {
+    "id": "evt-2009-11-13-microsoft-admits-that-the-windows-7-usb-dvd-",
+    "title": "Microsoft admits that the Windows 7 USB/DVD download tool contains code",
+    "date": "2009-11-13",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Call of Duty: Modern Warfare 2 Sparks Midnight Lines",
+      "Lady Gaga Drops Pop Phenomenon \"Bad Romance\""
+    ],
+    "blurb": "Microsoft admits that the Windows 7 USB/DVD download tool contains code that is covered by the GNU General Public License and offers to make it available under the terms of that license."
+  },
+  {
+    "id": "evt-2009-11-18-the-france-national-football-team-beat-the-r",
+    "title": "The France national football team beat the Republic of Ireland at the",
+    "date": "2009-11-18",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Microsoft admits that the Windows 7 USB/DVD download tool contai",
+      "James Cameron's Avatar Launches Global 3D Mania"
+    ],
+    "blurb": "The France national football team beat the Republic of Ireland at the Stade de France to qualify for the FIFA World Cup finals in South Africa, with Thierry Henry admitting after the game that he committed handball in th"
+  },
+  {
+    "id": "evt-2009-12-08-president-of-serbia-boris-tadi",
+    "title": "President of Serbia Boris Tadić",
+    "date": "2009-12-08",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "James Cameron's Avatar Launches Global 3D Mania",
+      "A Paris court rules that Google is infringing copyright"
+    ],
+    "blurb": "President of Serbia Boris Tadić, his sports minister and ФСС/FSS chief Tomislav Karadzic are punished for breaking FIFA's strict no-alcohol policy at the Stadion Crvena Zvezda on 10."
+  },
+  {
+    "id": "evt-2009-12-18-a-paris-court-rules-that-google-is-infringin",
+    "title": "A Paris court rules that Google is infringing copyright",
+    "date": "2009-12-18",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "James Cameron's Avatar Launches Global 3D Mania",
+      "Rovio Launches Angry Birds Slingshot Craze on iOS"
+    ],
+    "blurb": "A Paris court rules that Google is infringing copyright, sentencing it to pay 300,000&nbsp;euros in damages and interest to French publisher Editions de la Martinière, and,000&nbsp;euros a day until it removes extracts o"
+  }
+]

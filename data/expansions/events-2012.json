@@ -1,0 +1,530 @@
+[
+  {
+    "id": "evt-2012-01-03-unemployment-in-spain-reaches-a-record-high",
+    "title": "Unemployment in Spain reaches a record high",
+    "date": "2012-01-03",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Cicada 3301 Drops Cryptic 4chan Puzzle",
+      "Ruchir Joshi, Jeet Thayil, Hari Kunzru and Amitava Kumar flee Ja"
+    ],
+    "blurb": "Unemployment in Spain reaches a record high."
+  },
+  {
+    "id": "evt-2012-01-13-the-standard-poor-s-credit-rating-agency-low",
+    "title": "The Standard & Poor's credit rating agency lowers its long-term credit",
+    "date": "2012-01-13",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Wikipedia and Reddit Black Out Over SOPA",
+      "Ruchir Joshi, Jeet Thayil, Hari Kunzru and Amitava Kumar flee Ja"
+    ],
+    "blurb": "The Standard & Poor's credit rating agency lowers its long-term credit ratings on the eurozone countries of Cyprus, Italy, Portugal, and Spain by two notches each and Austria, France, Malta, Slovakia, and Slovenia by one"
+  },
+  {
+    "id": "evt-2012-01-23-ruchir-joshi-jeet-thayil-hari-kunzru-and-ami",
+    "title": "Ruchir Joshi, Jeet Thayil, Hari Kunzru and Amitava Kumar flee Jaipur on",
+    "date": "2012-01-23",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Bad Luck Brian Yearbook Photo Goes Viral",
+      "170 international writers, including the Nobel laureates J"
+    ],
+    "blurb": "Ruchir Joshi, Jeet Thayil, Hari Kunzru and Amitava Kumar flee Jaipur on the advice of officials at the Jaipur Literature Festival after reading excerpts from Salman Rushdie's The Satanic Verses, which is banned in India."
+  },
+  {
+    "id": "evt-2012-01-27-170-international-writers-including-the-nobe",
+    "title": "170 international writers, including the Nobel laureates J",
+    "date": "2012-01-27",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Bad Luck Brian Yearbook Photo Goes Viral",
+      "Ruchir Joshi, Jeet Thayil, Hari Kunzru and Amitava Kumar flee Ja"
+    ],
+    "blurb": "170 international writers, including the Nobel laureates J. M. Coetzee, Nadine Gordimer, Toni Morrison, Orhan Pamuk, Wole Soyinka, Mario Vargas Llosa and Derek Walcott, take out a full page advert in Mexican newspaper El"
+  },
+  {
+    "id": "evt-2012-02-03-stocks-rise-sharply-in-the-united-states-fol",
+    "title": "Stocks rise sharply in the United States following positive jobs",
+    "date": "2012-02-03",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "New York Giants Beat Patriots in Super Bowl XLVI",
+      "Bad Luck Brian Yearbook Photo Goes Viral"
+    ],
+    "blurb": "Stocks rise sharply in the United States following positive jobs information with the Nasdaq Composite reaching its highest level since and the Dow Jones Industrial Average nearing levels last reached."
+  },
+  {
+    "id": "evt-2012-02-08-the-syrian-government-launches-an-offensive-",
+    "title": "The Syrian government launches an offensive in Homs",
+    "date": "2012-02-08",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Jeremy Lin Drops 38 Against Kobe and Lakers",
+      "Bad Luck Brian Yearbook Photo Goes Viral"
+    ],
+    "blurb": "The Syrian government launches an offensive in Homs, with tanks reported in neighbourhoods and dozens of people reported as dying over the past few hours."
+  },
+  {
+    "id": "evt-2012-02-13-the-european-union-and-united-states-approve",
+    "title": "The European Union and United States approve Google's $12.5 billion",
+    "date": "2012-02-13",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Jeremy Lin Drops 38 Against Kobe and Lakers",
+      "Bad Luck Brian Yearbook Photo Goes Viral"
+    ],
+    "blurb": "The European Union and United States approve Google's $12.5 billion acquisition of smartphone maker Motorola."
+  },
+  {
+    "id": "evt-2012-02-18-china-urges-all-sides-in-the-conflict-to-end",
+    "title": "China urges all sides in the conflict to end the violence",
+    "date": "2012-02-18",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Jeremy Lin Drops 38 Against Kobe and Lakers",
+      "Invisible Children Kony Video Shatters View Records"
+    ],
+    "blurb": "China urges all sides in the conflict to end the violence."
+  },
+  {
+    "id": "evt-2012-03-03-the-united-nations-demands-that-syria-allow-",
+    "title": "The United Nations demands that Syria allow in humanitarian aid after a",
+    "date": "2012-03-03",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Invisible Children Kony Video Shatters View Records",
+      "Mass Effect 3 Launches Amid Ending Backlash"
+    ],
+    "blurb": "The United Nations demands that Syria allow in humanitarian aid after a Red Cross relief mission was denied access to Homs yesterday."
+  },
+  {
+    "id": "evt-2012-03-08-inflation-levels-in-china-fall-substantially",
+    "title": "Inflation levels in China fall substantially",
+    "date": "2012-03-08",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Mass Effect 3 Launches Amid Ending Backlash",
+      "Invisible Children Kony Video Shatters View Records"
+    ],
+    "blurb": "Inflation levels in China fall substantially."
+  },
+  {
+    "id": "evt-2012-03-18-a-superleague-greece-match-between-athens-fo",
+    "title": "A Superleague Greece match between Athens football clubs Olympiacos and",
+    "date": "2012-03-18",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "The Hunger Games Opens in US Theaters",
+      "Apple Inc Chief Executive Tim Cook arrives in China for talks wi"
+    ],
+    "blurb": "A Superleague Greece match between Athens football clubs Olympiacos and Panathinaikos is abandoned after fans set fire to parts of the Athens Olympic Stadium."
+  },
+  {
+    "id": "evt-2012-03-27-apple-inc-chief-executive-tim-cook-arrives-i",
+    "title": "Apple Inc Chief Executive Tim Cook arrives in China for talks with",
+    "date": "2012-03-27",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "The Hunger Games Opens in US Theaters",
+      "Ridiculously Photogenic Guy Charms Reddit"
+    ],
+    "blurb": "Apple Inc Chief Executive Tim Cook arrives in China for talks with government officials to clear up problems in the firm's biggest growth market, including the contested iPad trademark and treatment of local labor."
+  },
+  {
+    "id": "evt-2012-04-08-the-internal-affairs-minister-of-israel-decl",
+    "title": "The Internal Affairs Minister of Israel declares German poet and former",
+    "date": "2012-04-08",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Ridiculously Photogenic Guy Charms Reddit",
+      "The Cabin in the Woods Subverts Horror"
+    ],
+    "blurb": "The Internal Affairs Minister of Israel declares German poet and former Waffen-SS soldier Günter Grass, recipient of the Nobel Prize in Literature, a persona non grata in a row over his poem \"What Must Be Said\"."
+  },
+  {
+    "id": "evt-2012-04-13-clashes-between-protesters-and-security-forc",
+    "title": "Clashes between protesters and security forces continue in Bahrain",
+    "date": "2012-04-13",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "The Cabin in the Woods Subverts Horror",
+      "Facebook Buys Instagram for $1 Billion"
+    ],
+    "blurb": "Clashes between protesters and security forces continue in Bahrain after Formula One chief Bernie Ecclestone announces that the Grand Prix will be held there next week."
+  },
+  {
+    "id": "evt-2012-04-18-thousands-of-pro-democracy-demonstrators-spr",
+    "title": "Thousands of pro-democracy demonstrators spring through Tubli calling",
+    "date": "2012-04-18",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "The Cabin in the Woods Subverts Horror",
+      "Facebook Buys Instagram for $1 Billion"
+    ],
+    "blurb": "Thousands of pro-democracy demonstrators spring through Tubli calling for the downfall of the regime and chanting against the Formula 1 Grand Prix, due to be held in Bahrain on Sunday."
+  },
+  {
+    "id": "evt-2012-04-23-a-festival-of-william-shakespeare-s-37-plays",
+    "title": "A festival of William Shakespeare's 37 plays performed polyglotically",
+    "date": "2012-04-23",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Thousands of pro-democracy demonstrators spring through Tubli ca",
+      "Facebook Buys Instagram for $1 Billion"
+    ],
+    "blurb": "A festival of William Shakespeare's 37 plays performed polyglotically, from Swahili to sign language, begins as part of the World Shakespeare Festival on the anniversary of the Bard of Avon's birth."
+  },
+  {
+    "id": "evt-2012-05-13-after-winning-the-spanish-grand-prix-with-dr",
+    "title": "After winning the Spanish Grand Prix with driver Pastor Maldonado",
+    "date": "2012-05-13",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Marvel's The Avengers Shatters Box Office",
+      "Overly Attached Girlfriend Stares Into Souls"
+    ],
+    "blurb": "After winning the Spanish Grand Prix with driver Pastor Maldonado, the British Formula One team Williams suffers a fire in its pit garage, leaving 31 people injured."
+  },
+  {
+    "id": "evt-2012-05-18-the-olympic-flame-arrives-in-the-united-king",
+    "title": "The Olympic Flame arrives in the United Kingdom on board a flight from",
+    "date": "2012-05-18",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Adam Lambert became the first openly gay artist to debuted at #1",
+      "Overly Attached Girlfriend Stares Into Souls"
+    ],
+    "blurb": "The Olympic Flame arrives in the United Kingdom on board a flight from Athens, Greece, ready for the torch relay ahead of the Olympic Games."
+  },
+  {
+    "id": "evt-2012-05-23-adam-lambert-became-the-first-openly-gay-art",
+    "title": "Adam Lambert became the first openly gay artist to debuted at #1 on the",
+    "date": "2012-05-23",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Chelsea Wins First Champions League in Munich",
+      "Overly Attached Girlfriend Stares Into Souls"
+    ],
+    "blurb": "Adam Lambert became the first openly gay artist to debuted at #1 on the Billboard 200 Album Charts, with his album Trespassing."
+  },
+  {
+    "id": "evt-2012-05-27-mark-webber-wins-the-monaco-grand-prix",
+    "title": "Mark Webber wins the Monaco Grand Prix",
+    "date": "2012-05-27",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Adam Lambert became the first openly gay artist to debuted at #1",
+      "Overly Attached Girlfriend Stares Into Souls"
+    ],
+    "blurb": "Mark Webber wins the Monaco Grand Prix, his second victory there in Formula 1 racing."
+  },
+  {
+    "id": "evt-2012-06-08-chuck-blazer-the-fifa-official-who-blew-the-",
+    "title": "Chuck Blazer, the FIFA official who blew the whistle on corruption",
+    "date": "2012-06-08",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Ridley Scott's Prometheus Opens in US",
+      "A United States judge dismisses an injunction from Apple Inc"
+    ],
+    "blurb": "Chuck Blazer, the FIFA official who blew the whistle on corruption within the governing body last year, faces accusations by Jack Warner of secretly funding the rent on a luxury New York apartment using funds from the fo"
+  },
+  {
+    "id": "evt-2012-06-23-a-united-states-judge-dismisses-an-injunctio",
+    "title": "A United States judge dismisses an injunction from Apple Inc",
+    "date": "2012-06-23",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Miami Heat Capture Title for LeBron's First Ring",
+      "The Glastonbury Festival and promoters Festival Republic \"go the"
+    ],
+    "blurb": "A United States judge dismisses an injunction from Apple Inc. against Motorola for patent infringement."
+  },
+  {
+    "id": "evt-2012-06-27-the-glastonbury-festival-and-promoters-festi",
+    "title": "The Glastonbury Festival and promoters Festival Republic \"go their",
+    "date": "2012-06-27",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Spain Crushes Italy 4-0 in Euro Final",
+      "A United States judge dismisses an injunction from Apple Inc"
+    ],
+    "blurb": "The Glastonbury Festival and promoters Festival Republic \"go their separate ways\" after working together."
+  },
+  {
+    "id": "evt-2012-07-03-american-gambler-antonio-esfandiari-wins-the",
+    "title": "American gambler Antonio Esfandiari wins the World Series of Poker $1",
+    "date": "2012-07-03",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "CERN Announces Discovery of Higgs Boson",
+      "The Glastonbury Festival and promoters Festival Republic \"go the"
+    ],
+    "blurb": "American gambler Antonio Esfandiari wins the World Series of Poker $1,000,000 Buy-In \"The Big One for One Drop\" with the highest prize money in poker of $18.3 million."
+  },
+  {
+    "id": "evt-2012-07-08-in-tennis-roger-federer-of-switzerland-defea",
+    "title": "In tennis, Roger Federer of Switzerland defeats Andy Murray of the",
+    "date": "2012-07-08",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Frank Ocean Drops Debut 'Channel Orange'",
+      "CERN Announces Discovery of Higgs Boson"
+    ],
+    "blurb": "In tennis, Roger Federer of Switzerland defeats Andy Murray of the United Kingdom three sets to one at the men's singles final of the Wimbledon Championships in England."
+  },
+  {
+    "id": "evt-2012-07-23-the-olympic-torch-features-in-a-special-live",
+    "title": "The Olympic torch features in a special live section of the British",
+    "date": "2012-07-23",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "The Dark Knight Rises Closes Nolan Trilogy",
+      "United Nations Secretary-General Ban Ki-moon urges countries to"
+    ],
+    "blurb": "The Olympic torch features in a special live section of the British soap EastEnders when actor Perry Fenwick, in character as Billy Mitchell, carries it through the fictional London borough of Walford as part of the Olym"
+  },
+  {
+    "id": "evt-2012-07-27-united-nations-secretary-general-ban-ki-moon",
+    "title": "United Nations Secretary-General Ban Ki-moon urges countries to bridge",
+    "date": "2012-07-27",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "London Summer Olympics Opening Ceremony Stuns",
+      "The Dark Knight Rises Closes Nolan Trilogy"
+    ],
+    "blurb": "United Nations Secretary-General Ban Ki-moon urges countries to bridge differences ahead of a deadline for a draft of a new global agreement to control international arms sales. Despite this, no agreement is reached.,"
+  },
+  {
+    "id": "evt-2012-08-08-hurricane-ernesto-hits-the-yucat-n-peninsula",
+    "title": "Hurricane Ernesto hits the Yucatán Peninsula in Mexico",
+    "date": "2012-08-08",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Nadzeya Ostapchuk of Belarus is stripped of her shot put gold me",
+      "The Dark Knight Rises Closes Nolan Trilogy"
+    ],
+    "blurb": "Hurricane Ernesto hits the Yucatán Peninsula in Mexico."
+  },
+  {
+    "id": "evt-2012-08-13-nadzeya-ostapchuk-of-belarus-is-stripped-of-",
+    "title": "Nadzeya Ostapchuk of Belarus is stripped of her shot put gold medal",
+    "date": "2012-08-13",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Hurricane Ernesto hits the Yucatán Peninsula in Mexico",
+      "President Obama Crashes Reddit With Surprise AMA"
+    ],
+    "blurb": "Nadzeya Ostapchuk of Belarus is stripped of her shot put gold medal after failing a doping test."
+  },
+  {
+    "id": "evt-2012-08-23-tropical-storm-isaac-the-u-s",
+    "title": "Tropical Storm Isaac: The U.S",
+    "date": "2012-08-23",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "President Obama Crashes Reddit With Surprise AMA",
+      "Nadzeya Ostapchuk of Belarus is stripped of her shot put gold me"
+    ],
+    "blurb": "Tropical Storm Isaac: The U.S. National Hurricane Center lowers its previous hurricane warning threat level for Hispaniola island in the Caribbean Sea to a storm warning and hurricane watch in its 23.00 PM bulletin."
+  },
+  {
+    "id": "evt-2012-08-27-the-mars-rover-curiosity-broadcasts-the-firs",
+    "title": "The Mars Rover Curiosity broadcasts the first audio recording of a",
+    "date": "2012-08-27",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "President Obama Crashes Reddit With Surprise AMA",
+      "Nadzeya Ostapchuk of Belarus is stripped of her shot put gold me"
+    ],
+    "blurb": "The Mars Rover Curiosity broadcasts the first audio recording of a human voice from the surface of another planet. The message from NASA administrator Charles Bolden is beamed to Earth along with new images of the Martia"
+  },
+  {
+    "id": "evt-2012-09-23-iran-plans-to-block-use-of-the-google-search",
+    "title": "Iran plans to block use of the Google search engine",
+    "date": "2012-09-23",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Grumpy Cat's Permanent Frown Enchants Reddit",
+      "Despite universal condemnation from the print media"
+    ],
+    "blurb": "Iran plans to block use of the Google search engine, as it prepares to switch its citizens to a domestic internet network."
+  },
+  {
+    "id": "evt-2012-09-27-japanese-prime-minister-yoshihiko-noda-meets",
+    "title": "Japanese Prime Minister Yoshihiko Noda meets with UN Secretary-General",
+    "date": "2012-09-27",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Grumpy Cat's Permanent Frown Enchants Reddit",
+      "Despite universal condemnation from the print media"
+    ],
+    "blurb": "Japanese Prime Minister Yoshihiko Noda meets with UN Secretary-General Ban Ki-moon, explaining to him that the islands are \"Japan's inherent territory\" and that \"there is no territorial dispute as such\"."
+  },
+  {
+    "id": "evt-2012-10-03-a-few-days-later-than-initially-planned",
+    "title": "A few days later than initially planned",
+    "date": "2012-10-03",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Despite universal condemnation from the print media",
+      "Grumpy Cat's Permanent Frown Enchants Reddit"
+    ],
+    "blurb": "A few days later than initially planned, ATV-3 burns up; remaining parts plunge in the Pacific Ocean. The next mission docking with ISS, the first commercial resupply mission, with SpaceX Dragon is planned to launch on 8"
+  },
+  {
+    "id": "evt-2012-10-08-british-scientist-john-b",
+    "title": "British scientist John B",
+    "date": "2012-10-08",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Despite universal condemnation from the print media",
+      "Felix Baumgartner Jumps From Edge of Space"
+    ],
+    "blurb": "British scientist John B. Gurdon and Japanese scientist Shinya Yamanaka win the Nobel Prize for Medicine for the discovery that end stage cells can be reprogrammed to become pluripotent."
+  },
+  {
+    "id": "evt-2012-10-13-despite-universal-condemnation-from-the-prin",
+    "title": "Despite universal condemnation from the print media",
+    "date": "2012-10-13",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Felix Baumgartner Jumps From Edge of Space",
+      "British scientist John B"
+    ],
+    "blurb": "Despite universal condemnation from the print media, television analysts and fans, Ireland soccer manager Giovanni Trapattoni refuses to resign following last night's humiliation at the hands of Germany in FIFA World Cup"
+  },
+  {
+    "id": "evt-2012-10-18-trading-of-google-stock-on-nasdaq-is-tempora",
+    "title": "Trading of Google stock on NASDAQ is temporarily suspended after it",
+    "date": "2012-10-18",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Felix Baumgartner Jumps From Edge of Space",
+      "Kendrick Lamar Drops 'good kid, m.A.A.d city'"
+    ],
+    "blurb": "Trading of Google stock on NASDAQ is temporarily suspended after it drops 9% following an inadvertent early release of its quarterly report showing a 20% decline in profits."
+  },
+  {
+    "id": "evt-2012-11-13-a-total-solar-eclipse-occurred-in-parts-of-a",
+    "title": "A total solar eclipse occurred in parts of Australia and the South Pacific",
+    "date": "2012-11-13",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "British racing driver Lewis Hamilton wins Formula One's United S",
+      "Skyfall Celebrates 50 Years of James Bond"
+    ],
+    "blurb": "A total solar eclipse occurred in parts of Australia and the South Pacific. The most populous city to experience totality was Cairns."
+  },
+  {
+    "id": "evt-2012-11-18-british-racing-driver-lewis-hamilton-wins-fo",
+    "title": "British racing driver Lewis Hamilton wins Formula One's United States",
+    "date": "2012-11-18",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "A total solar eclipse occurred in parts of Australia and the Sou",
+      "Skyfall Celebrates 50 Years of James Bond"
+    ],
+    "blurb": "British racing driver Lewis Hamilton wins Formula One's United States Grand Prix ahead of Sebastian Vettel and Fernando Alonso."
+  },
+  {
+    "id": "evt-2012-11-23-mano-menezes-has-left-his-post-as-brazil-nat",
+    "title": "Mano Menezes has left his post as Brazil national football team coach",
+    "date": "2012-11-23",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "A total solar eclipse occurred in parts of Australia and the Sou",
+      "Skyfall Celebrates 50 Years of James Bond"
+    ],
+    "blurb": "Mano Menezes has left his post as Brazil national football team coach two days after winning the Superclásico de las Américas against Argentina on penalties, and just 19 months before the FIFA World Cup in Brazil."
+  },
+  {
+    "id": "evt-2012-12-03-nasa-announces-that-the-voyager-1-spacecraft",
+    "title": "NASA announces that the Voyager 1 spacecraft",
+    "date": "2012-12-03",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "The European Olympic Committees during the General Assembly in R",
+      "Django Unchained Opens on Christmas Day"
+    ],
+    "blurb": "NASA announces that the Voyager 1 spacecraft, launched, has nearly reached the edge of the Solar System and is imminently to past through the heliosphere into interstellar space."
+  },
+  {
+    "id": "evt-2012-12-08-the-european-olympic-committees-during-the-g",
+    "title": "The European Olympic Committees during the General Assembly in Rome",
+    "date": "2012-12-08",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "NASA announces that the Voyager 1 spacecraft",
+      "Django Unchained Opens on Christmas Day"
+    ],
+    "blurb": "The European Olympic Committees during the General Assembly in Rome choose Baku, Azerbaijan, as the host city for the inaugural edition of the European Games."
+  },
+  {
+    "id": "evt-2012-12-13-english-football-club-chelsea-to-face-brazil",
+    "title": "English football club Chelsea to face Brazil's Corinthians in the FIFA",
+    "date": "2012-12-13",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "NASA announces that the Voyager 1 spacecraft",
+      "Django Unchained Opens on Christmas Day"
+    ],
+    "blurb": "English football club Chelsea to face Brazil's Corinthians in the FIFA Club World Cup final, after 3–1 win over Mexican club Monterrey in the semifinal."
+  },
+  {
+    "id": "evt-2012-12-23-fifa-world-cup-host-brazil-will-play-italy-i",
+    "title": "FIFA World Cup host Brazil will play Italy in a friendly game in Geneva",
+    "date": "2012-12-23",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Django Unchained Opens on Christmas Day",
+      "NASA announces that the Voyager 1 spacecraft"
+    ],
+    "blurb": "FIFA World Cup host Brazil will play Italy in a friendly game in Geneva, Switzerland, on 21 spring ahead of their FIFA Confederations Cup match on 22 in Salvador, Bahia."
+  }
+]

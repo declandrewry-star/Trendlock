@@ -1,0 +1,530 @@
+[
+  {
+    "id": "evt-2011-01-08-it-is-revealed-that-the-united-states-has-su",
+    "title": "It is revealed that the United States has subpoenaed Twitter for",
+    "date": "2011-01-08",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "The Crazy Nastyass Honey Badger Goes Viral",
+      "Adele Releases Landmark Album '21'"
+    ],
+    "blurb": "It is revealed that the United States has subpoenaed Twitter for personal information regarding people connected to Wikileaks, including founder Julian Assange, suspected source of leaks Bradley Manning, and supporter Bi"
+  },
+  {
+    "id": "evt-2011-01-18-apple-records-record-profits-of-6-billion-as",
+    "title": "Apple records record profits of $6 billion as consumers consumed more",
+    "date": "2011-01-18",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "The Crazy Nastyass Honey Badger Goes Viral",
+      "Adele Releases Landmark Album '21'"
+    ],
+    "blurb": "Apple records record profits of $6 billion as consumers consumed more of its products than was thought."
+  },
+  {
+    "id": "evt-2011-01-23-a-spy-computer-is-found-in-an-office-next-to",
+    "title": "A \"spy\" computer is found in an office next to Icelandic MP Birgitta",
+    "date": "2011-01-23",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Adele Releases Landmark Album '21'",
+      "The Crazy Nastyass Honey Badger Goes Viral"
+    ],
+    "blurb": "A \"spy\" computer is found in an office next to Icelandic MP Birgitta Jonsdottir who has been the target in the United States Department of Justice/Twitter case concerning the WikiLeaks website."
+  },
+  {
+    "id": "evt-2011-01-27-giant-media-conglomerate-news-corp",
+    "title": "Giant media conglomerate News Corp",
+    "date": "2011-01-27",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Adele Releases Landmark Album '21'",
+      "Scumbag Steve Meme Takes Over Feeds"
+    ],
+    "blurb": "Giant media conglomerate News Corp. says it will launch a digital newspaper as content of Apple's iPad, on 2. This is a later launch date than many had expected."
+  },
+  {
+    "id": "evt-2011-02-08-the-protests-continue-in-egypt-for-a-fifteen",
+    "title": "The protests continue in Egypt for a fifteenth day",
+    "date": "2011-02-08",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Green Bay Packers Win Super Bowl XLV",
+      "Arcade Fire wins the Grammy Award for Album of the Year for The"
+    ],
+    "blurb": "The protests continue in Egypt for a fifteenth day, hours after a detained Google executive is released with the crowds the biggest yet.,"
+  },
+  {
+    "id": "evt-2011-02-13-arcade-fire-wins-the-grammy-award-for-album-",
+    "title": "Arcade Fire wins the Grammy Award for Album of the Year for The Suburbs",
+    "date": "2011-02-13",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "The protests continue in Egypt for a fifteenth day",
+      "Green Bay Packers Win Super Bowl XLV"
+    ],
+    "blurb": "Arcade Fire wins the Grammy Award for Album of the Year for The Suburbs"
+  },
+  {
+    "id": "evt-2011-02-18-nasa-clears-the-space-shuttle-discovery-for-",
+    "title": "NASA clears the Space Shuttle Discovery for its final flight on Thursday",
+    "date": "2011-02-18",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Arcade Fire wins the Grammy Award for Album of the Year for The",
+      "Nintendo 3DS Launches in Japan"
+    ],
+    "blurb": "NASA clears the Space Shuttle Discovery for its final flight on Thursday."
+  },
+  {
+    "id": "evt-2011-02-27-the-secretary-general-of-the-united-nations-",
+    "title": "The Secretary-General of the United Nations Ban Ki-moon claims that",
+    "date": "2011-02-27",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Nintendo 3DS Launches in Japan",
+      "Charlie Sheen Joins Twitter With '#Winning'"
+    ],
+    "blurb": "The Secretary-General of the United Nations Ban Ki-moon claims that Belarus has broken an international arms embargo on the Ivory Coast by delivering three attack helicopters to military forces supporting the President o"
+  },
+  {
+    "id": "evt-2011-03-03-the-united-states-air-force-starts-preparati",
+    "title": "The United States Air Force starts preparation of evacuation flights to",
+    "date": "2011-03-03",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Charlie Sheen Joins Twitter With '#Winning'",
+      "Nintendo 3DS Launches in Japan"
+    ],
+    "blurb": "The United States Air Force starts preparation of evacuation flights to get Egyptian refugees out of Libya following an order from US President Barack Obama."
+  },
+  {
+    "id": "evt-2011-03-08-pro-gaddafi-forces-launch-an-offensive-on-th",
+    "title": "Pro-Gaddafi forces launch an offensive on the rebel held town of Zawiya",
+    "date": "2011-03-08",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Rebecca Black's 'Friday' Sparks Internet Frenzy",
+      "Nintendo 3DS Launches in Japan"
+    ],
+    "blurb": "Pro-Gaddafi forces launch an offensive on the rebel held town of Zawiya."
+  },
+  {
+    "id": "evt-2011-03-13-un-secretary-general-ban-ki-moon-condemns-th",
+    "title": "UN Secretary-General Ban Ki-moon condemns the Palestinian Itamar attack",
+    "date": "2011-03-13",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Rebecca Black's 'Friday' Sparks Internet Frenzy",
+      "Nintendo 3DS Launches in Japan"
+    ],
+    "blurb": "UN Secretary-General Ban Ki-moon condemns the Palestinian Itamar attack that stabbed and murdered an Israeli family of five."
+  },
+  {
+    "id": "evt-2011-03-18-the-sankei-shimbun-newspaper-reports-that-th",
+    "title": "The Sankei Shimbun newspaper reports that the Government of Japan plans",
+    "date": "2011-03-18",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Rebecca Black's 'Friday' Sparks Internet Frenzy",
+      "Game of Thrones Premieres on HBO"
+    ],
+    "blurb": "The Sankei Shimbun newspaper reports that the Government of Japan plans to issue more than 10 trillion yen in emergency government bonds to help pay for the recovery effort from the Sendai earthquake and tsunami."
+  },
+  {
+    "id": "evt-2011-04-03-taylor-swift-wins-the-entertainer-of-the-yea",
+    "title": "Taylor Swift wins the Entertainer of the Year award at the Academy of",
+    "date": "2011-04-03",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Nyan Cat Loops Into Internet Immortality",
+      "Game of Thrones Premieres on HBO"
+    ],
+    "blurb": "Taylor Swift wins the Entertainer of the Year award at the Academy of Country Music Awards with Miranda Lambert winning four awards including Female Vocalist of the year."
+  },
+  {
+    "id": "evt-2011-04-08-the-united-states-department-of-justice-defe",
+    "title": "The United States Department of Justice defends its probing of",
+    "date": "2011-04-08",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Nyan Cat Loops Into Internet Immortality",
+      "Game of Thrones Premieres on HBO"
+    ],
+    "blurb": "The United States Department of Justice defends its probing of WikiLeaks-related Twitter accounts and dismisses as \"absurd\" any privacy and freedom of speech concerns."
+  },
+  {
+    "id": "evt-2011-04-13-japan-s-sendai-airport-partially-reopens-for",
+    "title": "Japan's Sendai Airport partially reopens for the first time since the",
+    "date": "2011-04-13",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Game of Thrones Premieres on HBO",
+      "Portal 2 Launches on PC and Consoles"
+    ],
+    "blurb": "Japan's Sendai Airport partially reopens for the first time since the Tōhoku earthquake and tsunami."
+  },
+  {
+    "id": "evt-2011-04-18-gaddafi-s-forces-kill-over-100-civilians-in-",
+    "title": "Gaddafi's forces kill over 100 civilians in grad rocket attacks in the",
+    "date": "2011-04-18",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Portal 2 Launches on PC and Consoles",
+      "Game of Thrones Premieres on HBO"
+    ],
+    "blurb": "Gaddafi's forces kill over 100 civilians in grad rocket attacks in the Nafusa Mountains of Libya."
+  },
+  {
+    "id": "evt-2011-05-03-american-basketball-player-derrick-rose-of-t",
+    "title": "American basketball player Derrick Rose of the Chicago Bulls wins the",
+    "date": "2011-05-03",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Osama bin Laden Killed in US Raid",
+      "Thor Hits Theaters Worldwide"
+    ],
+    "blurb": "American basketball player Derrick Rose of the Chicago Bulls wins the NBA Most Valuable Player Award Award for the -11 NBA season, the youngest player to do so."
+  },
+  {
+    "id": "evt-2011-05-08-there-is-a-near-riot-in-the-beijing-apple-st",
+    "title": "There is a near riot in the Beijing Apple Store as the Apple iPad 2",
+    "date": "2011-05-08",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Thor Hits Theaters Worldwide",
+      "American basketball player Derrick Rose of the Chicago Bulls win"
+    ],
+    "blurb": "There is a near riot in the Beijing Apple Store as the Apple iPad 2 goes on sale in the People's Republic of China."
+  },
+  {
+    "id": "evt-2011-05-13-fifa-president-sepp-blatter-fears-being-plun",
+    "title": "FIFA President Sepp Blatter fears being plunged into \"a black hole\" if",
+    "date": "2011-05-13",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Bridesmaids Opens in US Theaters",
+      "Planking Photo Craze Sweeps the Web"
+    ],
+    "blurb": "FIFA President Sepp Blatter fears being plunged into \"a black hole\" if AFC President Mohammed bin Hammam defeats him in next month's leadership election."
+  },
+  {
+    "id": "evt-2011-05-23-steve-ballmer-the-chief-executive-officer-of",
+    "title": "Steve Ballmer, the Chief Executive Officer of Microsoft, promises that",
+    "date": "2011-05-23",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "FC Barcelona Wins Champions League at Wembley",
+      "Planking Photo Craze Sweeps the Web"
+    ],
+    "blurb": "Steve Ballmer, the Chief Executive Officer of Microsoft, promises that Windows 8 will be on the market."
+  },
+  {
+    "id": "evt-2011-06-03-barack-obama-the-president-of-the-united-sta",
+    "title": "Barack Obama, the President of the United States, announces the sale of",
+    "date": "2011-06-03",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Twitch Launches as Dedicated Gaming Stream",
+      "FC Barcelona Wins Champions League at Wembley"
+    ],
+    "blurb": "Barack Obama, the President of the United States, announces the sale of the US government's stake in Chrysler to Italian automaker Fiat at a visit to a plant at Toledo, Ohio."
+  },
+  {
+    "id": "evt-2011-06-08-hurricane-adrian-becomes-the-first-hurricane",
+    "title": "Hurricane Adrian becomes the first hurricane of the Pacific hurricane",
+    "date": "2011-06-08",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Twitch Launches as Dedicated Gaming Stream",
+      "Dallas Mavericks Win First NBA Championship"
+    ],
+    "blurb": "Hurricane Adrian becomes the first hurricane of the Pacific hurricane season."
+  },
+  {
+    "id": "evt-2011-06-13-russia-and-china-boycott-a-meeting-of-the-un",
+    "title": "Russia and China boycott a meeting of the United Nations Security",
+    "date": "2011-06-13",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Dallas Mavericks Win First NBA Championship",
+      "Twitch Launches as Dedicated Gaming Stream"
+    ],
+    "blurb": "Russia and China boycott a meeting of the United Nations Security Council where a resolution condemning the Syrian government is being debated."
+  },
+  {
+    "id": "evt-2011-06-23-computer-firm-apple-removes-an-application-f",
+    "title": "Computer firm Apple removes an application from its App Store that",
+    "date": "2011-06-23",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Bruins Win Cup Game 7 Amid Vancouver Riots",
+      "Gotye Releases 'Somebody That I Used to Know'"
+    ],
+    "blurb": "Computer firm Apple removes an application from its App Store that called for a \"Third Intifada\" against Israel."
+  },
+  {
+    "id": "evt-2011-07-03-an-executive-and-her-director-boyfriend-work",
+    "title": "An executive and her director boyfriend working with the Olympic Park",
+    "date": "2011-07-03",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Gotye Releases 'Somebody That I Used to Know'",
+      "Snapchat Quietly Debuts Under Name Picaboo"
+    ],
+    "blurb": "An executive and her director boyfriend working with the Olympic Park Legacy Company are reportedly suspended following claims that they were paid by West Ham United F.C. to secure the use of the Summer Olympics stadium "
+  },
+  {
+    "id": "evt-2011-07-08-more-tickets-go-on-sale-for-the-summer-olymp",
+    "title": "More tickets go on sale for the Summer Olympics in the United Kingdom",
+    "date": "2011-07-08",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Snapchat Quietly Debuts Under Name Picaboo",
+      "Gotye Releases 'Somebody That I Used to Know'"
+    ],
+    "blurb": "More tickets go on sale for the Summer Olympics in the United Kingdom in the \"second chance\" phase."
+  },
+  {
+    "id": "evt-2011-07-13-north-korea-announces-that-it-would-like-to-",
+    "title": "North Korea announces that it would like to co-host the Winter Olympics",
+    "date": "2011-07-13",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Final Harry Potter Film Shatters Box Office",
+      "Japan Wins Women's World Cup on Penalties"
+    ],
+    "blurb": "North Korea announces that it would like to co-host the Winter Olympics which is scheduled to be held in the South Korean alpine town of PyeongChang."
+  },
+  {
+    "id": "evt-2011-07-23-the-world-footballing-body-fifa-bans-former-",
+    "title": "The world footballing body FIFA bans former presidential candidate",
+    "date": "2011-07-23",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Captain America: The First Avenger Releases",
+      "Space Shuttle Atlantis Completes Final Mission"
+    ],
+    "blurb": "The world footballing body FIFA bans former presidential candidate Mohamed Bin Hammam for life over claims he tried to buy presidential votes."
+  },
+  {
+    "id": "evt-2011-08-03-computer-security-firm-mcafee-uncovers-one-o",
+    "title": "Computer security firm McAfee uncovers one of the largest series of",
+    "date": "2011-08-03",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Riots Erupt Across London and English Cities",
+      "Captain America: The First Avenger Releases"
+    ],
+    "blurb": "Computer security firm McAfee uncovers one of the largest series of cyber attacks against the International Olympic Committee, Indian government, the United Nations, the steel industry and defence and security firms."
+  },
+  {
+    "id": "evt-2011-08-08-ban-ki-moon-the-secretary-general-of-the-uni",
+    "title": "Ban Ki-moon, the Secretary-General of the United Nations, again warns",
+    "date": "2011-08-08",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Five people die on the first day of the Belgian Pukkelpop festiv",
+      "The world footballing body FIFA bans former presidential candida"
+    ],
+    "blurb": "Ban Ki-moon, the Secretary-General of the United Nations, again warns the President of Syria Bashar al-Assad to stop violence against civilians."
+  },
+  {
+    "id": "evt-2011-08-18-five-people-die-on-the-first-day-of-the-belg",
+    "title": "Five people die on the first day of the Belgian Pukkelpop festival when",
+    "date": "2011-08-18",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Ban Ki-moon, the Secretary-General of the United Nations, again",
+      "Computer security firm McAfee uncovers one of the largest series"
+    ],
+    "blurb": "Five people die on the first day of the Belgian Pukkelpop festival when a hurricane hits the festival field. The rest of the festival is cancelled."
+  },
+  {
+    "id": "evt-2011-08-27-at-least-65-million-people-on-the-east-coast",
+    "title": "At least 65 million people on the East Coast of the United States will",
+    "date": "2011-08-27",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "In American football, the NFL season begins, with the Green Bay",
+      "One Direction Drops 'What Makes You Beautiful'"
+    ],
+    "blurb": "At least 65 million people on the East Coast of the United States will be in the direct path of Hurricane Irene over the next few days."
+  },
+  {
+    "id": "evt-2011-09-08-in-american-football-the-nfl-season-begins-w",
+    "title": "In American football, the NFL season begins, with the Green Bay Packers",
+    "date": "2011-09-08",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "One Direction Drops 'What Makes You Beautiful'",
+      "Taliban insurgents attack the United States embassy"
+    ],
+    "blurb": "In American football, the NFL season begins, with the Green Bay Packers playing the New Orleans Saints at Lambeau Field in Green Bay, Wisconsin with the Packers winning a shootout 42–34."
+  },
+  {
+    "id": "evt-2011-09-13-taliban-insurgents-attack-the-united-states-",
+    "title": "Taliban insurgents attack the United States embassy",
+    "date": "2011-09-13",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "One Direction Drops 'What Makes You Beautiful'",
+      "In American football, the NFL season begins, with the Green Bay"
+    ],
+    "blurb": "Taliban insurgents attack the United States embassy, NATO headquarters and police buildings in the Afghan capital Kabul."
+  },
+  {
+    "id": "evt-2011-09-18-the-63rd-primetime-emmy-awards-for-televisio",
+    "title": "The 63rd Primetime Emmy Awards for television programs broadcast in the",
+    "date": "2011-09-18",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Occupy Wall Street Camp Begins in Manhattan",
+      "Dark Souls Punishes Players on Release"
+    ],
+    "blurb": "The 63rd Primetime Emmy Awards for television programs broadcast in the United States are held in Los Angeles with Mad Men winning the outstanding drama series and Modern Family winning the Outstanding Comedy."
+  },
+  {
+    "id": "evt-2011-09-23-nasa-s-era-upper-atmosphere-research-satelli",
+    "title": "NASA's -era Upper Atmosphere Research Satellite is expected to fall",
+    "date": "2011-09-23",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Dark Souls Punishes Players on Release",
+      "The 63rd Primetime Emmy Awards for television programs broadcast"
+    ],
+    "blurb": "NASA's -era Upper Atmosphere Research Satellite is expected to fall from orbit sometime this evening Greenwich Mean Time."
+  },
+  {
+    "id": "evt-2011-10-03-bruce-beutler-of-the-us-jules-a",
+    "title": "Bruce Beutler of the US, Jules A",
+    "date": "2011-10-03",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Dark Souls Punishes Players on Release",
+      "Take This Lollipop Spooks Facebook Users"
+    ],
+    "blurb": "Bruce Beutler of the US, Jules A. Hoffmann of France and Ralph Steinman of Canada (posthumously) share the Nobel Prize in Physiology or Medicine for research into the immune system."
+  },
+  {
+    "id": "evt-2011-10-08-rocket-fire-and-gunshots-are-reported-in-the",
+    "title": "Rocket fire and gunshots are reported in the Afghan city of Kandahar",
+    "date": "2011-10-08",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Take This Lollipop Spooks Facebook Users",
+      "Dark Souls Punishes Players on Release"
+    ],
+    "blurb": "Rocket fire and gunshots are reported in the Afghan city of Kandahar."
+  },
+  {
+    "id": "evt-2011-10-13-the-first-results-of-the-liberian-general-el",
+    "title": "The first results of the Liberian general election are due to be",
+    "date": "2011-10-13",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Take This Lollipop Spooks Facebook Users",
+      "Cardinals Rally to Win World Series Game 7"
+    ],
+    "blurb": "The first results of the Liberian general election are due to be announced, with a runoff election likely in the presidential race between incumbent President and Nobel Peace Prize laureate Ellen Johnson Sirleaf and ex-d"
+  },
+  {
+    "id": "evt-2011-10-18-taiwanese-smartphone-manufacturer-htc-loses-",
+    "title": "Taiwanese smartphone manufacturer HTC loses a patent infringement case",
+    "date": "2011-10-18",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Take This Lollipop Spooks Facebook Users",
+      "Cardinals Rally to Win World Series Game 7"
+    ],
+    "blurb": "Taiwanese smartphone manufacturer HTC loses a patent infringement case in the United States, with the United States International Trade Commission ruling that Apple Inc.'s iPhone technology does not violate HTC's patents"
+  },
+  {
+    "id": "evt-2011-11-08-nasa-observes-the-asteroid-yu55-as-it-makes-",
+    "title": "NASA observes the asteroid YU55 as it makes a close Earth flyby",
+    "date": "2011-11-08",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Skyrim Launches Worldwide on 11/11/11",
+      "Kim Kardashian Divorces Kris Humphries After 72 Days"
+    ],
+    "blurb": "NASA observes the asteroid YU55 as it makes a close Earth flyby, passing within 0.85 lunar distances (about 201,700 miles) of the Earth. YU55 is approximately across, and is the largest asteroid to make a close pass."
+  },
+  {
+    "id": "evt-2011-11-13-law-enforcement-in-brazil-occupy-rocinha",
+    "title": "Law enforcement in Brazil occupy Rocinha",
+    "date": "2011-11-13",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "UC Davis Pepper Spray Cop Sparks Outrage",
+      "NASA observes the asteroid YU55 as it makes a close Earth flyby"
+    ],
+    "blurb": "Law enforcement in Brazil occupy Rocinha, Rio de Janeiro's biggest favela or slum, in a bid to clean the city ahead of the FIFA World Cup and Summer Olympics."
+  },
+  {
+    "id": "evt-2011-11-23-the-european-space-agency-claims-to-have-mad",
+    "title": "The European Space Agency claims to have made contact with Russia's",
+    "date": "2011-11-23",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "UC Davis Pepper Spray Cop Sparks Outrage",
+      "Law enforcement in Brazil occupy Rocinha"
+    ],
+    "blurb": "The European Space Agency claims to have made contact with Russia's stranded Fobos-Grunt probe, two days after the closure of the spacecraft's window for launch to Mars."
+  },
+  {
+    "id": "evt-2011-12-18-spain-s-fc-barcelona-win-the-final-of-the-fi",
+    "title": "Spain's FC Barcelona win the final of the FIFA Club World Cup",
+    "date": "2011-12-18",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "The European Space Agency claims to have made contact with Russi",
+      "UC Davis Pepper Spray Cop Sparks Outrage"
+    ],
+    "blurb": "Spain's FC Barcelona win the final of the FIFA Club World Cup, beating Brazil's Santos 4-0 in Yokohama, Japan. Barcelona win the Cup for the second time in three years."
+  }
+]

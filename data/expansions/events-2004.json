@@ -1,0 +1,530 @@
+[
+  {
+    "id": "evt-2004-01-03-exploration-of-mars-the-first-of-the-mars-ex",
+    "title": "Exploration of Mars: The first of the Mars Exploration Rovers",
+    "date": "2004-01-03",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Howard Dean's \"BYAAAH!\" Scream Becomes First Pol Meme",
+      "The United States withdraws a group of 400 weapons inspectors fr"
+    ],
+    "blurb": "Exploration of Mars: The first of the Mars Exploration Rovers, Spirit, has successfully landed on the Martian surface with a \"very strong signal\" being received from the lander. It was a tense few minutes as no signal wa"
+  },
+  {
+    "id": "evt-2004-01-08-the-united-states-withdraws-a-group-of-400-w",
+    "title": "The United States withdraws a group of 400 weapons inspectors from Iraq",
+    "date": "2004-01-08",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Howard Dean's \"BYAAAH!\" Scream Becomes First Pol Meme",
+      "Chappelle's Show Airs Iconic Rick James Sketch"
+    ],
+    "blurb": "The United States withdraws a group of 400 weapons inspectors from Iraq after finding nothing of substance. 1400 inspectors remain."
+  },
+  {
+    "id": "evt-2004-01-23-nasa-s-spirit-rover-communicated-with-earth-",
+    "title": "NASA's Spirit rover communicated with Earth in a signal detected by",
+    "date": "2004-01-23",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Howard Dean's \"BYAAAH!\" Scream Becomes First Pol Meme",
+      "Chappelle's Show Airs Iconic Rick James Sketch"
+    ],
+    "blurb": "NASA's Spirit rover communicated with Earth in a signal detected by NASA's Deep Space Network antenna complex near Madrid, Spain, at 12:34 Universal Time ( PST) this morning. The transmissions came during a communication"
+  },
+  {
+    "id": "evt-2004-01-27-academy-awards-nominations-announced",
+    "title": "Academy Awards: nominations announced",
+    "date": "2004-01-27",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Super Bowl XXXVIII Halftime \"Wardrobe Malfunction\"",
+      "Chappelle's Show Airs Iconic Rick James Sketch"
+    ],
+    "blurb": "Academy Awards: nominations announced, leading films are The Lord of the Rings: The Return of the King (11), Master and Commander (10), Seabiscuit (7), Mystic River (6), and Cold Mountain (6). Keisha Castle-Hughes, at, b"
+  },
+  {
+    "id": "evt-2004-02-03-the-e-mail-worm-w32-mydoom-b-performs-a-dist",
+    "title": "The e-mail worm W32/Mydoom.B performs a Distributed Denial of Service",
+    "date": "2004-02-03",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Super Bowl XXXVIII Halftime \"Wardrobe Malfunction\"",
+      "Chappelle's Show Airs Iconic Rick James Sketch"
+    ],
+    "blurb": "The e-mail worm W32/Mydoom.B performs a Distributed Denial of Service (DDoS) attack against www.microsoft.com at 13:09:18 (UTC)."
+  },
+  {
+    "id": "evt-2004-02-08-the-investigation-into-nuclear-proliferation",
+    "title": "The investigation into nuclear proliferation by the Pakistani scientist",
+    "date": "2004-02-08",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Chappelle's Show Airs Iconic Rick James Sketch",
+      "Super Bowl XXXVIII Halftime \"Wardrobe Malfunction\""
+    ],
+    "blurb": "The investigation into nuclear proliferation by the Pakistani scientist Abdul Qadeer Khan expands to include seven nations. Among the countries known to be involved are Malaysia, South Africa, Japan, the United Arab Emir"
+  },
+  {
+    "id": "evt-2004-02-13-mars-exploration-rover-mission-mars-surface-",
+    "title": "Mars Exploration Rover Mission: Mars surface temperatures appear to",
+    "date": "2004-02-13",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Chappelle's Show Airs Iconic Rick James Sketch",
+      "Super Bowl XXXVIII Halftime \"Wardrobe Malfunction\""
+    ],
+    "blurb": "Mars Exploration Rover Mission: Mars surface temperatures appear to vary more frequently and dramatically than on Earth, preliminary data from NASA's Opportunity rover shows."
+  },
+  {
+    "id": "evt-2004-02-18-an-suggests-that-apple-computer-has-paid-off",
+    "title": "An suggests that Apple Computer has paid off its remaining dollars",
+    "date": "2004-02-18",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Chappelle's Show Airs Iconic Rick James Sketch",
+      "Super Bowl XXXVIII Halftime \"Wardrobe Malfunction\""
+    ],
+    "blurb": "An suggests that Apple Computer has paid off its remaining dollars debts and is now debt-free with dollars in cash."
+  },
+  {
+    "id": "evt-2004-03-03-at-the-walt-disney-company-s-annual-general-",
+    "title": "At the Walt Disney Company's Annual General Meeting",
+    "date": "2004-03-03",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Hubble Unveils Deepest-Ever Ultra Deep Field",
+      "Super Bowl XXXVIII Halftime \"Wardrobe Malfunction\""
+    ],
+    "blurb": "At the Walt Disney Company's Annual General Meeting, about 43% of Walt Disney stockholders, including several prominent pension funds, vote to oppose the re-election of Chairman and CEO Michael Eisner. The board of direc"
+  },
+  {
+    "id": "evt-2004-03-08-on-a-visit-to-ottawa-secretary-general-of-th",
+    "title": "On a visit to Ottawa, Secretary-General of the United Nations Kofi",
+    "date": "2004-03-08",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Chappelle's Show Airs Iconic Rick James Sketch",
+      "Hubble Unveils Deepest-Ever Ultra Deep Field"
+    ],
+    "blurb": "On a visit to Ottawa, Secretary-General of the United Nations Kofi Annan addressed a dinner, saying that Canada is a pillar of the United Nations."
+  },
+  {
+    "id": "evt-2004-03-18-us-supreme-court-associate-justice-antonin-s",
+    "title": "US Supreme Court Associate Justice Antonin Scalia refuses to recuse",
+    "date": "2004-03-18",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "At the Walt Disney Company's Annual General Meeting",
+      "Coordinated Madrid Commuter Train Bombings"
+    ],
+    "blurb": "US Supreme Court Associate Justice Antonin Scalia refuses to recuse himself from a case&nbsp;– involving his friend Dick Cheney&nbsp;– considering whether the White House must release information about private meetings o"
+  },
+  {
+    "id": "evt-2004-03-27-nasa-succeeds-in-a-second-attempt-to-fly-its",
+    "title": "NASA succeeds in a second attempt to fly its X-43A experimental",
+    "date": "2004-03-27",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "At the Walt Disney Company's Annual General Meeting",
+      "Google Launches 1GB Free Gmail on Fool's Day"
+    ],
+    "blurb": "NASA succeeds in a second attempt to fly its X-43A experimental airplane from the Hyper-X project, attaining speeds in excess of Mach, the fastest ever air-breathing hypersonic flight."
+  },
+  {
+    "id": "evt-2004-04-03-nasa-announces-that-the-gravity-probe-b-is-r",
+    "title": "NASA announces that the Gravity Probe B is ready for launch on 17",
+    "date": "2004-04-03",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Mean Girls & \"On Wednesdays We Wear Pink\" Opens",
+      "Google Launches 1GB Free Gmail on Fool's Day"
+    ],
+    "blurb": "NASA announces that the Gravity Probe B is ready for launch on 17."
+  },
+  {
+    "id": "evt-2004-04-08-nasa-announces-that-the-mission-of-spirit-an",
+    "title": "NASA announces that the mission of Spirit and Opportunity will be",
+    "date": "2004-04-08",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Mean Girls & \"On Wednesdays We Wear Pink\" Opens",
+      "Shanghai modifies its interpretation of the People's Republic of"
+    ],
+    "blurb": "NASA announces that the mission of Spirit and Opportunity will be extended by five months."
+  },
+  {
+    "id": "evt-2004-04-13-shanghai-modifies-its-interpretation-of-the-",
+    "title": "Shanghai modifies its interpretation of the People's Republic of",
+    "date": "2004-04-13",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Mean Girls & \"On Wednesdays We Wear Pink\" Opens",
+      "Weebl's \"Magical Trevor\" & Flash Loop Mania"
+    ],
+    "blurb": "Shanghai modifies its interpretation of the People's Republic of China's One Child Policy, allowing all divorced residents who remarry to have a second child without penalty."
+  },
+  {
+    "id": "evt-2004-04-23-ryongchon-disaster-breaking-from-previous-pr",
+    "title": "Ryongchon disaster: Breaking from previous precedent",
+    "date": "2004-04-23",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Mean Girls & \"On Wednesdays We Wear Pink\" Opens",
+      "Weebl's \"Magical Trevor\" & Flash Loop Mania"
+    ],
+    "blurb": "Ryongchon disaster: Breaking from previous precedent, the North Korean government asks for and receives United Nations recovery assistance."
+  },
+  {
+    "id": "evt-2004-05-03-an-egyptian-court-rejects-the-petition-of-an",
+    "title": "An Egyptian court rejects the petition of an Egyptian movie producer",
+    "date": "2004-05-03",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Ryongchon disaster: Breaking from previous precedent",
+      "Weebl's \"Magical Trevor\" & Flash Loop Mania"
+    ],
+    "blurb": "An Egyptian court rejects the petition of an Egyptian movie producer seeking to establish an Egyptian-Israeli friendship organization stating: \"Egyptian society does not need a friendship association with Israel. The Egy"
+  },
+  {
+    "id": "evt-2004-05-18-the-international-olympic-committee-selects-",
+    "title": "The International Olympic Committee selects London",
+    "date": "2004-05-18",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Shrek 2 Storms Box Office With Fairy Godmother",
+      "Weebl's \"Magical Trevor\" & Flash Loop Mania"
+    ],
+    "blurb": "The International Olympic Committee selects London, Madrid, Moscow, New York City, and Paris as finalists to host the Summer Olympics. The winner is scheduled to be announced."
+  },
+  {
+    "id": "evt-2004-05-23-jarno-trulli-wins-monaco-f1-grand-prix-drivi",
+    "title": "Jarno Trulli wins Monaco F1 Grand Prix driving a Renault",
+    "date": "2004-05-23",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Shrek 2 Storms Box Office With Fairy Godmother",
+      "NASA announces the first Spitzer Space Telescope find: a planet"
+    ],
+    "blurb": "Jarno Trulli wins Monaco F1 Grand Prix driving a Renault."
+  },
+  {
+    "id": "evt-2004-05-27-nasa-announces-the-first-spitzer-space-teles",
+    "title": "NASA announces the first Spitzer Space Telescope find: a planet that",
+    "date": "2004-05-27",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Jarno Trulli wins Monaco F1 Grand Prix driving a Renault",
+      "Shrek 2 Storms Box Office With Fairy Godmother"
+    ],
+    "blurb": "NASA announces the first Spitzer Space Telescope find: a planet that appears to be less than a million years old."
+  },
+  {
+    "id": "evt-2004-06-03-all-outgoing-flights-from-the-uk-are-tempora",
+    "title": "All outgoing flights from the UK are temporarily grounded following an",
+    "date": "2004-06-03",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Alfonso Cuarón's Prisoner of Azkaban Opens",
+      "Jarno Trulli wins Monaco F1 Grand Prix driving a Renault"
+    ],
+    "blurb": "All outgoing flights from the UK are temporarily grounded following an air traffic control computer failure."
+  },
+  {
+    "id": "evt-2004-06-08-uk-health-minister-john-reid-warns-against-a",
+    "title": "UK Health Minister John Reid warns against anti-tobacco vigilantism",
+    "date": "2004-06-08",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Alfonso Cuarón's Prisoner of Azkaban Opens",
+      "Underdog Pistons Stun Shaq & Kobe in Five"
+    ],
+    "blurb": "UK Health Minister John Reid warns against anti-tobacco vigilantism, defending cigarettes as one of the \"very few pleasures in life\" available to the poor."
+  },
+  {
+    "id": "evt-2004-06-13-football-soccer-in-euro-zinedine-zidane-scor",
+    "title": "Football (soccer): In Euro, Zinedine Zidane scores two second-half",
+    "date": "2004-06-13",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Underdog Pistons Stun Shaq & Kobe in Five",
+      "Alfonso Cuarón's Prisoner of Azkaban Opens"
+    ],
+    "blurb": "Football (soccer): In Euro, Zinedine Zidane scores two second-half goals in added time to lead France to a 2–1 win over England. Fabien Barthez saved a David Beckham penalty earlier in the second half to help make France"
+  },
+  {
+    "id": "evt-2004-06-18-russian-president-vladimir-putin-says-that-r",
+    "title": "Russian President Vladimir Putin says that Russia had warned the United",
+    "date": "2004-06-18",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Underdog Pistons Stun Shaq & Kobe in Five",
+      "Spider-Man 2 & Doc Ock Train Fight Swing In"
+    ],
+    "blurb": "Russian President Vladimir Putin says that Russia had warned the United States several times that Saddam Hussein was planning terrorist attacks against the US."
+  },
+  {
+    "id": "evt-2004-07-03-17-year-old-maria-sharapova-defeats-serena-w",
+    "title": "17-year-old Maria Sharapova defeats Serena Williams 6–1",
+    "date": "2004-07-03",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Spider-Man 2 & Doc Ock Train Fight Swing In",
+      "The Republic of China Defense Ministry reveals that the Chiang f"
+    ],
+    "blurb": "17-year-old Maria Sharapova defeats Serena Williams 6–1, 6–4 in the Wimbledon Championships women's tennis final to become the first Russian Wimbledon champion."
+  },
+  {
+    "id": "evt-2004-07-08-the-republic-of-china-defense-ministry-revea",
+    "title": "The Republic of China Defense Ministry reveals that the Chiang family",
+    "date": "2004-07-08",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Anchorman & \"Stay Classy, San Diego\" Opens",
+      "JibJab's \"This Land\" Election Flash Parody Explodes"
+    ],
+    "blurb": "The Republic of China Defense Ministry reveals that the Chiang family has asked that Chiang Kai-shek and Chiang Ching-kuo both be buried in the Wu Chih-shan Military Cemetery in Taipei County (now New Taipei City). The s"
+  },
+  {
+    "id": "evt-2004-07-13-the-united-states-department-of-state-adds-t",
+    "title": "The United States Department of State adds the Continuity Irish",
+    "date": "2004-07-13",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Anchorman & \"Stay Classy, San Diego\" Opens",
+      "JibJab's \"This Land\" Election Flash Parody Explodes"
+    ],
+    "blurb": "The United States Department of State adds the Continuity Irish Republican Army (CIRA) to its list of foreign terrorist organisations, which means that CIRA assets in the US will be frozen and visas denied to members of "
+  },
+  {
+    "id": "evt-2004-07-23-the-united-states-senate-and-house-of-repres",
+    "title": "The United States Senate and House of Representatives pass a joint",
+    "date": "2004-07-23",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Anchorman & \"Stay Classy, San Diego\" Opens",
+      "JibJab's \"This Land\" Election Flash Parody Explodes"
+    ],
+    "blurb": "The United States Senate and House of Representatives pass a joint resolution declaring the armed conflict in the Sudanese region of Darfur to be genocide."
+  },
+  {
+    "id": "evt-2004-08-03-nasa-launches-its-messenger-spacecraft",
+    "title": "NASA launches its MESSENGER spacecraft",
+    "date": "2004-08-03",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Athens Olympics Open & Michael Phelps Wins Six Golds",
+      "LazyTown & Robbie Rotten Debut on Nickelodeon"
+    ],
+    "blurb": "NASA launches its MESSENGER spacecraft. It is due to reach the planet Mercury."
+  },
+  {
+    "id": "evt-2004-08-08-sudan-seeks-support-from-states-attending-th",
+    "title": "Sudan seeks support from states attending the Arab League summit in",
+    "date": "2004-08-08",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Athens Olympics Open & Michael Phelps Wins Six Golds",
+      "LazyTown & Robbie Rotten Debut on Nickelodeon"
+    ],
+    "blurb": "Sudan seeks support from states attending the Arab League summit in Cairo, Egypt to forestall possible United Nations sanctions against their country regarding its support for the Arab Janjaweed accused of ethnic cleansi"
+  },
+  {
+    "id": "evt-2004-08-13-a-spectacular-opening-ceremony-marks-the-sta",
+    "title": "A spectacular opening ceremony marks the start of the Summer Olympics",
+    "date": "2004-08-13",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "LazyTown & Robbie Rotten Debut on Nickelodeon",
+      "Sudan seeks support from states attending the Arab League summit"
+    ],
+    "blurb": "A spectacular opening ceremony marks the start of the Summer Olympics in Athens, Greece."
+  },
+  {
+    "id": "evt-2004-08-27-the-interior-minister-of-france-announces-th",
+    "title": "The Interior Minister of France announces that the number of",
+    "date": "2004-08-27",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "\"Vote for Pedro\" Napoleon Dynamite Goes Wide",
+      "Athens Olympics Open & Michael Phelps Wins Six Golds"
+    ],
+    "blurb": "The Interior Minister of France announces that the number of anti-Semitic attacks in France this year is more than double that of the same period last year."
+  },
+  {
+    "id": "evt-2004-09-03-the-taiwan-affairs-office-of-the-state-counc",
+    "title": "The Taiwan Affairs Office of the State Council of the People's Republic",
+    "date": "2004-09-03",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Bloggers Fact-Check 60 Minutes Killian Memos",
+      "Green Day Releases Punk Opera American Idiot"
+    ],
+    "blurb": "The Taiwan Affairs Office of the State Council of the People's Republic of China criticizes Chen Shui-bian's recent suggestion that \"Taiwan\" is the best abbreviation for the Republic of China, characterizing it as an att"
+  },
+  {
+    "id": "evt-2004-09-08-cbs-news-announces-the-discovery-of-newly-un",
+    "title": "CBS News announces the discovery of newly uncovered records of United",
+    "date": "2004-09-08",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "\"Vote for Pedro\" Napoleon Dynamite Goes Wide",
+      "Green Day Releases Punk Opera American Idiot"
+    ],
+    "blurb": "CBS News announces the discovery of newly uncovered records of United States President George W. Bush's service in the Air National Guard. These documents are known as the Killian memos. The Democratic campaign concludes"
+  },
+  {
+    "id": "evt-2004-09-13-hurricane-ivan-still-at-category-five-streng",
+    "title": "Hurricane Ivan, still at Category Five strength, continues to travel",
+    "date": "2004-09-13",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Bloggers Fact-Check 60 Minutes Killian Memos",
+      "Green Day Releases Punk Opera American Idiot"
+    ],
+    "blurb": "Hurricane Ivan, still at Category Five strength, continues to travel northward, causing damage throughout the western Caribbean. As of 23:00 local time (0300 UTC 13), it is located about (175 miles) southeast of the west"
+  },
+  {
+    "id": "evt-2004-09-18-darfur-conflict-the-united-nations-security-",
+    "title": "Darfur Conflict: The United Nations Security Council passes a",
+    "date": "2004-09-18",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Green Day Releases Punk Opera American Idiot",
+      "Bloggers Fact-Check 60 Minutes Killian Memos"
+    ],
+    "blurb": "Darfur Conflict: The United Nations Security Council passes a resolution threatening Sudan with sanctions if it does not act to control the Arab militias accused of genocide in Darfur. The resolution passes 11&ndash;0, w"
+  },
+  {
+    "id": "evt-2004-10-03-the-united-nations-relief-and-welfare-agency",
+    "title": "The United Nations Relief and Welfare Agency (UNRWA) demands an apology",
+    "date": "2004-10-03",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Oceanic Flight 815 Crashes in ABC's LOST",
+      "GTA: San Andreas Launches & Births CJ Memes"
+    ],
+    "blurb": "The United Nations Relief and Welfare Agency (UNRWA) demands an apology from Israel over claims that Gaza militants used a UN vehicle to transport a homemade Qassam rocket. The UN body showed what it said was the ambulan"
+  },
+  {
+    "id": "evt-2004-10-08-kenyan-environmental-and-political-activist-",
+    "title": "Kenyan environmental and political activist Wangari Maathai is awarded",
+    "date": "2004-10-08",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Oceanic Flight 815 Crashes in ABC's LOST",
+      "GTA: San Andreas Launches & Births CJ Memes"
+    ],
+    "blurb": "Kenyan environmental and political activist Wangari Maathai is awarded the Nobel Peace Prize for \"her contribution to sustainable development, democracy and peace\"."
+  },
+  {
+    "id": "evt-2004-10-13-the-people-s-republic-of-china-rejects-an-of",
+    "title": "The People's Republic of China rejects an offer by Taiwanese President",
+    "date": "2004-10-13",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "GTA: San Andreas Launches & Births CJ Memes",
+      "Oceanic Flight 815 Crashes in ABC's LOST"
+    ],
+    "blurb": "The People's Republic of China rejects an offer by Taiwanese President Chen Shui-bian to begin a peace dialogue, deriding the offer as \"meaningless\", and accusing Chen of making \"an open and audacious expression of Taiwa"
+  },
+  {
+    "id": "evt-2004-10-27-the-boston-red-sox-win-their-first-world-ser",
+    "title": "The Boston Red Sox win their first World Series title since &mdash;and",
+    "date": "2004-10-27",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Satirical \"Jesusland\" Election Map Sweeps Blogs",
+      "Same-sex marriage in the United States: Gay rights activists suf"
+    ],
+    "blurb": "The Boston Red Sox win their first World Series title since &mdash;and break the \"Curse of the Bambino\"&mdash;by beating the St. Louis Cardinals 3&ndash;0 in the fourth game of the World Series of baseball."
+  },
+  {
+    "id": "evt-2004-11-03-same-sex-marriage-in-the-united-states-gay-r",
+    "title": "Same-sex marriage in the United States: Gay rights activists suffer a",
+    "date": "2004-11-03",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Satirical \"Jesusland\" Election Map Sweeps Blogs",
+      "Edna Mode Says \"No Capes!\" in The Incredibles"
+    ],
+    "blurb": "Same-sex marriage in the United States: Gay rights activists suffer a severe setback when state constitutional amendments prohibiting same-sex marriage are passed in eleven states: Arkansas, Georgia, Kentucky, Michigan, "
+  },
+  {
+    "id": "evt-2004-11-08-halo-a-game-for-the-xbox-system-exceeds-more",
+    "title": "Halo, a game for the Xbox system, exceeds more than US$ in sales on its",
+    "date": "2004-11-08",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Mozilla Releases Firefox 1.0 to Challenge IE",
+      "Edna Mode Says \"No Capes!\" in The Incredibles"
+    ],
+    "blurb": "Halo, a game for the Xbox system, exceeds more than US$ in sales on its first day of release. This makes it the biggest opening day in the history of entertainment, surpassing any other games or movies. Microsoft, the pu"
+  },
+  {
+    "id": "evt-2004-11-13-iran-is-reportedly-concluding-a-deal-with-th",
+    "title": "Iran is reportedly concluding a deal with the European Union which",
+    "date": "2004-11-13",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Half-Life 2 Unleashes Gravity Gun Physics",
+      "Halo, a game for the Xbox system, exceeds more than US$ in sales"
+    ],
+    "blurb": "Iran is reportedly concluding a deal with the European Union which would spare it from possible United Nations sanctions over its nuclear arms programme."
+  },
+  {
+    "id": "evt-2004-11-18-the-uk-house-of-commons-invokes-the-parliame",
+    "title": "The UK House of Commons invokes the Parliament Acts and for only the",
+    "date": "2004-11-18",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "\"Malice at the Palace\" Brawl Shocks NBA",
+      "Halo, a game for the Xbox system, exceeds more than US$ in sales"
+    ],
+    "blurb": "The UK House of Commons invokes the Parliament Acts and for only the seventh time (since ). The Act was used to push through a bill which bans."
+  }
+]

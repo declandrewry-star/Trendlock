@@ -1,0 +1,530 @@
+[
+  {
+    "id": "evt-2021-01-03-impact-of-the-covid-19-pandemic-on-sports",
+    "title": "Impact of the COVID-19 pandemic on sports",
+    "date": "2021-01-03",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Rioters Breach the United States Capitol",
+      "Olivia Rodrigo Breaks Records With \"drivers license\""
+    ],
+    "blurb": "Impact of the COVID-19 pandemic on sports"
+  },
+  {
+    "id": "evt-2021-01-08-twitter-permanently-suspends-donald-trump-s-",
+    "title": "Twitter permanently suspends Donald Trump's account",
+    "date": "2021-01-08",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Olivia Rodrigo Breaks Records With \"drivers license\"",
+      "Impact of the COVID-19 pandemic on sports"
+    ],
+    "blurb": "Twitter permanently suspends Donald Trump's account. According to Twitter, he was suspended to end \"the risk of further incitement of violence.\""
+  },
+  {
+    "id": "evt-2021-01-13-donald-trump-on-social-media-censorship-by-g",
+    "title": "Donald Trump on social media, Censorship by Google",
+    "date": "2021-01-13",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "WandaVision Kicks Off MCU Streaming Era",
+      "\"Wellerman\" Sea Shanty Harmonizes TikTok"
+    ],
+    "blurb": "Donald Trump on social media, Censorship by Google"
+  },
+  {
+    "id": "evt-2021-01-18-south-korean-president-moon-jae-in-urges-inc",
+    "title": "South Korean President Moon Jae-in urges incoming U.S",
+    "date": "2021-01-18",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Bernie Sanders Cross-Legged Mittens Meme",
+      "WandaVision Kicks Off MCU Streaming Era"
+    ],
+    "blurb": "South Korean President Moon Jae-in urges incoming U.S. President Joe Biden to learn from the policies, both positive and negative, of Donald Trump towards North Korea and says that the North has a \"clear willingness to d"
+  },
+  {
+    "id": "evt-2021-02-03-kansas-reports-its-first-case-of-the-uk-vari",
+    "title": "Kansas reports its first case of the UK variant of SARS-CoV-2 in Ellis",
+    "date": "2021-02-03",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Tom Brady Wins Super Bowl LV With Buccaneers",
+      "WallStreetBets Sparks GameStop Short Squeeze"
+    ],
+    "blurb": "Kansas reports its first case of the UK variant of SARS-CoV-2 in Ellis County."
+  },
+  {
+    "id": "evt-2021-02-08-australian-open-impact-of-the-covid-19-pande",
+    "title": "Australian Open, Impact of the COVID-19 pandemic on sports",
+    "date": "2021-02-08",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "Kansas reports its first case of the UK variant of SARS-CoV-2 in",
+      "WallStreetBets Sparks GameStop Short Squeeze"
+    ],
+    "blurb": "Australian Open, Impact of the COVID-19 pandemic on sports"
+  },
+  {
+    "id": "evt-2021-02-18-a-coalition-of-technology-companies-includin",
+    "title": "A coalition of technology companies including Facebook",
+    "date": "2021-02-18",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Electronic Duo Daft Punk Announces Breakup",
+      "Human rights issues involving the FIFA World Cup, Human rights i"
+    ],
+    "blurb": "A coalition of technology companies including Facebook, Google, and Amazon, as well as the United States Chamber of Commerce, file a federal lawsuit against the U.S. state of Maryland for passing a gross revenue tax on d"
+  },
+  {
+    "id": "evt-2021-02-23-human-rights-issues-involving-the-fifa-world",
+    "title": "Human rights issues involving the FIFA World Cup, Human rights in Qatar",
+    "date": "2021-02-23",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Electronic Duo Daft Punk Announces Breakup",
+      "NASA Perseverance Lands Safely on Mars"
+    ],
+    "blurb": "Human rights issues involving the FIFA World Cup, Human rights in Qatar"
+  },
+  {
+    "id": "evt-2021-03-03-the-government-announces-that-they-will-rece",
+    "title": "The government announces that they will receive",
+    "date": "2021-03-03",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Human rights issues involving the FIFA World Cup, Human rights i",
+      "Avatar retakes its place as the world's highest-grossing film of"
+    ],
+    "blurb": "The government announces that they will receive,000 doses of the AstraZeneca vaccine from France."
+  },
+  {
+    "id": "evt-2021-03-13-avatar-retakes-its-place-as-the-world-s-high",
+    "title": "Avatar retakes its place as the world's highest-grossing film of all",
+    "date": "2021-03-13",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Beeple Digital Collage Sells for $69M at Christie's",
+      "Giant Ship Ever Given Wedges Across Suez Canal"
+    ],
+    "blurb": "Avatar retakes its place as the world's highest-grossing film of all time from Avengers: Endgame following a domestic release in China."
+  },
+  {
+    "id": "evt-2021-03-23-president-moon-jae-in-receives-a-dose-of-the",
+    "title": "President Moon Jae-in receives a dose of the Oxford-AstraZeneca vaccine",
+    "date": "2021-03-23",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Giant Ship Ever Given Wedges Across Suez Canal",
+      "Co-Op Adventure It Takes Two Launches"
+    ],
+    "blurb": "President Moon Jae-in receives a dose of the Oxford-AstraZeneca vaccine in preparation for a visit to the United Kingdom to attend the G7 summit."
+  },
+  {
+    "id": "evt-2021-03-27-changes-to-georgia-voting-laws-which-have-be",
+    "title": "Changes to Georgia voting laws which have been called voter suppression",
+    "date": "2021-03-27",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Giant Ship Ever Given Wedges Across Suez Canal",
+      "Godzilla vs. Kong Roars Back Into Cinemas"
+    ],
+    "blurb": "Changes to Georgia voting laws which have been called voter suppression results in the MLB looking to proposals to move the MLB All-Star Game this in Atlanta. Civil rights groups also urged the PGA to pull the Masters To"
+  },
+  {
+    "id": "evt-2021-04-03-the-remains-of-22-pharaohs-are-transferred-f",
+    "title": "The remains of 22 pharaohs are transferred from Cairo's Egyptian Museum",
+    "date": "2021-04-03",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Changes to Georgia voting laws which have been called voter supp",
+      "Giant Ship Ever Given Wedges Across Suez Canal"
+    ],
+    "blurb": "The remains of 22 pharaohs are transferred from Cairo's Egyptian Museum to the National Museum of Egyptian Civilization, which is set to fully open the following day, in a procession dubbed \"The Pharaohs' Golden Parade\"."
+  },
+  {
+    "id": "evt-2021-04-08-egypt-s-ministry-of-tourism-and-antiquities-",
+    "title": "Egypt's Ministry of Tourism and Antiquities announces the rediscovery",
+    "date": "2021-04-08",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "NASA Ingenuity Flies First Powered Flight on Mars",
+      "Changes to Georgia voting laws which have been called voter supp"
+    ],
+    "blurb": "Egypt's Ministry of Tourism and Antiquities announces the rediscovery of Aten, a,000-year-old \"lost golden city\", near Luxor. Unearthed by a team led by Zahi Hawass, the site is the largest city ever found in Egyptian hi"
+  },
+  {
+    "id": "evt-2021-04-18-in-a-major-move-six-premier-league-teams-ars",
+    "title": "In a major move, six Premier League teams: Arsenal, Chelsea, Liverpool",
+    "date": "2021-04-18",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "NASA Ingenuity Flies First Powered Flight on Mars",
+      "Hundreds of Joshes Battle Pool Noodles in Nebraska"
+    ],
+    "blurb": "In a major move, six Premier League teams: Arsenal, Chelsea, Liverpool, Manchester City, Manchester United and Tottenham Hotspur, as well as several European clubs such as FC Barcelona and Juventus, agree to join The Sup"
+  },
+  {
+    "id": "evt-2021-04-23-spacex-successfully-launches-astronauts-shan",
+    "title": "SpaceX successfully launches astronauts Shane Kimbrough, K",
+    "date": "2021-04-23",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Hundreds of Joshes Battle Pool Noodles in Nebraska",
+      "In a major move, six Premier League teams: Arsenal, Chelsea, Liv"
+    ],
+    "blurb": "SpaceX successfully launches astronauts Shane Kimbrough, K. Megan McArthur, Akihiko Hoshide, and Thomas Pesquet onboard a Crew Dragon spacecraft into low Earth orbit. The capsule is scheduled to dock with the Internation"
+  },
+  {
+    "id": "evt-2021-05-03-impact-of-the-covid-19-pandemic-on-the-arts-",
+    "title": "Impact of the COVID-19 pandemic on the arts and cultural heritage",
+    "date": "2021-05-03",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Elon Musk Hosts SNL & Dogecoin Plunges Live",
+      "SpaceX successfully launches astronauts Shane Kimbrough, K"
+    ],
+    "blurb": "Impact of the COVID-19 pandemic on the arts and cultural heritage, COVID-19 pandemic in Germany"
+  },
+  {
+    "id": "evt-2021-05-13-uefa-decides-to-relocate-the-uefa-champions-",
+    "title": "UEFA decides to relocate the UEFA Champions League Final",
+    "date": "2021-05-13",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Elon Musk Hosts SNL & Dogecoin Plunges Live",
+      "The first semifinal round of the Eurovision Song Contest takes p"
+    ],
+    "blurb": "UEFA decides to relocate the UEFA Champions League Final, which is to be played between English clubs Manchester City and Chelsea, to the Estádio do Dragão in Porto, Portugal. The Atatürk Olympic Stadium in Istanbul, Tur"
+  },
+  {
+    "id": "evt-2021-05-18-the-first-semifinal-round-of-the-eurovision-",
+    "title": "The first semifinal round of the Eurovision Song Contest takes place in",
+    "date": "2021-05-18",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "UEFA decides to relocate the UEFA Champions League Final",
+      "Elon Musk Hosts SNL & Dogecoin Plunges Live"
+    ],
+    "blurb": "The first semifinal round of the Eurovision Song Contest takes place in Rotterdam."
+  },
+  {
+    "id": "evt-2021-05-23-in-golf-phil-mickelson-wins-his-6th-major-by",
+    "title": "In golf, Phil Mickelson wins his 6th major by winning the PGA Championship",
+    "date": "2021-05-23",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Italian Glam-Rock Band Måneskin Wins Eurovision",
+      "Elon Musk Hosts SNL & Dogecoin Plunges Live"
+    ],
+    "blurb": "In golf, Phil Mickelson wins his 6th major by winning the PGA Championship. At age, Mickelson becomes the oldest player to win a major championship."
+  },
+  {
+    "id": "evt-2021-06-08-in-basketball-serbian-center-nikola-joki-of-",
+    "title": "In basketball, Serbian center Nikola Jokić of the Denver Nuggets wins",
+    "date": "2021-06-08",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "It is revealed that,, the Justice Department, through a subpoena",
+      "Italian Glam-Rock Band Måneskin Wins Eurovision"
+    ],
+    "blurb": "In basketball, Serbian center Nikola Jokić of the Denver Nuggets wins the Most Valuable Player Award. He is the lowest-ever drafted player to win the award after being picked 41st overall in the NBA draft."
+  },
+  {
+    "id": "evt-2021-06-13-it-is-revealed-that-the-justice-department-t",
+    "title": "It is revealed that,, the Justice Department, through a subpoena",
+    "date": "2021-06-13",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Delayed UEFA Euro Tournament Kicks Off Across Europe",
+      "The first semifinal round of the Eurovision Song Contest takes p"
+    ],
+    "blurb": "It is revealed that,, the Justice Department, through a subpoena, requested from Apple the data of then-White House Counsel Don McGahn. Apple says that it complied and turned over the information to the government, and n"
+  },
+  {
+    "id": "evt-2021-06-18-in-basketball-the-los-angeles-clippers-advan",
+    "title": "In basketball, the Los Angeles Clippers advance to their first NBA",
+    "date": "2021-06-18",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Juneteenth Signed Into Law as US Federal Holiday",
+      "Italian Glam-Rock Band Måneskin Wins Eurovision"
+    ],
+    "blurb": "In basketball, the Los Angeles Clippers advance to their first NBA Conference Finals after a 131–119 victory against the Utah Jazz in game 6. They will play the Phoenix Suns. During the game, Terance Mann scores a career"
+  },
+  {
+    "id": "evt-2021-06-23-the-pro-democracy-newspaper-apple-daily-anno",
+    "title": "The pro-democracy newspaper Apple Daily announces that its final",
+    "date": "2021-06-23",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "In basketball, the Los Angeles Clippers advance to their first N",
+      "Italian Glam-Rock Band Måneskin Wins Eurovision"
+    ],
+    "blurb": "The pro-democracy newspaper Apple Daily announces that its final edition will be released on Thursday and that it will later cease activities after five top executives were arrested under the national security law and th"
+  },
+  {
+    "id": "evt-2021-07-08-summer-olympics-summer-paralympics-impact-of",
+    "title": "Summer Olympics, Summer Paralympics, Impact of the COVID-19 pandemic on",
+    "date": "2021-07-08",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Virgin Galactic Flies Richard Branson to Edge of Space",
+      "Giannis Scores 50 as Bucks Win NBA Finals"
+    ],
+    "blurb": "Summer Olympics, Summer Paralympics, Impact of the COVID-19 pandemic on sports"
+  },
+  {
+    "id": "evt-2021-07-13-france-s-autorit-de-la-concurrence-fines-goo",
+    "title": "France's Autorité de la concurrence fines Google a record €500M ($593M)",
+    "date": "2021-07-13",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Summer Olympics, Summer Paralympics, Impact of the COVID-19 pand",
+      "Virgin Galactic Flies Richard Branson to Edge of Space"
+    ],
+    "blurb": "France's Autorité de la concurrence fines Google a record €500M ($593M) for breaching an ruling that ordered the company to negotiate \"in good faith\" licensing deals with publishers and news agencies for any re-use of co"
+  },
+  {
+    "id": "evt-2021-07-23-impact-of-the-covid-19-pandemic-on-sports-nf",
+    "title": "Impact of the COVID-19 pandemic on sports, NFL season",
+    "date": "2021-07-23",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "France's Autorité de la concurrence fines Google a record €500M",
+      "Delayed Tokyo Summer Olympics Open Without Crowds"
+    ],
+    "blurb": "Impact of the COVID-19 pandemic on sports, NFL season"
+  },
+  {
+    "id": "evt-2021-07-27-bermuda-at-the-summer-olympics-triathlon-at-",
+    "title": "Bermuda at the Summer Olympics, Triathlon at the Summer Olympics",
+    "date": "2021-07-27",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "France's Autorité de la concurrence fines Google a record €500M",
+      "Impact of the COVID-19 pandemic on sports, NFL season"
+    ],
+    "blurb": "Bermuda at the Summer Olympics, Triathlon at the Summer Olympics"
+  },
+  {
+    "id": "evt-2021-08-03-the-hellenic-olympic-committee-withdraws-its",
+    "title": "The Hellenic Olympic Committee withdraws its entire synchronized",
+    "date": "2021-08-03",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Withdrawal of United States troops from Afghanistan",
+      "Nicole Kidman's AMC \"Heartbreak Feels Good\" Ad"
+    ],
+    "blurb": "The Hellenic Olympic Committee withdraws its entire synchronized swimming team from the duo and group artistic swimming competitions after four of the team's athletes tested positive for COVID-19."
+  },
+  {
+    "id": "evt-2021-08-08-the-summer-olympics-officially-end-in-tokyo-",
+    "title": "The Summer Olympics officially end in Tokyo with the closing ceremony",
+    "date": "2021-08-08",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Withdrawal of United States troops from Afghanistan",
+      "Nicole Kidman's AMC \"Heartbreak Feels Good\" Ad"
+    ],
+    "blurb": "The Summer Olympics officially end in Tokyo with the closing ceremony. The United States won the most medals and also won the most gold medals, with 113 total medals and 39 gold medals. The Olympic Flag is handed over to"
+  },
+  {
+    "id": "evt-2021-08-13-withdrawal-of-united-states-troops-from-afgh",
+    "title": "Withdrawal of United States troops from Afghanistan",
+    "date": "2021-08-13",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "The Summer Olympics officially end in Tokyo with the closing cer",
+      "Nicole Kidman's AMC \"Heartbreak Feels Good\" Ad"
+    ],
+    "blurb": "Withdrawal of United States troops from Afghanistan"
+  },
+  {
+    "id": "evt-2021-08-18-formula-one-announces-that-this-year-s-japan",
+    "title": "Formula One announces that this year's Japanese Grand Prix scheduled",
+    "date": "2021-08-18",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Taliban Enters Kabul as Afghan Government Collapses",
+      "Nicole Kidman's AMC \"Heartbreak Feels Good\" Ad"
+    ],
+    "blurb": "Formula One announces that this year's Japanese Grand Prix scheduled for 8–10 has been cancelled due to an increase in the number of COVID-19 cases in Japan."
+  },
+  {
+    "id": "evt-2021-09-03-vietnam-surpasses-500-000-cases-of-covid-19-",
+    "title": "Vietnam surpasses 500,000 cases of COVID-19 after reporting a",
+    "date": "2021-09-03",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Nicole Kidman's AMC \"Heartbreak Feels Good\" Ad",
+      "Winter Olympics, North Korea at the Olympics"
+    ],
+    "blurb": "Vietnam surpasses 500,000 cases of COVID-19 after reporting a record,922 new cases in the past 24 hours."
+  },
+  {
+    "id": "evt-2021-09-08-winter-olympics-north-korea-at-the-olympics",
+    "title": "Winter Olympics, North Korea at the Olympics",
+    "date": "2021-09-08",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Nicole Kidman's AMC \"Heartbreak Feels Good\" Ad",
+      "Vietnam surpasses 500,000 cases of COVID-19 after reporting a"
+    ],
+    "blurb": "Winter Olympics, North Korea at the Olympics"
+  },
+  {
+    "id": "evt-2021-09-13-aftermath-of-the-war-in-afghanistan-and-with",
+    "title": "Aftermath of the War in Afghanistan and Withdrawal of United States",
+    "date": "2021-09-13",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Teen Qualifier Emma Raducanu Wins US Open",
+      "Squid Game Becomes Netflix's Biggest Global Smash"
+    ],
+    "blurb": "Aftermath of the War in Afghanistan and Withdrawal of United States troops from Afghanistan"
+  },
+  {
+    "id": "evt-2021-09-18-spacex-s-inspiration4-mission-lands-in-the-a",
+    "title": "SpaceX's Inspiration4 mission lands in the Atlantic Ocean off the coast",
+    "date": "2021-09-18",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Squid Game Becomes Netflix's Biggest Global Smash",
+      "Teen Qualifier Emma Raducanu Wins US Open"
+    ],
+    "blurb": "SpaceX's Inspiration4 mission lands in the Atlantic Ocean off the coast of Florida, completing the first all-civilian orbital spaceflight."
+  },
+  {
+    "id": "evt-2021-10-08-journalists-maria-ressa-of-the-philippines-a",
+    "title": "Journalists Maria Ressa of the Philippines and Dmitry Muratov of Russia",
+    "date": "2021-10-08",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Metroid Dread Revives Samus After 19 Years",
+      "TikTok Inspects \"Couch Guy\" Video Frame by Frame"
+    ],
+    "blurb": "Journalists Maria Ressa of the Philippines and Dmitry Muratov of Russia are awarded the Nobel Peace Prize \"for their efforts to safeguard the freedom of expression\"."
+  },
+  {
+    "id": "evt-2021-10-13-blue-origin-launches-four-crew-into-sub-orbi",
+    "title": "Blue Origin launches four crew into sub-orbit on a New Shepard rocket",
+    "date": "2021-10-13",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Metroid Dread Revives Samus After 19 Years",
+      "Denis Villeneuve's Dune Hits IMAX & Streaming"
+    ],
+    "blurb": "Blue Origin launches four crew into sub-orbit on a New Shepard rocket from its Corn Ranch spaceport in Van Horn, Texas. The crew includes Blue Origin Vice President Audrey Powers, NASA engineer Chris Boshuizen, space tou"
+  },
+  {
+    "id": "evt-2021-10-18-the-olympic-torch-relay-begins-in-olympia",
+    "title": "The Olympic torch relay begins in Olympia",
+    "date": "2021-10-18",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Denis Villeneuve's Dune Hits IMAX & Streaming",
+      "Blue Origin launches four crew into sub-orbit on a New Shepard r"
+    ],
+    "blurb": "The Olympic torch relay begins in Olympia, Greece, without public attendance."
+  },
+  {
+    "id": "evt-2021-10-23-a-tropical-storm-intensifies-into-hurricane-",
+    "title": "A tropical storm intensifies into Hurricane Rick off Mexico's southern",
+    "date": "2021-10-23",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Denis Villeneuve's Dune Hits IMAX & Streaming",
+      "The Olympic torch relay begins in Olympia"
+    ],
+    "blurb": "A tropical storm intensifies into Hurricane Rick off Mexico's southern Pacific coast, and is expected to make landfall in the states of Michoacán and Colima."
+  },
+  {
+    "id": "evt-2021-11-18-the-22nd-annual-latin-grammy-awards-are-held",
+    "title": "The 22nd Annual Latin Grammy Awards are held at the MGM Grand Garden",
+    "date": "2021-11-18",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Spotify Wrapped Reveals \"Audio Aura\" Cards",
+      "Magnus Carlsen defeats challenger Ian Nepomniachtchi in Game 6 o"
+    ],
+    "blurb": "The 22nd Annual Latin Grammy Awards are held at the MGM Grand Garden Arena in Las Vegas, Nevada. Colombian singer Camilo was the most awarded artist with four wins."
+  },
+  {
+    "id": "evt-2021-12-03-magnus-carlsen-defeats-challenger-ian-nepomn",
+    "title": "Magnus Carlsen defeats challenger Ian Nepomniachtchi in Game 6 of the",
+    "date": "2021-12-03",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Spotify Wrapped Reveals \"Audio Aura\" Cards",
+      "Spider-Man: No Way Home Unites Three Spider-Men"
+    ],
+    "blurb": "Magnus Carlsen defeats challenger Ian Nepomniachtchi in Game 6 of the World Chess Championship in a marathon 136 move game. It is the first decisive result in a regulation World Chess Championship game in more than 5 yea"
+  },
+  {
+    "id": "evt-2021-12-08-australia-canada-and-the-united-kingdom-join",
+    "title": "Australia, Canada and the United Kingdom join a U.S.-led diplomatic",
+    "date": "2021-12-08",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Spotify Wrapped Reveals \"Audio Aura\" Cards",
+      "Spider-Man: No Way Home Unites Three Spider-Men"
+    ],
+    "blurb": "Australia, Canada and the United Kingdom join a U.S.-led diplomatic boycott of the upcoming Winter Olympic Games in Beijing citing China's human rights abuses in the Xinjiang region and Beijing's ongoing freeze on minist"
+  },
+  {
+    "id": "evt-2021-12-13-the-national-football-league-reports-their-f",
+    "title": "The National Football League reports their first case of the Omicron",
+    "date": "2021-12-13",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Spider-Man: No Way Home Unites Three Spider-Men",
+      "Spotify Wrapped Reveals \"Audio Aura\" Cards"
+    ],
+    "blurb": "The National Football League reports their first case of the Omicron variant in a Washington Football Team staffer. Additionally, 36 players tested positive for COVID-19 throughout the NFL."
+  }
+]

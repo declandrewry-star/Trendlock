@@ -1,0 +1,530 @@
+[
+  {
+    "id": "evt-2008-01-03-united-states-presidential-election",
+    "title": "United States presidential election",
+    "date": "2008-01-03",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Viral ARG Monster Film Cloverfield Opens",
+      "Dana Stubblefield, a former defensive lineman in the NFL, pleads"
+    ],
+    "blurb": "United States presidential election:"
+  },
+  {
+    "id": "evt-2008-01-13-atonement-wins-the-golden-globe-for-best-mot",
+    "title": "Atonement wins the Golden Globe for Best Motion Picture - Drama at the",
+    "date": "2008-01-13",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Viral ARG Monster Film Cloverfield Opens",
+      "Dana Stubblefield, a former defensive lineman in the NFL, pleads"
+    ],
+    "blurb": "Atonement wins the Golden Globe for Best Motion Picture - Drama at the 65th Golden Globe Awards. Sweeney Todd wins the Golden Globe Award for Best Motion Picture - Musical or Comedy."
+  },
+  {
+    "id": "evt-2008-01-18-dana-stubblefield-a-former-defensive-lineman",
+    "title": "Dana Stubblefield, a former defensive lineman in the NFL, pleads guilty",
+    "date": "2008-01-18",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Viral ARG Monster Film Cloverfield Opens",
+      "Atonement wins the Golden Globe for Best Motion Picture - Drama"
+    ],
+    "blurb": "Dana Stubblefield, a former defensive lineman in the NFL, pleads guilty to making false statements in the Bay Area Laboratory Co-operative investigation."
+  },
+  {
+    "id": "evt-2008-01-23-scaled-composites-spaceshiptwo",
+    "title": "Scaled Composites SpaceShipTwo",
+    "date": "2008-01-23",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Viral ARG Monster Film Cloverfield Opens",
+      "Dana Stubblefield, a former defensive lineman in the NFL, pleads"
+    ],
+    "blurb": "Scaled Composites SpaceShipTwo, being built for Virgin Galactic to become the world's first commercial spacecraft, is unveiled, and will begin test flights in mid-."
+  },
+  {
+    "id": "evt-2008-02-03-super-bowl-xlii-the-new-york-giants-defeat-t",
+    "title": "Super Bowl XLII: the New York Giants defeat the New England Patriots",
+    "date": "2008-02-03",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "The Nebraska Supreme Court rules the electric chair unconstituti",
+      "Caramelldansen Speed-Up Anime Dance Sweeps Forums"
+    ],
+    "blurb": "Super Bowl XLII: the New York Giants defeat the New England Patriots 17–14 in Glendale, Arizona."
+  },
+  {
+    "id": "evt-2008-02-08-the-nebraska-supreme-court-rules-the-electri",
+    "title": "The Nebraska Supreme Court rules the electric chair unconstitutional",
+    "date": "2008-02-08",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Caramelldansen Speed-Up Anime Dance Sweeps Forums",
+      "David Tyree's Helmet Catch Spoils 19–0 Patriots"
+    ],
+    "blurb": "The Nebraska Supreme Court rules the electric chair unconstitutional."
+  },
+  {
+    "id": "evt-2008-02-18-in-china-the-trial-of-human-rights-activist-",
+    "title": "In China, the trial of human rights activist Yang Chunlin commenced in",
+    "date": "2008-02-18",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Caramelldansen Speed-Up Anime Dance Sweeps Forums",
+      "David Tyree's Helmet Catch Spoils 19–0 Patriots"
+    ],
+    "blurb": "In China, the trial of human rights activist Yang Chunlin commenced in the city of Jiamusi. Yang helped organise a petition entitled, \"We want human rights, not the Olympics\", and is accused of \"inciting subversion of st"
+  },
+  {
+    "id": "evt-2008-02-27-microsoft-is-fined-a-record-899-million-by-t",
+    "title": "Microsoft is fined a record €899 million by the EU anti-trust commission",
+    "date": "2008-02-27",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Solid Snake & Sonic Join Super Smash Bros. Brawl",
+      "Caramelldansen Speed-Up Anime Dance Sweeps Forums"
+    ],
+    "blurb": "Microsoft is fined a record €899 million by the EU anti-trust commission."
+  },
+  {
+    "id": "evt-2008-03-03-a-pentagon-report-to-the-united-states-congr",
+    "title": "A Pentagon report to the United States Congress states that the Peoples",
+    "date": "2008-03-03",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Solid Snake & Sonic Join Super Smash Bros. Brawl",
+      "Caramelldansen Speed-Up Anime Dance Sweeps Forums"
+    ],
+    "blurb": "A Pentagon report to the United States Congress states that the Peoples Republic of China's reluctance to explain the extent and purpose of its military buildup poses a risk to stability in Asia."
+  },
+  {
+    "id": "evt-2008-03-18-french-foreign-minister-bernard-kouchner-say",
+    "title": "French Foreign Minister Bernard Kouchner says the EU should consider",
+    "date": "2008-03-18",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Geert Wilders releases his controversial anti-Islam film, Fitna",
+      "YouTube Tricks Every Homepage Video Into Rickroll"
+    ],
+    "blurb": "French Foreign Minister Bernard Kouchner says the EU should consider punishing China's crackdown in Tibet with a boycott of the opening ceremony of the Olympic Games in Beijing."
+  },
+  {
+    "id": "evt-2008-03-23-kimi-r-ikk-nen-of-finland-wins-the-malaysian",
+    "title": "Kimi Räikkönen of Finland wins the Malaysian Grand Prix in Sepang",
+    "date": "2008-03-23",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Geert Wilders releases his controversial anti-Islam film, Fitna",
+      "YouTube Tricks Every Homepage Video Into Rickroll"
+    ],
+    "blurb": "Kimi Räikkönen of Finland wins the Malaysian Grand Prix in Sepang."
+  },
+  {
+    "id": "evt-2008-03-27-geert-wilders-releases-his-controversial-ant",
+    "title": "Geert Wilders releases his controversial anti-Islam film, Fitna",
+    "date": "2008-03-27",
+    "category": "Pop Culture & Movies",
+    "difficulty": 3,
+    "coTrending": [
+      "Kimi Räikkönen of Finland wins the Malaysian Grand Prix in Sepan",
+      "YouTube Tricks Every Homepage Video Into Rickroll"
+    ],
+    "blurb": "Geert Wilders releases his controversial anti-Islam film, Fitna."
+  },
+  {
+    "id": "evt-2008-04-13-thousands-of-pro-china-demonstrators-gathere",
+    "title": "Thousands of pro-China demonstrators gathered in front of the Canadian",
+    "date": "2008-04-13",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Lady Gaga Drops Debut Hit \"Just Dance\"",
+      "\"Hey Cousin, Let's Go Bowling!\" GTA IV Launches"
+    ],
+    "blurb": "Thousands of pro-China demonstrators gathered in front of the Canadian Parliament Building in Ottawa to show their support for the Chinese government and Beijing Olympics."
+  },
+  {
+    "id": "evt-2008-04-18-south-korea-agrees-to-open-its-market-to-bee",
+    "title": "South Korea agrees to open its market to beef from the United States",
+    "date": "2008-04-18",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Katy Perry Breaks Out With \"I Kissed a Girl\"",
+      "\"Hey Cousin, Let's Go Bowling!\" GTA IV Launches"
+    ],
+    "blurb": "South Korea agrees to open its market to beef from the United States ahead of trade talks."
+  },
+  {
+    "id": "evt-2008-04-23-former-president-of-the-united-states-jimmy-",
+    "title": "Former President of the United States Jimmy Carter reiterates that no",
+    "date": "2008-04-23",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Katy Perry Breaks Out With \"I Kissed a Girl\"",
+      "\"Hey Cousin, Let's Go Bowling!\" GTA IV Launches"
+    ],
+    "blurb": "Former President of the United States Jimmy Carter reiterates that no person from the United States Department of State ever asked him not to meet with representatives from Hamas or Syria."
+  },
+  {
+    "id": "evt-2008-05-03-microsoft-withdraws-its-bid-for-yahoo",
+    "title": "Microsoft withdraws its bid for Yahoo",
+    "date": "2008-05-03",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Robert Downey Jr.'s Iron Man Launches the MCU",
+      "Boy's Club Frog Pepe & \"Feels Good Man\" Spread"
+    ],
+    "blurb": "Microsoft withdraws its bid for Yahoo! after the two companies fail to reach agreement on a price."
+  },
+  {
+    "id": "evt-2008-05-08-the-summer-olympics-torch-relay-reaches-the-",
+    "title": "The Summer Olympics torch relay reaches the peak of Mount Everest",
+    "date": "2008-05-08",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Boy's Club Frog Pepe & \"Feels Good Man\" Spread",
+      "Robert Downey Jr.'s Iron Man Launches the MCU"
+    ],
+    "blurb": "The Summer Olympics torch relay reaches the peak of Mount Everest."
+  },
+  {
+    "id": "evt-2008-05-18-the-people-s-republic-of-china-declares-thre",
+    "title": "The People's Republic of China declares three days of national mourning",
+    "date": "2008-05-18",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Weezer's \"Pork and Beans\" Unites Every YouTube Star",
+      "Robert Downey Jr.'s Iron Man Launches the MCU"
+    ],
+    "blurb": "The People's Republic of China declares three days of national mourning for victims of the earthquake and suspends the Summer Olympics torch relay."
+  },
+  {
+    "id": "evt-2008-05-23-the-secretary-general-of-the-united-nations-",
+    "title": "The Secretary-General of the United Nations Ban Ki-moon states that",
+    "date": "2008-05-23",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Weezer's \"Pork and Beans\" Unites Every YouTube Star",
+      "Antonio Pettigrew hands back the gold medal he won as part of th"
+    ],
+    "blurb": "The Secretary-General of the United Nations Ban Ki-moon states that Myanmar's State Peace and Development Council has decided to grant access to areas worst hit by Cyclone Nargis to international aid workers regardless o"
+  },
+  {
+    "id": "evt-2008-06-03-antonio-pettigrew-hands-back-the-gold-medal-",
+    "title": "Antonio Pettigrew hands back the gold medal he won as part of the",
+    "date": "2008-06-03",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Four-Panel Webcomic \"Loss\" Born as Eternal Template",
+      "Jack Black's Po Says \"Skadoosh\" in Kung Fu Panda"
+    ],
+    "blurb": "Antonio Pettigrew hands back the gold medal he won as part of the United States Olympic 400 metre relay team at the Summer Olympics in Sydney following an admission that he used EPO and human growth hormone between and. "
+  },
+  {
+    "id": "evt-2008-06-08-robert-kubica-of-the-bmw-sauber-team-wins-th",
+    "title": "Robert Kubica of the BMW Sauber team wins the Canadian Grand Prix",
+    "date": "2008-06-08",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Jack Black's Po Says \"Skadoosh\" in Kung Fu Panda",
+      "Four-Panel Webcomic \"Loss\" Born as Eternal Template"
+    ],
+    "blurb": "Robert Kubica of the BMW Sauber team wins the Canadian Grand Prix, becoming the first Pole to win a Formula One Grand Prix auto race, and giving BMW its first win as a constructor. (Wikinews)"
+  },
+  {
+    "id": "evt-2008-06-23-the-wimbledon-championships-begins-in-london",
+    "title": "The Wimbledon Championships begins in London",
+    "date": "2008-06-23",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Pixar's WALL-E Opens With Wordless Robot Romance",
+      "Bill Gates, the co-founder of Microsoft, finishes work at the co"
+    ],
+    "blurb": "The Wimbledon Championships begins in London."
+  },
+  {
+    "id": "evt-2008-06-27-bill-gates-the-co-founder-of-microsoft-finis",
+    "title": "Bill Gates, the co-founder of Microsoft, finishes work at the company",
+    "date": "2008-06-27",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Pixar's WALL-E Opens With Wordless Robot Romance",
+      "Fernando Torres Fires Spain to Euro Title"
+    ],
+    "blurb": "Bill Gates, the co-founder of Microsoft, finishes work at the company before starting fulltime philanthropic work for the Bill and Melinda Gates Foundation."
+  },
+  {
+    "id": "evt-2008-07-03-google-is-ordered-to-divulge-the-viewing-hab",
+    "title": "Google is ordered to divulge the viewing habits of every user to Viacom",
+    "date": "2008-07-03",
+    "category": "Memes & Internet",
+    "difficulty": 2,
+    "coTrending": [
+      "Nadal Outlasts Federer in Dark Wimbledon Classic",
+      "The United States and the Czech Republic sign an initial agreeme"
+    ],
+    "blurb": "Google is ordered to divulge the viewing habits of every user to Viacom if they have watched YouTube videos."
+  },
+  {
+    "id": "evt-2008-07-08-the-united-states-and-the-czech-republic-sig",
+    "title": "The United States and the Czech Republic sign an initial agreement to",
+    "date": "2008-07-08",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Nadal Outlasts Federer in Dark Wimbledon Classic",
+      "Google is ordered to divulge the viewing habits of every user to"
+    ],
+    "blurb": "The United States and the Czech Republic sign an initial agreement to base a United States missile defense system in the Czech Republic."
+  },
+  {
+    "id": "evt-2008-07-18-a-report-by-the-civil-rights-division-of-the",
+    "title": "A report by the Civil Rights Division of the United States Department",
+    "date": "2008-07-18",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Heath Ledger's Joker Electrifies The Dark Knight",
+      "Nadal Outlasts Federer in Dark Wimbledon Classic"
+    ],
+    "blurb": "A report by the Civil Rights Division of the United States Department of Justice finds that the Cook County Jail, which houses,800 people, systematically violated the constitutional rights of its inmates."
+  },
+  {
+    "id": "evt-2008-07-23-hurricane-dolly-makes-landfall-on-south-padr",
+    "title": "Hurricane Dolly makes landfall on South Padre Island",
+    "date": "2008-07-23",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Heath Ledger's Joker Electrifies The Dark Knight",
+      "Beijing Olympics Open With 2,008 Synchronized Drummers"
+    ],
+    "blurb": "Hurricane Dolly makes landfall on South Padre Island, Texas, with sustained winds of 95 mph (150 km/h)."
+  },
+  {
+    "id": "evt-2008-08-03-the-third-launch-of-privately-developed-spac",
+    "title": "The third launch of privately developed SpaceX launcher Falcon 1 fails",
+    "date": "2008-08-03",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Beijing Olympics Open With 2,008 Synchronized Drummers",
+      "Tropic Thunder Opens With Fake Movie Trailers"
+    ],
+    "blurb": "The third launch of privately developed SpaceX launcher Falcon 1 fails to reach orbit."
+  },
+  {
+    "id": "evt-2008-08-08-a-terrorist-group-seeking-an-independent-mus",
+    "title": "A terrorist group seeking an independent Muslim state in Xinjiang",
+    "date": "2008-08-08",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Tropic Thunder Opens With Fake Movie Trailers",
+      "The third launch of privately developed SpaceX launcher Falcon 1"
+    ],
+    "blurb": "A terrorist group seeking an independent Muslim state in Xinjiang, China releases a video threatening an attack on the Olympic Games."
+  },
+  {
+    "id": "evt-2008-08-13-american-swimmer-michael-phelps-breaks-the-r",
+    "title": "American swimmer Michael Phelps breaks the record for most Olympic gold",
+    "date": "2008-08-13",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Tropic Thunder Opens With Fake Movie Trailers",
+      "The third launch of privately developed SpaceX launcher Falcon 1"
+    ],
+    "blurb": "American swimmer Michael Phelps breaks the record for most Olympic gold medals won by an individual athlete at the Beijing Olympics."
+  },
+  {
+    "id": "evt-2008-08-18-russia-s-yelena-isinbayeva-sets-a-new-world-",
+    "title": "Russia's Yelena Isinbayeva sets a new world record of 5.05 m outdoors",
+    "date": "2008-08-18",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Tropic Thunder Opens With Fake Movie Trailers",
+      "Google Launches Chrome Browser Via Webcomic"
+    ],
+    "blurb": "Russia's Yelena Isinbayeva sets a new world record of 5.05 m outdoors in the women's pole vault at the Summer Olympic Games in Beijing."
+  },
+  {
+    "id": "evt-2008-09-03-hurricane-ike-becomes-the-fifth-hurricane-of",
+    "title": "Hurricane Ike becomes the fifth hurricane of the Atlantic hurricane",
+    "date": "2008-09-03",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Russia's Yelena Isinbayeva sets a new world record of 5.05 m out",
+      "Tropic Thunder Opens With Fake Movie Trailers"
+    ],
+    "blurb": "Hurricane Ike becomes the fifth hurricane of the Atlantic hurricane season, later strengthening to Category 3."
+  },
+  {
+    "id": "evt-2008-09-08-hurricane-ike-makes-landfall-near-banes-cuba",
+    "title": "Hurricane Ike makes landfall near Banes, Cuba, and weakens",
+    "date": "2008-09-08",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Russia's Yelena Isinbayeva sets a new world record of 5.05 m out",
+      "Tropic Thunder Opens With Fake Movie Trailers"
+    ],
+    "blurb": "Hurricane Ike makes landfall near Banes, Cuba, and weakens."
+  },
+  {
+    "id": "evt-2008-09-13-hurricane-ike-makes-landfall-in-the-united-s",
+    "title": "Hurricane Ike makes landfall in the United States at Galveston",
+    "date": "2008-09-13",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Grumpy Pallas's Cat \"Manul\" Becomes Meme Mascot",
+      "Russia's Yelena Isinbayeva sets a new world record of 5.05 m out"
+    ],
+    "blurb": "Hurricane Ike makes landfall in the United States at Galveston, Texas, as a Category 2 hurricane."
+  },
+  {
+    "id": "evt-2008-09-27-atlantic-hurricane-season-tropical-storm-kyl",
+    "title": "Atlantic hurricane season: Tropical Storm Kyle strengthens into",
+    "date": "2008-09-27",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Grumpy Pallas's Cat \"Manul\" Becomes Meme Mascot",
+      "Beyoncé Drops \"Single Ladies\" Leotard Dance Video"
+    ],
+    "blurb": "Atlantic hurricane season: Tropical Storm Kyle strengthens into Hurricane Kyle with predictions that it will make landfall in the New England region of the United States or Canada's Maritime Provinces on Sunday."
+  },
+  {
+    "id": "evt-2008-10-03-investigators-in-the-united-states-announce-",
+    "title": "Investigators in the United States announce that they have found human",
+    "date": "2008-10-03",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Grumpy Pallas's Cat \"Manul\" Becomes Meme Mascot",
+      "Beyoncé Drops \"Single Ladies\" Leotard Dance Video"
+    ],
+    "blurb": "Investigators in the United States announce that they have found human remains in what is believed to be the wreckage of Steve Fossett's plane, which went missing over California a year ago."
+  },
+  {
+    "id": "evt-2008-10-08-the-nobel-prize-in-chemistry-is-awarded-osam",
+    "title": "The Nobel Prize in Chemistry is awarded Osamu Shimomura",
+    "date": "2008-10-08",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Grumpy Pallas's Cat \"Manul\" Becomes Meme Mascot",
+      "Beyoncé Drops \"Single Ladies\" Leotard Dance Video"
+    ],
+    "blurb": "The Nobel Prize in Chemistry is awarded Osamu Shimomura, Martin Chalfie, and Roger Y. Tsien for the discovery and development of the green fluorescent protein (GFP)."
+  },
+  {
+    "id": "evt-2008-10-13-united-states-economist-paul-krugman-wins-th",
+    "title": "United States economist Paul Krugman wins the Nobel Prize in Economics",
+    "date": "2008-10-13",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Beyoncé Drops \"Single Ladies\" Leotard Dance Video",
+      "Grumpy Pallas's Cat \"Manul\" Becomes Meme Mascot"
+    ],
+    "blurb": "United States economist Paul Krugman wins the Nobel Prize in Economics for \"analysis of trade patterns and location of economic activity\"."
+  },
+  {
+    "id": "evt-2008-10-18-nasa-launches-interstellar-boundary-explorer",
+    "title": "NASA launches Interstellar Boundary Explorer satellite that will study",
+    "date": "2008-10-18",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Beyoncé Drops \"Single Ladies\" Leotard Dance Video",
+      "Fallout 3 Steps Out of Vault 101 Onto Consoles"
+    ],
+    "blurb": "NASA launches Interstellar Boundary Explorer satellite that will study the edge of Solar System."
+  },
+  {
+    "id": "evt-2008-11-03-arats-president-chen-yunlin-the-official-del",
+    "title": "ARATS president Chen Yunlin, the official delegation of the People's",
+    "date": "2008-11-03",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Phillies Outlast Rays in Suspended World Series",
+      "Squeaky-Voiced \"Fred\" Hits #1 on YouTube"
+    ],
+    "blurb": "ARATS president Chen Yunlin, the official delegation of the People's Republic of China, arrives in Taiwan for talks with SEF chairman Chiang Pin-kung."
+  },
+  {
+    "id": "evt-2008-11-08-united-nations-secretary-general-ban-ki-moon",
+    "title": "United Nations Secretary-General Ban Ki-moon meets with African leaders",
+    "date": "2008-11-08",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Squeaky-Voiced \"Fred\" Hits #1 on YouTube",
+      "Valve's Left 4 Dead Unleashes Co-Op Zombie Hordes"
+    ],
+    "blurb": "United Nations Secretary-General Ban Ki-moon meets with African leaders to discuss resolutions to the ongoing Kivu conflict in the Democratic Republic of the Congo."
+  },
+  {
+    "id": "evt-2008-11-13-russian-prime-minister-vladimir-putin-questi",
+    "title": "Russian Prime Minister Vladimir Putin questions the commitment of the",
+    "date": "2008-11-13",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Squeaky-Voiced \"Fred\" Hits #1 on YouTube",
+      "Valve's Left 4 Dead Unleashes Co-Op Zombie Hordes"
+    ],
+    "blurb": "Russian Prime Minister Vladimir Putin questions the commitment of the European Union to the construction of the Nord Stream pipeline to establish a natural gas delivery network from his country to Europe. A European Comm"
+  },
+  {
+    "id": "evt-2008-11-18-pepsi-announces-000-layoffs-in-the-united-st",
+    "title": "Pepsi announces,000 layoffs in the United States, Canada, Mexico, and",
+    "date": "2008-11-18",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Valve's Left 4 Dead Unleashes Co-Op Zombie Hordes",
+      "Twilight Sparks Team Edward vs. Team Jacob Frenzy"
+    ],
+    "blurb": "Pepsi announces,000 layoffs in the United States, Canada, Mexico, and Europe."
+  },
+  {
+    "id": "evt-2008-12-08-canadian-parliamentary-dispute-st-phane-dion",
+    "title": "Canadian parliamentary dispute: Stéphane Dion announces his plans to",
+    "date": "2008-12-08",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Iraqi Journalist Hurls Both Shoes at George W. Bush",
+      "Twilight Sparks Team Edward vs. Team Jacob Frenzy"
+    ],
+    "blurb": "Canadian parliamentary dispute: Stéphane Dion announces his plans to resign as leader of the Liberal Party of Canada."
+  }
+]
