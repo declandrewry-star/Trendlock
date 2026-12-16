@@ -32,6 +32,9 @@ jobs:
       - name: Enrich daily trends with Wikipedia context
         run: node scripts/enrichExpansions.mjs
 
+      - name: Pull daily non-death Current Events
+        run: node scripts/pullCurrentEvents.mjs --daily
+
       - name: Validate and rebuild database
         run: npm run validate:data && npm run build:data
 
