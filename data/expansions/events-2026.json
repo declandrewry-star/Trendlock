@@ -253,7 +253,7 @@
   },
   {
     "id": "evt-2026-12-09-the-houthis-launch-a-missile-attack-on-the-k",
-    "title": "The Houthis launch a missile attack on the Kingdom Centre skyscraper in",
+    "title": "The Houthis launch a missile attack on the Kingdom Centre skyscraper in — Headline Spike",
     "date": "2026-12-09",
     "category": "News & Tech",
     "difficulty": 3,
@@ -265,7 +265,7 @@
   },
   {
     "id": "evt-2026-12-10-the-game-awards-takes-place-at-the-peacock-t",
-    "title": "The Game Awards takes place at the Peacock Theater in Los Angeles",
+    "title": "The Game Awards takes place at the Peacock Theater in Los Angeles — Headline Spike",
     "date": "2026-12-10",
     "category": "Pop Culture & Movies",
     "difficulty": 2,
@@ -277,7 +277,7 @@
   },
   {
     "id": "evt-2026-12-11-in-figure-skating-american-skater-ilia-malin",
-    "title": "In figure skating, American skater Ilia Malinin wins his fourth",
+    "title": "In figure skating, American skater Ilia Malinin wins his fourth — Major Victory",
     "date": "2026-12-11",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -301,7 +301,7 @@
   },
   {
     "id": "evt-2026-12-13-in-badminton-danish-player-anders-antonsen-a",
-    "title": "In badminton, Danish player Anders Antonsen and Chinese player Wang",
+    "title": "In badminton, Danish player Anders Antonsen and Chinese player Wang — Headline Spike",
     "date": "2026-12-13",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -313,7 +313,7 @@
   },
   {
     "id": "evt-2026-12-14-merriam-webster-declares-the-word-agency-the",
-    "title": "Merriam-Webster declares the word \"agency\" their word of the year for",
+    "title": "Merriam-Webster declares the word \"agency\" their word of the year for — Headline Spike",
     "date": "2026-12-14",
     "category": "Pop Culture & Movies",
     "difficulty": 3,
@@ -322,5 +322,17 @@
       "In badminton, Danish player Anders Antonsen and Chinese player W"
     ],
     "blurb": "Merriam-Webster declares the word \"agency\" their word of the year for."
+  },
+  {
+    "id": "evt-2026-12-16-in-association-football-french-club-paris-sa",
+    "title": "In association football, French club Paris Saint-Germain win their",
+    "date": "2026-12-16",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "Dune: Part Three (Film by Denis Villeneuve) — News Spike",
+      "Merriam-Webster declares the word \"agency\" their word of the yea"
+    ],
+    "blurb": "In association football, French club Paris Saint-Germain win their second consecutive FIFA Intercontinental Cup after defeating South African club Mamelodi Sundowns 2–0 in the final at the Ahmad bin Ali Stadium in Al Ray"
   }
 ]
