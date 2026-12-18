@@ -1,7 +1,7 @@
 [
   {
     "id": "evt-2019-01-03-the-dow-jones-industrial-average-drops-660-p",
-    "title": "The Dow Jones Industrial Average drops 660 points following a warning — Headline Spike",
+    "title": "The Dow Jones Industrial Average drops 660 points following a warning from Apple on weak demand and trade relations",
     "date": "2019-01-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -13,7 +13,7 @@
   },
   {
     "id": "evt-2019-01-08-the-u-s-backed-syrian-democratic-forces-say-",
-    "title": "The U.S.-backed Syrian Democratic Forces say that they captured five — Arrest / Indictment",
+    "title": "The U.S.-backed Syrian Democratic Forces say that they captured five foreign nationals who fought for Islamic State of Iraq",
     "date": "2019-01-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -25,7 +25,7 @@
   },
   {
     "id": "evt-2019-01-23-venezuelan-protests-venezuelan-presidential-",
-    "title": "Venezuelan protests, Venezuelan presidential crisis, United — Headline Spike",
+    "title": "Venezuelan protests, Venezuelan presidential crisis, United States–Venezuela relations",
     "date": "2019-01-23",
     "category": "News & Tech",
     "difficulty": 3,
@@ -33,11 +33,11 @@
       "Resident Evil 2 Remake Terrifies Modern Fans",
       "Netflix & Hulu Release Dueling Fyre Docs"
     ],
-    "blurb": "A gunman kills five people at a SunTrust Banks branch in Sebring, Florida, United States, following a hostage situation. The suspect later surrenders himself to the authorities."
+    "blurb": "Venezuelan protests, Venezuelan presidential crisis, United States–Venezuela relations"
   },
   {
     "id": "evt-2019-01-27-numerous-winter-storm-and-blizzard-warnings-",
-    "title": "Numerous winter storm and blizzard warnings are issued across the — Headline Spike",
+    "title": "Numerous winter storm and blizzard warnings are issued across the Midwestern United States as a storm that could bring up",
     "date": "2019-01-27",
     "category": "News & Tech",
     "difficulty": 3,
@@ -49,7 +49,7 @@
   },
   {
     "id": "evt-2019-02-03-in-american-football-the-new-england-patriot",
-    "title": "In American football, the New England Patriots defeat the Los Angeles — Headline Spike",
+    "title": "In American football, the New England Patriots defeat the Los Angeles Rams in Super Bowl LIII by a score of 13–3",
     "date": "2019-02-03",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -61,7 +61,7 @@
   },
   {
     "id": "evt-2019-02-08-venezuelan-presidential-crisis",
-    "title": "Venezuelan presidential crisis (Political Crisis in Venezuela) — News Spike",
+    "title": "Venezuelan presidential crisis, Crisis in Venezuela, United States–Venezuela relations",
     "date": "2019-02-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -73,7 +73,7 @@
   },
   {
     "id": "evt-2019-02-13-the-mission-of-nasa-s-opportunity-rover-on-m",
-    "title": "The mission of NASA's Opportunity rover on Mars comes to an end — Headline Spike",
+    "title": "The mission of NASA's Opportunity rover on Mars comes to an end",
     "date": "2019-02-13",
     "category": "News & Tech",
     "difficulty": 2,
@@ -85,7 +85,7 @@
   },
   {
     "id": "evt-2019-02-27-ukraine-in-the-eurovision-song-contest",
-    "title": "Ukraine in the Eurovision Song Contest — Headline Spike",
+    "title": "Ukraine in the Eurovision Song Contest",
     "date": "2019-02-27",
     "category": "Pop Culture & Movies",
     "difficulty": 2,
@@ -97,7 +97,7 @@
   },
   {
     "id": "evt-2019-03-03-spacex-s-unmanned-spacecraft-dragon-2-succes",
-    "title": "SpaceX's unmanned spacecraft Dragon 2 successfully docks with the — Headline Spike",
+    "title": "SpaceX's unmanned spacecraft Dragon 2 successfully docks with the International Space Station (ISS) for the first time",
     "date": "2019-03-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -105,11 +105,11 @@
       "Ukraine in the Eurovision Song Contest",
       "FromSoftware Unleashes Sekiro: Shadows Die Twice"
     ],
-    "blurb": "SpaceX's unmanned spacecraft Dragon 2 successfully docks with the International Space Station for the first time."
+    "blurb": "SpaceX's unmanned spacecraft Dragon 2 successfully docks with the International Space Station (ISS) for the first time."
   },
   {
     "id": "evt-2019-03-13-canada-and-the-united-states-ground-all-boei",
-    "title": "Canada and the United States ground all Boeing 737 Max 8 and Max 9 — Headline Spike",
+    "title": "Canada and the United States ground all Boeing 737 Max 8 and Max 9 aircraft and ban the jet from their airspace until further",
     "date": "2019-03-13",
     "category": "News & Tech",
     "difficulty": 3,
@@ -121,7 +121,7 @@
   },
   {
     "id": "evt-2019-03-18-nasa-reports-that-it-has-detected-a-huge-met",
-    "title": "NASA reports that it has detected a huge meteor explosion in Earth's — Headline Spike",
+    "title": "NASA reports that it has detected a huge meteor explosion in Earth's atmosphere, above Russia's Kamchatka Peninsula",
     "date": "2019-03-18",
     "category": "News & Tech",
     "difficulty": 2,
@@ -129,11 +129,11 @@
       "FromSoftware Unleashes Sekiro: Shadows Die Twice",
       "Captain Marvel Flies Past One Billion"
     ],
-    "blurb": "NASA reports that it has detected a huge meteor explosion in Earth's atmosphere, above Russia's Kamchatka Peninsula. The explosion went largely unnoticed due to its location. The explosion, which was ten times more p"
+    "blurb": "NASA reports that it has detected a huge meteor explosion in Earth's atmosphere, above Russia's Kamchatka Peninsula. The explosion went largely unnoticed due to its location. The explosion, which was ten times more power"
   },
   {
     "id": "evt-2019-03-27-the-european-union-says-it-is-suspending-ope",
-    "title": "The European Union says it is suspending Operation Sophia ship patrols — Headline Spike",
+    "title": "The European Union says it is suspending Operation Sophia ship patrols",
     "date": "2019-03-27",
     "category": "News & Tech",
     "difficulty": 3,
@@ -145,7 +145,7 @@
   },
   {
     "id": "evt-2019-04-03-the-libyan-national-army-lna-launches-a-surp",
-    "title": "The Libyan National Army (LNA) launches a surprise offensive in western — Headline Spike",
+    "title": "The Libyan National Army (LNA) launches a surprise offensive in western Libya",
     "date": "2019-04-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -153,11 +153,11 @@
       "Lil Nas X & Billy Ray Cyrus Drop Yeehaw Remix",
       "Billie Eilish Drops Debut Album & \"bad guy\""
     ],
-    "blurb": "Second Libyan Civil War, Western Libya Offensive"
+    "blurb": "The Libyan National Army (LNA) launches a surprise offensive in western Libya, moving units towards the Government of National Accord-held capital Tripoli, with reports of clashes in the city of Gharyan. The LNA say thei"
   },
   {
     "id": "evt-2019-04-08-united-states-secretary-of-state-mike-pompeo",
-    "title": "United States Secretary of State Mike Pompeo announces the designation — Headline Spike",
+    "title": "United States Secretary of State Mike Pompeo announces the designation of the entirety of Iran's Islamic Revolutionary Guard",
     "date": "2019-04-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -165,11 +165,11 @@
       "Lil Nas X & Billy Ray Cyrus Drop Yeehaw Remix",
       "Billie Eilish Drops Debut Album & \"bad guy\""
     ],
-    "blurb": "United States Secretary of State Mike Pompeo announces the designation of the entirety of Iran's Islamic Revolutionary Guard Corps as a Foreign Terrorist Organization, effective 15. This will be the first time the United"
+    "blurb": "United States Secretary of State Mike Pompeo announces the designation of the entirety of Iran's Islamic Revolutionary Guard Corps as a Foreign Terrorist Organization (FTO), effective 15. This will be the first time the "
   },
   {
     "id": "evt-2019-04-23-nasa-reports-the-first-detection-of-a-likely",
-    "title": "NASA reports the first detection of a likely Marsquake by the InSight — Headline Spike",
+    "title": "NASA reports the first detection of a likely Marsquake by the InSight Mars lander",
     "date": "2019-04-23",
     "category": "News & Tech",
     "difficulty": 2,
@@ -181,7 +181,7 @@
   },
   {
     "id": "evt-2019-04-27-the-official-video-for-taylor-swift-s-me",
-    "title": "The official video for Taylor Swift's \"Me!\" — Major Release",
+    "title": "The official video for Taylor Swift's \"Me!\", which premiered Thursday night",
     "date": "2019-04-27",
     "category": "News & Tech",
     "difficulty": 2,
@@ -192,8 +192,20 @@
     "blurb": "The official video for Taylor Swift's \"Me!\", which premiered Thursday night, breaks Vevo's record for the biggest debut of all time, with at least 56.9 million views in 24 hours."
   },
   {
+    "id": "evt-2019-05-03-sinclair-broadcast-group-buys-fox-sports-net",
+    "title": "Sinclair Broadcast Group buys Fox Sports Networks (FSN) from The Walt Disney Company for $10.6 billion",
+    "date": "2019-05-03",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Woman Yelling at Salad-Plate Cat Born",
+      "Iranian President Hassan Rouhani sends letters to the P5+1 leade"
+    ],
+    "blurb": "Sinclair Broadcast Group buys Fox Sports Networks (FSN) from The Walt Disney Company for $10.6 billion. Disney was ordered by the U.S. Justice Department to sell FSN as part of its purchase of 21st Century Fox last year "
+  },
+  {
     "id": "evt-2019-05-08-iranian-president-hassan-rouhani-sends-lette",
-    "title": "Iranian President Hassan Rouhani sends letters to the P5+1 leaders of — Headline Spike",
+    "title": "Iranian President Hassan Rouhani sends letters to the P5+1 leaders of the United Kingdom, China, Russia, Germany",
     "date": "2019-05-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -204,8 +216,20 @@
     "blurb": "Iranian President Hassan Rouhani sends letters to the P5+1 leaders of the United Kingdom, China, Russia, Germany, France and the European Union announcing the country's partial withdrawal from the Joint Comprehensive Pla"
   },
   {
+    "id": "evt-2019-05-18-duncan-laurence-representing-the-netherlands",
+    "title": "Duncan Laurence, representing the Netherlands, wins the edition of the Eurovision Song Contest with the song \"Arcade\"",
+    "date": "2019-05-18",
+    "category": "Pop Culture & Movies",
+    "difficulty": 2,
+    "coTrending": [
+      "Aftermath of the Mueller special counsel investigation and Cross",
+      "Modern Coffee Cup Spotted in Game of Thrones"
+    ],
+    "blurb": "Duncan Laurence, representing the Netherlands, wins the edition of the Eurovision Song Contest with the song \"Arcade\". It is the country's first win."
+  },
+  {
     "id": "evt-2019-05-23-aftermath-of-the-mueller-special-counsel-inv",
-    "title": "Aftermath of the Mueller special counsel investigation and Crossfire — Headline Spike",
+    "title": "Aftermath of the Mueller special counsel investigation and Crossfire Hurricane (FBI investigation)",
     "date": "2019-05-23",
     "category": "News & Tech",
     "difficulty": 2,
@@ -213,11 +237,11 @@
       "Game of Thrones Airs Polarizing Series Finale",
       "Australian Ashleigh Barty, a former professional cricket player"
     ],
-    "blurb": "Aftermath of the Mueller special counsel investigation and Crossfire Hurricane"
+    "blurb": "Aftermath of the Mueller special counsel investigation and Crossfire Hurricane (FBI investigation)"
   },
   {
     "id": "evt-2019-06-08-australian-ashleigh-barty-a-former-professio",
-    "title": "Australian Ashleigh Barty, a former professional cricket player — Major Victory",
+    "title": "Australian Ashleigh Barty, a former professional cricket player, defeats 19-year-old Czech Markéta Vondroušová (6–1",
     "date": "2019-06-08",
     "category": "Sports & Gaming",
     "difficulty": 3,
@@ -225,11 +249,11 @@
       "Bong Joon Ho's Parasite Opens After Cannes Gold",
       "Google announces that it is setting aside $750 million in land a"
     ],
-    "blurb": "Australian Ashleigh Barty, a former professional cricket player, defeats 19-year-old Czech Markéta Vondroušová to win the French Open women's singles championship, her first Grand Slam singles title."
+    "blurb": "Australian Ashleigh Barty, a former professional cricket player, defeats 19-year-old Czech Markéta Vondroušová (6–1, 6–3) to win the French Open women's singles championship, her first Grand Slam singles title."
   },
   {
     "id": "evt-2019-06-13-in-basketball-the-toronto-raptors-defeat-the",
-    "title": "In basketball, the Toronto Raptors defeat the Golden State Warriors — Major Victory",
+    "title": "In basketball, the Toronto Raptors defeat the Golden State Warriors four games to two to win their first NBA",
     "date": "2019-06-13",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -241,7 +265,7 @@
   },
   {
     "id": "evt-2019-06-18-google-announces-that-it-is-setting-aside-75",
-    "title": "Google announces that it is setting aside $750 million in land and $250 — Headline Spike",
+    "title": "Google announces that it is setting aside $750 million in land and $250 million in financing to encourage developers in the San",
     "date": "2019-06-18",
     "category": "News & Tech",
     "difficulty": 2,
@@ -249,11 +273,11 @@
       "Toy Story 4 & Forky Open in Theaters",
       "Kawhi & Raptors Win Canada's First NBA Title"
     ],
-    "blurb": "Google announces that it is setting aside $750 million in land and $250 million in financing to encourage developers in the San Francisco area to build and rehabilitate housing, in order to ease the homeless crisis in a"
+    "blurb": "Google announces that it is setting aside $750 million in land and $250 million in financing to encourage developers in the San Francisco area to build and rehabilitate housing, in order to ease the homeless crisis in a "
   },
   {
     "id": "evt-2019-06-27-nasa-awards-1-billion-to-the-dragonfly-missi",
-    "title": "NASA awards $1 billion to the Dragonfly mission — Headline Spike",
+    "title": "NASA awards $1 billion to the Dragonfly mission",
     "date": "2019-06-27",
     "category": "News & Tech",
     "difficulty": 2,
@@ -264,8 +288,20 @@
     "blurb": "NASA awards $1 billion to the Dragonfly mission, which will use a dual-quadcopter drone to explore Titan for signs of life."
   },
   {
+    "id": "evt-2019-07-13-simona-halep-defeats-serena-williams-6-2",
+    "title": "Simona Halep defeats Serena Williams (6–2, 6–2) to win the Wimbledon women's singles championship",
+    "date": "2019-07-13",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "\"Storm Area 51, They Can't Stop All of Us\"",
+      "Hezbollah condemns Argentina over its designation of their group"
+    ],
+    "blurb": "Simona Halep defeats Serena Williams (6–2, 6–2) to win the Wimbledon women's singles championship, her first Wimbledon victory and her second Grand Slam singles title. Williams was attempting to equal Margaret Court's al"
+  },
+  {
     "id": "evt-2019-07-23-hezbollah-condemns-argentina-over-its-design",
-    "title": "Hezbollah condemns Argentina over its designation of their group as a — Headline Spike",
+    "title": "Hezbollah condemns Argentina over its designation of their group as a \"terrorist organization\"",
     "date": "2019-07-23",
     "category": "News & Tech",
     "difficulty": 3,
@@ -277,7 +313,7 @@
   },
   {
     "id": "evt-2019-07-27-japan-warns-on-saturday-that-the-new-north-k",
-    "title": "Japan warns on Saturday that the new North Korean projectiles have — Headline Spike",
+    "title": "Japan warns on Saturday that the new North Korean projectiles have trajectories that are not typical for conventional ballistic",
     "date": "2019-07-27",
     "category": "News & Tech",
     "difficulty": 3,
@@ -288,8 +324,20 @@
     "blurb": "Japan warns on Saturday that the new North Korean projectiles have trajectories that are not typical for conventional ballistic missiles, making them difficult or impossible to intercept en route to Japan."
   },
   {
+    "id": "evt-2019-08-13-the-united-states-trade-representative-annou",
+    "title": "The United States Trade Representative announces a delay until 15 on a significant number of products affected by 10% import",
+    "date": "2019-08-13",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Popeyes vs Chick-fil-A Chicken Sandwich War",
+      "Spanish Olympic medallist Blanca Fernández Ochoa is reported mis"
+    ],
+    "blurb": "The United States Trade Representative announces a delay until 15 on a significant number of products affected by 10% import tariffs announced on 1 and set to be imposed."
+  },
+  {
     "id": "evt-2019-08-18-iran-united-states-relations-united-kingdom-",
-    "title": "Iran–United States relations; United Kingdom–United States relations — Headline Spike",
+    "title": "Iran–United States relations; United Kingdom–United States relations",
     "date": "2019-08-18",
     "category": "News & Tech",
     "difficulty": 3,
@@ -301,7 +349,7 @@
   },
   {
     "id": "evt-2019-08-23-spanish-olympic-medallist-blanca-fern-ndez-o",
-    "title": "Spanish Olympic medallist Blanca Fernández Ochoa is reported missing — Headline Spike",
+    "title": "Spanish Olympic medallist Blanca Fernández Ochoa is reported missing",
     "date": "2019-08-23",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -313,7 +361,7 @@
   },
   {
     "id": "evt-2019-08-27-spacex-executes-a-successful-test-of-its-sta",
-    "title": "SpaceX executes a successful test of its Starhopper vehicle at Boca Chica — Headline Spike",
+    "title": "SpaceX executes a successful test of its Starhopper vehicle at Boca Chica",
     "date": "2019-08-27",
     "category": "News & Tech",
     "difficulty": 2,
@@ -321,11 +369,11 @@
       "Spanish Olympic medallist Blanca Fernández Ochoa is reported mis",
       "Popeyes vs Chick-fil-A Chicken Sandwich War"
     ],
-    "blurb": "SpaceX executes a successful test of its Starhopper vehicle at Boca Chica. The vehicle was raised 150 metres into the air by its methane-fueled Raptor engine. The engine is planned for use on SpaceX's Starship vehicle –"
+    "blurb": "SpaceX executes a successful test of its Starhopper vehicle at Boca Chica. The vehicle was raised 150 metres (490 feet) into the air by its methane-fueled Raptor engine. The engine is planned for use on SpaceX's Starship"
   },
   {
     "id": "evt-2019-09-03-the-institute-for-supply-management-releases",
-    "title": "The Institute for Supply Management releases numbers that indicate that — Headline Spike",
+    "title": "The Institute for Supply Management releases numbers that indicate that manufacturing activity in the United States declined",
     "date": "2019-09-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -337,7 +385,7 @@
   },
   {
     "id": "evt-2019-09-08-roskomnadzor-the-state-communications-watchd",
-    "title": "Roskomnadzor, the state communications watchdog, states Google and — Headline Spike",
+    "title": "Roskomnadzor, the state communications watchdog",
     "date": "2019-09-08",
     "category": "News & Tech",
     "difficulty": 2,
@@ -349,7 +397,7 @@
   },
   {
     "id": "evt-2019-09-13-parisian-metro-workers-launch-a-general-stri",
-    "title": "Parisian metro workers launch a general strike — Headline Spike",
+    "title": "Parisian metro workers launch a general strike, the largest of its kind, in protest at Emmanuel Macron’s pension reforms",
     "date": "2019-09-13",
     "category": "News & Tech",
     "difficulty": 3,
@@ -361,7 +409,7 @@
   },
   {
     "id": "evt-2019-09-18-south-korea-officially-removes-japan-from-it",
-    "title": "South Korea officially removes Japan from its \"whitelist\" of countries — Headline Spike",
+    "title": "South Korea officially removes Japan from its \"whitelist\" of countries with fast-track trade status",
     "date": "2019-09-18",
     "category": "News & Tech",
     "difficulty": 3,
@@ -373,7 +421,7 @@
   },
   {
     "id": "evt-2019-10-03-the-marine-accident-investigation-branch-of-",
-    "title": "The Marine Accident Investigation Branch of the UK Department for — Headline Spike",
+    "title": "The Marine Accident Investigation Branch of the UK Department for Transport issues a report on the grounding of cargo vessel MV",
     "date": "2019-10-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -385,7 +433,7 @@
   },
   {
     "id": "evt-2019-10-08-the-nobel-prize-in-physics-is-awarded-to-jim",
-    "title": "The Nobel Prize in Physics is awarded to Jim Peebles for theoretical — Headline Spike",
+    "title": "The Nobel Prize in Physics is awarded to Jim Peebles for theoretical discoveries in physical cosmology",
     "date": "2019-10-08",
     "category": "News & Tech",
     "difficulty": 2,
@@ -397,7 +445,7 @@
   },
   {
     "id": "evt-2019-10-18-uk-clothing-retailer-bonmarch-collapses-into",
-    "title": "UK clothing retailer Bonmarché collapses into administration — Headline Spike",
+    "title": "UK clothing retailer Bonmarché collapses into administration",
     "date": "2019-10-18",
     "category": "News & Tech",
     "difficulty": 3,
@@ -421,7 +469,7 @@
   },
   {
     "id": "evt-2019-11-03-lewis-hamilton-wins-his-sixth-driver-s-champ",
-    "title": "Lewis Hamilton wins his sixth Driver's Championship title at the United — Major Victory",
+    "title": "Lewis Hamilton wins his sixth Driver's Championship title at the United States Grand Prix",
     "date": "2019-11-03",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -433,7 +481,7 @@
   },
   {
     "id": "evt-2019-11-08-an-explosion-in-a-mine-in-teutschenthal",
-    "title": "An explosion in a mine in Teutschenthal — Headline Spike",
+    "title": "An explosion in a mine in Teutschenthal, Saxony-Anhalt, Germany",
     "date": "2019-11-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -445,7 +493,7 @@
   },
   {
     "id": "evt-2019-11-13-interim-president-of-bolivia-jeanine-ez-offi",
-    "title": "Interim President of Bolivia Jeanine Áñez officially establishes — Headline Spike",
+    "title": "Interim President of Bolivia Jeanine Áñez officially establishes relations with Juan Guaido's government after he recognizes",
     "date": "2019-11-13",
     "category": "News & Tech",
     "difficulty": 2,
@@ -457,7 +505,7 @@
   },
   {
     "id": "evt-2019-12-03-google-co-founders-larry-page-and-sergey-bri",
-    "title": "Google co-founders Larry Page and Sergey Brin announce they are — Headline Spike",
+    "title": "Google co-founders Larry Page and Sergey Brin announce they are stepping down as CEO and president respectively",
     "date": "2019-12-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -469,7 +517,7 @@
   },
   {
     "id": "evt-2019-12-27-the-dutch-government-announces-it-will-offic",
-    "title": "The Dutch government announces it will officially stop using the — Headline Spike",
+    "title": "The Dutch government announces it will officially stop using the moniker \"Holland\"",
     "date": "2019-12-27",
     "category": "Pop Culture & Movies",
     "difficulty": 2,

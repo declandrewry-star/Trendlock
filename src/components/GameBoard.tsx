@@ -404,7 +404,7 @@ export function GameBoard({
 
         {/* Elevated Event Prompt Stage */}
         <div className="py-2 sm:py-2.5 px-2.5 border-y border-[#272C36] bg-[#101216]/70 rounded-lg">
-          <h1 className="font-sans font-bold text-lg sm:text-[22px] leading-snug tracking-tight text-[#F1F3F5] text-center text-balance">
+          <h1 className="font-trend font-bold text-lg sm:text-[23px] leading-snug text-[#F1F3F5] text-center text-balance">
             {trend.title}
           </h1>
         </div>

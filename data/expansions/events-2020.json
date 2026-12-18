@@ -1,7 +1,7 @@
 [
   {
     "id": "evt-2020-01-03-united-states-officials-say-strikes-have-bee",
-    "title": "United States officials say \"strikes have been carried out against two — Headline Spike",
+    "title": "United States officials say \"strikes have been carried out against two targets linked to Iran in Baghdad\"",
     "date": "2020-01-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -13,7 +13,7 @@
   },
   {
     "id": "evt-2020-01-08-kuwaitian-state-news-agency-kuna-says-its-of",
-    "title": "Kuwaitian state news agency KUNA says its official Twitter account was — Headline Spike",
+    "title": "Kuwaitian state news agency KUNA says its official Twitter account was hacked after it spread a fake news report that",
     "date": "2020-01-08",
     "category": "News & Tech",
     "difficulty": 2,
@@ -25,7 +25,7 @@
   },
   {
     "id": "evt-2020-01-13-the-nominees-for-this-year-s-academy-awards-",
-    "title": "The nominees for this year’s Academy Awards are announced — Headline Spike",
+    "title": "The nominees for this year’s Academy Awards are announced",
     "date": "2020-01-13",
     "category": "News & Tech",
     "difficulty": 2,
@@ -37,7 +37,7 @@
   },
   {
     "id": "evt-2020-01-18-a-historic-blizzard-strikes-atlantic-canada-",
-    "title": "A historic blizzard strikes Atlantic Canada, with St — Headline Spike",
+    "title": "A historic blizzard strikes Atlantic Canada, with St",
     "date": "2020-01-18",
     "category": "News & Tech",
     "difficulty": 3,
@@ -49,7 +49,7 @@
   },
   {
     "id": "evt-2020-02-03-a-gendarme-is-stabbed-and-wounded-in-metz",
-    "title": "A gendarme is stabbed and wounded in Metz — Headline Spike",
+    "title": "A gendarme is stabbed and wounded in Metz, Grand Est, France",
     "date": "2020-02-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -61,7 +61,7 @@
   },
   {
     "id": "evt-2020-02-13-the-israeli-air-force-launches-an-air-raid-o",
-    "title": "The Israeli Air Force launches an air raid on Iranian targets in the — Major Release",
+    "title": "The Israeli Air Force launches an air raid on Iranian targets in the Syrian capital Damascus",
     "date": "2020-02-13",
     "category": "News & Tech",
     "difficulty": 3,
@@ -73,7 +73,7 @@
   },
   {
     "id": "evt-2020-02-18-russian-espionage-in-the-united-states",
-    "title": "Russian espionage in the United States — Headline Spike",
+    "title": "Russian espionage in the United States",
     "date": "2020-02-18",
     "category": "News & Tech",
     "difficulty": 3,
@@ -85,7 +85,7 @@
   },
   {
     "id": "evt-2020-02-23-protests-begin-in-new-york-and-massachusetts",
-    "title": "Protests begin in New York and Massachusetts in the United States — Headline Spike",
+    "title": "Protests begin in New York and Massachusetts in the United States, Paris in France, Toronto in Canada, Madrid",
     "date": "2020-02-23",
     "category": "News & Tech",
     "difficulty": 3,
@@ -97,7 +97,7 @@
   },
   {
     "id": "evt-2020-03-03-a-twitter-human-resources-official-advises-t",
-    "title": "A Twitter human resources official advises that Twitter employees work — Headline Spike",
+    "title": "A Twitter human resources official advises that Twitter employees work at home to prevent exposure to Severe acute respiratory",
     "date": "2020-03-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -108,8 +108,20 @@
     "blurb": "A Twitter human resources official advises that Twitter employees work at home to prevent exposure to Severe acute respiratory syndrome coronavirus 2. He adds that telecommuting will be mandatory for employees based in t"
   },
   {
+    "id": "evt-2020-03-13-formula-1-officially-cancels-the-australian-",
+    "title": "Formula 1 officially cancels the Australian Grand Prix",
+    "date": "2020-03-13",
+    "category": "Sports & Gaming",
+    "difficulty": 2,
+    "coTrending": [
+      "\"Bored in the House\" Becomes Quarantine Anthem",
+      "WHO Declares Pandemic & NBA Suspends Season"
+    ],
+    "blurb": "Formula 1 officially cancels the Australian Grand Prix, then later announces the postponement of the Bahrain and Vietnam Grands Prix."
+  },
+  {
     "id": "evt-2020-03-18-spacex-successfully-launches-and-deploys-60-",
-    "title": "SpaceX successfully launches and deploys 60 Starlink satellites on a — Major Release",
+    "title": "SpaceX successfully launches and deploys 60 Starlink satellites on a Falcon 9 rocket",
     "date": "2020-03-18",
     "category": "News & Tech",
     "difficulty": 2,
@@ -117,11 +129,11 @@
       "Animal Crossing: New Horizons & Tiger King Drop",
       "\"Bored in the House\" Becomes Quarantine Anthem"
     ],
-    "blurb": "SpaceX successfully launches and deploys 60 Starlink satellites on a Falcon 9 rocket. The Falcon 9 rocket, making a record fifth launch, misses the autonomous spaceport drone ship Of Course I Still Love You, crashing"
+    "blurb": "SpaceX successfully launches and deploys 60 Starlink satellites on a Falcon 9 rocket. The Falcon 9 rocket, making a record fifth launch, misses the autonomous spaceport drone ship Of Course I Still Love You, crashing in "
   },
   {
     "id": "evt-2020-03-27-olympic-silver-medalist-ehsan-haddadi-tests-",
-    "title": "Olympic silver medalist Ehsan Haddadi tests positive for COVID-19 — Headline Spike",
+    "title": "Olympic silver medalist Ehsan Haddadi tests positive for COVID-19",
     "date": "2020-03-27",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -133,7 +145,7 @@
   },
   {
     "id": "evt-2020-04-08-china-ends-the-lockdown-in-wuhan",
-    "title": "China ends the lockdown in Wuhan — Headline Spike",
+    "title": "China ends the lockdown in Wuhan, as controls on outbound travel in Wuhan are officially lifted just after Tuesday",
     "date": "2020-04-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -145,7 +157,7 @@
   },
   {
     "id": "evt-2020-04-13-the-walt-disney-company-reports-it-is-enteri",
-    "title": "The Walt Disney Company reports it is entering a billion unsecured — Headline Spike",
+    "title": "The Walt Disney Company reports it is entering a billion unsecured credit agreement",
     "date": "2020-04-13",
     "category": "Pop Culture & Movies",
     "difficulty": 2,
@@ -157,7 +169,7 @@
   },
   {
     "id": "evt-2020-04-18-bonanno-crime-family-mobster-vincent-asaro-i",
-    "title": "Bonanno crime family mobster Vincent Asaro is granted compassionate — Major Release",
+    "title": "Bonanno crime family mobster Vincent Asaro is granted compassionate release and released from the United States Medical Center",
     "date": "2020-04-18",
     "category": "News & Tech",
     "difficulty": 3,
@@ -169,7 +181,7 @@
   },
   {
     "id": "evt-2020-04-23-nfl-season-impact-of-the-covid-19-pandemic-o",
-    "title": "NFL season, Impact of the COVID-19 pandemic on sports — Headline Spike",
+    "title": "NFL season, Impact of the COVID-19 pandemic on sports",
     "date": "2020-04-23",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -181,7 +193,7 @@
   },
   {
     "id": "evt-2020-05-03-indonesian-e-commerce-site-tokopedia-launche",
-    "title": "Indonesian e-commerce site Tokopedia launches a security investigation — Major Release",
+    "title": "Indonesian e-commerce site Tokopedia launches a security investigation after a hacker said they stole the information of 91",
     "date": "2020-05-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -193,7 +205,7 @@
   },
   {
     "id": "evt-2020-05-08-microsoft-announces-a-1-5-billion-investment",
-    "title": "Microsoft announces a $1.5 billion investment in Italy — Headline Spike",
+    "title": "Microsoft announces a $1.5 billion investment in Italy",
     "date": "2020-05-08",
     "category": "News & Tech",
     "difficulty": 2,
@@ -205,7 +217,7 @@
   },
   {
     "id": "evt-2020-05-27-hong-kong-united-states-relations-20-hong-ko",
-    "title": "Hong Kong–United States relations, –20 Hong Kong protests — Headline Spike",
+    "title": "Hong Kong–United States relations, –20 Hong Kong protests",
     "date": "2020-05-27",
     "category": "News & Tech",
     "difficulty": 3,
@@ -217,7 +229,7 @@
   },
   {
     "id": "evt-2020-06-03-spacex-successfully-launches-and-deploys-60-",
-    "title": "SpaceX successfully launches and deploys 60 Starlink satellites into a — Major Release",
+    "title": "SpaceX successfully launches and deploys 60 Starlink satellites into a low Earth orbit from Cape Canaveral Air Force",
     "date": "2020-06-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -228,8 +240,20 @@
     "blurb": "SpaceX successfully launches and deploys 60 Starlink satellites into a low Earth orbit from Cape Canaveral Air Force Station. This brings the total number of Starlink satellites in orbit to 482."
   },
   {
+    "id": "evt-2020-06-08-the-united-nations-support-mission-in-libya-",
+    "title": "The United Nations Support Mission in Libya (UNSMIL) says it has received \"numerous\" reports of looting and destruction",
+    "date": "2020-06-08",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "The Last of Us Part II Ignites Intense Debate",
+      "Hamilton Original Cast Film Streams on Disney+"
+    ],
+    "blurb": "The United Nations Support Mission in Libya (UNSMIL) says it has received \"numerous\" reports of looting and destruction of public and private property in the town of Tarhuna, which was recently captured by GNA forces. Vi"
+  },
+  {
     "id": "evt-2020-06-13-george-floyd-protests-in-the-united-states",
-    "title": "George Floyd protests in the United States — Headline Spike",
+    "title": "George Floyd protests in the United States",
     "date": "2020-06-13",
     "category": "News & Tech",
     "difficulty": 3,
@@ -241,7 +265,7 @@
   },
   {
     "id": "evt-2020-06-18-united-nations-security-council-election",
-    "title": "United Nations Security Council election — Headline Spike",
+    "title": "United Nations Security Council election",
     "date": "2020-06-18",
     "category": "News & Tech",
     "difficulty": 3,
@@ -253,7 +277,7 @@
   },
   {
     "id": "evt-2020-07-03-china-india-skirmishes-economic-response",
-    "title": "China–India skirmishes § Economic response — Headline Spike",
+    "title": "China–India skirmishes § Economic response",
     "date": "2020-07-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -265,7 +289,7 @@
   },
   {
     "id": "evt-2020-07-08-the-united-states-surpasses-three-million-ca",
-    "title": "The United States surpasses three million cases of COVID-19 and sets a — Headline Spike",
+    "title": "The United States surpasses three million cases of COVID-19 and sets a daily record of,021 new cases",
     "date": "2020-07-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -277,7 +301,7 @@
   },
   {
     "id": "evt-2020-07-23-the-china-national-space-administration-succ",
-    "title": "The China National Space Administration successfully launches Tianwen-1 — Major Release",
+    "title": "The China National Space Administration successfully launches Tianwen-1",
     "date": "2020-07-23",
     "category": "News & Tech",
     "difficulty": 2,
@@ -289,7 +313,7 @@
   },
   {
     "id": "evt-2020-07-27-musician-drake-breaks-the-record-for-the-mos",
-    "title": "Musician Drake breaks the record for the most top ten hits on the — Headline Spike",
+    "title": "Musician Drake breaks the record for the most top ten hits on the Billboard Hot 100, surpassing Madonna",
     "date": "2020-07-27",
     "category": "News & Tech",
     "difficulty": 2,
@@ -300,8 +324,20 @@
     "blurb": "Musician Drake breaks the record for the most top ten hits on the Billboard Hot 100, surpassing Madonna."
   },
   {
+    "id": "evt-2020-08-03-isaias-regains-hurricane-strength-with-maxim",
+    "title": "Isaias regains hurricane strength with maximum winds of 75 mph (120 km/h) after leaving 2-4 inches of precipitation and causing",
+    "date": "2020-08-03",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Fall Guys Jellybean Chaos Dominates Twitch",
+      "Cardi B & Megan Thee Stallion Drop \"WAP\""
+    ],
+    "blurb": "Isaias regains hurricane strength with maximum winds of 75 mph (120 km/h) after leaving 2-4 inches of precipitation and causing minor power outages along the Florida coast. The storm is moving north-northeast at 16 mph ("
+  },
+  {
     "id": "evt-2020-08-13-epic-games-sues-both-apple-inc",
-    "title": "Epic Games sues both Apple Inc — Headline Spike",
+    "title": "Epic Games sues both Apple Inc",
     "date": "2020-08-13",
     "category": "News & Tech",
     "difficulty": 2,
@@ -313,7 +349,7 @@
   },
   {
     "id": "evt-2020-08-23-hurricane-warnings-are-issued-for-the-state-",
-    "title": "Hurricane warnings are issued for the state of Louisiana and parts of — Headline Spike",
+    "title": "Hurricane warnings are issued for the state of Louisiana and parts of Mississippi as it is expected that Tropical Storm Marco",
     "date": "2020-08-23",
     "category": "News & Tech",
     "difficulty": 2,
@@ -321,11 +357,11 @@
       "Christopher Nolan's Tenet Reopens Cinemas",
       "American retailer Walmart announces its partnership with Microso"
     ],
-    "blurb": "Hurricane warnings are issued for the state of Louisiana and parts of Mississippi as it is expected that Tropical Storm Marco will become a hurricane later today. Meanwhile, Tropical Storm Laura is also advancing toward"
+    "blurb": "Hurricane warnings are issued for the state of Louisiana and parts of Mississippi as it is expected that Tropical Storm Marco will become a hurricane later today. Meanwhile, Tropical Storm Laura is also advancing toward "
   },
   {
     "id": "evt-2020-08-27-american-retailer-walmart-announces-its-part",
-    "title": "American retailer Walmart announces its partnership with Microsoft for — Headline Spike",
+    "title": "American retailer Walmart announces its partnership with Microsoft for a bid to acquire the Chinese-based video sharing service",
     "date": "2020-08-27",
     "category": "Memes & Internet",
     "difficulty": 2,
@@ -337,7 +373,7 @@
   },
   {
     "id": "evt-2020-09-03-tropical-storm-nana-strengthens-into-a-hurri",
-    "title": "Tropical Storm Nana strengthens into a hurricane as it is expected to — Headline Spike",
+    "title": "Tropical Storm Nana strengthens into a hurricane as it is expected to make landfall overnight in Belize",
     "date": "2020-09-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -349,7 +385,7 @@
   },
   {
     "id": "evt-2020-09-13-hurricane-warnings-are-issued-to-multiple-lo",
-    "title": "Hurricane warnings are issued to multiple locations in Louisiana and — Headline Spike",
+    "title": "Hurricane warnings are issued to multiple locations in Louisiana and Mississippi as Hurricane Sally approaches from the Gulf",
     "date": "2020-09-13",
     "category": "News & Tech",
     "difficulty": 2,
@@ -361,7 +397,7 @@
   },
   {
     "id": "evt-2020-09-18-the-united-states-department-of-commerce-say",
-    "title": "The United States Department of Commerce says it will ban U.S — Headline Spike",
+    "title": "The United States Department of Commerce says it will ban U.S",
     "date": "2020-09-18",
     "category": "Memes & Internet",
     "difficulty": 2,
@@ -369,11 +405,11 @@
       "Schitt's Creek Pulls Historic Emmys Comedy Sweep",
       "Hurricane warnings are issued to multiple locations in Louisiana"
     ],
-    "blurb": "The United States Department of Commerce says it will ban U.S. citizens from downloading the Chinese apps TikTok and WeChat effective, unless a partnership between Oracle Corporation and TikTok owner ByteDance is agreed"
+    "blurb": "The United States Department of Commerce says it will ban U.S. citizens from downloading the Chinese apps TikTok and WeChat effective, unless a partnership between Oracle Corporation and TikTok owner ByteDance is agreed "
   },
   {
     "id": "evt-2020-09-27-china-united-states-trade-war-censorship-of-",
-    "title": "China–United States trade war, Censorship of TikTok — Headline Spike",
+    "title": "China–United States trade war, Censorship of TikTok",
     "date": "2020-09-27",
     "category": "Memes & Internet",
     "difficulty": 2,
@@ -385,7 +421,7 @@
   },
   {
     "id": "evt-2020-10-03-nfl-season-impact-of-the-covid-19-pandemic-o",
-    "title": "NFL season, Impact of the COVID-19 pandemic on gridiron football — Headline Spike",
+    "title": "NFL season, Impact of the COVID-19 pandemic on gridiron football",
     "date": "2020-10-03",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -397,7 +433,7 @@
   },
   {
     "id": "evt-2020-10-08-the-nobel-prize-in-literature-is-awarded-to-",
-    "title": "The Nobel Prize in Literature is awarded to Louise Glück \"for her — Headline Spike",
+    "title": "The Nobel Prize in Literature is awarded to Louise Glück \"for her unmistakable poetic voice that with austere beauty makes",
     "date": "2020-10-08",
     "category": "News & Tech",
     "difficulty": 2,
@@ -409,7 +445,7 @@
   },
   {
     "id": "evt-2020-10-13-the-u-s-led-artemis-accords-are-signed-by-th",
-    "title": "The U.S.-led Artemis Accords are signed by the United States — Headline Spike",
+    "title": "The U.S.-led Artemis Accords are signed by the United States, Australia, Canada, Japan, Luxembourg, Italy",
     "date": "2020-10-13",
     "category": "News & Tech",
     "difficulty": 2,
@@ -421,7 +457,7 @@
   },
   {
     "id": "evt-2020-10-27-hurricane-warnings-are-issued-by-the-nationa",
-    "title": "Hurricane warnings are issued by the National Hurricane Center across — Headline Spike",
+    "title": "Hurricane warnings are issued by the National Hurricane Center across the Gulf Coast of the United States from Morgan City",
     "date": "2020-10-27",
     "category": "News & Tech",
     "difficulty": 2,
@@ -433,7 +469,7 @@
   },
   {
     "id": "evt-2020-11-03-the-reserve-bank-of-australia-slashes-its-of",
-    "title": "The Reserve Bank of Australia slashes its official cash rate to a — Headline Spike",
+    "title": "The Reserve Bank of Australia slashes its official cash rate to a historic low 0.1%",
     "date": "2020-11-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -444,8 +480,20 @@
     "blurb": "The Reserve Bank of Australia slashes its official cash rate to a historic low 0.1%, in an attempt to boost spending in the economy and address the high rate of unemployment caused by the COVID-19 pandemic. It is also ex"
   },
   {
+    "id": "evt-2020-11-08-ontario-reports-328-new-infections-marking-a",
+    "title": "Ontario reports,328 new infections, marking a new single-day record for a second day in a row",
+    "date": "2020-11-08",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Four Seasons Total Landscaping Press Conference",
+      "Xbox Series X Launches Same Day as Apple M1"
+    ],
+    "blurb": "Ontario reports,328 new infections, marking a new single-day record for a second day in a row."
+  },
+  {
     "id": "evt-2020-11-23-fifa-bans-the-president-of-the-confederation",
-    "title": "FIFA bans the president of the Confederation of African Football Ahmad — Headline Spike",
+    "title": "FIFA bans the president of the Confederation of African Football Ahmad Ahmad from all football-related activity for five years",
     "date": "2020-11-23",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -457,7 +505,7 @@
   },
   {
     "id": "evt-2020-12-03-the-china-national-space-administration-prob",
-    "title": "The China National Space Administration probe Chang'e 5 lifts off from — Headline Spike",
+    "title": "The China National Space Administration probe Chang'e 5 lifts off from the surface of the moon as it begins a journey back",
     "date": "2020-12-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -469,7 +517,7 @@
   },
   {
     "id": "evt-2020-12-13-authorities-vow-to-crack-down-on-workers-who",
-    "title": "Authorities vow to crack down on workers who went on a violent rampage",
+    "title": "Authorities vow to crack down on workers who went on a violent rampage at a Wistron iPhone factory near Bangalore",
     "date": "2020-12-13",
     "category": "News & Tech",
     "difficulty": 2,

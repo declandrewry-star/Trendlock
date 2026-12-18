@@ -341,7 +341,7 @@ export function DailyComplete({
               >
                 <div className="min-w-0 flex-1">
                   <div className="flex items-center gap-1.5">
-                    <span className="text-xs sm:text-sm font-semibold text-[#F4F7FB] truncate">
+                    <span className="font-trend text-xs sm:text-sm font-semibold text-[#F4F7FB] leading-snug">
                       {title}
                     </span>
                     {isBoss && (

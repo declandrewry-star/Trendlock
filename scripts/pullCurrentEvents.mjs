@@ -121,16 +121,32 @@ function stripSpoilers(text) {
 }
 
 function makeHeadline(sentence) {
-  let s = sentence.split(/(?<=[.!?])\s+/)[0] ?? sentence;
-  s = s.replace(/[.!?]+$/, '').trim();
-  if (s.length > 74) {
-    const commaIdx = s.indexOf(',');
-    if (commaIdx >= 28 && commaIdx <= 72) {
-      s = s.slice(0, commaIdx).trim();
+  let s = (sentence.split(/(?<=[.!?])\s+/)[0] ?? sentence)
+    .replace(/[.!?]+$/, '')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
+
+  if (s.length > 120) {
+    // Prefer a natural clause break between 45 and 115 chars
+    const clauseMatch = s.slice(0, 118).match(/^(.{45,115}?)(?:;\s|:\s|\s—\s|,\s+(?:which|where|while|after|before|as|including|with|and|or)\s+)/i);
+    if (clauseMatch) {
+      s = clauseMatch[1].trim();
     } else {
-      s = s.slice(0, 72).replace(/\s+\S*$/, '').trim();
+      const commaIdx = s.lastIndexOf(',', 115);
+      if (commaIdx >= 45) {
+        s = s.slice(0, commaIdx).trim();
+      } else {
+        s = s.slice(0, 128).replace(/\s+\S*$/, '').trim();
+      }
     }
   }
+
+  // Never end on a dangling preposition/article/conjunction
+  const danglingRe = /\s+\b(a|an|the|in|on|at|to|for|of|with|by|from|and|or|as|into|near|over|after|before|between|during|against|under|says|amid|is|are|was|were|has|have|be)\b$/i;
+  while (danglingRe.test(s) && s.length > 20) {
+    s = s.replace(danglingRe, '').trim();
+  }
+
   return s.replace(/^[-:,\s]+|[-:,\s]+$/g, '').trim();
 }
 
@@ -316,11 +332,47 @@ function rebalanceExistingEvents(entries, targetPerYear = 44) {
 
 async function main() {
   const args = process.argv.slice(2);
+  const isFixTitles = args.includes('--fix-titles');
   const isBalanced = args.includes('--balanced');
   const todayUTC = new Date().toISOString().slice(0, 10);
   const yesterdayUTC = addDays(todayUTC, -1);
 
   const { baseEntries, expansionEntries } = await loadAndValidateDataset();
+
+  if (isFixTitles) {
+    const files = (await fs.readdir(EXPANSIONS_DIR))
+      .filter((f) => f.startsWith('events-') && f.endsWith('.json'))
+      .sort();
+    const seen = new Set(
+      [...baseEntries, ...expansionEntries.filter((e) => !e.id.startsWith('evt-'))].map((e) =>
+        e.title.trim().toLowerCase()
+      )
+    );
+    let fixedCount = 0;
+    for (const file of files) {
+      const fullPath = path.join(EXPANSIONS_DIR, file);
+      const entries = JSON.parse(await fs.readFile(fullPath, 'utf8'));
+      const updated = entries.map((e) => {
+        const candidate = makeHeadline(e.blurb || e.title);
+        if (
+          candidate.length >= 14 &&
+          !YEAR_REGEX.test(candidate) &&
+          !FULL_MONTH_REGEX.test(candidate) &&
+          (!seen.has(candidate.toLowerCase()) || candidate.toLowerCase() === e.title.toLowerCase())
+        ) {
+          seen.add(candidate.toLowerCase());
+          if (candidate !== e.title) fixedCount++;
+          return { ...e, title: candidate };
+        }
+        seen.add(e.title.toLowerCase());
+        return e;
+      });
+      await fs.writeFile(fullPath, `${JSON.stringify(updated, null, 2)}\n`, 'utf8');
+    }
+    console.log(`Fixed ${fixedCount} truncated event title(s) across ${files.length} files.`);
+    return;
+  }
+
   const seenIds = new Set(baseEntries.map((e) => e.id));
   const seenTitles = new Set(baseEntries.map((e) => e.title.trim().toLowerCase()));
 
@@ -390,7 +442,7 @@ async function main() {
           for (const item of items) {
             if (item.score < 2) continue; // skip obscure low-recognition items
             const headline = makeHeadline(item.text);
-            if (headline.length < 14 || headline.length > 78) continue;
+            if (headline.length < 14 || headline.length > 140) continue;
             if (YEAR_REGEX.test(headline) || FULL_MONTH_REGEX.test(headline)) continue;
             if (seenTitles.has(headline.toLowerCase())) continue;
 

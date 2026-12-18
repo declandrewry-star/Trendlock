@@ -1,7 +1,7 @@
 [
   {
     "id": "evt-2005-01-03-the-united-nations-accepts-singapore-s-offer",
-    "title": "The United Nations accepts Singapore's offer to set up a to coordinate — Headline Spike",
+    "title": "The United Nations accepts Singapore's offer to set up a to coordinate relief efforts to stricken areas",
     "date": "2005-01-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -13,7 +13,7 @@
   },
   {
     "id": "evt-2005-01-08-the-united-states-national-oceanic-and-atmos",
-    "title": "The United States National Oceanic and Atmospheric Administration — Headline Spike",
+    "title": "The United States National Oceanic and Atmospheric Administration (NOAA) reveals a detailed minute-to-minute Indian Ocean",
     "date": "2005-01-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -21,11 +21,11 @@
       "Resident Evil 4 Reinvents Action Horror on GameCube",
       "The United Nations accepts Singapore's offer to set up a to coor"
     ],
-    "blurb": "The United States National Oceanic and Atmospheric Administration reveals a detailed minute-to-minute Indian Ocean tsunami timeline."
+    "blurb": "The United States National Oceanic and Atmospheric Administration (NOAA) reveals a detailed minute-to-minute Indian Ocean tsunami timeline."
   },
   {
     "id": "evt-2005-01-13-record-temperatures-across-europe-make-many-",
-    "title": "Record temperatures across Europe make many animals awake early from — Headline Spike",
+    "title": "Record temperatures across Europe make many animals awake early from hibernation",
     "date": "2005-01-13",
     "category": "News & Tech",
     "difficulty": 3,
@@ -36,8 +36,20 @@
     "blurb": "Record temperatures across Europe make many animals awake early from hibernation. Avalanche alerts are raised to the highest level in Romania and Austria."
   },
   {
+    "id": "evt-2005-01-23-the-philadelphia-eagles-win-the-nfc-champion",
+    "title": "The Philadelphia Eagles win the NFC Championship game",
+    "date": "2005-01-23",
+    "category": "Sports & Gaming",
+    "difficulty": 3,
+    "coTrending": [
+      "ESA Huygens Probe Lands on Saturn's Moon Titan",
+      "Resident Evil 4 Reinvents Action Horror on GameCube"
+    ],
+    "blurb": "The Philadelphia Eagles win the NFC Championship game."
+  },
+  {
     "id": "evt-2005-02-08-in-china-the-ministry-of-agriculture-announc",
-    "title": "In China, the Ministry of Agriculture announces that it has developed a — Headline Spike",
+    "title": "In China, the Ministry of Agriculture announces that it has developed a vaccine against bird flu spreading to humans",
     "date": "2005-02-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -49,7 +61,7 @@
   },
   {
     "id": "evt-2005-02-18-the-uk-food-standards-agency-orders-the-with",
-    "title": "The UK Food Standards Agency orders the withdrawal of over 350 food — Headline Spike",
+    "title": "The UK Food Standards Agency orders the withdrawal of over 350 food products from sale following the discovery that a batch",
     "date": "2005-02-18",
     "category": "News & Tech",
     "difficulty": 3,
@@ -61,7 +73,7 @@
   },
   {
     "id": "evt-2005-02-23-pakistan-s-supreme-court-refuses-a-governmen",
-    "title": "Pakistan's supreme court refuses a government request to withdraw a — Headline Spike",
+    "title": "Pakistan's supreme court refuses a government request to withdraw a corruption case against minister Faisal Saleh Hayat",
     "date": "2005-02-23",
     "category": "News & Tech",
     "difficulty": 3,
@@ -73,7 +85,7 @@
   },
   {
     "id": "evt-2005-02-27-in-japan-engineers-finish-blasting-a-26-5-km",
-    "title": "In Japan, engineers finish blasting a 26.5 km (16.5 miles) long railway — Headline Spike",
+    "title": "In Japan, engineers finish blasting a 26.5 km (16.5 miles) long railway tunnel through a mountain in the Aomori",
     "date": "2005-02-27",
     "category": "News & Tech",
     "difficulty": 3,
@@ -81,11 +93,11 @@
       "YTMND \"You're the Man Now Dog\" Peaks Online",
       "Patriots Beat Eagles 24–21 in Super Bowl XXXIX"
     ],
-    "blurb": "In Japan, engineers finish blasting a 26.5 km long railway tunnel through a mountain in the Aomori prefecture. The tunnel is the longest in the world so far"
+    "blurb": "In Japan, engineers finish blasting a 26.5 km (16.5 miles) long railway tunnel through a mountain in the Aomori prefecture. The tunnel is the longest in the world so far"
   },
   {
     "id": "evt-2005-03-03-the-people-s-republic-of-china-issues-a-repo",
-    "title": "The People's Republic of China issues a report condemning the human — Headline Spike",
+    "title": "The People's Republic of China issues a report condemning the human rights record of the United States",
     "date": "2005-03-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -97,7 +109,7 @@
   },
   {
     "id": "evt-2005-03-08-in-lebanon-almost-one-million-people-have-fl",
-    "title": "In Lebanon, almost one million people have flooded a Beirut square, in — Headline Spike",
+    "title": "In Lebanon, almost one million people have flooded a Beirut square, in front of the United Nations building",
     "date": "2005-03-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -109,7 +121,7 @@
   },
   {
     "id": "evt-2005-03-13-china-begins-human-trials-of-a-vaccine-for-a",
-    "title": "China begins human trials of a vaccine for AIDS — Headline Spike",
+    "title": "China begins human trials of a vaccine for AIDS",
     "date": "2005-03-13",
     "category": "News & Tech",
     "difficulty": 3,
@@ -121,7 +133,7 @@
   },
   {
     "id": "evt-2005-03-18-the-government-of-ukraine-admits-that-18-kh-",
-    "title": "The government of Ukraine admits that 18 Kh-55 Granat nuclear-capable — Headline Spike",
+    "title": "The government of Ukraine admits that 18 Kh-55 Granat nuclear-capable cruise missiles (without warheads) were smuggled to Iran",
     "date": "2005-03-18",
     "category": "News & Tech",
     "difficulty": 3,
@@ -129,11 +141,11 @@
       "YTMND \"You're the Man Now Dog\" Peaks Online",
       "Original God of War Launches on PlayStation 2"
     ],
-    "blurb": "The government of Ukraine admits that 18 Kh-55 Granat nuclear-capable cruise missiles were smuggled to Iran and China by arms dealers."
+    "blurb": "The government of Ukraine admits that 18 Kh-55 Granat nuclear-capable cruise missiles (without warheads) were smuggled to Iran and China by arms dealers."
   },
   {
     "id": "evt-2005-04-13-the-european-parliament-votes-to-allow-bulga",
-    "title": "The European Parliament votes to allow Bulgaria and Romania to join the — Headline Spike",
+    "title": "The European Parliament votes to allow Bulgaria and Romania to join the European Union",
     "date": "2005-04-13",
     "category": "News & Tech",
     "difficulty": 3,
@@ -145,7 +157,7 @@
   },
   {
     "id": "evt-2005-04-23-jawed-uploads-the-first-youtube-video-me-at-",
-    "title": "Jawed uploads the first YouTube video, Me at the zoo — Headline Spike",
+    "title": "Jawed uploads the first YouTube video, Me at the zoo",
     "date": "2005-04-23",
     "category": "Memes & Internet",
     "difficulty": 2,
@@ -157,7 +169,7 @@
   },
   {
     "id": "evt-2005-04-27-johnson-beharry-becomes-the-first-recipient-",
-    "title": "Johnson Beharry becomes the first recipient of the UK's highest — Headline Spike",
+    "title": "Johnson Beharry becomes the first recipient of the UK's highest military honor",
     "date": "2005-04-27",
     "category": "News & Tech",
     "difficulty": 3,
@@ -165,11 +177,11 @@
       "\"Me at the zoo\" Uploaded as First YouTube Video",
       "Nintendogs Sparks Touch-Screen Puppy Mania"
     ],
-    "blurb": "Johnson Beharry becomes the first recipient of the UK's highest military honor, the Victoria Cross since 1982 and the first living recipient since 1965."
+    "blurb": "Johnson Beharry becomes the first recipient of the UK's highest military honor, the Victoria Cross since and the first living recipient."
   },
   {
     "id": "evt-2005-05-03-two-united-states-marine-corps-f-a-18-hornet",
-    "title": "Two United States Marine Corps F/A-18 Hornet jets collide over Iraq — Headline Spike",
+    "title": "Two United States Marine Corps F/A-18 Hornet jets collide over Iraq while flying a mission in Iraq",
     "date": "2005-05-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -181,7 +193,7 @@
   },
   {
     "id": "evt-2005-05-08-point-guard-steve-nash-of-the-nba-s-phoenix-",
-    "title": "Point guard Steve Nash of the NBA's Phoenix Suns makes history by — Headline Spike",
+    "title": "Point guard Steve Nash of the NBA's Phoenix Suns makes history by becoming the first Canadian to win the NBA's MVP award",
     "date": "2005-05-08",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -193,7 +205,7 @@
   },
   {
     "id": "evt-2005-05-18-green-day-had-their-live-album-bullet-in-a-b",
-    "title": "Green Day had their live album Bullet in a Bible at the National Bowl — Headline Spike",
+    "title": "Green Day had their live album Bullet in a Bible at the National Bowl (Milton Keyes National Bowl) on this date",
     "date": "2005-05-18",
     "category": "Pop Culture & Movies",
     "difficulty": 3,
@@ -205,7 +217,7 @@
   },
   {
     "id": "evt-2005-05-23-the-walt-disney-internet-group-launches-the-",
-    "title": "The Walt Disney Internet Group launches the Virtual Magic Kingdom — Major Release",
+    "title": "The Walt Disney Internet Group launches the Virtual Magic Kingdom (VMK) in beta testing, scheduled to open to the public",
     "date": "2005-05-23",
     "category": "Pop Culture & Movies",
     "difficulty": 2,
@@ -213,11 +225,11 @@
       "Tom Cruise Leaps on Oprah's Couch Over Katie",
       "Point guard Steve Nash of the NBA's Phoenix Suns makes history b"
     ],
-    "blurb": "The Walt Disney Internet Group launches the Virtual Magic Kingdom in beta testing, scheduled to open to the public"
+    "blurb": "The Walt Disney Internet Group launches the Virtual Magic Kingdom (VMK) in beta testing, scheduled to open to the public"
   },
   {
     "id": "evt-2005-06-08-in-canada-rain-begins-to-pound-the-province-",
-    "title": "In Canada, rain begins to pound the province of Alberta starting an — Headline Spike",
+    "title": "In Canada, rain begins to pound the province of Alberta starting an almost 3-week flooding crisis in the province",
     "date": "2005-06-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -229,7 +241,7 @@
   },
   {
     "id": "evt-2005-06-13-in-canada-after-5-days-of-non-stop-rain-the-",
-    "title": "In Canada, after 5 days of non-stop rain, the city of Calgary is under — Headline Spike",
+    "title": "In Canada, after 5 days of non-stop rain, the city of Calgary is under its first local state of emergency",
     "date": "2005-06-13",
     "category": "News & Tech",
     "difficulty": 3,
@@ -241,7 +253,7 @@
   },
   {
     "id": "evt-2005-06-23-the-supreme-court-of-the-united-states-decid",
-    "title": "The Supreme Court of the United States decides 5-4 in the case Kelo v — Headline Spike",
+    "title": "The Supreme Court of the United States decides 5-4 in the case Kelo v",
     "date": "2005-06-23",
     "category": "News & Tech",
     "difficulty": 3,
@@ -249,11 +261,11 @@
       "Spurs Outlast Pistons in Defensive NBA Game 7",
       "Christian Bale & Nolan Reinvent Dark Knight in Begins"
     ],
-    "blurb": "The Supreme Court of the United States decides 5-4 in the case Kelo v. New London that local governments can seize residential and commercial property for private development projects against the will of property owners"
+    "blurb": "The Supreme Court of the United States decides 5-4 in the case Kelo v. New London that local governments can seize residential and commercial property for private development projects against the will of property owners "
   },
   {
     "id": "evt-2005-06-27-the-supreme-court-of-the-united-states-relea",
-    "title": "The Supreme Court of the United States releases a unanimous decision in — Headline Spike",
+    "title": "The Supreme Court of the United States releases a unanimous decision in MGM Studios, Inc",
     "date": "2005-06-27",
     "category": "News & Tech",
     "difficulty": 3,
@@ -265,7 +277,7 @@
   },
   {
     "id": "evt-2005-07-03-roger-federer-defeats-andy-roddick-in-the-me",
-    "title": "Roger Federer defeats Andy Roddick in the Men's Wimbledon Final in — Major Victory",
+    "title": "Roger Federer defeats Andy Roddick in the Men's Wimbledon Final in straight sets to capture his third consecutive Wimbledon",
     "date": "2005-07-03",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -277,7 +289,7 @@
   },
   {
     "id": "evt-2005-07-08-hurricane-dennis-the-first-hurricane-of-the-",
-    "title": "Hurricane Dennis, the first hurricane of the Atlantic hurricane season — Headline Spike",
+    "title": "Hurricane Dennis, the first hurricane of the Atlantic hurricane season, approaches Cuba",
     "date": "2005-07-08",
     "category": "News & Tech",
     "difficulty": 2,
@@ -285,11 +297,11 @@
       "Roger Federer defeats Andy Roddick in the Men's Wimbledon Final",
       "Live 8 Stages Ten Simultaneous Global Concerts"
     ],
-    "blurb": "Hurricane Dennis, the first hurricane of the Atlantic hurricane season, approaches Cuba. It is heading towards the Gulf Coast of the United States, with landfall expected on Sunday or Monday."
+    "blurb": "Hurricane Dennis, the first hurricane of the Atlantic hurricane season, approaches Cuba. It is heading towards the Gulf Coast of the United States, with landfall expected on Sunday or Monday. (Wikinews)"
   },
   {
     "id": "evt-2005-07-13-nasa-s-planned-launch-of-sts-114",
-    "title": "NASA's planned launch of STS-114 — Headline Spike",
+    "title": "NASA's planned launch of STS-114, Space Shuttle Discovery from pad 39B at the Kennedy Space Center at 3:51pm EDT ( UTC)",
     "date": "2005-07-13",
     "category": "News & Tech",
     "difficulty": 2,
@@ -297,11 +309,11 @@
       "Harry Potter & Half-Blood Prince Sells 9M in Day",
       "Roger Federer defeats Andy Roddick in the Men's Wimbledon Final"
     ],
-    "blurb": "NASA's planned launch of STS-114, Space Shuttle Discovery from pad 39B at the Kennedy Space Center at 3:51pm EDT is delayed due to a problem with the fuel level sensors. This would have been the first manned space launch"
+    "blurb": "NASA's planned launch of STS-114, Space Shuttle Discovery from pad 39B at the Kennedy Space Center at 3:51pm EDT ( UTC) is delayed due to a problem with the fuel level sensors. This would have been the first manned space"
   },
   {
     "id": "evt-2005-07-27-nasa-postpones-indefinitely-future-launches-",
-    "title": "NASA postpones indefinitely future launches of the Space Shuttle after — Major Release",
+    "title": "NASA postpones indefinitely future launches of the Space Shuttle after a piece of insulation broke off the Space Shuttle",
     "date": "2005-07-27",
     "category": "News & Tech",
     "difficulty": 2,
@@ -313,7 +325,7 @@
   },
   {
     "id": "evt-2005-08-03-prime-minister-of-canada-paul-martin-will-an",
-    "title": "Prime Minister of Canada Paul Martin will announce on Thursday that — Headline Spike",
+    "title": "Prime Minister of Canada Paul Martin will announce on Thursday that Michaëlle Jean has been chosen to succeed Adrienne Clarkson",
     "date": "2005-08-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -325,7 +337,7 @@
   },
   {
     "id": "evt-2005-08-08-sts-114-the-shuttle-discovery-was-waved-off-",
-    "title": "STS-114: The Shuttle Discovery was waved off by Mission Control in — Headline Spike",
+    "title": "STS-114: The Shuttle Discovery was waved off by Mission Control in Houston for a landing at Kennedy Space Center due to bad",
     "date": "2005-08-08",
     "category": "News & Tech",
     "difficulty": 2,
@@ -333,11 +345,23 @@
       "Steve Carell Shouts \"Kelly Clarkson!\" in 40-Year-Old Virgin",
       "Student Sells Pixels on Million Dollar Homepage"
     ],
-    "blurb": "STS-114: The Shuttle Discovery was waved off by Mission Control in Houston for a landing at Kennedy Space Center due to bad weather. NASA has said they will land the Orbiter in 24 hours, with Six opportunities available"
+    "blurb": "STS-114: The Shuttle Discovery was waved off by Mission Control in Houston for a landing at Kennedy Space Center due to bad weather. NASA has said they will land the Orbiter in 24 hours, with Six opportunities available "
+  },
+  {
+    "id": "evt-2005-08-18-nasa-has-decided-to-push-the-next-shuttle-mi",
+    "title": "NASA has decided to push the next shuttle mission STS-121 to spring and reassign it to the Space Shuttle Discovery",
+    "date": "2005-08-18",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Steve Carell Shouts \"Kelly Clarkson!\" in 40-Year-Old Virgin",
+      "Student Sells Pixels on Million Dollar Homepage"
+    ],
+    "blurb": "NASA has decided to push the next shuttle mission STS-121 to spring and reassign it to the Space Shuttle Discovery"
   },
   {
     "id": "evt-2005-08-27-actor-robert-downey-jr",
-    "title": "Actor Robert Downey Jr — Headline Spike",
+    "title": "Actor Robert Downey Jr",
     "date": "2005-08-27",
     "category": "Pop Culture & Movies",
     "difficulty": 3,
@@ -349,7 +373,7 @@
   },
   {
     "id": "evt-2005-09-03-the-oil-rich-nation-of-qatar-has-offered-the",
-    "title": "The oil-rich nation of Qatar has offered the United States $100 million — Headline Spike",
+    "title": "The oil-rich nation of Qatar has offered the United States $100 million to assist in the humanitarian crisis triggered",
     "date": "2005-09-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -361,7 +385,7 @@
   },
   {
     "id": "evt-2005-09-08-103-croatians-were-arrested-in-malta-followi",
-    "title": "103 Croatians were arrested in Malta following supporter disturbances",
+    "title": "103 Croatians were arrested in Malta following supporter disturbances after a FIFA World Cup qualifying football match which",
     "date": "2005-09-08",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -373,7 +397,7 @@
   },
   {
     "id": "evt-2005-09-13-sony-recalls-3-5-million-faulty-playstation-",
-    "title": "Sony recalls 3.5 million faulty PlayStation 2 power adapters — Headline Spike",
+    "title": "Sony recalls 3.5 million faulty PlayStation 2 power adapters",
     "date": "2005-09-13",
     "category": "Memes & Internet",
     "difficulty": 2,
@@ -385,7 +409,7 @@
   },
   {
     "id": "evt-2005-09-18-president-of-pakistan-pervez-musharraf-addre",
-    "title": "President of Pakistan, Pervez Musharraf, addresses the American Jewish — Headline Spike",
+    "title": "President of Pakistan, Pervez Musharraf, addresses the American Jewish Congress",
     "date": "2005-09-18",
     "category": "News & Tech",
     "difficulty": 3,
@@ -397,7 +421,7 @@
   },
   {
     "id": "evt-2005-10-03-australians-barry-j",
-    "title": "Australians Barry J — Headline Spike",
+    "title": "Australians Barry J",
     "date": "2005-10-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -409,7 +433,7 @@
   },
   {
     "id": "evt-2005-10-08-fifa-world-cup-qualifiers-in-germany-are-ita",
-    "title": "FIFA World Cup qualifiers in Germany are: Italy — Headline Spike",
+    "title": "FIFA World Cup qualifiers in Germany are: Italy, England, the Netherlands, Portugal, Poland, Croatia, Paraguay",
     "date": "2005-10-08",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -421,7 +445,7 @@
   },
   {
     "id": "evt-2005-10-13-in-stockholm-it-is-announced-that-british-pl",
-    "title": "In Stockholm, it is announced that British playwright Harold Pinter is — Headline Spike",
+    "title": "In Stockholm, it is announced that British playwright Harold Pinter is the winner of the Nobel Prize for Literature",
     "date": "2005-10-13",
     "category": "News & Tech",
     "difficulty": 2,
@@ -433,7 +457,7 @@
   },
   {
     "id": "evt-2005-10-23-the-chicago-white-sox-defeat-the-houston-ast",
-    "title": "The Chicago White Sox defeat the Houston Astros 7-6 to take a 2-0 lead — Headline Spike",
+    "title": "The Chicago White Sox defeat the Houston Astros 7-6 to take a 2-0 lead in the World Series",
     "date": "2005-10-23",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -445,7 +469,7 @@
   },
   {
     "id": "evt-2005-11-03-a-joint-israeli-palestinian-doctors-group-ha",
-    "title": "A joint Israeli-Palestinian doctors group has filed a petition to the — Headline Spike",
+    "title": "A joint Israeli-Palestinian doctors group has filed a petition to the Supreme Court of Israel requesting an end to the Israel",
     "date": "2005-11-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -457,7 +481,7 @@
   },
   {
     "id": "evt-2005-11-18-tropical-storm-gamma-forms-from-a-regenerati",
-    "title": "Tropical Storm Gamma forms from a regeneration of Tropical Depression — Headline Spike",
+    "title": "Tropical Storm Gamma forms from a regeneration of Tropical Depression",
     "date": "2005-11-18",
     "category": "News & Tech",
     "difficulty": 2,
@@ -469,7 +493,7 @@
   },
   {
     "id": "evt-2005-11-27-the-edmonton-eskimos-defeat-the-montreal-alo",
-    "title": "The Edmonton Eskimos defeat the Montreal Alouettes 38-35 in the 93rd — Major Victory",
+    "title": "The Edmonton Eskimos defeat the Montreal Alouettes 38-35 in the 93rd Grey Cup Canadian Football League championship",
     "date": "2005-11-27",
     "category": "Sports & Gaming",
     "difficulty": 3,
@@ -481,7 +505,7 @@
   },
   {
     "id": "evt-2005-12-18-s-o-paulo-win-the-fifa-club-world-championsh",
-    "title": "São Paulo win the FIFA Club World Championship in Yokohama — Major Victory",
+    "title": "São Paulo win the FIFA Club World Championship in Yokohama, Japan, defeating Liverpool F.C",
     "date": "2005-12-18",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -493,7 +517,7 @@
   },
   {
     "id": "evt-2005-12-23-the-summer-olympics-have-been-given-to-londo",
-    "title": "The Summer Olympics have been given to London by a voting error — Headline Spike",
+    "title": "The Summer Olympics have been given to London by a voting error, a senior IOC official theorised",
     "date": "2005-12-23",
     "category": "News & Tech",
     "difficulty": 2,

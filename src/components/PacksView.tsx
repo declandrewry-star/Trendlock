@@ -134,9 +134,9 @@ export function PacksView({
                   key={r.trendId}
                   className="flex items-center justify-between gap-2 rounded-xl bg-[#0C1018] border border-white/[0.06] px-3 py-2 text-xs"
                 >
-                  <span className="truncate text-[#F4F7FB] font-medium flex items-center gap-1.5">
+                  <span className="font-trend text-[#F4F7FB] font-medium flex items-center gap-1.5 leading-snug">
                     {idx === 4 && <Crown className="w-3.5 h-3.5 text-[#FFB020] shrink-0" />}
-                    {activeSession.trends[idx].title}
+                    <span>{activeSession.trends[idx].title}</span>
                   </span>
                   <span className="font-mono-num font-bold text-[#2EE59D] shrink-0">
                     +{r.totalRoundScore}
