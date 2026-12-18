@@ -37,7 +37,7 @@
   },
   {
     "id": "evt-2011-01-27-giant-media-conglomerate-news-corp",
-    "title": "Giant media conglomerate News Corp",
+    "title": "Giant media conglomerate News Corp — Headline Spike",
     "date": "2011-01-27",
     "category": "News & Tech",
     "difficulty": 2,
@@ -49,7 +49,7 @@
   },
   {
     "id": "evt-2011-02-08-the-protests-continue-in-egypt-for-a-fifteen",
-    "title": "The protests continue in Egypt for a fifteenth day",
+    "title": "The protests continue in Egypt for a fifteenth day — Major Release",
     "date": "2011-02-08",
     "category": "News & Tech",
     "difficulty": 2,
@@ -61,7 +61,7 @@
   },
   {
     "id": "evt-2011-02-13-arcade-fire-wins-the-grammy-award-for-album-",
-    "title": "Arcade Fire wins the Grammy Award for Album of the Year for The Suburbs",
+    "title": "Arcade Fire wins the Grammy Award for Album of the Year for The Suburbs — Major Victory",
     "date": "2011-02-13",
     "category": "Pop Culture & Movies",
     "difficulty": 2,
@@ -73,7 +73,7 @@
   },
   {
     "id": "evt-2011-02-18-nasa-clears-the-space-shuttle-discovery-for-",
-    "title": "NASA clears the Space Shuttle Discovery for its final flight on Thursday",
+    "title": "NASA clears the Space Shuttle Discovery for its final flight on Thursday — Headline Spike",
     "date": "2011-02-18",
     "category": "News & Tech",
     "difficulty": 2,
@@ -109,7 +109,7 @@
   },
   {
     "id": "evt-2011-03-08-pro-gaddafi-forces-launch-an-offensive-on-th",
-    "title": "Pro-Gaddafi forces launch an offensive on the rebel held town of Zawiya",
+    "title": "Pro-Gaddafi forces launch an offensive on the rebel held town of Zawiya — Headline Spike",
     "date": "2011-03-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -144,18 +144,6 @@
     "blurb": "The Sankei Shimbun newspaper reports that the Government of Japan plans to issue more than 10 trillion yen in emergency government bonds to help pay for the recovery effort from the Sendai earthquake and tsunami."
   },
   {
-    "id": "evt-2011-04-03-taylor-swift-wins-the-entertainer-of-the-yea",
-    "title": "Taylor Swift wins the Entertainer of the Year award at the Academy of Country Music Awards with Miranda Lambert winning four",
-    "date": "2011-04-03",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Nyan Cat Loops Into Internet Immortality",
-      "Game of Thrones Premieres on HBO"
-    ],
-    "blurb": "Taylor Swift wins the Entertainer of the Year award at the Academy of Country Music Awards with Miranda Lambert winning four awards including Female Vocalist of the year."
-  },
-  {
     "id": "evt-2011-04-08-the-united-states-department-of-justice-defe",
     "title": "The United States Department of Justice defends its probing of WikiLeaks-related Twitter accounts and dismisses as \"absurd\" any",
     "date": "2011-04-08",
@@ -177,7 +165,7 @@
       "Game of Thrones Premieres on HBO",
       "Portal 2 Launches on PC and Consoles"
     ],
-    "blurb": "Japan's Sendai Airport partially reopens for the first time since the Tōhoku earthquake and tsunami."
+    "blurb": "Toyota closes several plants in Europe for part of and due to parts shortages caused by the power outages associated with the Tōhoku earthquake and tsunami."
   },
   {
     "id": "evt-2011-04-18-gaddafi-s-forces-kill-over-100-civilians-in-",
@@ -190,18 +178,6 @@
       "Game of Thrones Premieres on HBO"
     ],
     "blurb": "Gaddafi's forces kill over 100 civilians in grad rocket attacks in the Nafusa Mountains of Libya."
-  },
-  {
-    "id": "evt-2011-05-03-american-basketball-player-derrick-rose-of-t",
-    "title": "American basketball player Derrick Rose of the Chicago Bulls wins the NBA Most Valuable Player Award Award for the -11 NBA",
-    "date": "2011-05-03",
-    "category": "Sports & Gaming",
-    "difficulty": 2,
-    "coTrending": [
-      "Osama bin Laden Killed in US Raid",
-      "Thor Hits Theaters Worldwide"
-    ],
-    "blurb": "American basketball player Derrick Rose of the Chicago Bulls wins the NBA Most Valuable Player Award Award for the -11 NBA season, the youngest player to do so."
   },
   {
     "id": "evt-2011-05-08-there-is-a-near-riot-in-the-beijing-apple-st",
@@ -241,7 +217,7 @@
   },
   {
     "id": "evt-2011-06-03-barack-obama-the-president-of-the-united-sta",
-    "title": "Barack Obama, the President of the United States",
+    "title": "Barack Obama, the President of the United States — Headline Spike",
     "date": "2011-06-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -297,7 +273,7 @@
       "Gotye Releases 'Somebody That I Used to Know'",
       "Snapchat Quietly Debuts Under Name Picaboo"
     ],
-    "blurb": "An executive and her director boyfriend working with the Olympic Park Legacy Company are reportedly suspended following claims that they were paid by West Ham United F.C. to secure the use of the Summer Olympics stadium "
+    "blurb": "An executive and her director boyfriend working with the Olympic Park Legacy Company are reportedly suspended following claims that they were paid by West Ham United F.C. to secure the use of the Summer Olympics stadium"
   },
   {
     "id": "evt-2011-07-08-more-tickets-go-on-sale-for-the-summer-olymp",
@@ -349,7 +325,7 @@
   },
   {
     "id": "evt-2011-08-08-ban-ki-moon-the-secretary-general-of-the-uni",
-    "title": "Ban Ki-moon, the Secretary-General of the United Nations",
+    "title": "Ban Ki-moon, the Secretary-General of the United Nations — Headline Spike",
     "date": "2011-08-08",
     "category": "News & Tech",
     "difficulty": 2,
@@ -420,20 +396,8 @@
     "blurb": "The 63rd Primetime Emmy Awards for television programs broadcast in the United States are held in Los Angeles with Mad Men winning the outstanding drama series and Modern Family winning the Outstanding Comedy."
   },
   {
-    "id": "evt-2011-09-23-nasa-s-era-upper-atmosphere-research-satelli",
-    "title": "NASA's -era Upper Atmosphere Research Satellite is expected to fall from orbit sometime this evening Greenwich Mean Time",
-    "date": "2011-09-23",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Dark Souls Punishes Players on Release",
-      "The 63rd Primetime Emmy Awards for television programs broadcast"
-    ],
-    "blurb": "NASA's -era Upper Atmosphere Research Satellite is expected to fall from orbit sometime this evening Greenwich Mean Time."
-  },
-  {
     "id": "evt-2011-10-03-bruce-beutler-of-the-us-jules-a",
-    "title": "Bruce Beutler of the US, Jules",
+    "title": "Bruce Beutler of the US, Jules — Headline Spike",
     "date": "2011-10-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -441,11 +405,11 @@
       "Dark Souls Punishes Players on Release",
       "Take This Lollipop Spooks Facebook Users"
     ],
-    "blurb": "Bruce Beutler of the US, Jules A. Hoffmann of France and Ralph Steinman of Canada (posthumously) share the Nobel Prize in Physiology or Medicine for research into the immune system."
+    "blurb": "Bruce Beutler of the US, Jules A. Hoffmann of France and Ralph Steinman of Canada share the Nobel Prize in Physiology or Medicine for research into the immune system."
   },
   {
     "id": "evt-2011-10-08-rocket-fire-and-gunshots-are-reported-in-the",
-    "title": "Rocket fire and gunshots are reported in the Afghan city of Kandahar",
+    "title": "Rocket fire and gunshots are reported in the Afghan city of Kandahar — Headline Spike",
     "date": "2011-10-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -478,18 +442,6 @@
       "Cardinals Rally to Win World Series Game 7"
     ],
     "blurb": "Taiwanese smartphone manufacturer HTC loses a patent infringement case in the United States, with the United States International Trade Commission ruling that Apple Inc.'s iPhone technology does not violate HTC's patents"
-  },
-  {
-    "id": "evt-2011-11-08-nasa-observes-the-asteroid-yu55-as-it-makes-",
-    "title": "NASA observes the asteroid YU55 as it makes a close Earth flyby, passing within 0.85 lunar distances (about 201",
-    "date": "2011-11-08",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Skyrim Launches Worldwide on 11/11/11",
-      "Kim Kardashian Divorces Kris Humphries After 72 Days"
-    ],
-    "blurb": "NASA observes the asteroid YU55 as it makes a close Earth flyby, passing within 0.85 lunar distances (about 201,700 miles) of the Earth. YU55 is approximately across, and is the largest asteroid to make a close pass."
   },
   {
     "id": "evt-2011-11-13-law-enforcement-in-brazil-occupy-rocinha",

@@ -25,7 +25,7 @@
   },
   {
     "id": "evt-2013-01-13-time-warner-inc",
-    "title": "Time Warner Inc",
+    "title": "Time Warner Inc — Major Victory",
     "date": "2013-01-13",
     "category": "Pop Culture & Movies",
     "difficulty": 2,
@@ -120,18 +120,6 @@
     "blurb": "Former Prime Minister of the Netherlands and United Nations High Commissioner for Refugees Ruud Lubbers is injured in a car accident and rushed to a hospital with minor injuries."
   },
   {
-    "id": "evt-2013-03-18-international-olympic-committee-s-evaluation",
-    "title": "International Olympic Committee's evaluation commission begins four-day inspection of Madrid for Summer Olympics bid",
-    "date": "2013-03-18",
-    "category": "Sports & Gaming",
-    "difficulty": 2,
-    "coTrending": [
-      "Pope Francis Elected in Vatican Conclave",
-      "Disney announces that it is ceasing all internal development at"
-    ],
-    "blurb": "International Olympic Committee's evaluation commission begins four-day inspection of Madrid for Summer Olympics bid."
-  },
-  {
     "id": "evt-2013-03-27-in-ice-hockey-jarome-iginla-of-the-calgary-f",
     "title": "In ice hockey, Jarome Iginla of the Calgary Flames is traded to the Pittsburgh Penguins",
     "date": "2013-03-27",
@@ -157,7 +145,7 @@
   },
   {
     "id": "evt-2013-04-08-australian-prime-minister-julia-gillard",
-    "title": "Australian Prime Minister Julia Gillard, on a trip to Shanghai, China",
+    "title": "Australian Prime Minister Julia Gillard, on a trip to Shanghai, China — Headline Spike",
     "date": "2013-04-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -166,18 +154,6 @@
       "Daft Punk Drops Summer Anthem 'Get Lucky'"
     ],
     "blurb": "Australian Prime Minister Julia Gillard, on a trip to Shanghai, China, announces that the Australian dollar is set to trade directly with the Chinese yuan, becoming the third currency to do so."
-  },
-  {
-    "id": "evt-2013-04-13-in-basketball-kobe-bryant-s-13-nba-season-en",
-    "title": "In basketball, Kobe Bryant's –13 NBA season ends with an Achilles tendon tear",
-    "date": "2013-04-13",
-    "category": "Sports & Gaming",
-    "difficulty": 2,
-    "coTrending": [
-      "Bombings Strike Boston Marathon Finish Line",
-      "Daft Punk Drops Summer Anthem 'Get Lucky'"
-    ],
-    "blurb": "In basketball, Kobe Bryant's –13 NBA season ends with an Achilles tendon tear."
   },
   {
     "id": "evt-2013-04-23-the-united-states-stock-market-undergoes-a-f",
@@ -189,7 +165,7 @@
       "Daft Punk Drops Summer Anthem 'Get Lucky'",
       "In basketball, Kobe Bryant's –13 NBA season ends with an Achille"
     ],
-    "blurb": "The United States stock market undergoes a flash crash (similar to ) of 1 percent when the Twitter feed from the Associated Press news agency is hacked and erroneously states that several explosions have injured Presiden"
+    "blurb": "The United States stock market undergoes a flash crash of 1 percent when the Twitter feed from the Associated Press news agency is hacked and erroneously states that several explosions have injured President Barack Obama"
   },
   {
     "id": "evt-2013-05-03-google-calls-one-of-its-search-engine-websit",
@@ -216,20 +192,8 @@
     "blurb": "The United Nations appoints a three-member panel led by Australian High Court judge Michael Kirby to investigate alleged human rights breaches in North Korea."
   },
   {
-    "id": "evt-2013-05-18-emmelie-de-forest-of-denmark-wins-the-eurovi",
-    "title": "Emmelie de Forest of Denmark wins the Eurovision Song Contest with the song \"Only Teardrops\"",
-    "date": "2013-05-18",
-    "category": "Pop Culture & Movies",
-    "difficulty": 2,
-    "coTrending": [
-      "Ban Ki-moon, the Secretary-General of the United Nations, visits",
-      "Dominique Ansel's Cronut Sparks Dawn Lines"
-    ],
-    "blurb": "Emmelie de Forest of Denmark wins the Eurovision Song Contest with the song \"Only Teardrops\"."
-  },
-  {
     "id": "evt-2013-05-23-ban-ki-moon-the-secretary-general-of-the-uni",
-    "title": "Ban Ki-moon, the Secretary-General of the United Nations, visits the",
+    "title": "Ban Ki-moon, the Secretary-General of the United Nations, visits the — Headline Spike",
     "date": "2013-05-23",
     "category": "News & Tech",
     "difficulty": 2,
@@ -241,7 +205,7 @@
   },
   {
     "id": "evt-2013-06-03-in-basketball-nba-star-jason-kidd-retires-af",
-    "title": "In basketball, NBA star Jason Kidd retires after 19 seasons",
+    "title": "In basketball, NBA star Jason Kidd retires after 19 seasons — Announces Retirement",
     "date": "2013-06-03",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -445,7 +409,7 @@
   },
   {
     "id": "evt-2013-10-08-theoretical-physicists-briton-peter-higgs-an",
-    "title": "Theoretical physicists, Briton Peter Higgs and Belgian François Englert",
+    "title": "Theoretical physicists, Briton Peter Higgs and Belgian François Englert — Headline Spike",
     "date": "2013-10-08",
     "category": "News & Tech",
     "difficulty": 2,
@@ -490,18 +454,6 @@
       "Sony Launches PlayStation 4 in North America"
     ],
     "blurb": "NASA successfully launches its MAVEN space probe on a mission to study Mars' atmosphere."
-  },
-  {
-    "id": "evt-2013-11-27-the-price-of-one-bitcoin-breaks-above-1",
-    "title": "The price of one Bitcoin breaks above $1,000 for the first time, and marks a rise of over,600 percent so far this year",
-    "date": "2013-11-27",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Disney's 'Frozen' Enchants US Theaters",
-      "Joke Cryptocurrency Dogecoin Goes Live"
-    ],
-    "blurb": "The price of one Bitcoin breaks above $1,000 for the first time, and marks a rise of over,600 percent so far this year."
   },
   {
     "id": "evt-2013-12-13-china-s-mission-begins-the-descent-phase-to-",

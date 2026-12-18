@@ -73,7 +73,7 @@
   },
   {
     "id": "evt-2019-02-13-the-mission-of-nasa-s-opportunity-rover-on-m",
-    "title": "The mission of NASA's Opportunity rover on Mars comes to an end",
+    "title": "The mission of NASA's Opportunity rover on Mars comes to an end — Headline Spike",
     "date": "2019-02-13",
     "category": "News & Tech",
     "difficulty": 2,
@@ -85,7 +85,7 @@
   },
   {
     "id": "evt-2019-02-27-ukraine-in-the-eurovision-song-contest",
-    "title": "Ukraine in the Eurovision Song Contest",
+    "title": "Ukraine in the Eurovision Song Contest — Headline Spike",
     "date": "2019-02-27",
     "category": "Pop Culture & Movies",
     "difficulty": 2,
@@ -94,18 +94,6 @@
       "EA Surprise-Drops Free-to-Play Apex Legends"
     ],
     "blurb": "Ukraine in the Eurovision Song Contest"
-  },
-  {
-    "id": "evt-2019-03-03-spacex-s-unmanned-spacecraft-dragon-2-succes",
-    "title": "SpaceX's unmanned spacecraft Dragon 2 successfully docks with the International Space Station (ISS) for the first time",
-    "date": "2019-03-03",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Ukraine in the Eurovision Song Contest",
-      "FromSoftware Unleashes Sekiro: Shadows Die Twice"
-    ],
-    "blurb": "SpaceX's unmanned spacecraft Dragon 2 successfully docks with the International Space Station (ISS) for the first time."
   },
   {
     "id": "evt-2019-03-13-canada-and-the-united-states-ground-all-boei",
@@ -129,11 +117,11 @@
       "FromSoftware Unleashes Sekiro: Shadows Die Twice",
       "Captain Marvel Flies Past One Billion"
     ],
-    "blurb": "NASA reports that it has detected a huge meteor explosion in Earth's atmosphere, above Russia's Kamchatka Peninsula. The explosion went largely unnoticed due to its location. The explosion, which was ten times more power"
+    "blurb": "NASA reports that it has detected a huge meteor explosion in Earth's atmosphere, above Russia's Kamchatka Peninsula. The explosion went largely unnoticed due to its location. The explosion, which was ten times more p"
   },
   {
     "id": "evt-2019-03-27-the-european-union-says-it-is-suspending-ope",
-    "title": "The European Union says it is suspending Operation Sophia ship patrols",
+    "title": "The European Union says it is suspending Operation Sophia ship patrols — Headline Spike",
     "date": "2019-03-27",
     "category": "News & Tech",
     "difficulty": 3,
@@ -153,7 +141,7 @@
       "Lil Nas X & Billy Ray Cyrus Drop Yeehaw Remix",
       "Billie Eilish Drops Debut Album & \"bad guy\""
     ],
-    "blurb": "The Libyan National Army (LNA) launches a surprise offensive in western Libya, moving units towards the Government of National Accord-held capital Tripoli, with reports of clashes in the city of Gharyan. The LNA say thei"
+    "blurb": "Second Libyan Civil War, Western Libya Offensive"
   },
   {
     "id": "evt-2019-04-08-united-states-secretary-of-state-mike-pompeo",
@@ -165,7 +153,7 @@
       "Lil Nas X & Billy Ray Cyrus Drop Yeehaw Remix",
       "Billie Eilish Drops Debut Album & \"bad guy\""
     ],
-    "blurb": "United States Secretary of State Mike Pompeo announces the designation of the entirety of Iran's Islamic Revolutionary Guard Corps as a Foreign Terrorist Organization (FTO), effective 15. This will be the first time the "
+    "blurb": "United States Secretary of State Mike Pompeo announces the designation of the entirety of Iran's Islamic Revolutionary Guard Corps as a Foreign Terrorist Organization, effective 15. This will be the first time the United"
   },
   {
     "id": "evt-2019-04-23-nasa-reports-the-first-detection-of-a-likely",
@@ -201,7 +189,7 @@
       "Woman Yelling at Salad-Plate Cat Born",
       "Iranian President Hassan Rouhani sends letters to the P5+1 leade"
     ],
-    "blurb": "Sinclair Broadcast Group buys Fox Sports Networks (FSN) from The Walt Disney Company for $10.6 billion. Disney was ordered by the U.S. Justice Department to sell FSN as part of its purchase of 21st Century Fox last year "
+    "blurb": "Sinclair Broadcast Group buys Fox Sports Networks from The Walt Disney Company for $10.6 billion. Disney was ordered by the U.S. Justice Department to sell FSN as part of its purchase of 21st Century Fox last year due an"
   },
   {
     "id": "evt-2019-05-08-iranian-president-hassan-rouhani-sends-lette",
@@ -216,20 +204,8 @@
     "blurb": "Iranian President Hassan Rouhani sends letters to the P5+1 leaders of the United Kingdom, China, Russia, Germany, France and the European Union announcing the country's partial withdrawal from the Joint Comprehensive Pla"
   },
   {
-    "id": "evt-2019-05-18-duncan-laurence-representing-the-netherlands",
-    "title": "Duncan Laurence, representing the Netherlands, wins the edition of the Eurovision Song Contest with the song \"Arcade\"",
-    "date": "2019-05-18",
-    "category": "Pop Culture & Movies",
-    "difficulty": 2,
-    "coTrending": [
-      "Aftermath of the Mueller special counsel investigation and Cross",
-      "Modern Coffee Cup Spotted in Game of Thrones"
-    ],
-    "blurb": "Duncan Laurence, representing the Netherlands, wins the edition of the Eurovision Song Contest with the song \"Arcade\". It is the country's first win."
-  },
-  {
     "id": "evt-2019-05-23-aftermath-of-the-mueller-special-counsel-inv",
-    "title": "Aftermath of the Mueller special counsel investigation and Crossfire Hurricane (FBI investigation)",
+    "title": "Aftermath of the Mueller special counsel investigation and Crossfire Hurricane",
     "date": "2019-05-23",
     "category": "News & Tech",
     "difficulty": 2,
@@ -237,19 +213,7 @@
       "Game of Thrones Airs Polarizing Series Finale",
       "Australian Ashleigh Barty, a former professional cricket player"
     ],
-    "blurb": "Aftermath of the Mueller special counsel investigation and Crossfire Hurricane (FBI investigation)"
-  },
-  {
-    "id": "evt-2019-06-08-australian-ashleigh-barty-a-former-professio",
-    "title": "Australian Ashleigh Barty, a former professional cricket player, defeats 19-year-old Czech Markéta Vondroušová (6–1",
-    "date": "2019-06-08",
-    "category": "Sports & Gaming",
-    "difficulty": 3,
-    "coTrending": [
-      "Bong Joon Ho's Parasite Opens After Cannes Gold",
-      "Google announces that it is setting aside $750 million in land a"
-    ],
-    "blurb": "Australian Ashleigh Barty, a former professional cricket player, defeats 19-year-old Czech Markéta Vondroušová (6–1, 6–3) to win the French Open women's singles championship, her first Grand Slam singles title."
+    "blurb": "Aftermath of the Mueller special counsel investigation and Crossfire Hurricane"
   },
   {
     "id": "evt-2019-06-13-in-basketball-the-toronto-raptors-defeat-the",
@@ -273,11 +237,11 @@
       "Toy Story 4 & Forky Open in Theaters",
       "Kawhi & Raptors Win Canada's First NBA Title"
     ],
-    "blurb": "Google announces that it is setting aside $750 million in land and $250 million in financing to encourage developers in the San Francisco area to build and rehabilitate housing, in order to ease the homeless crisis in a "
+    "blurb": "Google announces that it is setting aside $750 million in land and $250 million in financing to encourage developers in the San Francisco area to build and rehabilitate housing, in order to ease the homeless crisis in a"
   },
   {
     "id": "evt-2019-06-27-nasa-awards-1-billion-to-the-dragonfly-missi",
-    "title": "NASA awards $1 billion to the Dragonfly mission",
+    "title": "NASA awards $1 billion to the Dragonfly mission — Headline Spike",
     "date": "2019-06-27",
     "category": "News & Tech",
     "difficulty": 2,
@@ -297,7 +261,7 @@
       "\"Storm Area 51, They Can't Stop All of Us\"",
       "Hezbollah condemns Argentina over its designation of their group"
     ],
-    "blurb": "Simona Halep defeats Serena Williams (6–2, 6–2) to win the Wimbledon women's singles championship, her first Wimbledon victory and her second Grand Slam singles title. Williams was attempting to equal Margaret Court's al"
+    "blurb": "Simona Halep defeats Serena Williams to win the Wimbledon women's singles championship, her first Wimbledon victory and her second Grand Slam singles title. Williams was attempting to equal Margaret Court's all-time reco"
   },
   {
     "id": "evt-2019-07-23-hezbollah-condemns-argentina-over-its-design",
@@ -337,7 +301,7 @@
   },
   {
     "id": "evt-2019-08-18-iran-united-states-relations-united-kingdom-",
-    "title": "Iran–United States relations; United Kingdom–United States relations",
+    "title": "Iran–United States relations; United Kingdom–United States relations — Headline Spike",
     "date": "2019-08-18",
     "category": "News & Tech",
     "difficulty": 3,
@@ -349,7 +313,7 @@
   },
   {
     "id": "evt-2019-08-23-spanish-olympic-medallist-blanca-fern-ndez-o",
-    "title": "Spanish Olympic medallist Blanca Fernández Ochoa is reported missing",
+    "title": "Spanish Olympic medallist Blanca Fernández Ochoa is reported missing — Headline Spike",
     "date": "2019-08-23",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -361,7 +325,7 @@
   },
   {
     "id": "evt-2019-08-27-spacex-executes-a-successful-test-of-its-sta",
-    "title": "SpaceX executes a successful test of its Starhopper vehicle at Boca Chica",
+    "title": "SpaceX executes a successful test of its Starhopper vehicle at Boca Chica — Headline Spike",
     "date": "2019-08-27",
     "category": "News & Tech",
     "difficulty": 2,
@@ -369,7 +333,7 @@
       "Spanish Olympic medallist Blanca Fernández Ochoa is reported mis",
       "Popeyes vs Chick-fil-A Chicken Sandwich War"
     ],
-    "blurb": "SpaceX executes a successful test of its Starhopper vehicle at Boca Chica. The vehicle was raised 150 metres (490 feet) into the air by its methane-fueled Raptor engine. The engine is planned for use on SpaceX's Starship"
+    "blurb": "SpaceX executes a successful test of its Starhopper vehicle at Boca Chica. The vehicle was raised 150 metres into the air by its methane-fueled Raptor engine. The engine is planned for use on SpaceX's Starship vehicle –"
   },
   {
     "id": "evt-2019-09-03-the-institute-for-supply-management-releases",
@@ -385,7 +349,7 @@
   },
   {
     "id": "evt-2019-09-08-roskomnadzor-the-state-communications-watchd",
-    "title": "Roskomnadzor, the state communications watchdog",
+    "title": "Roskomnadzor, the state communications watchdog — Headline Spike",
     "date": "2019-09-08",
     "category": "News & Tech",
     "difficulty": 2,
@@ -445,7 +409,7 @@
   },
   {
     "id": "evt-2019-10-18-uk-clothing-retailer-bonmarch-collapses-into",
-    "title": "UK clothing retailer Bonmarché collapses into administration",
+    "title": "UK clothing retailer Bonmarché collapses into administration — Headline Spike",
     "date": "2019-10-18",
     "category": "News & Tech",
     "difficulty": 3,
@@ -468,20 +432,8 @@
     "blurb": "Turkish offensive into north-eastern Syria, Turkey–United States relations"
   },
   {
-    "id": "evt-2019-11-03-lewis-hamilton-wins-his-sixth-driver-s-champ",
-    "title": "Lewis Hamilton wins his sixth Driver's Championship title at the United States Grand Prix",
-    "date": "2019-11-03",
-    "category": "Sports & Gaming",
-    "difficulty": 2,
-    "coTrending": [
-      "\"OK Boomer\" Gen Z Catchphrase Goes Viral",
-      "An explosion in a mine in Teutschenthal"
-    ],
-    "blurb": "Lewis Hamilton wins his sixth Driver's Championship title at the United States Grand Prix."
-  },
-  {
     "id": "evt-2019-11-08-an-explosion-in-a-mine-in-teutschenthal",
-    "title": "An explosion in a mine in Teutschenthal, Saxony-Anhalt, Germany",
+    "title": "An explosion in a mine in Teutschenthal, Saxony-Anhalt, Germany — Headline Spike",
     "date": "2019-11-08",
     "category": "News & Tech",
     "difficulty": 3,

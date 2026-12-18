@@ -36,18 +36,6 @@
     "blurb": "In ice hockey, the National Hockey League announces that NHL players will be allowed to play at the Winter Olympics in and 2030, making it the first time the league has allowed its players to participate."
   },
   {
-    "id": "evt-2024-02-04-miley-cyrus-wins-record-of-the-year",
-    "title": "Miley Cyrus wins Record of the Year, her first Grammy Award, for her single \"Flowers\"",
-    "date": "2024-02-04",
-    "category": "Pop Culture & Movies",
-    "difficulty": 2,
-    "coTrending": [
-      "Carl Weathers — Passes Away",
-      "In ice hockey, the National Hockey League announces that NHL pla"
-    ],
-    "blurb": "Miley Cyrus wins Record of the Year, her first Grammy Award, for her single \"Flowers\"."
-  },
-  {
     "id": "evt-2024-03-05-meta-platforms-experiences-a-large-scale-out",
     "title": "Meta Platforms experiences a large-scale outage of most of its services, including Facebook and Instagram",
     "date": "2024-03-05",
@@ -61,7 +49,7 @@
   },
   {
     "id": "evt-2024-03-14-spacex-starship-integrated-flight-test-3",
-    "title": "SpaceX Starship integrated flight test 3",
+    "title": "SpaceX Starship integrated flight test 3 (Third Launch of SpaceX Starship) — News Spike",
     "date": "2024-03-14",
     "category": "News & Tech",
     "difficulty": 3,
@@ -73,7 +61,7 @@
   },
   {
     "id": "evt-2024-04-08-a-total-solar-eclipse-occurs-in-north-americ",
-    "title": "A total solar eclipse occurs in North America for the first time",
+    "title": "A total solar eclipse occurs in North America for the first time — Headline Spike",
     "date": "2024-04-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -205,7 +193,7 @@
   },
   {
     "id": "evt-2024-09-08-76th-primetime-creative-arts-emmy-awards",
-    "title": "76th Primetime Creative Arts Emmy Awards",
+    "title": "76th Primetime Creative Arts Emmy Awards — Headline Spike",
     "date": "2024-09-08",
     "category": "Pop Culture & Movies",
     "difficulty": 2,
@@ -214,18 +202,6 @@
       "Astro Bot Wins Hearts & Game of the Year"
     ],
     "blurb": "76th Primetime Creative Arts Emmy Awards"
-  },
-  {
-    "id": "evt-2024-10-06-due-to-hurricane-milton-nasa-cancels-the-lau",
-    "title": "Due to Hurricane Milton, NASA cancels the launch of the Europa Clipper scheduled for 10",
-    "date": "2024-10-06",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "The unranked Vanderbilt Commodores upset the undefeated, AP No",
-      "Scalabrinian nun sister Rosita Milesi is awarded the Nansen Refu"
-    ],
-    "blurb": "Due to Hurricane Milton, NASA cancels the launch of the Europa Clipper scheduled for 10."
   },
   {
     "id": "evt-2024-10-10-this-year-s-nobel-prize-in-literature-is-awa",
@@ -249,7 +225,7 @@
       "Siege of North Gaza, Attacks on refugee camps in the Gaza war",
       "In auto racing, Joey Logano of Team Penske wins his third NASCAR"
     ],
-    "blurb": "American musician Beyoncé receives eleven nominations for the Grammy Awards, making her the most nominated artist in the award's history with 99 total nominations."
+    "blurb": "67th Annual Grammy Awards"
   },
   {
     "id": "evt-2024-11-19-spacex-launches-their-sixth-starship-rocket-",
@@ -265,7 +241,7 @@
   },
   {
     "id": "evt-2024-12-11-fifa-announces-that-saudi-arabia-will-host-t",
-    "title": "FIFA announces that Saudi Arabia will host the 2034 FIFA World Cup",
+    "title": "FIFA announces that Saudi Arabia will host the 2034 FIFA World Cup — Headline Spike",
     "date": "2024-12-11",
     "category": "Sports & Gaming",
     "difficulty": 2,

@@ -1,7 +1,7 @@
 [
   {
     "id": "evt-2008-01-03-united-states-presidential-election",
-    "title": "United States presidential election",
+    "title": "United States presidential election — Headline Spike",
     "date": "2008-01-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -25,7 +25,7 @@
   },
   {
     "id": "evt-2008-01-18-dana-stubblefield-a-former-defensive-lineman",
-    "title": "Dana Stubblefield, a former defensive lineman in the NFL",
+    "title": "Dana Stubblefield, a former defensive lineman in the NFL — Headline Spike",
     "date": "2008-01-18",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -61,7 +61,7 @@
   },
   {
     "id": "evt-2008-02-08-the-nebraska-supreme-court-rules-the-electri",
-    "title": "The Nebraska Supreme Court rules the electric chair unconstitutional",
+    "title": "The Nebraska Supreme Court rules the electric chair unconstitutional — Headline Spike",
     "date": "2008-02-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -85,7 +85,7 @@
   },
   {
     "id": "evt-2008-02-27-microsoft-is-fined-a-record-899-million-by-t",
-    "title": "Microsoft is fined a record €899 million by the EU anti-trust commission",
+    "title": "Microsoft is fined a record €899 million by the EU anti-trust commission — Headline Spike",
     "date": "2008-02-27",
     "category": "News & Tech",
     "difficulty": 2,
@@ -121,7 +121,7 @@
   },
   {
     "id": "evt-2008-03-23-kimi-r-ikk-nen-of-finland-wins-the-malaysian",
-    "title": "Kimi Räikkönen of Finland wins the Malaysian Grand Prix in Sepang",
+    "title": "Kimi Räikkönen of Finland wins the Malaysian Grand Prix in Sepang — Major Victory",
     "date": "2008-03-23",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -133,7 +133,7 @@
   },
   {
     "id": "evt-2008-03-27-geert-wilders-releases-his-controversial-ant",
-    "title": "Geert Wilders releases his controversial anti-Islam film, Fitna",
+    "title": "Geert Wilders releases his controversial anti-Islam film, Fitna — Headline Spike",
     "date": "2008-03-27",
     "category": "Pop Culture & Movies",
     "difficulty": 3,
@@ -181,7 +181,7 @@
   },
   {
     "id": "evt-2008-05-03-microsoft-withdraws-its-bid-for-yahoo",
-    "title": "Microsoft withdraws its bid for Yahoo",
+    "title": "Microsoft withdraws its bid for Yahoo — Headline Spike",
     "date": "2008-05-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -193,7 +193,7 @@
   },
   {
     "id": "evt-2008-05-08-the-summer-olympics-torch-relay-reaches-the-",
-    "title": "The Summer Olympics torch relay reaches the peak of Mount Everest",
+    "title": "The Summer Olympics torch relay reaches the peak of Mount Everest — Headline Spike",
     "date": "2008-05-08",
     "category": "News & Tech",
     "difficulty": 2,
@@ -237,23 +237,11 @@
       "Four-Panel Webcomic \"Loss\" Born as Eternal Template",
       "Jack Black's Po Says \"Skadoosh\" in Kung Fu Panda"
     ],
-    "blurb": "Antonio Pettigrew hands back the gold medal he won as part of the United States Olympic 400 metre relay team at the Summer Olympics in Sydney following an admission that he used EPO and human growth hormone between and. "
-  },
-  {
-    "id": "evt-2008-06-08-robert-kubica-of-the-bmw-sauber-team-wins-th",
-    "title": "Robert Kubica of the BMW Sauber team wins the Canadian Grand Prix",
-    "date": "2008-06-08",
-    "category": "Sports & Gaming",
-    "difficulty": 2,
-    "coTrending": [
-      "Jack Black's Po Says \"Skadoosh\" in Kung Fu Panda",
-      "Four-Panel Webcomic \"Loss\" Born as Eternal Template"
-    ],
-    "blurb": "Robert Kubica of the BMW Sauber team wins the Canadian Grand Prix, becoming the first Pole to win a Formula One Grand Prix auto race, and giving BMW its first win as a constructor. (Wikinews)"
+    "blurb": "Antonio Pettigrew hands back the gold medal he won as part of the United States Olympic 400 metre relay team at the Summer Olympics in Sydney following an admission that he used EPO and human growth hormone between 1997"
   },
   {
     "id": "evt-2008-06-23-the-wimbledon-championships-begins-in-london",
-    "title": "The Wimbledon Championships begins in London",
+    "title": "The Wimbledon Championships begins in London — Headline Spike",
     "date": "2008-06-23",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -313,7 +301,7 @@
   },
   {
     "id": "evt-2008-07-23-hurricane-dolly-makes-landfall-on-south-padr",
-    "title": "Hurricane Dolly makes landfall on South Padre Island, Texas, with sustained winds of 95 mph (150 km/h)",
+    "title": "Hurricane Dolly makes landfall on South Padre Island, Texas, with sustained winds of 95 mph",
     "date": "2008-07-23",
     "category": "News & Tech",
     "difficulty": 2,
@@ -321,7 +309,7 @@
       "Heath Ledger's Joker Electrifies The Dark Knight",
       "Beijing Olympics Open With 2,008 Synchronized Drummers"
     ],
-    "blurb": "Hurricane Dolly makes landfall on South Padre Island, Texas, with sustained winds of 95 mph (150 km/h)."
+    "blurb": "Hurricane Dolly makes landfall on South Padre Island, Texas, with sustained winds of 95 mph."
   },
   {
     "id": "evt-2008-08-03-the-third-launch-of-privately-developed-spac",
@@ -337,7 +325,7 @@
   },
   {
     "id": "evt-2008-08-08-a-terrorist-group-seeking-an-independent-mus",
-    "title": "A terrorist group seeking an independent Muslim state in Xinjiang",
+    "title": "A terrorist group seeking an independent Muslim state in Xinjiang — Headline Spike",
     "date": "2008-08-08",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -372,20 +360,8 @@
     "blurb": "Russia's Yelena Isinbayeva sets a new world record of 5.05 m outdoors in the women's pole vault at the Summer Olympic Games in Beijing."
   },
   {
-    "id": "evt-2008-09-03-hurricane-ike-becomes-the-fifth-hurricane-of",
-    "title": "Hurricane Ike becomes the fifth hurricane of the Atlantic hurricane season, later strengthening to Category 3",
-    "date": "2008-09-03",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Russia's Yelena Isinbayeva sets a new world record of 5.05 m out",
-      "Tropic Thunder Opens With Fake Movie Trailers"
-    ],
-    "blurb": "Hurricane Ike becomes the fifth hurricane of the Atlantic hurricane season, later strengthening to Category 3."
-  },
-  {
     "id": "evt-2008-09-08-hurricane-ike-makes-landfall-near-banes-cuba",
-    "title": "Hurricane Ike makes landfall near Banes, Cuba, and weakens",
+    "title": "Hurricane Ike makes landfall near Banes, Cuba, and weakens — Headline Spike",
     "date": "2008-09-08",
     "category": "News & Tech",
     "difficulty": 2,
@@ -432,18 +408,6 @@
     "blurb": "Investigators in the United States announce that they have found human remains in what is believed to be the wreckage of Steve Fossett's plane, which went missing over California a year ago."
   },
   {
-    "id": "evt-2008-10-08-the-nobel-prize-in-chemistry-is-awarded-osam",
-    "title": "The Nobel Prize in Chemistry is awarded Osamu Shimomura, Martin Chalfie, and Roger Y",
-    "date": "2008-10-08",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Grumpy Pallas's Cat \"Manul\" Becomes Meme Mascot",
-      "Beyoncé Drops \"Single Ladies\" Leotard Dance Video"
-    ],
-    "blurb": "The Nobel Prize in Chemistry is awarded Osamu Shimomura, Martin Chalfie, and Roger Y. Tsien for the discovery and development of the green fluorescent protein (GFP)."
-  },
-  {
     "id": "evt-2008-10-13-united-states-economist-paul-krugman-wins-th",
     "title": "United States economist Paul Krugman wins the Nobel Prize in Economics for \"analysis of trade patterns and location of economic",
     "date": "2008-10-13",
@@ -453,7 +417,7 @@
       "Beyoncé Drops \"Single Ladies\" Leotard Dance Video",
       "Grumpy Pallas's Cat \"Manul\" Becomes Meme Mascot"
     ],
-    "blurb": "United States economist Paul Krugman wins the Nobel Prize in Economics for \"analysis of trade patterns and location of economic activity\"."
+    "blurb": "The Dow Jones Industrial Average increases by 935 points or 11.1 percent as stock markets around the world respond positively to steps to relieve the economic crisis of."
   },
   {
     "id": "evt-2008-10-18-nasa-launches-interstellar-boundary-explorer",

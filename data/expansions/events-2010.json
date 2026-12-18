@@ -97,7 +97,7 @@
   },
   {
     "id": "evt-2010-03-03-leonid-tyagachyov-head-of-russia-s-olympic-c",
-    "title": "Leonid Tyagachyov, head of Russia's Olympic Committee",
+    "title": "Leonid Tyagachyov, head of Russia's Olympic Committee — Political Milestone",
     "date": "2010-03-03",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -121,7 +121,7 @@
   },
   {
     "id": "evt-2010-03-23-china-says-google-is-totally-wrong-to-stop-c",
-    "title": "China says Google is \"totally wrong\" to stop censoring its search results",
+    "title": "China says Google is \"totally wrong\" to stop censoring its search results — Headline Spike",
     "date": "2010-03-23",
     "category": "News & Tech",
     "difficulty": 2,
@@ -133,7 +133,7 @@
   },
   {
     "id": "evt-2010-03-27-in-horse-racing-gloria-de-campeao-wins-the-d",
-    "title": "In horse racing, Gloria de Campeao wins the Dubai World Cup",
+    "title": "In horse racing, Gloria de Campeao wins the Dubai World Cup — Major Victory",
     "date": "2010-03-27",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -145,7 +145,7 @@
   },
   {
     "id": "evt-2010-04-03-apple-released-the-ipad-in-the-united-states",
-    "title": "Apple released the iPad in the United States",
+    "title": "Apple released the iPad in the United States — Major Release",
     "date": "2010-04-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -169,7 +169,7 @@
   },
   {
     "id": "evt-2010-04-13-twitter-sells-advertising-on-its-site-for-th",
-    "title": "Twitter sells advertising on its site for the first time",
+    "title": "Twitter sells advertising on its site for the first time — Headline Spike",
     "date": "2010-04-13",
     "category": "News & Tech",
     "difficulty": 2,
@@ -238,18 +238,6 @@
       "Rockstar Releases Open-World Western Red Dead Redemption"
     ],
     "blurb": "The first launch of the SpaceX Falcon 9 rocket from Cape Canaveral Air Force Station is delayed to no earlier than,, due to delays in a Delta IV GPS satellite launch."
-  },
-  {
-    "id": "evt-2010-06-13-a-plane-carrying-16-al-jazeera-sports-broadc",
-    "title": "A plane carrying 16 Al Jazeera Sports broadcast staff to the FIFA World Cup game between Algeria and Slovenia in Polokwane made",
-    "date": "2010-06-13",
-    "category": "Sports & Gaming",
-    "difficulty": 2,
-    "coTrending": [
-      "Buzzy Plastic Vuvuzelas Take Over World Cup Memes",
-      "Pixar's Toy Story 3 Sends Andy Off to College"
-    ],
-    "blurb": "A plane carrying 16 Al Jazeera Sports broadcast staff to the FIFA World Cup game between Algeria and Slovenia in Polokwane made an emergency landing at Lanseria International Airport following the jamming of the aircraft"
   },
   {
     "id": "evt-2010-06-18-fifa-receives-a-complaint-about-its-security",
@@ -345,11 +333,11 @@
       "Gregory Brothers Auto-Tune Antoine Dodson \"Bed Intruder\"",
       "Mark Papermaster, who engineered the Apple Inc"
     ],
-    "blurb": "Spain and the Netherlands are both fined by FIFA for their antics during the FIFA World Cup Final."
+    "blurb": "A letter is unveiled demonstrating how Robert Burns was \"reduced and shattered\" in his final days; it will soon be exhibited in Edinburgh, Scotland."
   },
   {
     "id": "evt-2010-08-08-mark-papermaster-who-engineered-the-apple-in",
-    "title": "Mark Papermaster, who engineered the Apple Inc",
+    "title": "Mark Papermaster, who engineered the Apple Inc — Headline Spike",
     "date": "2010-08-08",
     "category": "News & Tech",
     "difficulty": 2,
@@ -397,7 +385,7 @@
   },
   {
     "id": "evt-2010-09-08-a-charities-aid-foundation-survey-finds-that",
-    "title": "A Charities Aid Foundation survey finds that Australia",
+    "title": "A Charities Aid Foundation survey finds that Australia — Headline Spike",
     "date": "2010-09-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -481,7 +469,7 @@
   },
   {
     "id": "evt-2010-11-08-chinese-premier-wen-jiabao-unveils-pictures-",
-    "title": "Chinese Premier Wen Jiabao unveils pictures of the Moon's Sinus Iridum",
+    "title": "Chinese Premier Wen Jiabao unveils pictures of the Moon's Sinus Iridum — Headline Spike",
     "date": "2010-11-08",
     "category": "News & Tech",
     "difficulty": 2,
@@ -525,6 +513,6 @@
       "Natalie Portman Leads Ballet Thriller Black Swan",
       "Call of Duty: Black Ops Launches Nuketown & Zombies"
     ],
-    "blurb": "SpaceX launched the first working Dragon spacecraft on a test flight at 10:43am EST (15:43 UTC) from Launch Complex, Cape Canaveral Air Force Station in Florida.,"
+    "blurb": "SpaceX launched the first working Dragon spacecraft on a test flight at 10:43am EST from Launch Complex, Cape Canaveral Air Force Station in Florida.,"
   }
 ]

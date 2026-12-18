@@ -37,7 +37,7 @@
   },
   {
     "id": "evt-2014-01-18-sixteen-year-old-lewis-clarke-of-bristol",
-    "title": "Sixteen-year-old Lewis Clarke of Bristol, United Kingdom",
+    "title": "Sixteen-year-old Lewis Clarke of Bristol, United Kingdom — Headline Spike",
     "date": "2014-01-18",
     "category": "News & Tech",
     "difficulty": 3,
@@ -85,7 +85,7 @@
   },
   {
     "id": "evt-2014-02-23-the-winter-olympics-in-sochi-russia-official",
-    "title": "The Winter Olympics in Sochi, Russia officially concludes",
+    "title": "The Winter Olympics in Sochi, Russia officially concludes — Headline Spike",
     "date": "2014-02-23",
     "category": "News & Tech",
     "difficulty": 2,
@@ -121,7 +121,7 @@
   },
   {
     "id": "evt-2014-03-13-a-magnitude-6-3-earthquake-occurs-near-japan",
-    "title": "A magnitude 6.3 earthquake occurs near Japan's Kyushu Island",
+    "title": "A magnitude 6.3 earthquake occurs near Japan's Kyushu Island — Headline Spike",
     "date": "2014-03-13",
     "category": "News & Tech",
     "difficulty": 3,
@@ -142,18 +142,6 @@
       "Russia Formally Annexes Crimean Peninsula"
     ],
     "blurb": "President of the United States Barack Obama presents the Medal of Honor to 24 veterans, all of whom served in the Vietnam War, World War II and the Korean War."
-  },
-  {
-    "id": "evt-2014-04-03-colombian-nobel-laurete-novelist-gabriel-gar",
-    "title": "Colombian Nobel laurete novelist Gabriel García Márquez,, is hospitalized in Mexico City",
-    "date": "2014-04-03",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "The 61st National Film Awards are presented by the President of",
-      "Ellen's Star-Studded Oscars Selfie Breaks Twitter"
-    ],
-    "blurb": "Colombian Nobel laurete novelist Gabriel García Márquez,, is hospitalized in Mexico City. His condition and illness remains unknown."
   },
   {
     "id": "evt-2014-04-08-united-states-secretary-of-state-john-kerry-",
@@ -229,7 +217,7 @@
   },
   {
     "id": "evt-2014-05-23-russia-and-china-veto-a-u-n",
-    "title": "Russia and China veto a U.N",
+    "title": "Russia and China veto a U.N — Headline Spike",
     "date": "2014-05-23",
     "category": "News & Tech",
     "difficulty": 3,
@@ -249,7 +237,7 @@
       "Mario Kart 8 Launches With Luigi Death Stare",
       "'But That's None of My Business' Kermit Explodes"
     ],
-    "blurb": "Amid the crisis in Ukraine, President of the United States Barack Obama announces the European Reassurance Initiative—a $1bn plan to fund the increase of the United States military presence in Europe and step up defense "
+    "blurb": "Amid the crisis in Ukraine, President of the United States Barack Obama announces the European Reassurance Initiative—a $1bn plan to fund the increase of the United States military presence in Europe and step up defense"
   },
   {
     "id": "evt-2014-06-08-in-association-football-fifa-world-cup-spons",
@@ -309,19 +297,7 @@
       "Richard Linklater's 'Boyhood' Opens in US",
       "Malaysia Airlines Flight MH17 Shot Down"
     ],
-    "blurb": "Germany wins 7-1 against Brazil to go through to the final in the biggest margin of victory in the FIFA World Cup's semifinal history. (AP) (Bloomberg)"
-  },
-  {
-    "id": "evt-2014-07-13-germany-defeats-argentina-1-0-in-extra-time-",
-    "title": "Germany defeats Argentina 1-0 in extra time in the FIFA World Cup Final at the Maracanã Stadium in the Brazilian city of Rio de",
-    "date": "2014-07-13",
-    "category": "Sports & Gaming",
-    "difficulty": 2,
-    "coTrending": [
-      "Richard Linklater's 'Boyhood' Opens in US",
-      "Malaysia Airlines Flight MH17 Shot Down"
-    ],
-    "blurb": "Germany defeats Argentina 1-0 in extra time in the FIFA World Cup Final at the Maracanã Stadium in the Brazilian city of Rio de Janeiro, with Mario Gotze scoring the winning goal."
+    "blurb": "Germany wins 7-1 against Brazil to go through to the final in the biggest margin of victory in the FIFA World Cup's semifinal history."
   },
   {
     "id": "evt-2014-07-18-us-president-barack-obama-says-the-united-st",
@@ -337,7 +313,7 @@
   },
   {
     "id": "evt-2014-08-03-in-a-joint-ceremony-at-the-hartmannswillerko",
-    "title": "In a joint ceremony at the Hartmannswillerkopf cemetery",
+    "title": "In a joint ceremony at the Hartmannswillerkopf cemetery — Headline Spike",
     "date": "2014-08-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -361,7 +337,7 @@
   },
   {
     "id": "evt-2014-08-13-the-bodies-of-five-missing-climbers-are-foun",
-    "title": "The bodies of five missing climbers are found on Mont Blanc in France",
+    "title": "The bodies of five missing climbers are found on Mont Blanc in France — Headline Spike",
     "date": "2014-08-13",
     "category": "News & Tech",
     "difficulty": 3,
@@ -405,7 +381,7 @@
       "Taylor Swift Pivots to Pure Pop With 'Shake It Off'",
       "Podcast 'Serial' Sparks True-Crime Obsession"
     ],
-    "blurb": "Marin Čilić of Croatia defeats Kei Nishikori of Japan in straight sets to win the Men's Singles. It is Čilić's first grand slam victory and the first time since that there have been eight different winners of the grand s"
+    "blurb": "Marin Čilić of Croatia defeats Kei Nishikori of Japan in straight sets to win the Men's Singles. It is Čilić's first grand slam victory and the first time since 1998 that there have been eight different winners of the gr"
   },
   {
     "id": "evt-2014-09-18-the-united-states-senate-passes-a-budget-mea",
@@ -421,7 +397,7 @@
   },
   {
     "id": "evt-2014-09-27-japan-s-mount-ontake-volcano-erupts-causing-",
-    "title": "Japan's Mount Ontake volcano erupts causing 250 people to be stranded",
+    "title": "Japan's Mount Ontake volcano erupts causing 250 people to be stranded — Headline Spike",
     "date": "2014-09-27",
     "category": "News & Tech",
     "difficulty": 3,
@@ -457,7 +433,7 @@
   },
   {
     "id": "evt-2014-10-13-a-united-states-marine-is-detained-on-the-us",
-    "title": "A United States Marine is detained on the USS Peleliu",
+    "title": "A United States Marine is detained on the USS Peleliu — Headline Spike",
     "date": "2014-10-13",
     "category": "News & Tech",
     "difficulty": 3,
@@ -469,7 +445,7 @@
   },
   {
     "id": "evt-2014-10-23-partial-solar-eclipse-visible-over-much-of-n",
-    "title": "Partial solar eclipse visible over much of North America today",
+    "title": "Partial solar eclipse visible over much of North America today — Headline Spike",
     "date": "2014-10-23",
     "category": "News & Tech",
     "difficulty": 2,
@@ -490,18 +466,6 @@
       "Bumgarner Seals Giants' Game 7 World Series Win"
     ],
     "blurb": "Japan's Economy Minister, Akira Amari says that a completed Trans-Pacific Partnership agreement by the end of is unlikely."
-  },
-  {
-    "id": "evt-2014-11-23-britain-s-lewis-hamilton-wins-the-formula-on",
-    "title": "Britain's Lewis Hamilton wins the Formula One world title after finishing first in the Abu Dhabi Grand Prix",
-    "date": "2014-11-23",
-    "category": "Sports & Gaming",
-    "difficulty": 2,
-    "coTrending": [
-      "Sony Pictures Hack Leaks Scripts and Emails",
-      "Kim Kardashian Poses to 'Break the Internet'"
-    ],
-    "blurb": "Britain's Lewis Hamilton wins the Formula One world title after finishing first in the Abu Dhabi Grand Prix."
   },
   {
     "id": "evt-2014-11-27-the-european-parliament-passes-a-symbolic-mo",

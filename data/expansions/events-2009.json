@@ -1,7 +1,7 @@
 [
   {
     "id": "evt-2009-01-03-satoshi-nakamoto-creates-the-genesis-block-o",
-    "title": "Satoshi Nakamoto creates the genesis block of bitcoin",
+    "title": "Satoshi Nakamoto creates the genesis block of bitcoin — Headline Spike",
     "date": "2009-01-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -37,7 +37,7 @@
   },
   {
     "id": "evt-2009-01-18-09-national-football-league-playoffs-super-b",
-    "title": "09 National Football League playoffs (Super Bowl XLIII)",
+    "title": "09 National Football League playoffs — Headline Spike",
     "date": "2009-01-18",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -45,7 +45,7 @@
       "Barack Obama Sworn In as 44th US President",
       "\"David After Dentist\" Kid Asks \"Is This Real Life?\""
     ],
-    "blurb": "-09 National Football League playoffs (Super Bowl XLIII):"
+    "blurb": "-09 National Football League playoffs:"
   },
   {
     "id": "evt-2009-02-03-tom-daschle-withdraws-his-nomination-to-serv",
@@ -82,18 +82,6 @@
       "51st Grammy Awards: Robert Plant and Alison Krauss win Record of"
     ],
     "blurb": "The United States Congress approves the American Recovery and Reinvestment Act of."
-  },
-  {
-    "id": "evt-2009-02-18-stefane-3g-will-represent-georgia-at-the-eur",
-    "title": "Stefane & 3G will represent Georgia at the Eurovision Song Contest in Moscow with \"We Don't Wanna Put In\"",
-    "date": "2009-02-18",
-    "category": "Pop Culture & Movies",
-    "difficulty": 2,
-    "coTrending": [
-      "Unix Time Clock Hits Exact 1234567890 Milestone",
-      "The United States Congress approves the American Recovery and"
-    ],
-    "blurb": "Stefane & 3G will represent Georgia at the Eurovision Song Contest in Moscow with \"We Don't Wanna Put In\", a song allegedly against Russian Prime Minister Vladimir Putin."
   },
   {
     "id": "evt-2009-03-03-united-states-president-barack-obama-and-uni",
@@ -144,20 +132,8 @@
     "blurb": "The United States Treasury Department announces that it will purchase high-yield debts from banks."
   },
   {
-    "id": "evt-2009-04-03-the-united-states-economy-lost-663",
-    "title": "The United States economy lost 663,000 jobs in spring, raising the unemployment rate to 8.5%",
-    "date": "2009-04-03",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Susan Boyle Silences Skeptics on Britain's Got Talent",
-      "L'Aquila Earthquake Strikes Central Italy"
-    ],
-    "blurb": "The United States economy lost 663,000 jobs in spring, raising the unemployment rate to 8.5%."
-  },
-  {
     "id": "evt-2009-04-08-thousands-of-people-in-pyongyang",
-    "title": "Thousands of people in Pyongyang, North Korea",
+    "title": "Thousands of people in Pyongyang, North Korea — Headline Spike",
     "date": "2009-04-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -169,7 +145,7 @@
   },
   {
     "id": "evt-2009-04-13-china-s-government-publishes-a-national-huma",
-    "title": "China's government publishes a National Human Rights Action Plan",
+    "title": "China's government publishes a National Human Rights Action Plan — Headline Spike",
     "date": "2009-04-13",
     "category": "News & Tech",
     "difficulty": 3,
@@ -205,7 +181,7 @@
   },
   {
     "id": "evt-2009-05-08-thunderstorms-throughout-the-midwestern-unit",
-    "title": "Thunderstorms throughout the Midwestern United States kill five people",
+    "title": "Thunderstorms throughout the Midwestern United States kill five people — Headline Spike",
     "date": "2009-05-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -241,7 +217,7 @@
   },
   {
     "id": "evt-2009-06-03-microsoft-bing-is-fully-deployed-worldwide",
-    "title": "Microsoft Bing is fully deployed worldwide",
+    "title": "Microsoft Bing is fully deployed worldwide — Headline Spike",
     "date": "2009-06-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -277,7 +253,7 @@
   },
   {
     "id": "evt-2009-06-23-iran-accuses-u-n",
-    "title": "Iran accuses U.N",
+    "title": "Iran accuses U.N — Headline Spike",
     "date": "2009-06-23",
     "category": "News & Tech",
     "difficulty": 2,
@@ -289,7 +265,7 @@
   },
   {
     "id": "evt-2009-07-03-united-nations-secretary-general-ban-ki-moon",
-    "title": "United Nations Secretary-General Ban Ki-moon arrives in Burma",
+    "title": "United Nations Secretary-General Ban Ki-moon arrives in Burma — Headline Spike",
     "date": "2009-07-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -337,7 +313,7 @@
   },
   {
     "id": "evt-2009-08-03-water-supplies-in-chifeng-inner-mongolia-chi",
-    "title": "Water supplies in Chifeng, Inner Mongolia, China, are cut off to over 580",
+    "title": "Water supplies in Chifeng, Inner Mongolia, China, are cut off to over 580 — Headline Spike",
     "date": "2009-08-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -385,7 +361,7 @@
   },
   {
     "id": "evt-2009-09-03-english-premier-league-football-club-chelsea",
-    "title": "English Premier League football club Chelsea F.C",
+    "title": "English Premier League football club Chelsea F.C — Headline Spike",
     "date": "2009-09-03",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -430,18 +406,6 @@
       "\"Imma Let You Finish\": Kanye Interrupts Taylor Swift"
     ],
     "blurb": "India successfully launches seven satellites in a single mission one month after its inaugural Moon mission is aborted. Included are six smaller satellites from Germany, Switzerland and Turkey."
-  },
-  {
-    "id": "evt-2009-10-08-the-nobel-prize-in-literature-goes-to-the-ro",
-    "title": "The Nobel Prize in Literature goes to the Romanian-German novelist Herta Müller, \"who",
-    "date": "2009-10-08",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "\"Hey Apple!\" Annoying Orange Debuts on YouTube",
-      "Zombieland Opens With Rule #1 Cardio & Twinkies"
-    ],
-    "blurb": "The Nobel Prize in Literature goes to the Romanian-German novelist Herta Müller, \"who, with the concentration of poetry and the frankness of prose, depicts the landscape of the dispossessed\". She becomes the twelfth woma"
   },
   {
     "id": "evt-2009-10-13-members-of-the-norwegian-nobel-peace-prize-j",

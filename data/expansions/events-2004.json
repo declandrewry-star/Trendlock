@@ -1,7 +1,7 @@
 [
   {
     "id": "evt-2004-01-03-exploration-of-mars-the-first-of-the-mars-ex",
-    "title": "Exploration of Mars: The first of the Mars Exploration Rovers, Spirit",
+    "title": "Exploration of Mars: The first of the Mars Exploration Rovers, Spirit — Headline Spike",
     "date": "2004-01-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -33,7 +33,7 @@
       "Howard Dean's \"BYAAAH!\" Scream Becomes First Pol Meme",
       "Chappelle's Show Airs Iconic Rick James Sketch"
     ],
-    "blurb": "NASA's Spirit rover communicated with Earth in a signal detected by NASA's Deep Space Network antenna complex near Madrid, Spain, at 12:34 Universal Time ( PST) this morning. The transmissions came during a communication"
+    "blurb": "NASA's Spirit rover communicated with Earth in a signal detected by NASA's Deep Space Network antenna complex near Madrid, Spain, at 12:34 Universal Time this morning. The transmissions came during a communication window"
   },
   {
     "id": "evt-2004-01-27-academy-awards-nominations-announced",
@@ -45,7 +45,7 @@
       "Super Bowl XXXVIII Halftime \"Wardrobe Malfunction\"",
       "Chappelle's Show Airs Iconic Rick James Sketch"
     ],
-    "blurb": "Academy Awards: nominations announced, leading films are The Lord of the Rings: The Return of the King (11), Master and Commander (10), Seabiscuit (7), Mystic River (6), and Cold Mountain (6). Keisha Castle-Hughes, at, b"
+    "blurb": "Academy Awards: nominations announced, leading films are The Lord of the Rings: The Return of the King, Master and Commander, Seabiscuit, Mystic River, and Cold Mountain. Keisha Castle-Hughes, at, becomes the youngest no"
   },
   {
     "id": "evt-2004-02-03-the-e-mail-worm-w32-mydoom-b-performs-a-dist",
@@ -57,7 +57,7 @@
       "Super Bowl XXXVIII Halftime \"Wardrobe Malfunction\"",
       "Chappelle's Show Airs Iconic Rick James Sketch"
     ],
-    "blurb": "The e-mail worm W32/Mydoom.B performs a Distributed Denial of Service (DDoS) attack against www.microsoft.com at 13:09:18 (UTC)."
+    "blurb": "The e-mail worm W32/Mydoom.B performs a Distributed Denial of Service attack against www.microsoft.com at 13:09:18."
   },
   {
     "id": "evt-2004-02-08-the-investigation-into-nuclear-proliferation",
@@ -144,18 +144,6 @@
     "blurb": "NASA succeeds in a second attempt to fly its X-43A experimental airplane from the Hyper-X project, attaining speeds in excess of Mach, the fastest ever air-breathing hypersonic flight."
   },
   {
-    "id": "evt-2004-04-03-nasa-announces-that-the-gravity-probe-b-is-r",
-    "title": "NASA announces that the Gravity Probe B is ready for launch on 17",
-    "date": "2004-04-03",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Mean Girls & \"On Wednesdays We Wear Pink\" Opens",
-      "Google Launches 1GB Free Gmail on Fool's Day"
-    ],
-    "blurb": "NASA announces that the Gravity Probe B is ready for launch on 17."
-  },
-  {
     "id": "evt-2004-04-08-nasa-announces-that-the-mission-of-spirit-an",
     "title": "NASA announces that the mission of Spirit and Opportunity will be extended by five months",
     "date": "2004-04-08",
@@ -181,7 +169,7 @@
   },
   {
     "id": "evt-2004-04-23-ryongchon-disaster-breaking-from-previous-pr",
-    "title": "Ryongchon disaster: Breaking from previous precedent",
+    "title": "Ryongchon disaster: Breaking from previous precedent — Headline Spike",
     "date": "2004-04-23",
     "category": "News & Tech",
     "difficulty": 3,
@@ -217,7 +205,7 @@
   },
   {
     "id": "evt-2004-05-23-jarno-trulli-wins-monaco-f1-grand-prix-drivi",
-    "title": "Jarno Trulli wins Monaco F1 Grand Prix driving a Renault",
+    "title": "Jarno Trulli wins Monaco F1 Grand Prix driving a Renault — Major Victory",
     "date": "2004-05-23",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -253,7 +241,7 @@
   },
   {
     "id": "evt-2004-06-08-uk-health-minister-john-reid-warns-against-a",
-    "title": "UK Health Minister John Reid warns against anti-tobacco vigilantism",
+    "title": "UK Health Minister John Reid warns against anti-tobacco vigilantism — Headline Spike",
     "date": "2004-06-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -262,18 +250,6 @@
       "Underdog Pistons Stun Shaq & Kobe in Five"
     ],
     "blurb": "UK Health Minister John Reid warns against anti-tobacco vigilantism, defending cigarettes as one of the \"very few pleasures in life\" available to the poor."
-  },
-  {
-    "id": "evt-2004-06-13-football-soccer-in-euro-zinedine-zidane-scor",
-    "title": "Football (soccer): In Euro, Zinedine Zidane scores two second-half goals in added time to lead France to a 2–1 win",
-    "date": "2004-06-13",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Underdog Pistons Stun Shaq & Kobe in Five",
-      "Alfonso Cuarón's Prisoner of Azkaban Opens"
-    ],
-    "blurb": "Football (soccer): In Euro, Zinedine Zidane scores two second-half goals in added time to lead France to a 2–1 win over England. Fabien Barthez saved a David Beckham penalty earlier in the second half to help make France"
   },
   {
     "id": "evt-2004-06-18-russian-president-vladimir-putin-says-that-r",
@@ -289,7 +265,7 @@
   },
   {
     "id": "evt-2004-07-03-17-year-old-maria-sharapova-defeats-serena-w",
-    "title": "17-year-old Maria Sharapova defeats Serena Williams 6–1",
+    "title": "17-year-old Maria Sharapova defeats Serena Williams 6–1 — Major Victory",
     "date": "2004-07-03",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -309,7 +285,7 @@
       "Anchorman & \"Stay Classy, San Diego\" Opens",
       "JibJab's \"This Land\" Election Flash Parody Explodes"
     ],
-    "blurb": "The Republic of China Defense Ministry reveals that the Chiang family has asked that Chiang Kai-shek and Chiang Ching-kuo both be buried in the Wu Chih-shan Military Cemetery in Taipei County (now New Taipei City). The s"
+    "blurb": "The Republic of China Defense Ministry reveals that the Chiang family has asked that Chiang Kai-shek and Chiang Ching-kuo both be buried in the Wu Chih-shan Military Cemetery in Taipei County. The state burial was schedu"
   },
   {
     "id": "evt-2004-07-13-the-united-states-department-of-state-adds-t",
@@ -321,7 +297,7 @@
       "Anchorman & \"Stay Classy, San Diego\" Opens",
       "JibJab's \"This Land\" Election Flash Parody Explodes"
     ],
-    "blurb": "The United States Department of State adds the Continuity Irish Republican Army (CIRA) to its list of foreign terrorist organisations, which means that CIRA assets in the US will be frozen and visas denied to members of "
+    "blurb": "The United States Department of State adds the Continuity Irish Republican Army to its list of foreign terrorist organisations, which means that CIRA assets in the US will be frozen and visas denied to members of CIRA."
   },
   {
     "id": "evt-2004-07-23-the-united-states-senate-and-house-of-repres",
@@ -337,7 +313,7 @@
   },
   {
     "id": "evt-2004-08-03-nasa-launches-its-messenger-spacecraft",
-    "title": "NASA launches its MESSENGER spacecraft",
+    "title": "NASA launches its MESSENGER spacecraft — Major Release",
     "date": "2004-08-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -349,7 +325,7 @@
   },
   {
     "id": "evt-2004-08-08-sudan-seeks-support-from-states-attending-th",
-    "title": "Sudan seeks support from states attending the Arab League summit in Cairo",
+    "title": "Sudan seeks support from states attending the Arab League summit in Cairo — Headline Spike",
     "date": "2004-08-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -417,7 +393,7 @@
       "Bloggers Fact-Check 60 Minutes Killian Memos",
       "Green Day Releases Punk Opera American Idiot"
     ],
-    "blurb": "Hurricane Ivan, still at Category Five strength, continues to travel northward, causing damage throughout the western Caribbean. As of 23:00 local time (0300 UTC 13), it is located about (175 miles) southeast of the west"
+    "blurb": "Hurricane Ivan, still at Category Five strength, continues to travel northward, causing damage throughout the western Caribbean. As of 23:00 local time, it is located about southeast of the western tip of Cuba, and it is"
   },
   {
     "id": "evt-2004-09-18-darfur-conflict-the-united-nations-security-",
@@ -430,18 +406,6 @@
       "Bloggers Fact-Check 60 Minutes Killian Memos"
     ],
     "blurb": "Darfur Conflict: The United Nations Security Council passes a resolution threatening Sudan with sanctions if it does not act to control the Arab militias accused of genocide in Darfur. The resolution passes 11&ndash;0, w"
-  },
-  {
-    "id": "evt-2004-10-03-the-united-nations-relief-and-welfare-agency",
-    "title": "The United Nations Relief and Welfare Agency (UNRWA) demands an apology from Israel over claims that Gaza militants used a UN",
-    "date": "2004-10-03",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Oceanic Flight 815 Crashes in ABC's LOST",
-      "GTA: San Andreas Launches & Births CJ Memes"
-    ],
-    "blurb": "The United Nations Relief and Welfare Agency (UNRWA) demands an apology from Israel over claims that Gaza militants used a UN vehicle to transport a homemade Qassam rocket. The UN body showed what it said was the ambulan"
   },
   {
     "id": "evt-2004-10-08-kenyan-environmental-and-political-activist-",
@@ -477,7 +441,7 @@
       "Satirical \"Jesusland\" Election Map Sweeps Blogs",
       "Same-sex marriage in the United States: Gay rights activists suf"
     ],
-    "blurb": "The Boston Red Sox win their first World Series title since &mdash;and break the \"Curse of the Bambino\"&mdash;by beating the St. Louis Cardinals 3&ndash;0 in the fourth game of the World Series of baseball."
+    "blurb": "The Boston Red Sox win their first World Series title since 1918&mdash;and break the \"Curse of the Bambino\"&mdash;by beating the St. Louis Cardinals 3&ndash;0 in the fourth game of the World Series of baseball."
   },
   {
     "id": "evt-2004-11-03-same-sex-marriage-in-the-united-states-gay-r",
@@ -489,7 +453,7 @@
       "Satirical \"Jesusland\" Election Map Sweeps Blogs",
       "Edna Mode Says \"No Capes!\" in The Incredibles"
     ],
-    "blurb": "Same-sex marriage in the United States: Gay rights activists suffer a severe setback when state constitutional amendments prohibiting same-sex marriage are passed in eleven states: Arkansas, Georgia, Kentucky, Michigan, "
+    "blurb": "Same-sex marriage in the United States: Gay rights activists suffer a severe setback when state constitutional amendments prohibiting same-sex marriage are passed in eleven states: Arkansas, Georgia, Kentucky, Michigan,"
   },
   {
     "id": "evt-2004-11-08-halo-a-game-for-the-xbox-system-exceeds-more",
@@ -514,17 +478,5 @@
       "Halo, a game for the Xbox system, exceeds more than US$ in sales"
     ],
     "blurb": "Iran is reportedly concluding a deal with the European Union which would spare it from possible United Nations sanctions over its nuclear arms programme."
-  },
-  {
-    "id": "evt-2004-11-18-the-uk-house-of-commons-invokes-the-parliame",
-    "title": "The UK House of Commons invokes the Parliament Acts and for only the seventh time (since )",
-    "date": "2004-11-18",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "\"Malice at the Palace\" Brawl Shocks NBA",
-      "Halo, a game for the Xbox system, exceeds more than US$ in sales"
-    ],
-    "blurb": "The UK House of Commons invokes the Parliament Acts and for only the seventh time (since ). The Act was used to push through a bill which bans."
   }
 ]

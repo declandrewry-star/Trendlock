@@ -24,20 +24,8 @@
     "blurb": "France announces plans to deploy,000 troops to protect sensitive sites across the country beginning tonight."
   },
   {
-    "id": "evt-2015-01-18-the-seattle-seahawks-and-new-england-patriot",
-    "title": "The Seattle Seahawks and New England Patriots win their respective conference championships to advance to the 1 Super Bowl",
-    "date": "2015-01-18",
-    "category": "Sports & Gaming",
-    "difficulty": 2,
-    "coTrending": [
-      "France announces plans to deploy",
-      "The National Academy of Recording Arts and Sciences members pres"
-    ],
-    "blurb": "The Seattle Seahawks and New England Patriots win their respective conference championships to advance to the 1 Super Bowl XLIX."
-  },
-  {
     "id": "evt-2015-01-23-sumo-wrestler-hakuh-sh-wins-a-record-breakin",
-    "title": "Sumo wrestler Hakuhō Shō wins a record-breaking 33rd makuuchi championship",
+    "title": "Sumo wrestler Hakuhō Shō wins a record-breaking 33rd makuuchi championship — Major Victory",
     "date": "2015-01-23",
     "category": "Sports & Gaming",
     "difficulty": 3,
@@ -97,7 +85,7 @@
   },
   {
     "id": "evt-2015-03-03-for-the-first-time-in-its-114-year-old-histo",
-    "title": "For the first time in its 114-year-old history",
+    "title": "For the first time in its 114-year-old history — Headline Spike",
     "date": "2015-03-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -133,7 +121,7 @@
   },
   {
     "id": "evt-2015-03-23-former-nfl-player-darren-sharper-pleads-guil",
-    "title": "Former NFL player Darren Sharper pleads guilty in a Maricopa County",
+    "title": "Former NFL player Darren Sharper pleads guilty in a Maricopa County — Arrest / Indictment",
     "date": "2015-03-23",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -204,20 +192,8 @@
     "blurb": "Madison, Wisconsin, becomes one of the first cities in the United States to make discrimination against atheists illegal."
   },
   {
-    "id": "evt-2015-05-13-athletics-at-the-summer-olympics-the-u-s",
-    "title": "Athletics at the Summer Olympics: The U.S",
-    "date": "2015-05-13",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Pixar's 'Inside Out' Premieres to Ovations",
-      "The Witcher 3: Wild Hunt Sets Open-World Bar"
-    ],
-    "blurb": "Athletics at the Summer Olympics: The U.S. men's 4x100 metres relay that won a silver medal at the Summer Olympics in London is stripped of the medal due to a positive test result by Tyson Gay."
-  },
-  {
     "id": "evt-2015-05-23-the-final-of-the-eurovision-song-contest-is-",
-    "title": "The final of the Eurovision Song Contest is held in Vienna",
+    "title": "The final of the Eurovision Song Contest is held in Vienna — Headline Spike",
     "date": "2015-05-23",
     "category": "Pop Culture & Movies",
     "difficulty": 2,
@@ -313,7 +289,7 @@
   },
   {
     "id": "evt-2015-07-23-nasa-scientists-announce-the-discovery-of-ke",
-    "title": "NASA scientists announce the discovery of Kepler-452b",
+    "title": "NASA scientists announce the discovery of Kepler-452b — Headline Spike",
     "date": "2015-07-23",
     "category": "News & Tech",
     "difficulty": 2,
@@ -385,7 +361,7 @@
   },
   {
     "id": "evt-2015-09-03-in-arbitration-u-s",
-    "title": "In arbitration, U.S",
+    "title": "In arbitration, U.S — Headline Spike",
     "date": "2015-09-03",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -394,18 +370,6 @@
       "EPA Exposes Volkswagen 'Dieselgate' Cheating Software"
     ],
     "blurb": "In arbitration, U.S. District Judge Richard M. Berman overturns the NFL Commissioner Roger Goodell's four-game suspension of New England Patriots quarterback Tom Brady. The judge rules that Brady had been given no notice"
-  },
-  {
-    "id": "evt-2015-09-08-the-fifa-world-cup-qualifier-between-malaysi",
-    "title": "The FIFA World Cup qualifier between Malaysia and Saudi Arabia was abandoned due to crowd trouble just before full time",
-    "date": "2015-09-08",
-    "category": "Sports & Gaming",
-    "difficulty": 2,
-    "coTrending": [
-      "#IStandWithAhmed Ignites Over Texas Student Clock",
-      "EPA Exposes Volkswagen 'Dieselgate' Cheating Software"
-    ],
-    "blurb": "The FIFA World Cup qualifier between Malaysia and Saudi Arabia was abandoned due to crowd trouble just before full time."
   },
   {
     "id": "evt-2015-09-18-in-football-j-r-me-valcke-steps-aside-as-sec",
@@ -433,7 +397,7 @@
   },
   {
     "id": "evt-2015-10-03-as-hurricane-joaquin-still-a-category-3-stor",
-    "title": "As Hurricane Joaquin, still a Category 3 storm, heads northeast",
+    "title": "As Hurricane Joaquin, still a Category 3 storm, heads northeast — Headline Spike",
     "date": "2015-10-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -465,7 +429,7 @@
       "Adele Shatters Vevo Records With 'Hello'",
       "Internet Celebrates Actual 'Back to the Future' Day"
     ],
-    "blurb": "Hurricane Patricia makes landfall at Playa Perula in Mexico's western Jalisco state. The storm strengthens into a powerful Category 5 hurricane with winds of 200 mph and gusts up to 245 mph. The NHC has called the storm "
+    "blurb": "Hurricane Patricia makes landfall at Playa Perula in Mexico's western Jalisco state. The storm strengthens into a powerful Category 5 hurricane with winds of 200 mph and gusts up to 245 mph. The NHC has called the storm"
   },
   {
     "id": "evt-2015-11-08-voters-in-myanmar-head-to-the-polls-with-the",
@@ -505,7 +469,7 @@
   },
   {
     "id": "evt-2015-12-03-samsung-concedes-to-surrender-548-million-to",
-    "title": "Samsung concedes to surrender $548 million to Apple Inc",
+    "title": "Samsung concedes to surrender $548 million to Apple Inc — Headline Spike",
     "date": "2015-12-03",
     "category": "News & Tech",
     "difficulty": 2,

@@ -1,7 +1,7 @@
 [
   {
     "id": "evt-2018-01-08-the-supreme-court-of-india-orders-a-review-o",
-    "title": "The Supreme Court of India orders a review of Section 377",
+    "title": "The Supreme Court of India orders a review of Section 377 — Headline Spike",
     "date": "2018-01-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -21,11 +21,11 @@
       "The nominations for the upcoming Academy Awards are announced",
       "\"Do You Know Da Wae\" Ugandan Knuckles Swarm"
     ],
-    "blurb": "The Bar Council of India forms a 7-member delegation which will attempt to meet the four most senior Supreme Court judges on behalf of Chief Justice of India (CJI) Dipak Misra. This comes in the wake of allegations made "
+    "blurb": "The Bar Council of India forms a 7-member delegation which will attempt to meet the four most senior Supreme Court judges on behalf of Chief Justice of India Dipak Misra. This comes in the wake of allegations made by the"
   },
   {
     "id": "evt-2018-01-23-the-nominations-for-the-upcoming-academy-awa",
-    "title": "The nominations for the upcoming Academy Awards are announced",
+    "title": "The nominations for the upcoming Academy Awards are announced — Headline Spike",
     "date": "2018-01-23",
     "category": "Pop Culture & Movies",
     "difficulty": 2,
@@ -37,7 +37,7 @@
   },
   {
     "id": "evt-2018-01-27-united-states-secretary-of-state-rex-tillers",
-    "title": "United States Secretary of State Rex Tillerson says that the U.S",
+    "title": "United States Secretary of State Rex Tillerson says that the U.S — Headline Spike",
     "date": "2018-01-27",
     "category": "News & Tech",
     "difficulty": 3,
@@ -85,7 +85,7 @@
   },
   {
     "id": "evt-2018-03-03-in-a-message-on-twitter-u-s",
-    "title": "In a message on Twitter, U.S",
+    "title": "In a message on Twitter, U.S — Headline Spike",
     "date": "2018-03-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -97,7 +97,7 @@
   },
   {
     "id": "evt-2018-03-08-toys-r-us-considers-closing-all-its-stores-i",
-    "title": "Toys \"R\" Us considers closing all its stores in the United States",
+    "title": "Toys \"R\" Us considers closing all its stores in the United States — Headline Spike",
     "date": "2018-03-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -118,18 +118,6 @@
       "11-Year-Old Boy Yodels Hank Williams in Walmart"
     ],
     "blurb": "The Argentine Navy rescues four United States Antarctic Program scientists and a contractor stranded on Joinville Island in Antarctica after their icebreaker RV Laurence M. Gould encountered thick sea-ice."
-  },
-  {
-    "id": "evt-2018-03-27-the-united-states-national-transportation-sa",
-    "title": "The United States National Transportation Safety Board (NTSB) launches a probe into a Tesla electric car crash and fire",
-    "date": "2018-03-27",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "11-Year-Old Boy Yodels Hank Williams in Walmart",
-      "A Quiet Place Keeps Movie Theaters Silent"
-    ],
-    "blurb": "The United States National Transportation Safety Board (NTSB) launches a probe into a Tesla electric car crash and fire in California. The NTSB says it will investigate issues firefighters had trying to determine how to "
   },
   {
     "id": "evt-2018-04-08-a-report-commissioned-by-the-uk-states-terro",
@@ -157,7 +145,7 @@
   },
   {
     "id": "evt-2018-04-23-beverley-folk-festival-in-england-collapses-",
-    "title": "Beverley Folk Festival in England collapses into administration",
+    "title": "Beverley Folk Festival in England collapses into administration — Headline Spike",
     "date": "2018-04-23",
     "category": "Pop Culture & Movies",
     "difficulty": 2,
@@ -169,7 +157,7 @@
   },
   {
     "id": "evt-2018-04-27-south-korean-president-moon-jae-in-meets-nor",
-    "title": "South Korean President Moon Jae-in meets North Korean leader Kim Jong Un",
+    "title": "South Korean President Moon Jae-in meets North Korean leader Kim Jong Un — Headline Spike",
     "date": "2018-04-27",
     "category": "News & Tech",
     "difficulty": 2,
@@ -193,7 +181,7 @@
   },
   {
     "id": "evt-2018-05-08-yemeni-political-parties-including-the-gener",
-    "title": "Yemeni political parties, including the General People's Congress",
+    "title": "Yemeni political parties, including the General People's Congress — Headline Spike",
     "date": "2018-05-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -217,7 +205,7 @@
   },
   {
     "id": "evt-2018-05-23-nfl-season-u-s",
-    "title": "NFL season, U.S",
+    "title": "NFL season, U.S — Headline Spike",
     "date": "2018-05-23",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -225,7 +213,7 @@
       "GDPR Triggers Avalanche of Privacy Emails",
       "Yanny or Laurel Audio Clip Splits Internet"
     ],
-    "blurb": "NFL season, U.S. national anthem protests (–present)"
+    "blurb": "NFL season, U.S. national anthem protests"
   },
   {
     "id": "evt-2018-06-08-the-walt-disney-company-announces-that-its-a",
@@ -240,18 +228,6 @@
     "blurb": "The Walt Disney Company announces that its animation chief, John Lasseter, will leave the company, after he was accused of misconduct late last year."
   },
   {
-    "id": "evt-2018-06-13-canada-mexico-united-states-fifa-world-cup-b",
-    "title": "Canada–Mexico–United States FIFA World Cup bid",
-    "date": "2018-06-13",
-    "category": "Sports & Gaming",
-    "difficulty": 2,
-    "coTrending": [
-      "The Walt Disney Company announces that its animation chief",
-      "Google announces that it will invest US$550 million in the Chine"
-    ],
-    "blurb": "Canada–Mexico–United States FIFA World Cup bid"
-  },
-  {
     "id": "evt-2018-06-18-google-announces-that-it-will-invest-us-550-",
     "title": "Google announces that it will invest US$550 million in the Chinese e-commerce company JD.com",
     "date": "2018-06-18",
@@ -262,18 +238,6 @@
       "\"Kiki, Do You Love Me\" In My Feelings Challenge"
     ],
     "blurb": "Google announces that it will invest US$550 million in the Chinese e-commerce company JD.com."
-  },
-  {
-    "id": "evt-2018-06-27-fifa-world-cup-title-holders-germany-s-footb",
-    "title": "FIFA World Cup title-holders Germany's football team are knocked out of the competition in the group stage for the first time",
-    "date": "2018-06-27",
-    "category": "Sports & Gaming",
-    "difficulty": 2,
-    "coTrending": [
-      "Google announces that it will invest US$550 million in the Chine",
-      "\"Kiki, Do You Love Me\" In My Feelings Challenge"
-    ],
-    "blurb": "FIFA World Cup title-holders Germany's football team are knocked out of the competition in the group stage for the first time since after losing to South Korea. This is the fourth time that the reigning champions have be"
   },
   {
     "id": "evt-2018-07-03-england-beats-colombia-4-3-in-penalty-shoot-",
@@ -349,7 +313,7 @@
   },
   {
     "id": "evt-2018-08-13-north-korea-and-south-korea-officials-begin-",
-    "title": "North Korea and South Korea officials begin high-level negotiations",
+    "title": "North Korea and South Korea officials begin high-level negotiations — Headline Spike",
     "date": "2018-08-13",
     "category": "News & Tech",
     "difficulty": 2,
@@ -361,7 +325,7 @@
   },
   {
     "id": "evt-2018-08-18-hurricane-lane-enters-the-central-pacific-as",
-    "title": "Hurricane Lane enters the central Pacific as a category 4 hurricane",
+    "title": "Hurricane Lane enters the central Pacific as a category 4 hurricane — Headline Spike",
     "date": "2018-08-18",
     "category": "News & Tech",
     "difficulty": 2,
@@ -385,7 +349,7 @@
   },
   {
     "id": "evt-2018-09-18-atlantic-hurricane-season-hurricane-florence",
-    "title": "Atlantic hurricane season, Hurricane Florence",
+    "title": "Atlantic hurricane season, Hurricane Florence — Headline Spike",
     "date": "2018-09-18",
     "category": "News & Tech",
     "difficulty": 2,
@@ -397,7 +361,7 @@
   },
   {
     "id": "evt-2018-09-23-transport-in-china-transport-in-hong-kong",
-    "title": "Transport in China, Transport in Hong Kong",
+    "title": "Transport in China, Transport in Hong Kong — Headline Spike",
     "date": "2018-09-23",
     "category": "News & Tech",
     "difficulty": 3,
@@ -421,7 +385,7 @@
   },
   {
     "id": "evt-2018-10-03-kepler-1625b-an-exoplanet-proposed-in-to-be-",
-    "title": "Kepler-1625b, an exoplanet proposed in to be orbited by an exomoon",
+    "title": "Kepler-1625b, an exoplanet proposed in to be orbited by an exomoon — Headline Spike",
     "date": "2018-10-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -441,7 +405,7 @@
       "Khabib Submits McGregor & Leaps Cage at UFC 229",
       "Lady Gaga & Bradley Cooper Shine in A Star Is Born"
     ],
-    "blurb": "Google announces that it is shutting down its Google+ network for consumers after seven years due to \"very low usage\" and a software error, first reported by The Wall Street Journal, that potentially exposed the data of "
+    "blurb": "Google announces that it is shutting down its Google+ network for consumers after seven years due to \"very low usage\" and a software error, first reported by The Wall Street Journal, that potentially exposed the data of"
   },
   {
     "id": "evt-2018-10-18-the-china-space-industry-plans-to-launch-the",
@@ -457,7 +421,7 @@
   },
   {
     "id": "evt-2018-10-23-hurricane-willa-hits-the-coast-of-western-me",
-    "title": "Hurricane Willa hits the coast of Western Mexico",
+    "title": "Hurricane Willa hits the coast of Western Mexico — Headline Spike",
     "date": "2018-10-23",
     "category": "News & Tech",
     "difficulty": 2,

@@ -1,43 +1,7 @@
 [
   {
-    "id": "evt-2002-02-03-american-football-super-bowl-nbsp-xxxvi-new-",
-    "title": "American football: Super Bowl&nbsp;XXXVI: New England Patriots, St",
-    "date": "2002-02-03",
-    "category": "Sports & Gaming",
-    "difficulty": 2,
-    "coTrending": [
-      "Euro Banknotes & Coins Enter Circulation",
-      "Salt Lake City Winter Olympics Open"
-    ],
-    "blurb": "American football: Super Bowl&nbsp;XXXVI: New England Patriots, St. Louis Rams 17—one of the most astonishing upsets in Super Bowl history."
-  },
-  {
-    "id": "evt-2002-02-08-the-opening-ceremony-of-the-winter-olympic-g",
-    "title": "The opening ceremony of the Winter Olympic Games, which are held in Salt Lake City",
-    "date": "2002-02-08",
-    "category": "Sports & Gaming",
-    "difficulty": 2,
-    "coTrending": [
-      "Twin Tribute in Light Beams Illuminate Manhattan",
-      "Tom Brady & Patriots Win First Super Bowl"
-    ],
-    "blurb": "The opening ceremony of the Winter Olympic Games, which are held in Salt Lake City."
-  },
-  {
-    "id": "evt-2002-06-08-croatia-beats-italy-2-1-at-the-fifa-world-cu",
-    "title": "Croatia beats Italy 2–1 at the FIFA World Cup",
-    "date": "2002-06-08",
-    "category": "Sports & Gaming",
-    "difficulty": 2,
-    "coTrending": [
-      "\"Badger\" & Flash Forum Remix Culture Explodes",
-      "Simon Cowell & American Idol Premiere on Fox"
-    ],
-    "blurb": "Croatia beats Italy 2–1 at the FIFA World Cup."
-  },
-  {
     "id": "evt-2002-06-27-finance-the-euro-approaches-parity-with-the-",
-    "title": "Finance – The euro approaches parity with the United States dollar",
+    "title": "Finance – The euro approaches parity with the United States dollar — Headline Spike",
     "date": "2002-06-27",
     "category": "News & Tech",
     "difficulty": 3,
@@ -93,7 +57,7 @@
       "Kelly Clarkson Crowned First American Idol",
       "Dancing Pixel Banana \"Peanut Butter Jelly Time\""
     ],
-    "blurb": "US Open: Lindsay Davenport defeated Yelena Bovina to advance to the semi-finals against the winner of Serena Williams vs. Daniela Hantuchová; Monica Seles defeated Martina Hingis to advance to the quarter-finals against "
+    "blurb": "US Open: Lindsay Davenport defeated Yelena Bovina to advance to the semi-finals against the winner of Serena Williams vs. Daniela Hantuchová; Monica Seles defeated Martina Hingis to advance to the quarter-finals against"
   },
   {
     "id": "evt-2002-09-08-us-open-pete-sampras-defeats-andre-agassi-in",
@@ -106,18 +70,6 @@
       "Kingdom Hearts Unites Disney & Final Fantasy"
     ],
     "blurb": "US Open: Pete Sampras defeats Andre Agassi in four sets to win his record 14th major."
-  },
-  {
-    "id": "evt-2002-09-23-stock-market-downturn-of-global-indices-sink",
-    "title": "Stock market downturn of: Global indices sink heavily today, with the Nasdaq falling 3% to a 6-year low of,184.94",
-    "date": "2002-09-23",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Kingdom Hearts Unites Disney & Final Fantasy",
-      "Strong Bad Drops \"Everybody to the Limit\" Flash"
-    ],
-    "blurb": "Stock market downturn of: Global indices sink heavily today, with the Nasdaq falling 3% to a 6-year low of,184.94. The yield of the U.S. Treasury's 10-year bond sank to a 40-year low of 3.70%, with the 2-year bond yield "
   },
   {
     "id": "evt-2002-09-27-sports-the-best-golfers-in-europe-and-the-un",
@@ -133,7 +85,7 @@
   },
   {
     "id": "evt-2002-10-03-hurricane-lili-strikes-near-intercoastal-cit",
-    "title": "Hurricane Lili strikes near Intercoastal City, Louisiana",
+    "title": "Hurricane Lili strikes near Intercoastal City, Louisiana — Headline Spike",
     "date": "2002-10-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -154,18 +106,6 @@
       "Grand Theft Auto: Vice City Launches on PS2"
     ],
     "blurb": "An armed individual entered a school in Stuttgart, Germany and held five people hostage, demanding a ransom for their release. The hostages were known to be four schoolchildren and one teacher. The 16-year-old subsequent"
-  },
-  {
-    "id": "evt-2002-10-27-the-anaheim-angels-win-the-world-series-by-f",
-    "title": "The Anaheim Angels win the World Series by four games to three, with a 4–1 win over the San Francisco Giants in Game 7",
-    "date": "2002-10-27",
-    "category": "Sports & Gaming",
-    "difficulty": 2,
-    "coTrending": [
-      "Eminem's 8 Mile & \"Mom's Spaghetti\" Open",
-      "General Secretary of the Communist Party of China Jiang Zemin an"
-    ],
-    "blurb": "The Anaheim Angels win the World Series by four games to three, with a 4–1 win over the San Francisco Giants in Game 7."
   },
   {
     "id": "evt-2002-11-08-general-secretary-of-the-communist-party-of-",
@@ -193,7 +133,7 @@
   },
   {
     "id": "evt-2002-11-18-the-first-team-of-united-nations-weapons-ins",
-    "title": "The first team of United Nations weapons inspectors arrive in Iraq",
+    "title": "The first team of United Nations weapons inspectors arrive in Iraq — Headline Spike",
     "date": "2002-11-18",
     "category": "News & Tech",
     "difficulty": 3,

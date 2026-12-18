@@ -1,7 +1,7 @@
 [
   {
     "id": "evt-2012-01-03-unemployment-in-spain-reaches-a-record-high",
-    "title": "Unemployment in Spain reaches a record high",
+    "title": "Unemployment in Spain reaches a record high — Headline Spike",
     "date": "2012-01-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -37,7 +37,7 @@
   },
   {
     "id": "evt-2012-01-27-170-international-writers-including-the-nobe",
-    "title": "170 international writers, including the Nobel laureates J",
+    "title": "170 international writers, including the Nobel laureates J — Headline Spike",
     "date": "2012-01-27",
     "category": "News & Tech",
     "difficulty": 2,
@@ -61,7 +61,7 @@
   },
   {
     "id": "evt-2012-02-08-the-syrian-government-launches-an-offensive-",
-    "title": "The Syrian government launches an offensive in Homs",
+    "title": "The Syrian government launches an offensive in Homs — Major Release",
     "date": "2012-02-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -85,7 +85,7 @@
   },
   {
     "id": "evt-2012-02-18-china-urges-all-sides-in-the-conflict-to-end",
-    "title": "China urges all sides in the conflict to end the violence",
+    "title": "China urges all sides in the conflict to end the violence — Headline Spike",
     "date": "2012-02-18",
     "category": "News & Tech",
     "difficulty": 3,
@@ -109,7 +109,7 @@
   },
   {
     "id": "evt-2012-03-08-inflation-levels-in-china-fall-substantially",
-    "title": "Inflation levels in China fall substantially",
+    "title": "Inflation levels in China fall substantially — Headline Spike",
     "date": "2012-03-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -153,7 +153,7 @@
       "Ridiculously Photogenic Guy Charms Reddit",
       "The Cabin in the Woods Subverts Horror"
     ],
-    "blurb": "The Internal Affairs Minister of Israel declares German poet and former Waffen-SS soldier Günter Grass, recipient of the Nobel Prize in Literature, a persona non grata in a row over his poem \"What Must Be Said\"."
+    "blurb": "The Internal Affairs Minister of Israel declares German poet and former Waffen-SS soldier Günter Grass, recipient of the 1999 Nobel Prize in Literature, a persona non grata in a row over his poem \"What Must Be Said\"."
   },
   {
     "id": "evt-2012-04-13-clashes-between-protesters-and-security-forc",
@@ -193,7 +193,7 @@
   },
   {
     "id": "evt-2012-05-13-after-winning-the-spanish-grand-prix-with-dr",
-    "title": "After winning the Spanish Grand Prix with driver Pastor Maldonado",
+    "title": "After winning the Spanish Grand Prix with driver Pastor Maldonado — Headline Spike",
     "date": "2012-05-13",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -253,7 +253,7 @@
   },
   {
     "id": "evt-2012-06-23-a-united-states-judge-dismisses-an-injunctio",
-    "title": "A United States judge dismisses an injunction from Apple Inc",
+    "title": "A United States judge dismisses an injunction from Apple Inc — Headline Spike",
     "date": "2012-06-23",
     "category": "News & Tech",
     "difficulty": 2,
@@ -274,18 +274,6 @@
       "A United States judge dismisses an injunction from Apple Inc"
     ],
     "blurb": "The Glastonbury Festival and promoters Festival Republic \"go their separate ways\" after working together."
-  },
-  {
-    "id": "evt-2012-07-03-american-gambler-antonio-esfandiari-wins-the",
-    "title": "American gambler Antonio Esfandiari wins the World Series of Poker $1,000",
-    "date": "2012-07-03",
-    "category": "Sports & Gaming",
-    "difficulty": 2,
-    "coTrending": [
-      "CERN Announces Discovery of Higgs Boson",
-      "The Glastonbury Festival and promoters Festival Republic \"go the"
-    ],
-    "blurb": "American gambler Antonio Esfandiari wins the World Series of Poker $1,000,000 Buy-In \"The Big One for One Drop\" with the highest prize money in poker of $18.3 million."
   },
   {
     "id": "evt-2012-07-08-in-tennis-roger-federer-of-switzerland-defea",
@@ -325,7 +313,7 @@
   },
   {
     "id": "evt-2012-08-08-hurricane-ernesto-hits-the-yucat-n-peninsula",
-    "title": "Hurricane Ernesto hits the Yucatán Peninsula in Mexico",
+    "title": "Hurricane Ernesto hits the Yucatán Peninsula in Mexico — Headline Spike",
     "date": "2012-08-08",
     "category": "News & Tech",
     "difficulty": 2,
@@ -348,18 +336,6 @@
     "blurb": "Nadzeya Ostapchuk of Belarus is stripped of her shot put gold medal after failing a doping test."
   },
   {
-    "id": "evt-2012-08-23-tropical-storm-isaac-the-u-s",
-    "title": "Tropical Storm Isaac: The U.S",
-    "date": "2012-08-23",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "President Obama Crashes Reddit With Surprise AMA",
-      "Nadzeya Ostapchuk of Belarus is stripped of her shot put gold me"
-    ],
-    "blurb": "Tropical Storm Isaac: The U.S. National Hurricane Center lowers its previous hurricane warning threat level for Hispaniola island in the Caribbean Sea to a storm warning and hurricane watch in its 23.00 PM bulletin."
-  },
-  {
     "id": "evt-2012-08-27-the-mars-rover-curiosity-broadcasts-the-firs",
     "title": "The Mars Rover Curiosity broadcasts the first audio recording of a human voice from the surface of another planet",
     "date": "2012-08-27",
@@ -373,7 +349,7 @@
   },
   {
     "id": "evt-2012-09-23-iran-plans-to-block-use-of-the-google-search",
-    "title": "Iran plans to block use of the Google search engine",
+    "title": "Iran plans to block use of the Google search engine — Headline Spike",
     "date": "2012-09-23",
     "category": "News & Tech",
     "difficulty": 2,
@@ -409,7 +385,7 @@
   },
   {
     "id": "evt-2012-10-08-british-scientist-john-b",
-    "title": "British scientist John B",
+    "title": "British scientist John B — Headline Spike",
     "date": "2012-10-08",
     "category": "News & Tech",
     "difficulty": 2,
@@ -481,7 +457,7 @@
   },
   {
     "id": "evt-2012-12-03-nasa-announces-that-the-voyager-1-spacecraft",
-    "title": "NASA announces that the Voyager 1 spacecraft, launched",
+    "title": "NASA announces that the Voyager 1 spacecraft, launched — Major Release",
     "date": "2012-12-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -489,7 +465,7 @@
       "The European Olympic Committees during the General Assembly in R",
       "Django Unchained Opens on Christmas Day"
     ],
-    "blurb": "NASA announces that the Voyager 1 spacecraft, launched, has nearly reached the edge of the Solar System and is imminently to past through the heliosphere into interstellar space."
+    "blurb": "NASA announces that the Voyager 1 spacecraft, launched in 1977, has nearly reached the edge of the Solar System and is imminently to past through the heliosphere into interstellar space."
   },
   {
     "id": "evt-2012-12-08-the-european-olympic-committees-during-the-g",

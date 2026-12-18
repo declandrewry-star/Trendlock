@@ -1,7 +1,7 @@
 [
   {
     "id": "evt-2022-01-03-scotland-reports-a-record-217-new-cases-of-c",
-    "title": "Scotland reports a record,217 new cases of COVID-19 in the past 24 hours",
+    "title": "Scotland reports a record,217 new cases of COVID-19 in the past 24 hours — Headline Spike",
     "date": "2022-01-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -13,7 +13,7 @@
   },
   {
     "id": "evt-2022-01-08-the-number-of-confirmed-covid-19-cases-in-au",
-    "title": "The number of confirmed COVID-19 cases in Australia surpasses 100",
+    "title": "The number of confirmed COVID-19 cases in Australia surpasses 100 — Headline Spike",
     "date": "2022-01-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -25,7 +25,7 @@
   },
   {
     "id": "evt-2022-01-13-russo-ukrainian-crisis-russia-united-states-",
-    "title": "– Russo-Ukrainian crisis, Russia–United States relations",
+    "title": "– Russo-Ukrainian crisis, Russia–United States relations — Headline Spike",
     "date": "2022-01-13",
     "category": "News & Tech",
     "difficulty": 3,
@@ -85,7 +85,7 @@
   },
   {
     "id": "evt-2022-02-27-fifa-prohibits-russia-from-playing-under-its",
-    "title": "FIFA prohibits Russia from playing under its own flag",
+    "title": "FIFA prohibits Russia from playing under its own flag — Headline Spike",
     "date": "2022-02-27",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -97,7 +97,7 @@
   },
   {
     "id": "evt-2022-03-03-media-freedom-in-the-european-union-censorsh",
-    "title": "Media freedom in the European Union, Censorship in the United Kingdom",
+    "title": "Media freedom in the European Union, Censorship in the United Kingdom — Headline Spike",
     "date": "2022-03-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -109,7 +109,7 @@
   },
   {
     "id": "evt-2022-03-08-white-house-press-secretary-jen-psaki-reaffi",
-    "title": "White House Press Secretary Jen Psaki reaffirms that the U.S",
+    "title": "White House Press Secretary Jen Psaki reaffirms that the U.S — Headline Spike",
     "date": "2022-03-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -133,7 +133,7 @@
   },
   {
     "id": "evt-2022-03-18-internet-censorship-in-russia-censorship-of-",
-    "title": "Internet censorship in Russia, Censorship of YouTube",
+    "title": "Internet censorship in Russia, Censorship of YouTube — Headline Spike",
     "date": "2022-03-18",
     "category": "Memes & Internet",
     "difficulty": 2,
@@ -144,20 +144,8 @@
     "blurb": "Internet censorship in Russia, Censorship of YouTube"
   },
   {
-    "id": "evt-2022-04-03-qatar-bans-lgbt-symbols-at-the-fifa-world-cu",
-    "title": "Qatar bans LGBT symbols at the FIFA World Cup",
-    "date": "2022-04-03",
-    "category": "Sports & Gaming",
-    "difficulty": 2,
-    "coTrending": [
-      "\"It's Morbin' Time\" Ironic Morbius Meme Sweep",
-      "Indian Action Epic RRR & \"Naatu Naatu\" Explode"
-    ],
-    "blurb": "Qatar bans LGBT symbols at the FIFA World Cup."
-  },
-  {
     "id": "evt-2022-04-13-disney-announces-that-it-shut-down-club-peng",
-    "title": "Disney announces that it shut down Club Penguin Rewritten",
+    "title": "Disney announces that it shut down Club Penguin Rewritten — Arrest / Indictment",
     "date": "2022-04-13",
     "category": "Pop Culture & Movies",
     "difficulty": 2,
@@ -213,7 +201,7 @@
       "Doctor Strange in the Multiverse of Madness Opens",
       "Astronomers Image Milky Way's Own Black Hole"
     ],
-    "blurb": "Carlos Alcaraz defeats defending champion Alexander Zverev to win the men's singles tennis title at the Mutua Madrid Open."
+    "blurb": "Mutua Madrid Open – Men's singles"
   },
   {
     "id": "evt-2022-05-13-elon-musk-temporarily-suspends-his-44-billio",
@@ -253,7 +241,7 @@
   },
   {
     "id": "evt-2022-06-08-monkeypox-outbreak-in-the-united-states",
-    "title": "monkeypox outbreak in the United States",
+    "title": "monkeypox outbreak in the United States — Headline Spike",
     "date": "2022-06-08",
     "category": "News & Tech",
     "difficulty": 3,
@@ -276,20 +264,8 @@
     "blurb": "In basketball, the 76th NBA draft is held at the Barclays Center in Brooklyn, New York, U.S., with the Orlando Magic selecting former Duke University player Paolo Banchero with the first overall pick."
   },
   {
-    "id": "evt-2022-06-27-world-rugby-rejects-the-spanish-rugby-federa",
-    "title": "World Rugby rejects the Spanish Rugby Federation's appeal against their national team's disqualification in the Rugby World Cup",
-    "date": "2022-06-27",
-    "category": "Sports & Gaming",
-    "difficulty": 2,
-    "coTrending": [
-      "Supreme Court Overturns Roe v. Wade",
-      "\"Gentleminions\" Wear Tuxedos to Rise of Gru"
-    ],
-    "blurb": "World Rugby rejects the Spanish Rugby Federation's appeal against their national team's disqualification in the Rugby World Cup for fielding an ineligible player during the qualifying tournament, thus confirming Romania'"
-  },
-  {
     "id": "evt-2022-07-03-spanish-racing-driver-carlos-sainz-jr",
-    "title": "Spanish racing driver Carlos Sainz Jr",
+    "title": "Spanish racing driver Carlos Sainz Jr — Major Victory",
     "date": "2022-07-03",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -301,7 +277,7 @@
   },
   {
     "id": "evt-2022-07-08-proposed-acquisition-of-twitter-by-elon-musk",
-    "title": "Proposed acquisition of Twitter by Elon Musk",
+    "title": "Proposed acquisition of Twitter by Elon Musk (Business Acquisition) — News Spike",
     "date": "2022-07-08",
     "category": "News & Tech",
     "difficulty": 2,
@@ -385,7 +361,7 @@
   },
   {
     "id": "evt-2022-09-27-hurricane-ian-makes-landfall-in-western-cuba",
-    "title": "Hurricane Ian makes landfall in Western Cuba as a Category 3 hurricane",
+    "title": "Hurricane Ian makes landfall in Western Cuba as a Category 3 hurricane — Headline Spike",
     "date": "2022-09-27",
     "category": "News & Tech",
     "difficulty": 2,
@@ -397,7 +373,7 @@
   },
   {
     "id": "evt-2022-10-03-nobel-prize-in-physiology-or-medicine",
-    "title": "Nobel Prize in Physiology or Medicine",
+    "title": "Nobel Prize in Physiology or Medicine (Annual Prize Awarded) — News Spike",
     "date": "2022-10-03",
     "category": "News & Tech",
     "difficulty": 2,
@@ -421,7 +397,7 @@
   },
   {
     "id": "evt-2022-10-27-entrepreneur-elon-musk-acquires-twitter-inc",
-    "title": "Entrepreneur Elon Musk acquires Twitter, Inc",
+    "title": "Entrepreneur Elon Musk acquires Twitter, Inc — Headline Spike",
     "date": "2022-10-27",
     "category": "News & Tech",
     "difficulty": 2,
@@ -442,18 +418,6 @@
       "Entrepreneur Elon Musk acquires Twitter, Inc"
     ],
     "blurb": "After a year's delay, the Wheelchair Rugby League World Cup begins in England, with Ireland beating Spain 32–55 in the opening game at the Copper Box Arena in London."
-  },
-  {
-    "id": "evt-2022-11-08-former-fifa-president-sepp-blatter-says-that",
-    "title": "Former FIFA President Sepp Blatter says that awarding Qatar the FIFA World Cup was a \"mistake\"",
-    "date": "2022-11-08",
-    "category": "Sports & Gaming",
-    "difficulty": 2,
-    "coTrending": [
-      "NASA Launches Giant Artemis I Rocket Around Moon",
-      "Elon Musk Carries Kitchen Sink Into Twitter HQ"
-    ],
-    "blurb": "Former FIFA President Sepp Blatter says that awarding Qatar the FIFA World Cup was a \"mistake\", citing the country's small size and human rights record. Blatter was President of FIFA when Qatar was controversially awarde"
   },
   {
     "id": "evt-2022-11-13-british-racing-driver-george-russell-of-merc",
@@ -478,18 +442,6 @@
       "Wednesday Addams' Cramps Dance Sweeps TikTok"
     ],
     "blurb": "Qatar bans alcohol from World Cup host stadiums two days before the world football championship starts."
-  },
-  {
-    "id": "evt-2022-12-03-internal-documents-released-by-twitter-ceo-e",
-    "title": "Internal documents released by Twitter CEO Elon Musk show that staff at the company suppressed posts discussing the New York",
-    "date": "2022-12-03",
-    "category": "News & Tech",
-    "difficulty": 2,
-    "coTrending": [
-      "Wednesday Addams' Cramps Dance Sweeps TikTok",
-      "Argentina defeats Croatia 3–0 and advances to the final"
-    ],
-    "blurb": "Internal documents released by Twitter CEO Elon Musk show that staff at the company suppressed posts discussing the New York Post article on the Hunter Biden laptop story ahead of the United States presidential election."
   },
   {
     "id": "evt-2022-12-08-the-united-states-federal-trade-commission-a",
@@ -525,6 +477,6 @@
       "Avatar: The Way of Water Arrives After 13 Years",
       "The United States Federal Trade Commission announces that they w"
     ],
-    "blurb": "Argentina defeats the reigning champions France 4–2 on penalties after a 3–3 draw to win their third World Cup title, and first."
+    "blurb": "Argentina defeats the reigning champions France 4–2 on penalties after a 3–3 draw to win their third World Cup title, and first since 1986."
   }
 ]

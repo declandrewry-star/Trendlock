@@ -25,7 +25,7 @@
   },
   {
     "id": "evt-2020-01-13-the-nominees-for-this-year-s-academy-awards-",
-    "title": "The nominees for this year’s Academy Awards are announced",
+    "title": "The nominees for this year’s Academy Awards are announced — Headline Spike",
     "date": "2020-01-13",
     "category": "News & Tech",
     "difficulty": 2,
@@ -37,7 +37,7 @@
   },
   {
     "id": "evt-2020-01-18-a-historic-blizzard-strikes-atlantic-canada-",
-    "title": "A historic blizzard strikes Atlantic Canada, with St",
+    "title": "A historic blizzard strikes Atlantic Canada, with St — Headline Spike",
     "date": "2020-01-18",
     "category": "News & Tech",
     "difficulty": 3,
@@ -49,7 +49,7 @@
   },
   {
     "id": "evt-2020-02-03-a-gendarme-is-stabbed-and-wounded-in-metz",
-    "title": "A gendarme is stabbed and wounded in Metz, Grand Est, France",
+    "title": "A gendarme is stabbed and wounded in Metz, Grand Est, France — Headline Spike",
     "date": "2020-02-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -73,7 +73,7 @@
   },
   {
     "id": "evt-2020-02-18-russian-espionage-in-the-united-states",
-    "title": "Russian espionage in the United States",
+    "title": "Russian espionage in the United States — Headline Spike",
     "date": "2020-02-18",
     "category": "News & Tech",
     "difficulty": 3,
@@ -108,18 +108,6 @@
     "blurb": "A Twitter human resources official advises that Twitter employees work at home to prevent exposure to Severe acute respiratory syndrome coronavirus 2. He adds that telecommuting will be mandatory for employees based in t"
   },
   {
-    "id": "evt-2020-03-13-formula-1-officially-cancels-the-australian-",
-    "title": "Formula 1 officially cancels the Australian Grand Prix",
-    "date": "2020-03-13",
-    "category": "Sports & Gaming",
-    "difficulty": 2,
-    "coTrending": [
-      "\"Bored in the House\" Becomes Quarantine Anthem",
-      "WHO Declares Pandemic & NBA Suspends Season"
-    ],
-    "blurb": "Formula 1 officially cancels the Australian Grand Prix, then later announces the postponement of the Bahrain and Vietnam Grands Prix."
-  },
-  {
     "id": "evt-2020-03-18-spacex-successfully-launches-and-deploys-60-",
     "title": "SpaceX successfully launches and deploys 60 Starlink satellites on a Falcon 9 rocket",
     "date": "2020-03-18",
@@ -129,11 +117,11 @@
       "Animal Crossing: New Horizons & Tiger King Drop",
       "\"Bored in the House\" Becomes Quarantine Anthem"
     ],
-    "blurb": "SpaceX successfully launches and deploys 60 Starlink satellites on a Falcon 9 rocket. The Falcon 9 rocket, making a record fifth launch, misses the autonomous spaceport drone ship Of Course I Still Love You, crashing in "
+    "blurb": "SpaceX successfully launches and deploys 60 Starlink satellites on a Falcon 9 rocket. The Falcon 9 rocket, making a record fifth launch, misses the autonomous spaceport drone ship Of Course I Still Love You, crashing"
   },
   {
     "id": "evt-2020-03-27-olympic-silver-medalist-ehsan-haddadi-tests-",
-    "title": "Olympic silver medalist Ehsan Haddadi tests positive for COVID-19",
+    "title": "Olympic silver medalist Ehsan Haddadi tests positive for COVID-19 — Headline Spike",
     "date": "2020-03-27",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -181,7 +169,7 @@
   },
   {
     "id": "evt-2020-04-23-nfl-season-impact-of-the-covid-19-pandemic-o",
-    "title": "NFL season, Impact of the COVID-19 pandemic on sports",
+    "title": "NFL season, Impact of the COVID-19 pandemic on sports — Headline Spike",
     "date": "2020-04-23",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -205,7 +193,7 @@
   },
   {
     "id": "evt-2020-05-08-microsoft-announces-a-1-5-billion-investment",
-    "title": "Microsoft announces a $1.5 billion investment in Italy",
+    "title": "Microsoft announces a $1.5 billion investment in Italy — Headline Spike",
     "date": "2020-05-08",
     "category": "News & Tech",
     "difficulty": 2,
@@ -217,7 +205,7 @@
   },
   {
     "id": "evt-2020-05-27-hong-kong-united-states-relations-20-hong-ko",
-    "title": "Hong Kong–United States relations, –20 Hong Kong protests",
+    "title": "Hong Kong–United States relations, –20 Hong Kong protests — Headline Spike",
     "date": "2020-05-27",
     "category": "News & Tech",
     "difficulty": 3,
@@ -249,11 +237,11 @@
       "The Last of Us Part II Ignites Intense Debate",
       "Hamilton Original Cast Film Streams on Disney+"
     ],
-    "blurb": "The United Nations Support Mission in Libya (UNSMIL) says it has received \"numerous\" reports of looting and destruction of public and private property in the town of Tarhuna, which was recently captured by GNA forces. Vi"
+    "blurb": "The United Nations Support Mission in Libya says it has received \"numerous\" reports of looting and destruction of public and private property in the town of Tarhuna, which was recently captured by GNA forces. Videos uplo"
   },
   {
     "id": "evt-2020-06-13-george-floyd-protests-in-the-united-states",
-    "title": "George Floyd protests in the United States",
+    "title": "George Floyd protests in the United States — Headline Spike",
     "date": "2020-06-13",
     "category": "News & Tech",
     "difficulty": 3,
@@ -265,7 +253,7 @@
   },
   {
     "id": "evt-2020-06-18-united-nations-security-council-election",
-    "title": "United Nations Security Council election",
+    "title": "United Nations Security Council election — Headline Spike",
     "date": "2020-06-18",
     "category": "News & Tech",
     "difficulty": 3,
@@ -277,7 +265,7 @@
   },
   {
     "id": "evt-2020-07-03-china-india-skirmishes-economic-response",
-    "title": "China–India skirmishes § Economic response",
+    "title": "China–India skirmishes § Economic response — Headline Spike",
     "date": "2020-07-03",
     "category": "News & Tech",
     "difficulty": 3,
@@ -301,7 +289,7 @@
   },
   {
     "id": "evt-2020-07-23-the-china-national-space-administration-succ",
-    "title": "The China National Space Administration successfully launches Tianwen-1",
+    "title": "The China National Space Administration successfully launches Tianwen-1 — Major Release",
     "date": "2020-07-23",
     "category": "News & Tech",
     "difficulty": 2,
@@ -333,11 +321,11 @@
       "Fall Guys Jellybean Chaos Dominates Twitch",
       "Cardi B & Megan Thee Stallion Drop \"WAP\""
     ],
-    "blurb": "Isaias regains hurricane strength with maximum winds of 75 mph (120 km/h) after leaving 2-4 inches of precipitation and causing minor power outages along the Florida coast. The storm is moving north-northeast at 16 mph ("
+    "blurb": "Isaias regains hurricane strength with maximum winds of 75 mph after leaving 2-4 inches of precipitation and causing minor power outages along the Florida coast. The storm is moving north-northeast at 16 mph, and is expe"
   },
   {
     "id": "evt-2020-08-13-epic-games-sues-both-apple-inc",
-    "title": "Epic Games sues both Apple Inc",
+    "title": "Epic Games sues both Apple Inc — Headline Spike",
     "date": "2020-08-13",
     "category": "News & Tech",
     "difficulty": 2,
@@ -357,7 +345,7 @@
       "Christopher Nolan's Tenet Reopens Cinemas",
       "American retailer Walmart announces its partnership with Microso"
     ],
-    "blurb": "Hurricane warnings are issued for the state of Louisiana and parts of Mississippi as it is expected that Tropical Storm Marco will become a hurricane later today. Meanwhile, Tropical Storm Laura is also advancing toward "
+    "blurb": "Hurricane warnings are issued for the state of Louisiana and parts of Mississippi as it is expected that Tropical Storm Marco will become a hurricane later today. Meanwhile, Tropical Storm Laura is also advancing toward"
   },
   {
     "id": "evt-2020-08-27-american-retailer-walmart-announces-its-part",
@@ -397,7 +385,7 @@
   },
   {
     "id": "evt-2020-09-18-the-united-states-department-of-commerce-say",
-    "title": "The United States Department of Commerce says it will ban U.S",
+    "title": "The United States Department of Commerce says it will ban U.S — Headline Spike",
     "date": "2020-09-18",
     "category": "Memes & Internet",
     "difficulty": 2,
@@ -405,11 +393,11 @@
       "Schitt's Creek Pulls Historic Emmys Comedy Sweep",
       "Hurricane warnings are issued to multiple locations in Louisiana"
     ],
-    "blurb": "The United States Department of Commerce says it will ban U.S. citizens from downloading the Chinese apps TikTok and WeChat effective, unless a partnership between Oracle Corporation and TikTok owner ByteDance is agreed "
+    "blurb": "The United States Department of Commerce says it will ban U.S. citizens from downloading the Chinese apps TikTok and WeChat effective, unless a partnership between Oracle Corporation and TikTok owner ByteDance is agreed"
   },
   {
     "id": "evt-2020-09-27-china-united-states-trade-war-censorship-of-",
-    "title": "China–United States trade war, Censorship of TikTok",
+    "title": "China–United States trade war, Censorship of TikTok — Headline Spike",
     "date": "2020-09-27",
     "category": "Memes & Internet",
     "difficulty": 2,
@@ -421,7 +409,7 @@
   },
   {
     "id": "evt-2020-10-03-nfl-season-impact-of-the-covid-19-pandemic-o",
-    "title": "NFL season, Impact of the COVID-19 pandemic on gridiron football",
+    "title": "NFL season, Impact of the COVID-19 pandemic on gridiron football — Headline Spike",
     "date": "2020-10-03",
     "category": "Sports & Gaming",
     "difficulty": 2,
@@ -478,18 +466,6 @@
       "Xbox Series X Launches Same Day as Apple M1"
     ],
     "blurb": "The Reserve Bank of Australia slashes its official cash rate to a historic low 0.1%, in an attempt to boost spending in the economy and address the high rate of unemployment caused by the COVID-19 pandemic. It is also ex"
-  },
-  {
-    "id": "evt-2020-11-08-ontario-reports-328-new-infections-marking-a",
-    "title": "Ontario reports,328 new infections, marking a new single-day record for a second day in a row",
-    "date": "2020-11-08",
-    "category": "News & Tech",
-    "difficulty": 3,
-    "coTrending": [
-      "Four Seasons Total Landscaping Press Conference",
-      "Xbox Series X Launches Same Day as Apple M1"
-    ],
-    "blurb": "Ontario reports,328 new infections, marking a new single-day record for a second day in a row."
   },
   {
     "id": "evt-2020-11-23-fifa-bans-the-president-of-the-confederation",
