@@ -105,7 +105,7 @@
       "Capcom Launches Resident Evil Requiem",
       "Alysa Liu Captivates Winter Olympics Ice Arena"
     ],
-    "blurb": "Ali Hosseini Khamenei (19 1939 – 28 ) was an Iranian politician and Shia cleric who served as the supreme leader of Iran from 1989 until his assassination by Israeli airstrikes. The patriarch of the Khamenei family prior to his death, Khamenei had previously served as the president of Iran from 1981 to 1989."
+    "blurb": "Ali Hosseini Khamenei (19 1939 – 28 ) was an Iranian politician and Shia cleric who served as the supreme leader of Iran from 1989 until his assassination. The patriarch of the Khamenei family prior to his death, Khamenei had previously served as the president of Iran from 1981 to 1989."
   },
   {
     "id": "auto-2026-03-04-iris-dena",
@@ -117,7 +117,7 @@
       "World Baseball Classic Ignites International Rivalries",
       "\"Tomer White Glasses\" Photobombs Every News Hit"
     ],
-    "blurb": "IRIS Dena — Headline Spike — IRIS Dena — Headline Spike — IRIS Dena — Headline Spike — IRIS Dena — Headline Spike — IRIS Dena — Headline Spike — IRIS Dena — Headline Spike — IRIS Dena — Headline Spike — Sinking of IRIS D"
+    "blurb": "IRIS Dena — Headline Spike — IRIS Dena — Headline Spike — IRIS Dena — Headline Spike — IRIS Dena — Headline Spike — IRIS Dena — Headline Spike — IRIS Dena — Headline Spike — IRIS Dena — Headline Spike — IRIS Dena — Headl"
   },
   {
     "id": "auto-2026-03-05-markwayne-mullin",
@@ -237,7 +237,7 @@
       "Miranda Priestly Returns in Devil Wears Prada 2",
       "Sebastian Sawe Runs First Official Sub-2-Hour Marathon"
     ],
-    "blurb": "Ted Turner — Passes Away — Ted Turner — Passes Away — Ted Turner — Passes Away — Ted Turner — Passes Away — Ted Turner — Passes Away — Ted Turner — Passes Away — Ted Turner — Passes Away — American media mogul"
+    "blurb": "Ted Turner — Passes Away — Ted Turner — Passes Away — Ted Turner — Passes Away — Ted Turner — Passes Away — Ted Turner — Passes Away — Ted Turner — Passes Away — Ted Turner — Passes Away — Ted Turner — Passes Away — Amer"
   },
   {
     "id": "auto-2026-05-14-wes-streeting",
@@ -369,7 +369,7 @@
       "Insurance Drone Ad Ruins Messi Farewell Sky Show",
       "Milwaukee Brewers Capture First World Series Title"
     ],
-    "blurb": "Nana Patekar — Passes Away — Nana Patekar — Passes Away — Nana Patekar — Passes Away — Nana Patekar — Passes Away — Nana Patekar — Passes Away — Vishwanath \"Nana\" Patekar (1 1951 – 8 ) was an Indian actor, writer, filmma"
+    "blurb": "Nana Patekar — Passes Away — Nana Patekar — Passes Away — Nana Patekar — Passes Away — Nana Patekar — Passes Away — Nana Patekar — Passes Away — Nana Patekar — Passes Away — Vishwanath \"Nana\" Patekar (1 1951 – 8 ) was an"
   },
   {
     "id": "auto-2026-10-19-helen-haines",
@@ -405,7 +405,7 @@
       "Grand Theft Auto VI Launches Worldwide in Leonida",
       "Milwaukee Brewers Capture First World Series Title"
     ],
-    "blurb": "Stacy Keach — Passes Away — Stacy Keach — Passes Away — Stacy Keach — Passes Away — Stacy Keach — Passes Away — Stacy Keach — Passes Away — Stacy Keach — Passes Away — Stacy Keach — Passes Away — American-Polish actor"
+    "blurb": "Stacy Keach — Passes Away — Stacy Keach — Passes Away — Stacy Keach — Passes Away — Stacy Keach — Passes Away — Stacy Keach — Passes Away — Stacy Keach — Passes Away — Stacy Keach — Passes Away — Stacy Keach — Passes Awa"
   },
   {
     "id": "auto-2026-11-15-archive-of-our-own",
@@ -453,7 +453,7 @@
       "Grand Theft Auto VI Launches Worldwide in Leonida",
       "Milwaukee Brewers Capture First World Series Title"
     ],
-    "blurb": "Michael Caine — Passes Away — Sir Michael Caine was an English actor. Known for his distinctive leading man roles and Cockney accent, he acted in more than 130 films over a career that spanned eight decades and was a maj"
+    "blurb": "Sir Michael Caine was an English actor. Known for his distinctive leading man roles and Cockney accent, he acted in more than 130 films over a career that spanned eight decades and was a major figure in British culture."
   },
   {
     "id": "auto-2026-12-15-dune-part-three",
@@ -466,5 +466,17 @@
       "Grand Theft Auto VI Launches Worldwide in Leonida"
     ],
     "blurb": "Three petrol bombs are hurled at the ancestral home of Bangladesh Nationalist Party MP S. M. Rafiqul Islam in Sreepur Upazila, Gazipur District, Bangladesh."
+  },
+  {
+    "id": "auto-2026-12-18-luigi-mangione",
+    "title": "Luigi Mangione — Arrest / Indictment",
+    "date": "2026-12-18",
+    "category": "News & Tech",
+    "difficulty": 4,
+    "coTrending": [
+      "Merriam-Webster declares the word \"agency\" their word of the",
+      "In figure skating, Japanese skater Mao Shimada wins her first"
+    ],
+    "blurb": "Luigi Mangione is sentenced to over 35 years in United States federal prison for the stalking and murder of UnitedHealthcare CEO Brian Thompson. Mangione remains subject to additional charges related to the shooting brou"
   }
 ]
