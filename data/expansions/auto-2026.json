@@ -105,7 +105,7 @@
       "Capcom Launches Resident Evil Requiem",
       "Alysa Liu Captivates Winter Olympics Ice Arena"
     ],
-    "blurb": "Ali Hosseini Khamenei (19 1939 – 28 ) was an Iranian politician and Shia cleric who served as the supreme leader of Iran from 1989 until his assassination. The patriarch of the Khamenei family prior to his death, Khamenei had previously served as the president of Iran from 1981 to 1989."
+    "blurb": "Ali Hosseini Khamenei (19 1939 – 28 ) was an Iranian politician and Shia cleric who served as the supreme leader of Iran from 1989 until his assassination by Israeli airstrikes. The patriarch of the Khamenei family prior to his death, Khamenei had previously served as the president of Iran from 1981 to 1989."
   },
   {
     "id": "auto-2026-03-04-iris-dena",
@@ -478,5 +478,17 @@
       "In figure skating, Japanese skater Mao Shimada wins her first"
     ],
     "blurb": "Luigi Mangione is sentenced to over 35 years in United States federal prison for the stalking and murder of UnitedHealthcare CEO Brian Thompson. Mangione remains subject to additional charges related to the shooting brou"
+  },
+  {
+    "id": "auto-2026-12-19-dune-part-three",
+    "title": "Dune: Part Three — Peak",
+    "date": "2026-12-19",
+    "category": "News & Tech",
+    "difficulty": 2,
+    "coTrending": [
+      "Merriam-Webster declares the word \"agency\" their word of the",
+      "In figure skating, Japanese skater Mao Shimada wins her first"
+    ],
+    "blurb": "The Houthis attack three power stations in the Jazan Province, Saudi Arabia, including at Al Madaya."
   }
 ]
