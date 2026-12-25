@@ -325,7 +325,7 @@
   },
   {
     "id": "evt-2026-12-22-impact-of-the-covid-19-pandemic-on-cinema",
-    "title": "Impact of the COVID-19 pandemic on cinema",
+    "title": "Impact of the COVID-19 pandemic on cinema — Headline Spike",
     "date": "2026-12-22",
     "category": "Pop Culture & Movies",
     "difficulty": 3,
@@ -337,7 +337,7 @@
   },
   {
     "id": "evt-2026-12-23-united-states-president-donald-trump-announc",
-    "title": "United States president Donald Trump announces that China and the U.S",
+    "title": "United States president Donald Trump announces that China and the U.S — Headline Spike",
     "date": "2026-12-23",
     "category": "News & Tech",
     "difficulty": 3,
@@ -346,5 +346,17 @@
       "–27 ISU Grand Prix of Figure Skating — Headline Spike"
     ],
     "blurb": "United States president Donald Trump announces that China and the U.S. have agreed to extend their trade truce under the Busan Agreement for six months, maintaining existing tariff rates."
+  },
+  {
+    "id": "evt-2026-12-24-intrusion-at-the-embassy-of-china-tokyo",
+    "title": "intrusion at the Embassy of China, Tokyo",
+    "date": "2026-12-24",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Impact of the COVID-19 pandemic on cinema — Headline Spike",
+      "–27 ISU Grand Prix of Figure Skating — Headline Spike"
+    ],
+    "blurb": "intrusion at the Embassy of China, Tokyo"
   }
 ]
