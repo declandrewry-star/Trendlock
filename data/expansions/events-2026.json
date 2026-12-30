@@ -349,7 +349,7 @@
   },
   {
     "id": "evt-2026-12-28-the-united-states-launches-an-attack-on-hava",
-    "title": "The United States launches an attack on Havana Harbor in Havana, Cuba",
+    "title": "The United States launches an attack on Havana Harbor in Havana, Cuba — Major Release",
     "date": "2026-12-28",
     "category": "News & Tech",
     "difficulty": 3,
@@ -358,5 +358,17 @@
       "In figure skating, Japanese skater Mao Shimada wins her first se"
     ],
     "blurb": "The United States launches an attack on Havana Harbor in Havana, Cuba, triggering widespread international concern and condemnation. One person is injured in the strikes."
+  },
+  {
+    "id": "evt-2026-12-29-hundreds-of-people-gather-outside-the-united",
+    "title": "Hundreds of people gather outside the United States embassy in Nicosia, Cyprus",
+    "date": "2026-12-29",
+    "category": "News & Tech",
+    "difficulty": 3,
+    "coTrending": [
+      "Impact of the COVID-19 pandemic on cinema — Headline Spike",
+      "In figure skating, Japanese skater Mao Shimada wins her first se"
+    ],
+    "blurb": "Hundreds of people gather outside the United States embassy in Nicosia, Cyprus, to protest against the American military strikes on Cuba, condemning the intervention as a violation of the United Nations Charter and of Cu"
   }
 ]
